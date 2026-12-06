@@ -1,0 +1,1387 @@
+{
+  "schema": "quiz-capitol-v3",
+  "capitol": 8,
+  "titlu": "Memoria",
+  "sursa": "Manual UTM, Fundamentele psihologiei I, Unitatea 8, pp. 143–164",
+  "runde": [
+    {
+      "id": "1",
+      "eticheta": "Runda 1 · Bază",
+      "titlu": "Runda 1 — Concepte de bază",
+      "desc": "Teorie: concepte, deosebiri, condiții și date, în întrebări directe.",
+      "intrebari": [
+        {
+          "q": "Ce poziție ocupă memoria în dinamica activității, potrivit modelului interacționist-sistemic?",
+          "opts": [
+            "Filtru care selectează intrările senzoriale înainte ca ele să ajungă la percepție",
+            "Depozit final în care se opresc rezultatele activității încheiate",
+            "Sistem tampon care furnizează mărimile de stare dintre intrări și ieșiri",
+            "Amplificator al ieșirilor specifice, separat de procesele cognitive"
+          ],
+          "correct": 2,
+          "explain": "Memoria stă între intrările actuale {Xi} și răspunsuri {Yj} și furnizează mărimile de stare {Zk}, adică variabilele intermediare care condiționează prelucrarea intrărilor și valorile ieșirilor. Nu e un depozit final (ieșirile se întorc asupra intrărilor) și nici un modul separat: memoria face parte din structura internă a proceselor psihice.",
+          "tag": "Modelul interacționist-sistemic",
+          "tip": "model",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce caracter al memoriei, cultivat de psihologia clasică, contestă modelul interacționist-dinamic?",
+          "opts": [
+            "Simplismul organizării, susținut de teza asociaționist-behavioristă",
+            "Caracterul fotografic-pasivist, de simplă înregistrare a impresiilor",
+            "Caracterul integrativ-interpretativ, considerat prea speculativ",
+            "Caracterul ergic, de încărcare afectivă și motivațională a amintirilor"
+          ],
+          "correct": 1,
+          "explain": "Modelul arată două lucruri: inconsistența tezei asociaționist-behavioriste despre organizarea simplistă a memoriei și caracterul eronat al concepției fotografic-pasiviste, pe care a cultivat-o psihologia clasică. Prima variantă e tot o critică a modelului, dar adresată behaviorismului, nu psihologiei clasice; caracterul integrativ-interpretativ e chiar ce susține psihologia contemporană.",
+          "tag": "Memorie activă, nu fotografică",
+          "tip": "curent",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce lege leagă, prin memorie, conținuturile și stările anterioare de cele actuale ale sistemului psihic?",
+          "opts": [
+            "Legea reversibilității sau a recurenței",
+            "Legea autoreglării dintre input și output",
+            "Legea inducției negative între secvențe",
+            "Legea integralității imaginii perceptive"
+          ],
+          "correct": 0,
+          "explain": "Modelele informaționale ale memoriei desemnează dimensiunea istorică a sistemului psihic, legând stările trecute de cele actuale după legea reversibilității (recurenței), opusă scurgerii unidirecționale a timpului: M = R [Stn, Stn-1, …, St0]. Autoreglarea privește întoarcerea ieșirilor asupra intrărilor; inducția negativă explică efectul listei; integralitatea e o lege a percepției, din Cap. 4 (Procesele senzoriale (II). Percepția).",
+          "tag": "Legea reversibilității (recurenței)",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Prin ce se deosebesc ieșirile specifice ale memoriei de cele nespecifice?",
+          "opts": [
+            "Specifice: reproducerea; nespecifice: recunoașterea unui material",
+            "Specifice: conținuturi redate „pur”; nespecifice: experiență activată în alte procese",
+            "Specifice: memoria voluntară; nespecifice: reactualizarea involuntară",
+            "Specifice: conținuturi cognitive; nespecifice: conținuturi afective, motivaționale și motorii"
+          ],
+          "correct": 1,
+          "explain": "Ieșirile specifice redau conținuturi cognitive, afective sau motorii în forma în care au fost stocate, fără să fie folosite în altă activitate (probe de recunoaștere, de reproducere a unor serii). Ieșirile nespecifice activează experiența anterioară în percepție, reprezentare, imaginație, gândire sau acțiuni motorii. Atât recunoașterea, cât și reproducerea pot fi ieșiri specifice, iar ambele tipuri de ieșiri pot avea orice conținut.",
+          "tag": "Ieșiri specifice vs nespecifice",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce proprietate a neuronilor și a creierului stă la baza engramării?",
+          "opts": [
+            "Impresionabilitatea și inerția funcțională",
+            "Excitabilitatea și conductibilitatea",
+            "Plasticitatea și redundanța funcțională a rețelelor",
+            "Mobilitatea și labilitatea analizatorilor"
+          ],
+          "correct": 0,
+          "explain": "Engramarea e un ansamblu de operații logico-informaționale, biofizice și biochimice prin care conținuturile prezentului sunt înscrise în trecut; la baza lor stă impresionabilitatea și inerția funcțională a neuronilor. Labilitatea (raportul mobilitate–inerție) apare la memoria imediată, unde explică durata urmelor în fiecare analizator; excitabilitatea a fost discutată în Cap. 3 (Procesele senzoriale (I). Senzația).",
+          "tag": "Engramarea: mecanisme și forme",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce deosebește memorarea fotografică fenomenală de memorarea insulară?",
+          "opts": [
+            "Durata păstrării: decenii întregi vs doar câteva minute după învățare",
+            "Tipul de material: imagini vizuale vs cuvinte izolate",
+            "Intenția: memorare involuntară vs memorare voluntară",
+            "Volumul admis: tot ce intră în percepție vs 2–3 elemente izolate"
+          ],
+          "correct": 3,
+          "explain": "Cele două sunt capetele registrului de impresionabilitate al memorării neintenționate: la un capăt se întipărește tot ce intră în sfera percepției sau a activității, la celălalt doar un volum redus, până la 2–3 elemente izolate. Ambele țin de memorarea involuntară și de însușirile native ale creierului, nu de tipul de material sau de durata păstrării.",
+          "tag": "Memorare fotografică vs insulară",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Între ce limite variază volumul memorării, adică numărul de elemente reținute după o singură prezentare?",
+          "opts": [
+            "Între 5 și 9 elemente",
+            "Între 1 și 5 elemente",
+            "Între 10 și 30 de elemente",
+            "Între 2 și 15 elemente"
+          ],
+          "correct": 3,
+          "explain": "Volumul exprimă numărul total de elemente reținute după prima prezentare, iar registrul lui se întinde între 2 și 15. Intervalul 5–9 (7 ± 2) e capacitatea memoriei de lucru din alte manuale (de pildă Nolen-Hoeksema), nu volumul descris aici; 30 de unități e limita recomandată pentru o serie de învățat, nu volumul unei prezentări.",
+          "tag": "Volum, promptitudine, exactitate",
+          "tip": "concept",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "Ce regim de repetiții e indicat în faza de păstrare a unui material deja învățat?",
+          "opts": [
+            "Repetiții eșalonate, mai dese la început și tot mai rare apoi",
+            "Repetiții concentrate, pentru a scurta timpul de fixare",
+            "Repetiții eșalonate, tot mai dese pe măsura trecerii timpului",
+            "Repetiții eșalonate la intervale egale, indiferent de moment"
+          ],
+          "correct": 0,
+          "explain": "În faza de memorare se recomandă repetițiile concentrate, ca fixarea să dureze mai puțin; în faza de păstrare, cele eșalonate, cu frecvență monoton-descrescătoare (mai dese imediat după memorare, mai rare apoi). Logica vine din curba uitării: pierderea cea mai mare are loc imediat după memorare.",
+          "tag": "Repetițiile concentrate și eșalonate",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce mecanism neurofiziologic face ca mijlocul unei serii învățate să fie reținut cel mai slab?",
+          "opts": [
+            "Prin faptul că elementele din mijloc sunt repetate mai rar decât primele",
+            "Prin trecerea primelor elemente în memoria de lungă durată și a ultimelor în cea de scurtă durată",
+            "Prin oboseala acumulată, care produce o inhibiție de protecție spre mijlocul seriei",
+            "Prin inducția negativă anterogradă și retrogradă, care concentrează inhibiția la mijloc"
+          ],
+          "correct": 3,
+          "explain": "Efectul listei se explică aici neurofiziologic: inducția negativă se produce de la segmentele inițiale spre cele următoare și de la cele finale spre cele anterioare, iar inhibiția se concentrează la mijloc. Repetarea mai rară a mijlocului și împărțirea între memoria de lungă și de scurtă durată sunt explicațiile din alte manuale (de pildă Nolen-Hoeksema, cu experimentul lui Rundus); inhibiția de protecție e o cauză a uitării, nu explicația efectului listei.",
+          "tag": "Efectul listei",
+          "tip": "fenomen",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "Ce relație există între exactitatea și fidelitatea păstrării?",
+          "opts": [
+            "Fidelitatea implică exactitatea, dar exactitatea nu implică fidelitatea",
+            "Exactitatea implică fidelitatea, dar fidelitatea nu implică exactitatea",
+            "Exactitatea și fidelitatea sunt indicatori independenți unul de altul",
+            "Exactitatea și fidelitatea sunt doi termeni pentru același indicator"
+          ],
+          "correct": 1,
+          "explain": "Fidelitatea cere doar ca transformările din timp să nu anuleze identitatea și conținutul esențial al materialului; exactitatea cere corespondența elementelor, deci păstrarea în forma inițială. Poți păstra fidel un material, dar inexact (omiți detalii nesemnificative, modifici altele); invers nu se poate.",
+          "tag": "Completitudine, fidelitate, exactitate",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce rol atribuie textul invadării conștiinței de amintiri nechemate, în starea de veghe relaxată?",
+          "opts": [
+            "Semn de oboseală, care produce o inhibiție de protecție a scoarței",
+            "Revenire a unor dorințe refulate, care nu pot fi reactualizate voluntar",
+            "Autoreglare: sistemul mnezic își activează ieșirea ca să-și consolideze organizarea",
+            "Efect al reminiscenței, care îmbogățește materialul stocat anterior"
+          ],
+          "correct": 2,
+          "explain": "Reactualizarea spontană (vise, avalanșe de amintiri, imagini și idei) e interpretată ca autoreglare: sistemul mnezic își activează automat „ieșirea” pentru a-și perfecționa și consolida tezaurul. Dorințele refulate apar doar ca posibilitate, la Freud, în legătură cu visele; reminiscența e un efect al păstrării, nu al reactualizării spontane.",
+          "tag": "Reactualizarea spontană vs deliberată",
+          "tip": "fenomen",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce măsoară promptitudinea reproducerii?",
+          "opts": [
+            "Numărul de repetiții necesare pentru a reproduce integral materialul",
+            "Intervalul dintre semnalul de apel și apariția informației în conștiință",
+            "Raportul dintre ce se păstrează acum și ce s-a memorat inițial",
+            "Corespondența structurală dintre materialul inițial și cel reprodus"
+          ],
+          "correct": 1,
+          "explain": "Promptitudinea reproducerii reflectă mobilitatea mecanismului de ecforare și se măsoară în timpul de la apel până la apariția informației; la subiecții lenți sau inerți intervalul e mai mare, chiar dacă informația e la fel de bine consolidată. Numărul de repetiții măsoară promptitudinea memorării (altă fază); raportul păstrat/memorat e completitudinea, iar corespondența structurală e fidelitatea.",
+          "tag": "Indicatorii reproducerii",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Până la ce limită maximă se întinde acțiunea memoriei de scurtă durată, potrivit datelor citate în unitate?",
+          "opts": [
+            "Până la aproximativ 10 minute",
+            "Până la aproximativ 20–30 de secunde",
+            "Până la aproximativ 2 minute",
+            "Până la aproximativ o oră"
+          ],
+          "correct": 0,
+          "explain": "Manualul dă, după Norman (1969) și Madigan și McCabe (1971), o limită maximă de 10 minute; după aceea, informația fie se pierde, fie trece în memoria de lungă durată. Alte manuale (de pildă Nolen-Hoeksema) dau pentru memoria de scurtă durată, nerepetată, circa 20 de secunde; diferența ține de ce se măsoară și merită reținută ca atare.",
+          "tag": "Memoria de scurtă durată",
+          "tip": "concept",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "Ce a arătat Lyon (1914) despre legătura dintre lungimea materialului și timpul de învățare?",
+          "opts": [
+            "Timpul crește direct proporțional cu numărul de cuvinte învățate",
+            "Timpul crește aritmetic, dar numărul de repetiții crește geometric",
+            "Timpul crește în progresie geometrică, când materialul crește în progresie aritmetică",
+            "Timpul se stabilizează după 100 de cuvinte, prin organizarea materialului"
+          ],
+          "correct": 2,
+          "explain": "Datele lui Lyon: 50 de cuvinte în 2 minute, 100 de cuvinte în 9 minute, 1.000 de cuvinte în 165 de minute. Dublarea materialului mai mult decât dublează timpul; cercetările ulterioare au corectat cifrele, dar tipul de dependență a rămas valabil.",
+          "tag": "Lungimea materialului (Lyon)",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce proporție din materialul fără sens se pierde în primele 48 de ore, după curba lui Ebbinghaus?",
+          "opts": [
+            "Aproximativ 20%",
+            "Aproximativ 60%",
+            "Aproximativ 40%",
+            "Aproximativ 80%"
+          ],
+          "correct": 2,
+          "explain": "Ebbinghaus a găsit cea mai mare rată a uitării în primele 48 de ore (cam 40% din material), apoi 60% după o săptămână și 80% după trei săptămâni, după care uitarea încetinește mult. 60% și 80% sunt punctele ulterioare ale curbei.",
+          "tag": "Curba lui Ebbinghaus",
+          "tip": "fenomen",
+          "noutate": "nuanta"
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Ce factor al memorării neintenționate ține de rolul elementului, ca mijloc sau ca scop, în activitatea subiectului?",
+          "opts": [
+            "Locul nodal al elementului în structura activității",
+            "Pregnanța elementului în contextul în care apare",
+            "Gradul de noutate al materialului întâlnit în activitate",
+            "Intensitatea trăirilor emoționale care îl însoțesc"
+          ],
+          "correct": 0,
+          "explain": "Toți patru sunt factori care favorizează memorarea neintenționată, dar doar locul nodal privește poziția elementului în activitate: ce e mijloc sau scop al acțiunii se reține fără intenție. Pregnanța ține de raportul cu fondul, noutatea de material, iar emoția de trăirile care îl însoțesc.",
+          "tag": "Factorii memorării neintenționate",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "De ce testa psihologia clasică memoria mai ales cu material fără sens?",
+          "opts": [
+            "Considera că numai așa poate fi surprinsă capacitatea mnezică în forma ei pură",
+            "Materialul cu sens nu putea fi împărțit în elemente numărabile",
+            "Materialul fără sens elimina efectul listei din rezultate",
+            "Materialul fără sens permitea studiul direct, prin instructaj, al memoriei involuntare"
+          ],
+          "correct": 0,
+          "explain": "Psihologia clasică (pe linia lui Ebbinghaus) credea că doar silabele și cuvintele fără sens arată capacitatea mnezică „pură”. Cercetătorii contemporani consideră, dimpotrivă, că materialul-etalon trebuie să fie cu sens, pentru că memoria voluntară e mediată și se sprijină pe procedee mnemotehnice. Memoria involuntară nu se poate studia direct prin instructaj, cu niciun fel de material.",
+          "tag": "Material fără sens vs cu sens",
+          "tip": "istoric",
+          "noutate": "nou"
+        },
+        {
+          "q": "Până în jurul cărei vârste caracterizează memoria mecanică, ca formă dominantă, dezvoltarea copilului?",
+          "opts": [
+            "Până în jurul vârstei de 3 ani",
+            "Până în jurul vârstei de 14 ani",
+            "Până în jurul vârstei de 20–25 de ani",
+            "Până în jurul vârstei de 10 ani"
+          ],
+          "correct": 3,
+          "explain": "Memoria mecanică se structurează prima și caracterizează copilăria până la circa 10 ani; din clasa a IV-a începe preocuparea pentru sensul propozițiilor. 20–25 de ani e vârsta până la care se consolidează formula optimă, în care memoria logică o subordonează pe cea mecanică, nu sfârșitul dominanței mecanice.",
+          "tag": "Dezvoltarea în ontogeneză",
+          "tip": "etapa",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce tip de inhibiție explică uitarea când memorarea continuă pe fond de oboseală sau de supraîncărcare?",
+          "opts": [
+            "Inhibiția de stingere",
+            "Inhibiția de protecție",
+            "Inhibiția de inducție negativă",
+            "Interferența proactivă"
+          ],
+          "correct": 1,
+          "explain": "Manualul pune uitarea pe seama a trei inhibiții: de stingere (ca la stingerea unui reflex condiționat), de protecție (supraîncărcare, oboseală, stare emoțională negativă) și de inducție negativă (un material asemănător sau antagonic reprimă urmele altuia). Interferența proactivă e termenul din alte manuale pentru blocarea materialului nou de către cel vechi.",
+          "tag": "Trei tipuri de inhibiție",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Care analizatori păstrează mai mult timp urmele excitațiilor anterioare în memoria imediată?",
+          "opts": [
+            "Vizual și auditiv, fiind mai mobili",
+            "Kinestezic și tactil, fiind mai exersați",
+            "Olfactiv, gustativ și visceral, fiind mai inerți",
+            "Vestibular și vizual, fiind mai complecși"
+          ],
+          "correct": 2,
+          "explain": "Durata urmelor în memoria imediată depinde de labilitatea analizatorului (raportul mobilitate–inerție): cei inerți (olfactiv, gustativ, visceral) le păstrează mai mult, cei mobili (vizual, auditiv) mai puțin. Există și diferențe individuale în cadrul aceluiași analizator (tipul mobil vs tipul inert).",
+          "tag": "Memoria imediată (senzorială)",
+          "tip": "concept",
+          "noutate": "nou"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "eticheta": "Runda 2 · Aplicații",
+      "titlu": "Runda 2 — Scenarii și raționament",
+      "desc": "Situații cu mai mulți pași: recunoști mecanismul și alegi explicația potrivită.",
+      "intrebari": [
+        {
+          "q": "Un elev învață pentru test o definiție și, ca s-o înțeleagă, rezolvă câteva exerciții, fără să-și propună să le rețină. La test reproduce definiția, dar și date din exerciții. Ce arată situația?",
+          "opts": [
+            "Reminiscența a îmbogățit definiția cu relații logice noi, în timpul păstrării materialului",
+            "Memoria logică a subordonat-o pe cea mecanică, integrând datele exercițiilor",
+            "Reactualizarea amânată a adus la suprafață date căutate anterior fără succes",
+            "Memoria involuntară lucrează în paralel cu cea voluntară, asupra a ce aceasta omite"
+          ],
+          "correct": 3,
+          "explain": "E exemplul manualului: memoria involuntară e atât de puternică încât funcționează chiar în paralel cu cea voluntară, operând exact asupra elementelor pe care aceasta le omite. Reminiscența presupune îmbogățirea unui material deja memorat, iar reactualizarea amânată presupune o căutare voluntară anterioară, care aici n-a existat.",
+          "tag": "Involuntară vs voluntară",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "După câteva luni pe o secție, o asistentă știe ce băutură preferă fiecare pacient, deși nu și-a propus să rețină asta. Întrebată de unde știe, nu poate spune când sau cum a aflat. Ce explică situația?",
+          "opts": [
+            "Păstrare subconștientă, care face materialul inaccesibil reproducerii",
+            "Elemente fixate neintenționat, fără repere spațio-temporale",
+            "Memorie mecanică dominantă, care reține elementele în ordine rigidă",
+            "Uitare parțială a sursei, produsă de inhibiția de stingere"
+          ],
+          "correct": 1,
+          "explain": "Memorarea neintenționată extrage elemente din fluxul cotidian ca un captator autonom, dar adesea le fixează fără repere spațio-temporale, de aceea nu putem spune de unde le avem (ca drumul prin oraș din manual). Păstrarea e într-adevăr subconștientă, dar materialul rămâne accesibil prin reactualizare, cum se vede chiar aici; memoria mecanică privește înțelegerea legăturilor, nu sursa.",
+          "tag": "Memorarea neintenționată",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Două grupe învață aceeași listă de 20 de cuvinte, cu același număr de repetiții. Grupei A i se spune că va fi testată peste o lună, grupei B că va fi testată imediat. Peste o lună, grupa A reține mult mai mult. Ce factor explică diferența?",
+          "opts": [
+            "Formularea scopului în funcție de durata pentru care trebuie păstrat materialul",
+            "Efectul listei, mai slab la grupa A datorită lungimii mai mici a seriei",
+            "Memoria involuntară, mai activă la grupa B, mai relaxată la memorare",
+            "Repetițiile concentrate, folosite doar de grupa A, în faza de memorare a listei"
+          ],
+          "correct": 0,
+          "explain": "Pentru trăinicia păstrării contează cum e formulat scopul memorării: pe termen scurt, mediu sau lung. Materialul, lista și repetițiile sunt identice, deci diferența vine din scop; grupa B nu memora involuntar (avea și ea scopul de a reține), iar efectul listei e același pentru serii egale.",
+          "tag": "Scopul pe termen scurt sau lung",
+          "tip": "variabila",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un actor are de învățat un monolog de 200 de versuri. Ce plan de lucru respectă recomandările pentru un material lung?",
+          "opts": [
+            "Îl citește de la cap la coadă, de câte ori e nevoie, până îl poate reproduce integral",
+            "Îl învață pe părți separate, fiecare până la perfecție, și le unește abia la final",
+            "Îl parcurge o dată–de două ori întreg, apoi pe părți legate de cele anterioare, apoi iar întreg",
+            "Îl împarte în serii de câte 60 de versuri, ca să păstreze contextul fiecărei scene"
+          ],
+          "correct": 2,
+          "explain": "Pentru a evita efectul listei, materialul lung se împarte în segmente omogene (serii de până la 30 de unități, nu peste 50) și se învață prin îmbinarea procedeului global cu cel analitic: parcurgere integrală, memorare pe părți, cu reproducerea părții noi legată de cele anterioare, apoi din nou întregul. Părțile unite abia la final pierd legătura, iar seriile de 60 depășesc limita.",
+          "tag": "Efectul listei",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "La aceeași întrebare de examen, Mihai reproduce paragraful din manual cuvânt cu cuvânt, iar Ioana redă ideile cu propriile cuvinte, în ordinea ei, fără să altereze logica conținutului. Cum le apreciază unitatea răspunsurile?",
+          "opts": [
+            "Mihai: completitudine de identitate, mai adecvată fiindcă redă materialul neschimbat",
+            "Ioana: completitudine structurală, mai adecvată la examen decât redarea literală",
+            "Ioana: completitudine în hipo, inadecvată pentru că omite formulările originale",
+            "Ioana: completitudine în hiper, adecvată pentru că adaugă interpretări proprii"
+          ],
+          "correct": 1,
+          "explain": "Un grad de completitudine e adecvat sau nu după situație: la examen e mai potrivită completitudinea structurală, care redă materialul transformat personal, fără a-i altera logica, pe baza înțelegerii. Completitudinea de identitate a lui Mihai e cea cerută martorului în instanță sau actorului pe scenă. „În hipo” înseamnă omiterea unor elemente nesemnificative, „în hiper” adăugarea unor elemente compatibile; niciuna nu descrie răspunsul Ioanei.",
+          "tag": "Gradele de completitudine",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "La o întâlnire de 10 ani de la absolvire, Ana nu poate spune numele mai multor colegi, dar îi identifică imediat în fotografiile din album. Ce arată situația despre aceste conținuturi?",
+          "opts": [
+            "S-au șters, iar fotografiile le fixează din nou, ca pe o învățare nouă",
+            "Au prag prea ridicat ca să apară singure, dar apar cu un suport extern",
+            "Sunt reproduse cu o completitudine în hipo, prin omiterea numelor",
+            "Au fost refulate, iar emoția revederii le eliberează spontan"
+          ],
+          "correct": 1,
+          "explain": "Recunoașterea privește conținuturile al căror prag e prea ridicat pentru a se manifesta independent; subiectul are nevoie de un sprijin extern (manualul dă chiar exemplul persoanelor de la o întrunire, recunoscute în fotografie). Reproducerea, formă superioară, cere un prag de funcționalitate scăzut. Faptul că Ana le recunoaște arată că urmele nu s-au șters.",
+          "tag": "Recunoaștere vs reproducere",
+          "tip": "concept",
+          "noutate": "nuanta",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un student emotiv se blochează la examen și nu reușește să formuleze răspunsurile. Când iese din sală, răspunsurile îi vin spontan și i se par simple. Ce explică revenirea spontană a răspunsurilor?",
+          "opts": [
+            "Tensiunea scade și dispare inhibiția de inducție negativă dintre întrebări",
+            "Materialul trece din memoria de scurtă durată în cea de lungă durată",
+            "Repetițiile mentale din timpul examenului consolidează urmele slăbite",
+            "Căutarea pornită voluntar a continuat subconștient și a găsit informația"
+          ],
+          "correct": 3,
+          "explain": "Reactualizarea amânată (retroactivă): un semnal de ecforare trimis voluntar, care nu dă imediat rezultat, nu dispare; trece la nivel subconștient și continuă scanarea, iar elementul găsit e împins automat la suprafață. Inducția negativă explică efectul listei și o formă a uitării; trecerea în memoria de lungă durată privește informația nouă, nu cunoștințe învățate de mult.",
+          "tag": "Reactualizarea amânată (retroactivă)",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un profesor compară ce se uită în trei săptămâni, fără repetiții, din trei liste: silabe fără sens, cuvinte izolate cu sens și propoziții. Ce ordine a pierderilor se așteaptă, după datele din unitate?",
+          "opts": [
+            "Silabe ~40%, cuvinte izolate ~60%, propoziții ~80%",
+            "Silabe ~80%, cuvinte izolate ~50–60%, propoziții ~40%",
+            "Silabe ~60%, cuvinte izolate ~60%, propoziții ~60%",
+            "Silabe ~80%, cuvinte izolate ~40%, propoziții ~50–60%"
+          ],
+          "correct": 1,
+          "explain": "La materialul fără sens, după trei săptămâni pierderea ajunge la 80% (curba lui Ebbinghaus). La materialul cu sens, neîntărit, pe același interval (21–31 de zile), uitarea e doar de 50–60% la cuvintele izolate și de 40% la propoziții. Cu cât materialul e mai organizat logic, cu atât se uită mai puțin.",
+          "tag": "Uitarea materialului cu sens",
+          "tip": "calcul",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un adult nu-și mai amintește deloc o poezie învățată în școală. O reînvață și are nevoie de 3 repetiții, față de cele 12 de care avusese nevoie prima dată. Ce susține rezultatul?",
+          "opts": [
+            "Urmele au slăbit sub pragul de reactualizare, fără să dispară",
+            "Reminiscența a îmbogățit poezia prin relații cu alte cunoștințe",
+            "Memoria mecanică din copilărie se reactivează odată cu vârsta",
+            "Uitarea a fost doar parțială, nu totală, cum părea"
+          ],
+          "correct": 0,
+          "explain": "E metoda re-memorării: numărul mai mic de repetiții la reînvățare arată că uitarea nu înseamnă ștergerea urmelor, ci slăbirea lor sub pragul de reactualizare comandată. Uitarea a fost totală ca reproducere (adultul nu-și amintea nimic); memoria mecanică, dimpotrivă, scade cu vârsta.",
+          "tag": "Urmele nu dispar complet",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O studentă învață în aceeași seară vocabular de spaniolă și de italiană. A doua zi confundă des cuvinte între cele două limbi și le uită mai repede decât dacă le-ar fi învățat separat. Ce mecanism al uitării e implicat?",
+          "opts": [
+            "Inhibiția de inducție negativă între materiale foarte asemănătoare",
+            "Inhibiția de stingere, ca la stingerea unui reflex condiționat",
+            "Lipsa repetițiilor ulterioare, cauza principală găsită de Ebbinghaus",
+            "Efectul listei, care slăbește elementele de la mijlocul seriei"
+          ],
+          "correct": 0,
+          "explain": "Inhibiția de inducție negativă înseamnă reprimarea urmelor unui material de către altul foarte asemănător (sau antagonic), ca două vocabulare apropiate învățate împreună. Lipsa repetițiilor e cauza generală a uitării la Ebbinghaus, dar nu explică confuziile dintre cele două limbi; stingerea presupune neîntărirea, nu asemănarea.",
+          "tag": "Trei tipuri de inhibiție",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un elev de clasa a doua recită lecția cuvânt cu cuvânt; dacă e întrerupt la mijloc, trebuie s-o ia de la început, iar întrebat cu alte cuvinte nu știe ce să răspundă. Ce caracterizează memorarea lui?",
+          "opts": [
+            "Memorie logică încă nematurizată, care integrează materialul prin relații",
+            "Memorie vizuală dominantă, care reține pagina, nu și conținutul",
+            "Memorie mecanică, care păstrează elementele în ordinea rigidă în care au fost fixate",
+            "Efect al listei, care slăbește partea din mijlocul lecției"
+          ],
+          "correct": 2,
+          "explain": "La școlarii mici, a învăța înseamnă a reproduce întocmai; memoria mecanică, dominantă până pe la 10 ani, păstrează părțile materialului în ordinea și pozițiile rigide în care au fost fixate, de aceea reproducerea e posibilă doar în forma dată. Memoria logică ar integra materialul prin sens și ar permite răspunsul cu alte cuvinte.",
+          "tag": "Memoria mecanică",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un profesor de 75 de ani reține greu numere de telefon și nume noi, dar explică fără efort teorii complicate învățate în tinerețe. Cum explică unitatea acest contrast?",
+          "opts": [
+            "Memoria de scurtă durată e afectată, iar cea de lungă durată rămâne intactă",
+            "Materialul vechi a beneficiat de reminiscență, cel nou de inhibiție de protecție",
+            "Uitarea entropică afectează doar ce s-a învățat după 20–25 de ani",
+            "Memoria mecanică scade cu vârsta, iar schemele memoriei logice rezistă mai bine"
+          ],
+          "correct": 3,
+          "explain": "Eficiența memoriei mecanice, bazată pe însușirile native ale creierului, scade semnificativ cu vârsta, pe când schemele memoriei logice, o dată consolidate, sunt mult mai stabile la efectele involutive. Numerele și numele țin de memoria mecanică; teoriile, de cea logică. 20–25 de ani e vârsta de consolidare a formulei optime, nu o limită a uitării.",
+          "tag": "Dezvoltarea în ontogeneză",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un elev spune că reține cel mai bine o lecție dacă o citește cu voce tare plimbându-se prin cameră; doar citind în gând, uită repede. Ce formă de memorie descrie el și ce recomandă unitatea?",
+          "opts": [
+            "Memorie auditivă; mișcarea e doar o descărcare de tensiune, fără rol mnezic",
+            "Memorie kinestezică; trebuie corectată prin exerciții de citire în gând",
+            "Memorie mixtă; tipul dominant trebuie diagnosticat pentru organizarea învățării",
+            "Memorie logică; plimbarea îl ajută să facă legături între idei"
+          ],
+          "correct": 2,
+          "explain": "După aferentația dominantă, unii au nevoie de două sau mai multe modalități (aici văz + auz + kinestezie): e tipul mixt, cu exemplele din manual. Aceste forme sunt probabil condiționate genetic, de aceea nu se „corectează”, ci se diagnostichează, pentru gestionarea corectă a materialului de învățare.",
+          "tag": "Aferentația dominantă",
+          "tip": "concept",
+          "noutate": "nuanta",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Într-un experiment, un grup învață o povestire, altul o serie de fraze separate, de aceeași lungime. După prima repetiție, frazele separate sunt reținute mai bine. Ce rezultat a obținut Levitan (1968) după a patra repetiție?",
+          "opts": [
+            "Avantajul frazelor separate se menține la toate repetițiile",
+            "Diferența dispare, ambele materiale fiind reținute la fel",
+            "Rata de achiziție devine semnificativ mai mare pentru povestire",
+            "Povestirea e reținută mai bine doar la recunoaștere, nu și la reproducere"
+          ],
+          "correct": 2,
+          "explain": "Gradul de organizare influențează memorarea împreună cu natura materialului: la început frazele scurte, independente, se rețin mai ușor, dar după patru repetiții povestirea, organizată logic, are o rată de achiziție semnificativ mai mare. Recunoașterea vs reproducerea nu e discutată în experiment.",
+          "tag": "Organizarea materialului (Levitan)",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Cineva citește de pe ecran un cod de 8 cifre și îl repetă de câteva ori ca să-l tasteze; între timp, un coleg îi pune o întrebare. După ce răspunde, codul nu mai poate fi reprodus. Ce arată situația?",
+          "opts": [
+            "Distragerea din timpul memorării a compromis stocarea de scurtă durată",
+            "Zgomotul de pe traseul senzorial a blocat memoria imediată a codului",
+            "Inhibiția de stingere a șters codul din memoria de lungă durată",
+            "Inhibiția de protecție a intervenit din cauza oboselii acumulate"
+          ],
+          "correct": 0,
+          "explain": "Memoria de scurtă durată e limitată în timp, iar experimentele arată că factorii care distrag sau slăbesc atenția în timpul memorării compromit serios stocarea și păstrarea. Memoria imediată e blocată de perturbări pe traseul senzorial, înainte de formarea imaginii; aici codul fusese deja citit și repetat, deci prelucrat. Codul n-a ajuns în memoria de lungă durată, iar oboseala nu apare în situație.",
+          "tag": "Memoria de scurtă durată",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Doi trecători văd același accident, fără să-și fi propus să-l rețină. La poliție, relatările lor diferă nu doar ca număr de detalii, ci se și contrazic, iar fiecare adaugă elemente care nu au existat. Ce explică situația?",
+          "opts": [
+            "Unul are memorie vizuală, celălalt auditivă, deci rețin aspecte diferite ale scenei",
+            "Reconstrucția e mai pregnantă în reproducerea a ce s-a memorat involuntar",
+            "Promptitudinea diferită a reproducerii face ca unul să omită detalii",
+            "Inhibiția de protecție, pe fondul emoției, a șters o parte din urme"
+          ],
+          "correct": 1,
+          "explain": "Reproducerea e mai mult reconstrucție decât duplicare, iar efectul e și mai pregnant pentru materialul memorat neintenționat: dăm date doar parțial exacte, omitem elemente reale și adăugăm altele; doi martori pot da relatări contradictorii. Diferențele de aferentație sau de promptitudine nu explică adăugarea de elemente inexistente.",
+          "tag": "Reproducerea ca reconstrucție",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Cineva își amintește în detaliu o vacanță reușită, dar foarte vag o ceartă la fel de intensă, din aceeași perioadă. Ce explicație oferă unitatea pentru diferență?",
+          "opts": [
+            "Amintirea plăcută a fost repetată și povestită mai des decât cealaltă, deci s-a consolidat",
+            "Emoția negativă a produs, la memorare, o inhibiție de protecție",
+            "Mecanismele de apărare ale Eului fixează mai trainic ce are rezonanță pozitivă",
+            "Starea de spirit de la reamintire seamănă mai mult cu cea din vacanță"
+          ],
+          "correct": 2,
+          "explain": "Manualul afirmă o dependență direct proporțională între rezonanța afectiv-motivațională și trăinicie și precizează că, prin mecanismele de apărare ale Eului, experiențele cu rezonanță pozitivă se fixează mai trainic decât cele cu rezonanță negativă. Repetarea mai frecventă și potrivirea stării emoționale sunt explicații din alte manuale (de pildă Nolen-Hoeksema); inhibiția de protecție e o cauză a uitării, dar textul nu o leagă de acest contrast.",
+          "tag": "Factorii afectiv-motivaționali",
+          "tip": "concept",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un experimentator constată că participanții rețin cam același număr de unități din orice material, dar mult mai multe cuvinte dintr-un text coerent decât dintr-o listă de cuvinte separate. Ce explică diferența?",
+          "opts": [
+            "În text, unitatea memorativă devine propoziția, nu cuvântul izolat",
+            "Textul activează și memoria involuntară, care lucrează în paralel cu cea voluntară",
+            "În text lipsește efectul listei, pentru că nu e o serie",
+            "Textul se reproduce cu completitudine structurală, deci mai liber"
+          ],
+          "correct": 0,
+          "explain": "Mecanismele de organizare grupează elementele în unități (memory chunks): la o listă de cuvinte separate, unitatea se reduce la literele fiecărui cuvânt; la un text structurat logic, unitatea devine propoziția, cu mai multe cuvinte integrate semantic. Numărul de unități rămâne apropiat, dar fiecare conține mai mult.",
+          "tag": "Mecanisme de organizare (memory chunk)",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O studentă își recapitulează notițele de fiecare dată în altă ordine, uneori pe scheme, alteori pe întrebări, în loc să le recitească la fel. Ce efect are procedeul asupra păstrării?",
+          "opts": [
+            "Variațiile creează o bază neurofiziologică mai largă de integrare, întărind consolidarea",
+            "Variațiile reduc efectul listei, pentru că mijlocul seriei se tot schimbă",
+            "Variațiile transformă memorarea voluntară într-una involuntară, mai trainică",
+            "Variațiile produc o completitudine în hiper, prin adăugarea de elemente noi la fiecare recapitulare"
+          ],
+          "correct": 0,
+          "explain": "Pentru a spori consolidarea, manualul recomandă ca repetițiile să introducă variații în ordinea materialului și în forma lui de organizare, creând o bază neurofiziologică mai largă de integrare. Memorarea rămâne voluntară, iar efectul listei ține de prezentarea serială la memorare, nu de recapitulare.",
+          "tag": "Repetiția periodică și variația",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "După ce se mută, cineva uită treptat codul de la ușa vechiului bloc și reține fără probleme codul noului bloc. Ce semnificație a uitării ilustrează situația?",
+          "opts": [
+            "Rol entropic: scade eficiența activității și trebuie prevenit prin repetiții",
+            "Rol de protecție: apără Eul de amintiri cu rezonanță afectivă negativă",
+            "Rol de autoreglare: activează ieșirea sistemului ca să-l consolideze",
+            "Rol optimizator: face loc unor achiziții noi, potrivite schimbărilor din viața sa"
+          ],
+          "correct": 3,
+          "explain": "Uitarea are o semnificație dublă: entropică, perturbatoare, când scade randamentul unei activități, și optimizatoare, când ajută echilibrul psihic și achiziția unor informații noi, concordante cu schimbările din raporturile noastre cu lumea. Vechiul cod nu mai are valoare adaptativă, deci uitarea lui e utilă. Autoreglarea prin activarea ieșirii descrie reactualizarea spontană, nu uitarea.",
+          "tag": "Semnificația dublă a uitării",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        }
+      ]
+    }
+  ],
+  "harta": {
+    "centru": "Memoria",
+    "ramuri": [
+      {
+        "titlu": "Definire și caracterizare generală",
+        "noduri": [
+          {
+            "t": "Memoria și continuitatea psihică",
+            "d": "Fără memorie, existența ar avea o singură dimensiune temporală, prezentul imediat, iar unitatea Eului în timp ar fi imposibilă. Memoria nu intervine din afară în percepție, gândire sau emoții, ci face parte din structura lor internă: e fixarea și conservarea trecutului sistemului psihic."
+          },
+          {
+            "t": "Modelul interacționist-sistemic",
+            "d": "Abordarea actuală, bazată pe teoria comunicării și a procesării-stocării informației. Memoria e un sistem tampon între intrări {Xi} și ieșiri {Yj}: furnizează mărimile de stare {Zk}, adică variabilele intermediare care condiționează prelucrarea intrărilor și valorile ieșirilor."
+          },
+          {
+            "t": "Memorie activă, nu fotografică",
+            "d": "Modelul interacționist-dinamic respinge două concepții și susține că memoria e nu doar cumulativă, ci și integrativ-interpretativ activă.",
+            "liste": [
+              {
+                "t": "Concepții respinse",
+                "el": [
+                  {
+                    "t": "Asociaționist-behavioristă",
+                    "d": "organizarea și desfășurarea memoriei ar fi simpliste"
+                  },
+                  {
+                    "t": "Fotografic-pasivistă",
+                    "d": "memoria ca înregistrare pasivă; cultivată de psihologia clasică"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Modelele informaționale ale memoriei",
+            "d": "Memoria nu conține obiecte și evenimente ca atare, ci modele informaționale (coduri). Ele desemnează dimensiunea istorică a sistemului psihic și a personalității.",
+            "liste": [
+              {
+                "t": "Tipuri de coduri",
+                "el": [
+                  {
+                    "t": "Coduri-imagine",
+                    "d": "redau însușirile obiectelor și evenimentelor"
+                  },
+                  {
+                    "t": "Coduri simbolic-conceptuale",
+                    "d": "cuvinte, noțiuni, propoziții"
+                  },
+                  {
+                    "t": "Coduri ergice",
+                    "d": "identitatea modală și polară (+/−) a proceselor motivaționale și afective"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Legea reversibilității (recurenței)",
+            "d": "Memoria leagă stările anterioare de cele actuale după o lege opusă scurgerii unidirecționale a timpului: M = R [Stn, Stn-1, …, St0], relația bidirecțională dintre starea actuală și stările anterioare, până la cea inițială.",
+            "liste": [
+              {
+                "t": "Ce permite sensul dublu al relației",
+                "el": [
+                  {
+                    "t": "Folosirea experienței anterioare",
+                    "d": "evităm erorile trecute, extragem mai multă informație relevantă; dar experiența poate și perturba (interpretare denaturată)"
+                  },
+                  {
+                    "t": "Integrarea informației actuale",
+                    "d": "noul intră în tezaurul existent și îi poate modifica organizarea"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Input și output mnezic",
+            "d": "Memoria se analizează după schema „input–output–input”: nu e o entitate statică și închisă, ci există prin comunicarea cu intrările și ieșirile. Prin input prezentul intră în trecut, prin output trecutul intră în actualitate.",
+            "liste": [
+              {
+                "t": "Fluxurile inputului (eterogen)",
+                "el": [
+                  "senzoriale (vizuale, auditive, olfactive, gustative, tactile, kinestezice, viscerale)",
+                  "imaginative",
+                  "conceptual-simbolice, logico-propoziționale",
+                  "emoționale",
+                  "motivaționale",
+                  "motorii (acționale)"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Ieșiri specifice vs nespecifice",
+            "d": "Memoria e organizată după principiul autoreglării: ieșirile se întorc și influențează intrările, consolidând în timp ce s-a realizat.",
+            "liste": [
+              {
+                "t": "Tipuri de ieșiri",
+                "el": [
+                  {
+                    "t": "Specifice (primare)",
+                    "d": "conținuturi redate în formă „pură”, cum au fost stocate; se activează prin probe de recunoaștere sau de reproducere"
+                  },
+                  {
+                    "t": "Nespecifice (secundare)",
+                    "d": "experiență activată în percepție, reprezentare, imaginație, gândire sau acțiuni motorii"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Engramarea (fixarea)",
+        "noduri": [
+          {
+            "t": "Engramarea: mecanisme și forme",
+            "d": "Prima fază a memoriei (urmată de păstrare și reactualizare): operații logico-informaționale, biofizice și biochimice prin care conținuturile cognitive, afectiv-motivaționale și motorii trec din prezent în trecut. La bază stă impresionabilitatea și inerția funcțională a neuronilor.",
+            "liste": [
+              {
+                "t": "Două forme",
+                "el": [
+                  {
+                    "t": "Neintenționată (involuntară)",
+                    "d": "fără un scop special de reținere"
+                  },
+                  {
+                    "t": "Intenționată (voluntară)",
+                    "d": "în virtutea unui scop special de reținere"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Indicatorii engramării",
+            "d": "Ambele forme se evaluează, în principiu, după aceiași indicatori.",
+            "liste": [
+              {
+                "t": "Indicatori",
+                "el": [
+                  "volumul reținut după fiecare prezentare",
+                  "volumul total la finele unui interval",
+                  "rapiditatea întipăririi",
+                  "exactitatea întipăririi",
+                  "completitudinea"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Memorarea neintenționată",
+            "d": "Se produce zilnic, perceptiv și în activități: după un drum prin oraș ne amintim clădiri și intersecții fără să ne fi propus. Mecanismele funcționează ca „captatori autonomi”, dar fixează adesea fără repere spațio-temporale, de aceea nu știm de unde avem amintirea. O mare parte din tezaurul adultului vine pe această cale."
+          },
+          {
+            "t": "Factorii memorării neintenționate",
+            "d": "Pe lângă factorii obiectivi, contează și caracteristicile mecanismelor memoriei în sine (pragurile de impresionabilitate, capacitatea de admisie).",
+            "liste": [
+              {
+                "t": "Factori care o favorizează",
+                "el": [
+                  "gradul de noutate al materialului",
+                  "pregnanța și intensitatea elementelor în context (fond)",
+                  "intensitatea trăirilor emoționale însoțitoare",
+                  "locul nodal al elementului în activitate (mijloc sau scop)"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Memorare fotografică vs insulară",
+            "d": "Capetele registrului individual al memorării involuntare: fotografică fenomenală (se întipărește tot ce intră în percepție) vs insulară (doar 2–3 elemente izolate). Memorarea involuntară ține de însușirile native ale creierului și arată capacitatea lui bazală de engramare-stocare."
+          },
+          {
+            "t": "Memorarea intenționată",
+            "d": "Se desfășoară sub acțiunea directă a scopului de a reține, impus de subiect sau din afară. Devine activitate dominantă, nu paralelă: percepția, gândirea și voința o servesc, subiectul simte efortul, iar randamentul e superior memorării involuntare. Fiind subordonată unui scop, e mediată de procedee mnemotehnice."
+          }
+        ]
+      },
+      {
+        "titlu": "Memorarea voluntară: material și organizare",
+        "noduri": [
+          {
+            "t": "Material fără sens vs cu sens",
+            "d": "Psihologia clasică (Ebbinghaus) credea că doar materialul fără sens (silabe, simboluri, figura Rey) arată capacitatea „pură”. Azi, materialul-etalon e cel cu sens (liste de 15–20 de cuvinte, numere, imagini), pentru că memoria e evaluată după informația cu rol real în activitate."
+          },
+          {
+            "t": "Factorii materialului și ai subiectului",
+            "d": "Indicatorii memorării voluntare depind de proprietățile materialului și de particularitățile subiecților.",
+            "liste": [
+              {
+                "t": "Ai materialului",
+                "el": [
+                  "volumul sau întinderea",
+                  "forma de codificare (verbal-simbolică, imagistică, obiectual-concretă)",
+                  "gradul de organizare logică internă",
+                  "timpul de expunere a fiecărui element (optim vs critic)"
+                ]
+              },
+              {
+                "t": "Ai subiectului",
+                "el": [
+                  "capacitatea de engramare-stocare a creierului",
+                  "dominanta motivațională (consonantă sau disonantă cu materialul)",
+                  "concentrarea și mobilitatea atenției",
+                  "starea de odihnă sau de oboseală"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Instructajul și scopul memorării",
+            "d": "Prin instructaj, materialul poate activa un fond motivațional-afectiv favorabil sau nefavorabil fixării; scopul îl orientează pe subiect spre o memorare mecanică sau logică, pentru durată scurtă sau lungă."
+          },
+          {
+            "t": "Mecanisme de organizare (memory chunk)",
+            "d": "Engramarea e reglată din interior de mecanisme logice de organizare, selecție, inventariere (indici de identificare) și adresabilitate. Toți tindem să facem grupaje cu sens; memory chunk e unitatea care se engramează la un moment dat: literele unui cuvânt, la o listă de cuvinte separate; propoziția, la un text."
+          },
+          {
+            "t": "Schemele memoriei latente",
+            "d": "Tendința de organizare vine din schemele operatorii ale memoriei latente: noul material e asimilat după configurația logică existentă; dacă nu-și găsește locul, se creează un compartiment nou, cu adresă distinctă. Repertoriul se îmbogățește astfel și cantitativ, și calitativ."
+          },
+          {
+            "t": "Volum, promptitudine, exactitate",
+            "d": "Memorarea voluntară se realizează la niveluri diferite de completitudine, exactitate și trăinicie.",
+            "liste": [
+              {
+                "t": "Dimensiuni",
+                "el": [
+                  {
+                    "t": "Volumul",
+                    "d": "elemente reținute după prima prezentare; între 2 și 15"
+                  },
+                  {
+                    "t": "Promptitudinea (rapiditatea)",
+                    "d": "numărul de repetiții necesare reproducerii integrale"
+                  },
+                  {
+                    "t": "Exactitatea și fidelitatea",
+                    "d": "după scop: integral și întocmai (telefoane, formule) sau selectiv, cu cuvinte proprii"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Repetițiile concentrate și eșalonate",
+            "d": "Repetiția condiționează atât memorarea, cât și păstrarea, dar cu reguli diferite.",
+            "liste": [
+              {
+                "t": "Regimuri",
+                "el": [
+                  {
+                    "t": "Concentrate",
+                    "d": "în faza de memorare, ca fixarea să dureze mai puțin"
+                  },
+                  {
+                    "t": "Eșalonate",
+                    "d": "în faza de păstrare, cu frecvență monoton-descrescătoare"
+                  },
+                  {
+                    "t": "Combinate",
+                    "d": "concentrate la fixare și imediat după, eșalonate apoi; cel mai eficient"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Efectul listei",
+            "d": "În prezentarea serială se rețin cel mai bine începutul și sfârșitul (mai puțin), iar mijlocul cel mai slab. Explicația din manual: inducția negativă anterogradă și retrogradă concentrează inhibiția la mijloc. De aceea seriile se țin scurte (până la 30 de unități, nu peste 50).",
+            "liste": [
+              {
+                "t": "Materialul lung: procedeu analitic-sintetic",
+                "el": [
+                  "1. Parcurgerea întregului, o dată–de două ori",
+                  "2. Memorarea pe părți, fiecare legată de cele anterioare",
+                  "3. Parcurgerea din nou a întregului"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Păstrarea (conservarea)",
+        "noduri": [
+          {
+            "t": "Trăinicia păstrării",
+            "d": "Principalul indicator al păstrării, cu două componente: profunzimea (intensitatea) engramărilor și durata menținerii lor la nivelul pragului de ecforare. Condiția principală e repetarea periodică sau folosirea materialului în activitate.",
+            "liste": [
+              {
+                "t": "De ce depinde",
+                "el": [
+                  "particularitățile psihoindividuale",
+                  "materialul: structurare, formă, semnificație, familiaritate, complexitate",
+                  "frecvența actualizării și utilizării ulterioare"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Repetiția periodică și variația",
+            "d": "Cel mai eficient e regimul combinat (concentrat la fixare, eșalonat apoi). Repetițiile e bine să varieze ordinea și forma de organizare a materialului, creând o bază neurofiziologică mai largă de integrare."
+          },
+          {
+            "t": "Scopul pe termen scurt sau lung",
+            "d": "Trăinicia depinde de cum e formulat scopul: termen scurt, mediu sau lung. Cum informațiile nu au aceeași valoare adaptativ-instrumentală, diferențierea și ierarhizarea lor în învățare sunt necesare."
+          },
+          {
+            "t": "Factorii afectiv-motivaționali",
+            "d": "Trăinicia e direct proporțională cu rezonanța afectiv-motivațională a materialului. Prin mecanismele de apărare ale Eului, experiențele cu rezonanță pozitivă se fixează mai trainic decât cele negative; lipsa oricărei încărcături duce la o fixare superficială și scurtă."
+          },
+          {
+            "t": "Completitudine, fidelitate, exactitate",
+            "d": "Indicatori calitativi ai păstrării. Exactitatea implică fidelitatea, dar nu invers: poți păstra fidel un material, omițând detalii nesemnificative.",
+            "liste": [
+              {
+                "t": "Indicatori",
+                "el": [
+                  {
+                    "t": "Completitudinea",
+                    "d": "raportul păstrat / memorat; maximă la valoarea 1"
+                  },
+                  {
+                    "t": "Fidelitatea",
+                    "d": "corespondența structurală; transformările nu anulează conținutul esențial"
+                  },
+                  {
+                    "t": "Exactitatea",
+                    "d": "corespondența elementelor; păstrarea în forma inițială"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Păstrarea, fază latentă",
+            "d": "Se desfășoară la nivel subconștient: nu o putem urmări prin observație sau introspecție, ci doar indirect, comparând ce s-a stocat (intrările) cu ce se reactualizează (ieșirile). Comparația arată că păstrarea nu e pasivă, ci plină de transformări și reorganizări."
+          },
+          {
+            "t": "Transformări antientropice și entropice",
+            "d": "Reorganizările din timpul păstrării au două sensuri.",
+            "liste": [
+              {
+                "t": "Tipuri",
+                "el": [
+                  {
+                    "t": "Pozitive (antientropice)",
+                    "d": "consolidează și conservă conținutul"
+                  },
+                  {
+                    "t": "Negative (entropice)",
+                    "d": "slăbesc și dezintegrează conținutul din repertoriul funcțional"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Reminiscența",
+            "d": "Efect secundar al transformărilor antientropice: materialul nu doar se păstrează, ci se și îmbogățește prin relații cu alte cunoștințe. Apare mai ales la materialul fixat pe un fond aperceptiv bogat și compatibil, mai des în memoria logică decât în cea mecanică."
+          }
+        ]
+      },
+      {
+        "titlu": "Reactualizarea (ecforarea)",
+        "noduri": [
+          {
+            "t": "Reactualizarea, oglinda fazelor",
+            "d": "Faza de „ieșire”: aducerea în conștiință a unor elemente din experiența anterioară. E oglinda memorării și a păstrării și principalul criteriu obiectiv de evaluare a lor: le putem aprecia numai cerându-i subiectului să-și amintească."
+          },
+          {
+            "t": "Reactualizarea spontană vs deliberată",
+            "d": "Criteriul e mecanismul declanșator.",
+            "liste": [
+              {
+                "t": "Forme",
+                "el": [
+                  {
+                    "t": "Spontană (involuntară)",
+                    "d": "în somn (vise) sau în veghe relaxată (avalanșe de amintiri); interpretată ca autoreglare, sistemul își activează ieșirea pentru a se consolida"
+                  },
+                  {
+                    "t": "Deliberată (voluntară)",
+                    "d": "declanșată și controlată după un scop și o ordine; elementele sunt verificate, iar cele nepotrivite respinse și înlocuite"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Reactualizarea amânată (retroactivă)",
+            "d": "Formă a reactualizării spontane: informația căutată degeaba (un nume) apare mai târziu, ca din senin, în alt context. La examen, emotivul blocat își amintește răspunsurile după ce iese din sală. Explicația: semnalul de ecforare nu dispare, ci continuă scanarea la nivel subconștient și împinge la suprafață elementul găsit."
+          },
+          {
+            "t": "Recunoaștere vs reproducere",
+            "d": "Criteriul e funcționalitatea elementelor solicitate.",
+            "liste": [
+              {
+                "t": "Forme",
+                "el": [
+                  {
+                    "t": "Recunoașterea",
+                    "d": "conținuturi cu prag prea ridicat ca să apară singure; au nevoie de suport extern (persoane recunoscute în fotografie)"
+                  },
+                  {
+                    "t": "Reproducerea",
+                    "d": "formă superioară: derulare conștientă a conținuturilor, cu prag de funcționalitate scăzut"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Indicatorii reproducerii",
+            "d": "Depind de păstrare, dar și de dinamica proprie a reproducerii.",
+            "liste": [
+              {
+                "t": "Indicatori",
+                "el": [
+                  {
+                    "t": "Promptitudinea",
+                    "d": "timpul de la semnalul de apel la apariția informației; mai mare la subiecții lenți"
+                  },
+                  {
+                    "t": "Completitudinea",
+                    "d": "depinde de păstrare, de inducția negativă dintre secvențe și de comprimări sau selecții"
+                  },
+                  "fidelitatea",
+                  "exactitatea"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Gradele de completitudine",
+            "d": "Un grad e adecvat sau nu după situație: martorul în instanță și actorul au nevoie de identitate; la examen e mai adecvată completitudinea structurală, bazată pe înțelegere.",
+            "liste": [
+              {
+                "t": "Grade",
+                "el": [
+                  {
+                    "t": "De identitate",
+                    "d": "reprodus întocmai"
+                  },
+                  {
+                    "t": "În hiper",
+                    "d": "se adaugă elemente compatibile cu cele de bază"
+                  },
+                  {
+                    "t": "În hipo",
+                    "d": "se omit elemente nesemnificative"
+                  },
+                  {
+                    "t": "Structurală",
+                    "d": "transformat personal, fără a altera structura logică"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Reproducerea ca reconstrucție",
+            "d": "Reproducerea e mai mult reconstrucție decât duplicare: aproximează, rezumă, comprimă, adaptează (copia „la indigo” e rară; poezii, formule juridice, incantații). Efectul e și mai pregnant la materialul memorat involuntar: martorii aceluiași eveniment omit, adaugă și se pot contrazice."
+          }
+        ]
+      },
+      {
+        "titlu": "Formele memoriei: intenție și material",
+        "noduri": [
+          {
+            "t": "Cele patru criterii",
+            "d": "Formele memoriei (după Ebbinghaus, Mayer, Stern) se delimitează după patru criterii, valabile și azi.",
+            "liste": [
+              {
+                "t": "Criterii și forme",
+                "el": [
+                  {
+                    "t": "Intenția și controlul voluntar",
+                    "d": "memorie involuntară vs voluntară"
+                  },
+                  {
+                    "t": "Înțelegerea legăturilor",
+                    "d": "memorie mecanică vs logică"
+                  },
+                  {
+                    "t": "Aferentația dominantă",
+                    "d": "vizuală, auditivă, kinestezică, mixtă"
+                  },
+                  {
+                    "t": "Factorul timp",
+                    "d": "memorie imediată, de scurtă durată, de lungă durată"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Involuntară vs voluntară",
+            "d": "Involuntara e atât de puternică încât lucrează în paralel cu cea voluntară, exact pe ce aceasta omite: datele din exercițiile făcute pentru o definiție, culoarea sau poziția unui obiect.",
+            "liste": [
+              {
+                "t": "Cele două forme",
+                "el": [
+                  {
+                    "t": "Involuntară",
+                    "d": "în toate cele trei faze, fără scop mnezic și fără control conștient; o constatăm post festum; se studiază doar indirect"
+                  },
+                  {
+                    "t": "Voluntară",
+                    "d": "forma esențială, legată de scopurile activității; din ea vine repertoriul oricărei profesii"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Natura materialului (Guilford)",
+            "d": "Primul factor obiectiv al eficienței memoriei voluntare. După modelul lui Guilford (1970), materialul poate fi:",
+            "liste": [
+              {
+                "t": "Tipuri de material",
+                "el": [
+                  "obiectual-figural",
+                  "simbolic",
+                  "semantic",
+                  "motor (comportamental)"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Lungimea materialului (Lyon)",
+            "d": "Lyon (1914): când materialul crește aritmetic, timpul de învățare crește geometric. Corecțiile ulterioare au păstrat tipul de dependență.",
+            "liste": [
+              {
+                "t": "Datele lui Lyon",
+                "el": [
+                  "50 de cuvinte: 2 minute",
+                  "100 de cuvinte: 9 minute",
+                  "1.000 de cuvinte: 165 de minute"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Organizarea materialului (Levitan)",
+            "d": "Organizarea acționează împreună cu natura materialului. Levitan (1968): după prima repetiție, frazele separate s-au reținut mai bine decât o povestire; după a patra, rata de achiziție a povestirii a fost semnificativ mai mare. Peste limita volumului, materialul cere repetiții (concentrate, eșalonate, combinate)."
+          }
+        ]
+      },
+      {
+        "titlu": "Formele memoriei: înțelegere, aferentație, timp",
+        "tabel": {
+          "cap": [
+            "Criteriu",
+            "Memoria mecanică",
+            "Memoria logică"
+          ],
+          "randuri": [
+            [
+              "Înțelegerea legăturilor",
+              "Absentă; materialul în forma inițială",
+              "Analiză, comparare, relaționare semantică"
+            ],
+            [
+              "Fixarea",
+              "Juxtapunere, ordine rigidă",
+              "Integrare în experiența anterioară"
+            ],
+            [
+              "Apariție în ontogeneză",
+              "Prima; dominantă până pe la 10 ani",
+              "Ulterior; depinde de maturizarea intelectuală"
+            ],
+            [
+              "Odată cu vârsta",
+              "Scade semnificativ",
+              "Schemele rezistă mai bine"
+            ],
+            [
+              "Eficiență",
+              "Utilă la denumiri, fizionomii, telefoane",
+              "Mai productivă și mai economicoasă"
+            ]
+          ]
+        },
+        "noduri": [
+          {
+            "t": "Memoria mecanică",
+            "d": "Fixare, păstrare și reproducere în forma inițială, fără înțelegerea legăturilor: e „memoria pură”, neintegrată în gândire. Valoarea ei e biunivocă: utilă pentru denumiri, forme, fizionomii, topografie, numere de telefon; păgubitoare pentru ce trebuie înțeles. Poate deveni dominantă când are un suport natural bun."
+          },
+          {
+            "t": "Memoria logică",
+            "d": "Mediată de operații de analiză, comparare și relaționare semantică; pune accent pe esențial, nu pe detalii sau pe cadrul extern. Fixarea se face prin integrare, nu prin juxtapunere. Binet și Andre (1904): frazele s-au memorat de 25 de ori mai eficient decât cuvintele izolate."
+          },
+          {
+            "t": "Dezvoltarea în ontogeneză",
+            "d": "Formula optimă: memoria logică integrează și subordonează memoria mecanică. Profesorul previne reținerea pur mecanică, ajutând elevii să găsească înțelesul.",
+            "liste": [
+              {
+                "t": "Repere de vârstă",
+                "el": [
+                  "până pe la 10 ani: domină memoria mecanică (a învăța = a reproduce întocmai)",
+                  "din clasa a IV-a: interes pentru sensul propozițiilor",
+                  "din adolescență: formula optimă începe să funcționeze",
+                  "până la 20–25 de ani: se consolidează; după, greu de elaborat",
+                  "la bătrânețe: mecanica scade, schemele logice rezistă"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Aferentația dominantă",
+            "d": "Formele după modalitatea de recepție dominantă; sunt probabil condiționate genetic și dau diferențe tipologice, de aceea tipul trebuie diagnosticat pentru organizarea învățării.",
+            "liste": [
+              {
+                "t": "Tipuri",
+                "el": [
+                  {
+                    "t": "Vizual",
+                    "d": "reține mai bine ce vede"
+                  },
+                  {
+                    "t": "Auditiv",
+                    "d": "reține mai bine ce aude"
+                  },
+                  {
+                    "t": "Motor",
+                    "d": "fixează eficient schemele mișcărilor (sport, meserii)"
+                  },
+                  {
+                    "t": "Mixt",
+                    "d": "are nevoie de mai multe căi: citit cu voce tare, citit plimbându-se"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Memoria imediată (senzorială)",
+            "d": "Menține continuitatea fluxului în analizatori cât e nevoie pentru integrarea lui într-o imagine; e condiția memoriei de scurtă și de lungă durată. Zgomotele de pe traseul periferie–cortex o blochează, iar fixarea devine imposibilă.",
+            "liste": [
+              {
+                "t": "Durata urmelor, după labilitate",
+                "el": [
+                  {
+                    "t": "Analizatori inerți",
+                    "d": "olfactiv, gustativ, visceral: urme mai lungi"
+                  },
+                  {
+                    "t": "Analizatori mobili",
+                    "d": "vizual, auditiv: urme mai scurte"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Memoria de scurtă durată",
+            "d": "Nu e o copie a memoriei imediate, ci rezultatul prelucrării ei. Limita maximă dată în unitate: 10 minute (Norman, 1969); apoi informația se pierde sau trece în memoria de lungă durată. Distragerea atenției în timpul memorării compromite stocarea.",
+            "liste": [
+              {
+                "t": "De unde vine inputul",
+                "el": [
+                  "din stocajul senzorial",
+                  "din memoria de lungă durată: la un „apel” sau prin ecforare spontană",
+                  "din ambele"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Memoria operativă",
+            "d": "Unii autori numesc astfel inputul adus din memoria de lungă durată, care se suprapune temporal aproape peste memoria de scurtă durată. Manualul acceptă distincția și raportează memoria de scurtă durată mai ales la stocajul senzorial."
+          }
+        ]
+      },
+      {
+        "titlu": "Uitarea",
+        "noduri": [
+          {
+            "t": "Uitarea, consubstanțială memoriei",
+            "d": "Nu e opusul memoriei, ci parte din ea. Sensul cel mai larg: creșterea progresivă a pragului de ecforare dincolo de punctul critic. E gradată: începe cu creșterea latenței reactualizării și se termină cu absența ei completă."
+          },
+          {
+            "t": "Semnificația dublă a uitării",
+            "d": "Uitarea are două roluri adaptative.",
+            "liste": [
+              {
+                "t": "Roluri",
+                "el": [
+                  {
+                    "t": "Entropic",
+                    "d": "scade eficiența activității; se previne prin repetarea periodică până la consolidarea optimă"
+                  },
+                  {
+                    "t": "Optimizator",
+                    "d": "ajută echilibrul psihic și achiziția de informații noi, potrivite schimbărilor"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Curba lui Ebbinghaus",
+            "d": "Ebbinghaus (1885), primul studiu experimental, cu silabe fără sens urmărite 3 săptămâni–o lună fără repetiții; cauza principală găsită e lipsa repetițiilor. Uitarea se produce în trepte inegale, cea mai mare pierdere fiind imediat după memorare.",
+            "liste": [
+              {
+                "t": "Pierderi la materialul fără sens",
+                "el": [
+                  "după 48 de ore: ~40%",
+                  "după o săptămână: ~60%",
+                  "după trei săptămâni: ~80%, apoi încetinește mult"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Uitarea materialului cu sens",
+            "d": "La materialul cu sens uitarea e tot în trepte, dar mai lentă. Concluzia practică: repetițiile trebuie să fie mai dese imediat după memorare și mai rare apoi.",
+            "liste": [
+              {
+                "t": "Pierderi după 21–31 de zile, fără întărire",
+                "el": [
+                  "cuvinte izolate: 50–60%",
+                  "propoziții: ~40%"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Uitare parțială vs totală",
+            "d": "După sfera de cuprindere, uitarea poate fi parțială, fragmentară (selectivă), când afectează doar unele elemente sau părți, sau totală, când nicio parte nu mai poate fi reactualizată."
+          },
+          {
+            "t": "Trei tipuri de inhibiție",
+            "d": "Uitarea nu e ștergerea urmelor, ci slăbirea lor sub pragul de reactualizare comandată. Neurofiziologic, se explică prin trei inhibiții; nivelul biochimic (ADN-ul codurilor memoriei de lungă durată) rămâne de cercetat.",
+            "liste": [
+              {
+                "t": "Inhibiții",
+                "el": [
+                  {
+                    "t": "De stingere",
+                    "d": "ca la stingerea unui reflex condiționat"
+                  },
+                  {
+                    "t": "De protecție",
+                    "d": "la supraîncărcare, oboseală sau stare emoțională negativă"
+                  },
+                  {
+                    "t": "De inducție negativă",
+                    "d": "un material foarte asemănător sau antagonic reprimă urmele altuia"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Urmele nu dispar complet",
+            "d": "Metoda re-memorării: la reînvățare sunt necesare semnificativ mai puține repetiții decât prima dată. Și observațiile arată amintiri „uitate” care reapar instantaneu.",
+            "liste": [
+              {
+                "t": "Când reapar amintirile „uitate”",
+                "el": [
+                  "în situații de regresie",
+                  "în transă emoțională specială",
+                  "la activare motivațională paroxistă",
+                  "în vise: dorințe refulate (posibilitate invocată de Freud)"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

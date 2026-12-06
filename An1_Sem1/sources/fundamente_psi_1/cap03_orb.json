@@ -1,0 +1,495 @@
+{
+ "R1V01": {
+  "amprenta": "367e71f38293",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "C",
+   "A"
+  ],
+  "motiv": "„Nucleu–context” sugerează direct ceva principal și ceva secundar; reflexele condiționate țin de Pavlov, nu de asociații.",
+  "tag": "Asociaționismul și teoria nucleu–context"
+ },
+ "R1V02": {
+  "amprenta": "90df6c1c2f0a",
+  "pica": false,
+  "slaba": false,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "A"
+  ],
+  "motiv": "„Agnostic” înseamnă că nu putem cunoaște realitatea, deci senzația nu seamănă cu stimulul; o „copie a stimulului” contrazice ideea.",
+  "tag": "Teorii agnostice"
+ },
+ "R1V03": {
+  "amprenta": "e7366f2f5f09",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "B",
+   "D"
+  ],
+  "motiv": "Excitabilitatea pare mai elementară (o au și plantele), deci sensibilitatea derivă din ea; „doar la vertebrate” e prea extrem.",
+  "tag": "Excitabilitate, sensibilitate, semnalizare"
+ },
+ "R1V04": {
+  "amprenta": "b8e58576ef71",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "A",
+   "B"
+  ],
+  "motiv": "Animalele au simțuri mai acute (câinele miroase mai bine), deci intensiune la ele; omul are sensibilitate mai largă, iar „globală” se potrivește cu extensiunea.",
+  "tag": "Aferentația dominantă"
+ },
+ "R1V05": {
+  "amprenta": "2e3cbc60de20",
+  "pica": false,
+  "slaba": false,
+  "corect": false,
+  "incredere": "probabil",
+  "eliminate": [
+   "C",
+   "D"
+  ],
+  "motiv": "Îmi sună cunoscută formula „aritmetic–geometric” ca lege a senzației; scăderea cu durata e adaptarea, nu o lege cu nume.",
+  "tag": "Legea Bouguer-Weber"
+ },
+ "R1V06": {
+  "amprenta": "0337b03c9dba",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "ghicit",
+  "eliminate": [
+   "C",
+   "D"
+  ],
+  "motiv": "La extreme pare logic să discriminăm mai greu, deci praguri mai mari; liniaritatea și „aceeași lege” nu par să fie o propunere nouă.",
+  "tag": "Limitele legii Weber-Fechner. Stevens"
+ },
+ "R1V07": {
+  "amprenta": "c0823d43f6c1",
+  "pica": false,
+  "slaba": false,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "B"
+  ],
+  "motiv": "Durerea nu trebuie să se adapteze (are rol de alarmă), iar poziția corpului trebuie simțită mereu; atingerea se adaptează repede (hainele).",
+  "tag": "Legea adaptării"
+ },
+ "R1V08": {
+  "amprenta": "44678b5baacb",
+  "pica": false,
+  "slaba": false,
+  "corect": false,
+  "incredere": "ghicit",
+  "eliminate": [
+   "C"
+  ],
+  "motiv": "Gustul obosește repede; auzul pare să funcționeze permanent, chiar și în somn, dar nu sunt sigur.",
+  "tag": "Legea oboselii"
+ },
+ "R1V09": {
+  "amprenta": "80b3557b5a2f",
+  "pica": false,
+  "slaba": false,
+  "corect": false,
+  "incredere": "ghicit",
+  "eliminate": [
+   "A"
+  ],
+  "motiv": "Contrastul vizual e exemplul clasic, deci exclud vizualul; între restul am ghicit.",
+  "tag": "Legea contrastului"
+ },
+ "R1V10": {
+  "amprenta": "7a7b7d0162ad",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "C",
+   "D"
+  ],
+  "motiv": "Adaptarea, contrastul sunt alte legi, iar modalitatea/intensitatea țin de stimul; „adresabilitate” apare și ca calitate a senzației în altă întrebare.",
+  "tag": "Legea conștientizării"
+ },
+ "R1V11": {
+  "amprenta": "106cbc5005ba",
+  "pica": false,
+  "slaba": false,
+  "corect": false,
+  "incredere": "probabil",
+  "eliminate": [],
+  "motiv": "Senzația pare un proces biologic, de bază, așa că „culturalitatea” sună cel mai nepotrivit ca o calitate generală a ei; celelalte sună a termeni tehnici, dar plauzibili.",
+  "tag": "Calitățile senzației"
+ },
+ "R1V12": {
+  "amprenta": "20294e306791",
+  "pica": false,
+  "slaba": false,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [],
+  "motiv": "Galbenul pare cea mai „deschisă”, apropiată de alb dintre culori, deci cea mai puțin saturată.",
+  "tag": "Proprietățile culorii"
+ },
+ "R1V13": {
+  "amprenta": "bbe260ad7b49",
+  "pica": false,
+  "slaba": false,
+  "corect": true,
+  "incredere": "ghicit",
+  "eliminate": [
+   "B"
+  ],
+  "motiv": "Trăirea estetică a intervalelor pare un stadiu avansat, nu primul; între restul am ghicit.",
+  "tag": "Auzul muzical: melodic și armonic"
+ },
+ "R1V14": {
+  "amprenta": "8bc8c133ce0a",
+  "pica": false,
+  "slaba": false,
+  "corect": false,
+  "incredere": "ghicit",
+  "eliminate": [],
+  "motiv": "Nu am niciun indiciu, am ales la întâmplare.",
+  "tag": "Adaptarea gustativă"
+ },
+ "R1V15": {
+  "amprenta": "04a3a9991069",
+  "pica": false,
+  "slaba": false,
+  "corect": false,
+  "incredere": "ghicit",
+  "eliminate": [
+   "B",
+   "D"
+  ],
+  "motiv": "Aparatul vestibular ține de echilibru, iar receptorii pielii de pipăit, deci le-am exclus; între A și C am asociat „kinestezic” (mișcare) cu mușchii, deci cu fusurile musculare.",
+  "tag": "Proprioceptiv vs kinestezic"
+ },
+ "R1H01": {
+  "amprenta": "f68bb4cba84d",
+  "pica": false,
+  "slaba": false,
+  "corect": true,
+  "incredere": "ghicit",
+  "eliminate": [
+   "C"
+  ],
+  "motiv": "Sinestezia e un fenomen rar, nu un efect general; m-am gândit că un stimul auditiv moderat poate crește sensibilitatea, restul ghicit.",
+  "tag": "Legea sensibilizării și depresiei"
+ },
+ "R1H02": {
+  "amprenta": "96a75b8a26c5",
+  "pica": false,
+  "slaba": false,
+  "corect": true,
+  "incredere": "ghicit",
+  "eliminate": [
+   "B"
+  ],
+  "motiv": "Roșul se vede prost în întuneric (lumina roșie în camera obscură), iar vederea de noapte cred că e spre albastru-verde.",
+  "tag": "Pragurile vederii"
+ },
+ "R1H03": {
+  "amprenta": "60bddb49d918",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "C",
+   "D"
+  ],
+  "motiv": "Organele interne le simțim vag și doar când ceva nu e în regulă; un nivel conștient care merge în somn e contradictoriu.",
+  "tag": "Senzațiile organice: două niveluri"
+ },
+ "R1H04": {
+  "amprenta": "e063ea1e25cd",
+  "pica": false,
+  "slaba": false,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "D"
+  ],
+  "motiv": "Am auzit popular că mirosul e de mii de ori mai sensibil decât gustul; de 10 ori pare prea puțin.",
+  "tag": "Calitățile mirosului și gustului"
+ },
+ "R1H05": {
+  "amprenta": "871187a9f88a",
+  "pica": false,
+  "slaba": false,
+  "corect": false,
+  "incredere": "ghicit",
+  "eliminate": [],
+  "motiv": "Nu recunosc niciun nume și toate variantele sunt la fel de plauzibile, așa că am ales la întâmplare.",
+  "tag": "Calitățile mirosului și gustului"
+ },
+ "R2V01": {
+  "amprenta": "2c5ba4807265",
+  "pica": false,
+  "slaba": false,
+  "corect": false,
+  "incredere": "probabil",
+  "eliminate": [
+   "B",
+   "C"
+  ],
+  "motiv": "Kant pune mult accent pe subiect și Hume nu e empiriocritic, deci B iese; psihofizicienii măsurau praguri, nu discutau natura senzației; «pecetea» îmi amintește de tabula rasa/ceara lui Locke.",
+  "tag": "Teorii gnostice"
+ },
+ "R2V02": {
+  "amprenta": "e4e19e446eef",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "A",
+   "D"
+  ],
+  "motiv": "„Polipier de senzații” înseamnă că totul se compune din senzații, adică reducționism.",
+  "tag": "Asociaționismul și teoria nucleu–context"
+ },
+ "R2V03": {
+  "amprenta": "167c585cf39b",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "C",
+   "D"
+  ],
+  "motiv": "Același răspuns oricât crește stimulul e exact definiția lui „tot sau nimic”, deci logaritmul nu se aplică.",
+  "tag": "Limitele legii Weber-Fechner. Stevens"
+ },
+ "R2V04": {
+  "amprenta": "7a9eae9d1f2d",
+  "pica": false,
+  "slaba": false,
+  "corect": false,
+  "incredere": "ghicit",
+  "eliminate": [
+   "D"
+  ],
+  "motiv": "Din bun-simț degetele mâinii, folosite la mișcări fine, par cele mai sensibile; glezna justificată prin echilibru pare fără legătură cu sensibilitatea, dar „după datele experimentale” și formularea specifică de la B mă fac nesigur că e o capcană.",
+  "tag": "Proprioceptiv vs kinestezic"
+ },
+ "R2V05": {
+  "amprenta": "dd7322c023ca",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "A",
+   "D"
+  ],
+  "motiv": "Stimulările slabe și repetate par să antreneze, nu să adapteze, iar efectul ar fi mai mare la mirosul apropiat.",
+  "tag": "Sensibilizarea olfactivă"
+ },
+ "R2V06": {
+  "amprenta": "258216b40b9d",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "A",
+   "D"
+  ],
+  "motiv": "Adaptarea la sărat n-ar trebui să strice dulcele; prin contrast poate chiar să-l accentueze.",
+  "tag": "Adaptarea gustativă"
+ },
+ "R2V07": {
+  "amprenta": "cf158021a8b1",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "B",
+   "C"
+  ],
+  "motiv": "B și C sunt restrictive („doar”) și B mută discuția pe memorie, fără legătură cu pragurile; între A și D aleg D pentru că dacă instructajul schimbă pragurile, pare logic să influențeze și efectele legate de ele.",
+  "tag": "Legea verbalizării"
+ },
+ "R2V08": {
+  "amprenta": "760e08c3c149",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "A",
+   "D"
+  ],
+  "motiv": "Un an de profesie nu e un efect de moment, ci învățare socio-culturală; B o spune mai clar decât C.",
+  "tag": "Legea exercițiului selectiv"
+ },
+ "R2V09": {
+  "amprenta": "59f494134dc5",
+  "pica": false,
+  "slaba": false,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "D"
+  ],
+  "motiv": "III e formulată absolut («la fel la toți»), contrar bunului-simț; I, II și IV mi se par toate plauzibile, deci am ales varianta care le cuprinde pe toate trei.",
+  "tag": "Legea estetizării și semantizării"
+ },
+ "R2V10": {
+  "amprenta": "1dcb06668510",
+  "pica": false,
+  "slaba": false,
+  "corect": false,
+  "incredere": "probabil",
+  "eliminate": [
+   "A",
+   "D"
+  ],
+  "motiv": "La întuneric vederea culorilor e slabă, deci A și D ies; mostrele mari se văd mai bine decât cele mici, iar lumina puternică ajută la distingerea culorilor.",
+  "tag": "Proprietățile culorii"
+ },
+ "R2V11": {
+  "amprenta": "3ea170f63ed3",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "B",
+   "D"
+  ],
+  "motiv": "„Cu coada ochiului” trimite la câmpul vizual periferic, iar galbenul nu e o fâșie largă în curcubeu.",
+  "tag": "Câmpul vizual"
+ },
+ "R2V12": {
+  "amprenta": "5a5ddb283ab8",
+  "pica": false,
+  "slaba": false,
+  "corect": true,
+  "incredere": "ghicit",
+  "eliminate": [],
+  "motiv": "Galbenul e o fâșie îngustă a spectrului și roșul una largă, deci schimbarea se vede repede la galben și greu la roșu.",
+  "tag": "Spectrul vizibil"
+ },
+ "R2V13": {
+  "amprenta": "0756ff03cc40",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "B",
+   "D"
+  ],
+  "motiv": "Chineza e o limbă tonală, în care înălțimea sunetului contează ca în muzică.",
+  "tag": "Auz muzical vs fonematic"
+ },
+ "R2V14": {
+  "amprenta": "ca363cdfe834",
+  "pica": false,
+  "slaba": false,
+  "corect": true,
+  "incredere": "ghicit",
+  "eliminate": [
+   "D"
+  ],
+  "motiv": "Al doilea sistem de semnalizare e limbajul (Pavlov), deci D, cu «primul» ca sistem nou, nu are sens; latura fonetică cred că se formează mai devreme, iar între semantic și logico-sintactic am ales sensul cuvintelor.",
+  "tag": "Auzul verbal"
+ },
+ "R2V15": {
+  "amprenta": "91763a54b24c",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "C",
+   "D"
+  ],
+  "motiv": "Sensibilitatea vestibulară mare dă rău de mișcare, cea scăzută face echilibrul slab.",
+  "tag": "Sensibilitatea vestibulară"
+ },
+ "R2H01": {
+  "amprenta": "e2fe8a05a152",
+  "pica": false,
+  "slaba": false,
+  "corect": false,
+  "incredere": "probabil",
+  "eliminate": [
+   "A",
+   "D"
+  ],
+  "motiv": "Foamea cu stomacul plin contrazice ideea că vine din stomac, deci stomacul rămâne doar locul unde o simțim.",
+  "tag": "Senzația de foame"
+ },
+ "R2H02": {
+  "amprenta": "d2fb8f29031c",
+  "pica": false,
+  "slaba": false,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "B"
+  ],
+  "motiv": "Se știe că foamea se atenuează în post prelungit, iar setea nu dă pace.",
+  "tag": "Senzația de sete"
+ },
+ "R2H03": {
+  "amprenta": "b0b953809c8d",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "C",
+   "D"
+  ],
+  "motiv": "La înțepătura bruscă simte doar durerea la el, la apăsarea lentă are timp să recunoască obiectul.",
+  "tag": "Senzația de durere"
+ },
+ "R2H04": {
+  "amprenta": "799bf5b830ac",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "C",
+   "D"
+  ],
+  "motiv": "Noaptea nu ai altceva care să-ți distragă atenția de la durere, iar o emoție puternică o face uitată.",
+  "tag": "Factori care modulează durerea"
+ },
+ "R2H05": {
+  "amprenta": "7b9033254d17",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "A",
+   "B"
+  ],
+  "motiv": "Corpul are nevoie permanent de semnale despre postură; fără ele te-ai pierde, nu doar mișcările fine.",
+  "tag": "Proprioceptiv vs kinestezic"
+ }
+}

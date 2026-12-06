@@ -1,6 +1,16 @@
 {
-  "_info": "Registrul cursurilor PsiQuiz. sursa = folderul cu CURS.md + capNN.json; pagina = pagina asamblată publicată (construită din sursa, nu se editează de mână); materiale = folderul local cu PDF-urile, relativ la C:\\Psi. index (opțional) = pagina de cuprins a materiei, legată din index.html, când materia are mai multe pagini. inapoi = linkul de întoarcere pus sus în pagină (și în pagini_extra, paginile făcute separat), de psiquiz.py build/inapoi.",
+  "_info": "Registrul cursurilor PsiQuiz. sursa = folderul cu CURS.md + capNN.json; pagina = pagina asamblată publicată (construită din sursa, nu se editează de mână); materiale = folderul local cu PDF-urile, relativ la C:\\Psi. index (opțional) = pagina de cuprins a materiei, legată din index.html, când materia are mai multe pagini. inapoi = linkul de întoarcere pus sus în pagină (și în pagini_extra, paginile făcute separat), de psiquiz.py build/inapoi. fara_finale (opțional, true) = pagina asamblată se construiește fără quiz-uri finale (build_curs.py --fara-finale).",
   "cursuri": [
+    {
+      "cheie": "fundamente_psi_1",
+      "titlu": "Fundamentele psihologiei I",
+      "sursa": "An1_Sem1/sources/fundamente_psi_1",
+      "pagina": "An1_Sem1/FundamentePsi1.html",
+      "inapoi": {
+        "text": "← Toate materiile",
+        "href": "../index.html"
+      }
+    },
     {
       "cheie": "asd",
       "titlu": "Analiza superioară a datelor",

@@ -1,0 +1,1722 @@
+{
+  "schema": "quiz-capitol-v3",
+  "capitol": 3,
+  "titlu": "Procesele senzoriale (I). Senzația",
+  "sursa": "Manual UTM, Fundamentele psihologiei I, Unitatea 3, pp. 39–75",
+  "runde": [
+    {
+      "id": "1",
+      "eticheta": "Runda 1 · Bază",
+      "titlu": "Runda 1 — Teorie",
+      "desc": "Întrebări directe despre teorie: legi, distincții, autori, praguri și mecanisme.",
+      "intrebari": [
+        {
+          "q": "Ce schimbă teoria nucleu–context a lui Titchener față de asociaționismul clasic?",
+          "opts": [
+            "Senzația nu mai e socotită element al vieții psihice",
+            "Senzația devine un semn fără asemănare cu stimulul",
+            "Asociațiile se reduc la reflexe condiționate corticale",
+            "Asociațiile devin selective, cu senzații principale și secundare"
+          ],
+          "correct": 3,
+          "explain": "Titchener păstrează asociațiile ca mecanism de bază, dar le face selective: unele senzații devin nucleu, altele context, iar rolurile se pot inversa după situație și dispoziția subiectului. Renunțarea la senzația-element e poziția gestaltiștilor; senzația-semn ține de teoriile agnostice.",
+          "tag": "Asociaționismul și teoria nucleu–context",
+          "tip": "curent",
+          "noutate": "nou"
+        },
+        {
+          "q": "Prin ce se deosebesc cele două variante ale teoriilor agnostice despre senzație?",
+          "opts": [
+            "Una vede în senzație o copie a stimulului, cealaltă o imagine prelucrată activ",
+            "Una vede în senzație starea nervilor, cealaltă un semn fără asemănare cu stimulul",
+            "Una admite doar însușirile primare, cealaltă doar pe cele secundare ale obiectului",
+            "Una leagă senzația de analizator, cealaltă de experiența asociativă a subiectului"
+          ],
+          "correct": 1,
+          "explain": "Teoria energiilor specifice spune că senzația ne informează despre stările organelor de simț și ale nervilor; teoria semnului („hieroglifei”), că senzația e un semn local sau central, fără asemănare cu stimulul. Copia pasivă și imaginea prelucrată activ sunt cele două direcții ale teoriilor gnostice, nu ale celor agnostice.",
+          "tag": "Teorii agnostice",
+          "tip": "model",
+          "noutate": "nou"
+        },
+        {
+          "q": "Cum se raportează, ca origine și răspândire, sensibilitatea la excitabilitate?",
+          "opts": [
+            "Se dezvoltă din excitabilitate și e proprie numai regnului animal",
+            "Precede excitabilitatea și e comună plantelor și animalelor",
+            "Se dezvoltă din excitabilitate și e comună plantelor și animalelor",
+            "Coexistă cu excitabilitatea de la început, dar numai la vertebrate"
+          ],
+          "correct": 0,
+          "explain": "Excitabilitatea e proprietatea primară, care înregistrează doar stimulii biologic necesari; sensibilitatea se dezvoltă din ea, e caracteristică numai regnului animal și adaugă receptarea stimulilor neutri, care devin semnale ale celor vitali.",
+          "tag": "Excitabilitate, sensibilitate, semnalizare",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "În ce direcție s-a perfecționat sensibilitatea la om, comparativ cu animalele?",
+          "opts": [
+            "La om în intensiune, unidimensională; la animale în extensiune, globală",
+            "La om în intensiune, globală; la animale în extensiune, unidimensională",
+            "La om în extensiune, globală; la animale în intensiune, unidimensională",
+            "La om în extensiune, unidimensională; la animale în intensiune, globală"
+          ],
+          "correct": 2,
+          "explain": "Animalele au o acuitate foarte mare pe o singură dimensiune (vulturul vede un șoarece de la mare înălțime, dar extrage puțină informație); omul reflectă mai multe însușiri și raporturi deodată. Variantele încrucișate combină greșit cele două perechi.",
+          "tag": "Aferentația dominantă",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce relație stabilește legea Bouguer-Weber?",
+          "opts": [
+            "Senzația crește aritmetic când stimulul crește geometric",
+            "Pragul diferențial crește exponențial spre extremele scalei",
+            "Sensibilitatea scade proporțional cu durata stimulării",
+            "Pragul absolut e invers proporțional cu nivelul sensibilității"
+          ],
+          "correct": 3,
+          "explain": "Legea Bouguer-Weber se aplică pragurilor absolute: un prag de două ori mai mic înseamnă o sensibilitate de două ori mai mare. Creșterea aritmetică a senzației la creșterea geometrică a stimulului e legea Weber-Fechner; creșterea pragurilor diferențiale spre extreme e contribuția lui Stevens.",
+          "tag": "Legea Bouguer-Weber",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce propune Stevens pentru intensitățile extreme ale stimulilor?",
+          "opts": [
+            "O lege exponențială, cu praguri diferențiale tot mai mari spre limite",
+            "O lege exponențială, cu praguri diferențiale tot mai mici spre limite",
+            "Aceeași lege logaritmică a lui Fechner, dar cu o altă constantă",
+            "O lege liniară, cu praguri diferențiale egale pe toată scala"
+          ],
+          "correct": 0,
+          "explain": "Legea logaritmică a lui Fechner e valabilă doar pentru intensitățile medii; spre capetele continuumului, Stevens propune o lege de tip exponențial, în care pragurile diferențiale cresc. Varianta cu praguri tot mai mici inversează direcția.",
+          "tag": "Limitele legii Weber-Fechner. Stevens",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce analizatori pune Adrian în grupa celor greu și slab adaptabili?",
+          "opts": [
+            "Sensibilitatea vizuală și cea algică",
+            "Sensibilitatea tactilă și propriocepția",
+            "Sensibilitatea vizuală și propriocepția",
+            "Propriocepția și sensibilitatea algică"
+          ],
+          "correct": 3,
+          "explain": "Adrian (1928): rapid și puternic adaptabili — tactul și mirosul; mediu adaptabil — văzul; greu și slab adaptabili — propriocepția și sensibilitatea algică. Văzul e capcana: adaptarea lui la întuneric e lentă, dar e trecut la grupa medie.",
+          "tag": "Legea adaptării",
+          "tip": "fenomen",
+          "noutate": "nou"
+        },
+        {
+          "q": "Care analizator e considerat cel mai puțin fatigabil?",
+          "opts": [
+            "Analizatorul vizual",
+            "Analizatorul auditiv",
+            "Analizatorul gustativ",
+            "Analizatorul kinestezic"
+          ],
+          "correct": 2,
+          "explain": "Oboseala apare pentru că analizatorii consumă o energie stocată, limitată. Cei mai fatigabili sunt cel vizual, cel kinestezic și cel auditiv; cel mai puțin fatigabil e cel gustativ.",
+          "tag": "Legea oboselii",
+          "tip": "fenomen",
+          "noutate": "nou"
+        },
+        {
+          "q": "În ce modalități e contrastul simultan cel mai greu de obținut?",
+          "opts": [
+            "În cea vizuală și cea auditivă",
+            "În cea termică și cea tactilă",
+            "În cea gustativă și cea olfactivă",
+            "În cea auditivă și cea vestibulară"
+          ],
+          "correct": 2,
+          "explain": "Contrastul simultan are o sferă mai redusă decât cel succesiv: e greu de obținut la gust și miros, slab exprimat la auz și cel mai pregnant la văz. Contrastul succesiv, în schimb, e pregnant chiar la gust și miros.",
+          "tag": "Legea contrastului",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce aduce fluxului senzorial legea conștientizării?",
+          "opts": [
+            "Obiectualitate, adresabilitate și verificare-corecție",
+            "Estetizare, semantizare și fixare verbală a senzațiilor",
+            "Adaptare, contrast și sensibilizare între analizatori",
+            "Modalitate, intensitate și durată proprii stimulului"
+          ],
+          "correct": 0,
+          "explain": "Prin conștientizare, senzația capătă obiectualitate, adresabilitate (reacția e orientată spre stimul, „în afară”) și e supusă verificării-corecției. Estetizarea, semantizarea și verbalizarea sunt alte legi socio-culturale; adaptarea și contrastul sunt legi psihofiziologice; modalitatea, intensitatea și durata sunt calități ale senzației.",
+          "tag": "Legea conștientizării",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Care dintre următoarele NU e una dintre calitățile generale ale senzației?",
+          "opts": [
+            "Referențialitatea",
+            "Semnalizarea",
+            "Culturalitatea",
+            "Reflectarea-designarea"
+          ],
+          "correct": 1,
+          "explain": "Calitățile senzației sunt modalitatea, reflectarea-designarea, referențialitatea, instrumentalitatea-reglarea, intensitatea, durata, diversitatea intramodală și culturalitatea. Semnalizarea e funcția nouă adusă de sensibilitate în evoluție (stimulul neutru devine semn al celui vital), nu o calitate a senzației.",
+          "tag": "Calitățile senzației",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "În ce zonă a spectrului vizibil e saturația culorilor minimă?",
+          "opts": [
+            "În fâșia violetului",
+            "În fâșia galbenului",
+            "În fâșia roșului",
+            "În fâșia verdelui"
+          ],
+          "correct": 1,
+          "explain": "Saturația e maximă la undele scurte (violet), relativ ridicată la cele lungi (roșu) și minimă în zona galbenului, în jur de 570 mμ. Strălucirea galbenului nu înseamnă saturație: saturația e deosebirea culorii față de alb.",
+          "tag": "Proprietățile culorii",
+          "tip": "fenomen",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce domină percepția melodiei în primul stadiu al auzului melodic?",
+          "opts": [
+            "Componenta timbrală a sunetelor",
+            "Trăirea estetică a intervalelor",
+            "Tendința spre sunetul tonicii",
+            "Fuziunea sunetelor simultane"
+          ],
+          "correct": 0,
+          "explain": "În primul stadiu se recunoaște doar „linia melodică” (urcușuri, coborâșuri), iar componenta timbrală maschează înălțimea; intervalele și raporturile intramelodice (tendința spre tonică) apar în al doilea stadiu. Fuziunea parțială e specifică auzului armonic.",
+          "tag": "Auzul muzical: melodic și armonic",
+          "tip": "etapa",
+          "noutate": "nou"
+        },
+        {
+          "q": "Pentru ce gust se restabilește cel mai repede sensibilitatea după adaptare?",
+          "opts": [
+            "Pentru dulce",
+            "Pentru sărat",
+            "Pentru acru",
+            "Pentru amar"
+          ],
+          "correct": 1,
+          "explain": "După adaptare, sensibilitatea gustativă revine întâi pentru sărat (14–16 s) și ultima pentru amar (47–50 s). Dulcele și săratul sunt, în schimb, gusturile la care adaptarea se produce cel mai repede.",
+          "tag": "Adaptarea gustativă",
+          "tip": "fenomen",
+          "noutate": "nou"
+        },
+        {
+          "q": "De la ce receptori vin semnalele proprioceptive, comparativ cu cele kinestezice?",
+          "opts": [
+            "De la tendoane și articulații; cele kinestezice, de la fusurile musculare",
+            "De la aparatul vestibular; cele kinestezice, de la fusurile musculare",
+            "De la fusurile musculare; cele kinestezice, de la tendoane și articulații",
+            "De la receptorii pielii; cele kinestezice, de la tendoane și articulații"
+          ],
+          "correct": 2,
+          "explain": "În pozițiile fixe domină semnalele proprioceptive, de la fusurile musculare; în mișcările fine, coordonate, domină semnalizarea kinestezică, de la receptorii tendoanelor și articulațiilor. Aparatul vestibular ține de sensibilitatea vestibulară, iar receptorii pielii de cea cutanată.",
+          "tag": "Proprioceptiv vs kinestezic",
+          "tip": "structura",
+          "noutate": "nou"
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Ce efect au sunetele de 1.000–3.000 Hz asupra sensibilității vizuale, în cercetările lui Kravkov?",
+          "opts": [
+            "Scad sensibilitatea bastonașelor",
+            "Cresc sensibilitatea conurilor la roșu",
+            "Produc culori „auzite”, prin sinestezie",
+            "Cresc sensibilitatea bastonașelor"
+          ],
+          "correct": 3,
+          "explain": "E legea sensibilizării și depresiei între analizatori: sunetele de 1.000–3.000 Hz cresc sensibilitatea bastonașelor, alte frecvențe o scad. Culorile „auzite” ar fi sinestezie — un transfer de calități, nu o schimbare de prag.",
+          "tag": "Legea sensibilizării și depresiei",
+          "tip": "fenomen",
+          "noutate": "nou"
+        },
+        {
+          "q": "La ce lungime de undă ajung 1–2 cuante pentru pragul absolut al vederii adaptate la întuneric?",
+          "opts": [
+            "La aproximativ 570 mμ",
+            "La aproximativ 650 mμ",
+            "La aproximativ 510 mμ",
+            "La aproximativ 450 mμ"
+          ],
+          "correct": 2,
+          "explain": "Pragul absolut inferior se determină în întuneric, după ~30 de minute de adaptare: 1–2 cuante sunt suficiente la 510 mμ (zona verde-albăstruie). La 570 mμ e minimul saturației (galben), iar 650 mμ e în zona roșului.",
+          "tag": "Pragurile vederii",
+          "tip": "fenomen",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce caracterizează nivelul conștient al sensibilității viscerale?",
+          "opts": [
+            "E nespecific și se activează la ieșirea din echilibru",
+            "E specific și semnalizează continuu homeostazia",
+            "E specific și se activează doar în timpul somnului",
+            "E nespecific și funcționează continuu, inclusiv în somn"
+          ],
+          "correct": 0,
+          "explain": "Sensibilitatea viscerală are un nivel inconștient specific, care semnalizează menținerea homeostaziei, și un nivel conștient nespecific, care se conectează la dezechilibru și emite semnale de alarmă. Varianta „specific, continuu” descrie nivelul inconștient.",
+          "tag": "Senzațiile organice: două niveluri",
+          "tip": "structura",
+          "noutate": "nou"
+        },
+        {
+          "q": "De câte ori e mai mare sensibilitatea olfactivă decât cea gustativă, aproximativ?",
+          "opts": [
+            "De circa 100 de ori",
+            "De circa 10.000 de ori",
+            "De circa 1.000 de ori",
+            "De circa 10 ori"
+          ],
+          "correct": 1,
+          "explain": "Mirosul e de aproximativ 10.000 de ori mai sensibil decât gustul: pragurile olfactive sunt mult mai joase decât cele gustative.",
+          "tag": "Calitățile mirosului și gustului",
+          "tip": "fenomen",
+          "noutate": "nou"
+        },
+        {
+          "q": "Cui îi aparține clasificarea mirosurilor pe o prismă, cu șase mirosuri de bază în vârfuri?",
+          "opts": [
+            "Lui Henning",
+            "Lui Zwaardemaker",
+            "Lui Bronstein",
+            "Lui Backman"
+          ],
+          "correct": 0,
+          "explain": "Prisma lui Henning așază șase mirosuri de bază în vârfuri; Zwaardemaker propune nouă clase, o clasificare și mai arbitrară. Ambele sunt clasificări psihologice nesatisfăcătoare. Bronstein a studiat sensibilizarea olfactivă, iar Backman mecanismul periferic al adaptării gustative.",
+          "tag": "Calitățile mirosului și gustului",
+          "tip": "autor",
+          "noutate": "nou"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "eticheta": "Runda 2 · Aplicații",
+      "titlu": "Runda 2 — Scenarii și raționament",
+      "desc": "Situații cu mai mulți pași: prezici, explici și alegi între mecanisme apropiate.",
+      "intrebari": [
+        {
+          "q": "Un istoric al psihologiei adună autorii care au văzut senzația ca pe o „pecete” sau o „fotografie” a stimulului, practic identică cu obiectul, contribuția subiectului fiind neglijabilă. Ce grup se potrivește?",
+          "opts": [
+            "Locke, Taine și Titchener, de la senzualism la asociaționism",
+            "Kant și empiriocriticii, ca Hume, cu „lucrul în sine”",
+            "Bouguer, Weber și Fechner, întemeietorii psihofizicii",
+            "La Mettrie, Holbach, Secenov și Sherrington"
+          ],
+          "correct": 3,
+          "explain": "Direcția gnostică mecanicist-pasivă vine din materialismul francez al sec. XVIII (La Mettrie, Helvetius, Holbach) și din reflexologia sec. XIX (Secenov, Behterev, Pflüger, Sherrington). Locke și asociaționiștii fac din senzație sursa sau cărămida cunoașterii, nu o teorie a reflectării; Kant și Hume au favorizat poziții agnostice; psihofizicienii au studiat raportul stimul–senzație.",
+          "tag": "Teorii gnostice",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un student scrie că viața psihică e „un polipier de senzații”, iar un coleg îi răspunde că prima structură psihică reală e percepția. Ce presupune poziția primului, pe care o respinge al doilea?",
+          "opts": [
+            "Că senzațiile sunt semne locale, fără asemănare cu stimulul",
+            "Că procesele superioare se explică prin reducere la senzații",
+            "Că senzațiile se ierarhizează în nucleu și context",
+            "Că senzația reflectă activ-selectiv însușirile stimulului"
+          ],
+          "correct": 1,
+          "explain": "Formula lui Taine exprimă asociaționismul: senzația e „cărămida” vieții psihice, iar procesele superioare se studiază prin descompunere în senzații; întregul devine un conglomerat. Gestaltismul respinge tocmai acest atomism. Nucleul–contextul e o corecție târzie a lui Titchener, nu teza de bază; semnul local ține de teoriile agnostice, iar reflectarea activ-selectivă, de definiția modernă.",
+          "tag": "Asociaționismul și teoria nucleu–context",
+          "tip": "curent",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un fiziolog aplică formula logaritmică la reacțiile unui țesut cu o sensibilitate primară, difuză, foarte veche filogenetic, și constată că, peste prag, răspunsul are aceeași mărime oricât ar crește stimulul. Ce concluzie e corectă?",
+          "opts": [
+            "Nu se aplică: această sensibilitate urmează legea „tot sau nimic”",
+            "Legea se aplică, dar numai în segmentele extreme, ca la Stevens",
+            "Țesutul s-a adaptat rapid și puternic, ca tactul și mirosul",
+            "Pragul diferențial e aici invers proporțional cu sensibilitatea"
+          ],
+          "correct": 0,
+          "explain": "Legea Weber-Fechner nu se aplică sensibilității protopatice (primară, difuză, cea mai veche), unde excitația-reacția urmează legea „tot sau nimic” a lui Bowditch. Stevens privește extremele unei sensibilități care variază gradat; adaptarea ar scădea răspunsul în timp, nu l-ar face constant; relația inversă prag–sensibilitate e a pragurilor absolute (Bouguer-Weber).",
+          "tag": "Limitele legii Weber-Fechner. Stevens",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un kinetoterapeut mișcă pasiv, cu unghiuri tot mai mici, câte o articulație a unui pacient cu ochii închiși, ca să afle de la ce deviație minimă pacientul își dă seama de mișcare. La care articulație se așteaptă, după datele experimentale, la pragul cel mai mic?",
+          "opts": [
+            "La articulațiile degetelor mâinii, folosite în mișcări fine",
+            "La articulația umărului, mai sensibilă decât cea a șoldului",
+            "La articulația principală a degetului mare de la picior",
+            "La articulația gleznei, care susține echilibrul corpului"
+          ],
+          "correct": 2,
+          "explain": "Sensibilitatea proprioceptiv-kinestezică are praguri scăzute, dar diferite de la o articulație la alta: glezna e mult mai puțin sensibilă decât umărul, șoldul e mai sensibil decât umărul, iar articulația principală a degetului mare de la picior e cea mai sensibilă dintre toate (Mattheus, 1931). Intuiția că mâna, cea mai fină în mișcări, ar avea și pragul cel mai mic nu se confirmă aici.",
+          "tag": "Proprioceptiv vs kinestezic",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un parfumier face, timp de o jumătate de oră, stimulări slabe și repetate cu cumarină, la intervale scurte. Ce se întâmplă apoi cu sensibilitatea lui pentru vanilie (miros apropiat) și pentru piridină (miros diferit)?",
+          "opts": [
+            "Scade pentru ambele, ca după o adaptare omogenă",
+            "Crește pentru ambele, dar mai mult pentru vanilie",
+            "Crește doar pentru cumarină, cea antrenată",
+            "Crește mai mult pentru piridină, prin contrast succesiv"
+          ],
+          "correct": 1,
+          "explain": "Stimulările slabe la intervale scurte produc sensibilizare olfactivă (pragul scade), iar efectul se generalizează cu atât mai mult cu cât mirosurile sunt mai apropiate: în datele lui Bronstein, +26% pentru vanilie, +9% pentru piridină. Adaptarea ar apărea la expunere continuă, nu la stimulări slabe și rare; contrastul ar favoriza mirosul diferit, ceea ce datele nu arată.",
+          "tag": "Sensibilizarea olfactivă",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un bucătar gustă des un sos foarte sărat și, după câteva minute, i se pare mai puțin sărat. Ce se întâmplă, imediat după, cu sensibilitatea lui pentru dulce?",
+          "opts": [
+            "Scade și ea, pe întregul analizator gustativ",
+            "Rămâne la nivelul inițial sau chiar crește",
+            "Scade, dar mai puțin, ca o adaptare indirectă",
+            "Crește numai dacă săratul a fost foarte slab"
+          ],
+          "correct": 1,
+          "explain": "Adaptarea gustativă aproape nu se generalizează: sensibilitatea scade doar pentru substanța de bază și se menține sau crește pentru celelalte categorii. Scăderea „mai mică, dar prezentă” pentru altă substanță e adaptarea eterogenă — adevărată la miros, nu la gust. Sensibilizarea gustativă privește zone vecine din aceeași submodalitate, nu trecerea de la sărat la dulce.",
+          "tag": "Adaptarea gustativă",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Doi studenți se contrazic despre efectul instrucțiunilor date unui subiect înaintea unui test senzorial. Unul spune că ele schimbă doar felul în care subiectul raportează ce simte; celălalt, că schimbă chiar sensibilitatea. Care poziție, dintre cele de mai jos, e a capitolului?",
+          "opts": [
+            "Instructajul modifică pragurile, dar nu și efectele legilor primare",
+            "Instructajul ajută doar la fixarea senzațiilor în memorie, nu la praguri",
+            "Instructajul acționează doar prin set, adică prin legea conștientizării",
+            "Instructajul poate modifica pragurile și chiar efectele legilor primare"
+          ],
+          "correct": 3,
+          "explain": "Legea verbalizării: prin instructaj și comenzi verbale pot fi modificate pragurile senzoriale, iar acțiunea cuvântului e atât de puternică încât poate amplifica sau reduce chiar efectele legilor psihofizice și psihofiziologice. Fixarea în cuvânt ajută și memoria, dar asta e un efect în plus, nu singurul; setul ține de legea conștientizării, o lege distinctă.",
+          "tag": "Legea verbalizării",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O angajată dintr-o fabrică de textile deosebește la pipăit, după un an de muncă, țesături pe care colegii din birou le găsesc identice. Un coleg spune că e doar o sensibilizare, ca după stimulări repetate. Unde greșește?",
+          "opts": [
+            "Confundă sensibilizarea cu adaptarea, care ar fi scăzut sensibilitatea",
+            "Ia drept lege psihofiziologică, de moment, una socio-culturală, a profesiei",
+            "Confundă o lege socio-culturală cu una psihofizică, a raportului stimul–senzație",
+            "Confundă o lege a pragurilor absolute cu una a pragurilor diferențiale"
+          ],
+          "correct": 1,
+          "explain": "Fenomenul e legea exercițiului selectiv („profesionalizarea”): forma de sensibilitate solicitată de profesie se dezvoltă preferențial, prin învățare, ca la pictori, muzicieni sau degustători. Sensibilizarea e o modificare de moment, prin interacțiunea stimulărilor. Varianta cu legea psihofizică pune corect eticheta „socio-culturală”, dar o opune greșit: sensibilizarea e psihofiziologică.",
+          "tag": "Legea exercițiului selectiv",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Pregătindu-se pentru examen, o studentă își scrie: I. văzul și auzul se structurează direct pe etaloane estetice; II. gustul și mirosul se leagă mai ales de criteriul plăcut–neplăcut; III. estetizarea se realizează la fel la toți membrii unei culturi; IV. semantizarea leagă un stimul semnificat de unul semnificant. Ce afirmații sunt corecte?",
+          "opts": [
+            "I, II și IV",
+            "I și IV",
+            "II și IV",
+            "I, II, III și IV"
+          ],
+          "correct": 0,
+          "explain": "Sensibilitatea vizuală și auditivă se structurează pe etaloane estetice (forme, culori, structuri muzicale), cea gustativă și olfactivă mai ales pe plăcut–neplăcut. Estetizarea nu e standardizată: același stimul poate fi frumos pentru unul și urât pentru altul. Semantizarea stabilește legături de designare între obiectul-stimul semnificat și cel semnificant (nota și sunetul, litera și sunetul).",
+          "tag": "Legea estetizării și semantizării",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un controlor de calitate dintr-o fabrică de vopsele trebuie să deosebească nuanțe de culoare foarte apropiate. Ce condiții îl ajută cel mai mult?",
+          "opts": [
+            "Mostre mari, privite după o adaptare prelungită la întuneric",
+            "Mostre mici, privite după o expunere la lumină puternică",
+            "Mostre mari, privite după o expunere la lumină puternică",
+            "Mostre mici, privite după o adaptare prelungită la întuneric"
+          ],
+          "correct": 0,
+          "explain": "Capacitatea de a diferenția tonul cromatic depinde de nivelul sensibilității: crește după adaptarea prelungită la întuneric și scade după adaptarea la lumină puternică. Contează și unghiul vizual: cu cât e mai mare (mostre mari), cu atât diferențierea e mai fină și mai rapidă.",
+          "tag": "Proprietățile culorii",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un specialist în siguranță rutieră vrea un semnal pe care șoferul să-l observe cu coada ochiului, privind înainte. El propune un semnal de culoarea ierbii, un coleg, unul de culoarea lămâii. Ce argument are colegul?",
+          "opts": [
+            "Galbenul are cea mai mare saturație din spectru",
+            "Galbenul ocupă cea mai largă fâșie din spectru",
+            "Câmpul vizual pentru galben e mai întins decât pentru verde",
+            "Câmpul vizual e mai întins pe verticală decât pe orizontală"
+          ],
+          "correct": 2,
+          "explain": "Întinderea câmpului vizual diferă după culoare: pentru verde și roșu e mai mică decât pentru galben și indigo. Galbenul are, dimpotrivă, saturația minimă (în jur de 570 mμ) și cea mai îngustă fâșie spectrală (14 mμ); câmpul e mai întins pe orizontală decât pe verticală.",
+          "tag": "Câmpul vizual",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un tehnician schimbă lungimea de undă a unei lumini monocromatice în pași de câte 10 mμ, de la un capăt la altul al spectrului. În ce zonă va vedea cel mai repede o schimbare de culoare și în ce zonă cel mai greu?",
+          "opts": [
+            "Cel mai repede la violet, cel mai greu la galben",
+            "Cel mai repede la roșu, cel mai greu la verde",
+            "Cel mai repede la verde, cel mai greu la indigo",
+            "Cel mai repede la galben, cel mai greu la roșu"
+          ],
+          "correct": 3,
+          "explain": "Intervalele de culoare sunt inegale: galbenul are doar 14 mμ (la 570 e încă verzui, la 580 galben intens, la 590 portocaliu), în timp ce roșul se întinde pe 179 mμ, urmat de verde cu 54. La violet, de la 390 la 450 mμ, culoarea se schimbă foarte puțin.",
+          "tag": "Spectrul vizibil",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un pacient chinez și unul român suferă fiecare o leziune care le produce o afazie expresivă. La care e mai probabil ca tulburarea să afecteze și auzul muzical, și de ce?",
+          "opts": [
+            "La cel român, fiindcă la el cele două subsisteme sunt contradictorii",
+            "La amândoi, fiindcă auzul verbal și cel muzical au aceeași organizare",
+            "La cel chinez, fiindcă limba lui e apropiată de structurile muzicale",
+            "La cel român, fiindcă muzica europeană e apropiată de limba vorbită"
+          ],
+          "correct": 2,
+          "explain": "Cu cât structurile muzicale și lingvistice sunt mai apropiate (limbi intonaționale, precum chineza), cu atât tulburarea unui subsistem se răsfrânge asupra celuilalt; în limbile fonematice indo-europene, raporturile sunt mai contradictorii, deci tulburarea rămâne preponderent într-un subsistem, iar celălalt poate compensa. Cele două subsisteme au organizări funcționale proprii.",
+          "tag": "Auz muzical vs fonematic",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un logoped le explică părinților unui copil de 9 ani că o anumită latură a auzului verbal e încă în consolidare, până pe la 14 ani, și că de ea depinde trecerea copilului la un nou sistem de semnalizare. Despre ce latură vorbește?",
+          "opts": [
+            "Latura logico-sintactică; trecerea la al doilea sistem de semnalizare",
+            "Latura fonetică; trecerea la al doilea sistem de semnalizare",
+            "Latura semantică; trecerea la al doilea sistem de semnalizare",
+            "Latura semantică; trecerea la primul sistem de semnalizare"
+          ],
+          "correct": 2,
+          "explain": "Baza semantică — legătura imaginii auditive a cuvintelor cu obiectele și sensul — se formează după cea fonetică și se consolidează până la ~14 ani; ea e premisa trecerii de la primul sistem de semnalizare (stimuli fizici direcți) la al doilea (stimuli verbali). Veriga logico-sintactică e a treia, necesară comunicării, dar capitolul nu o leagă de această trecere.",
+          "tag": "Auzul verbal",
+          "tip": "etapa",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "La selecția pentru un zbor de încercare, un candidat are o sensibilitate vestibulară foarte ridicată, iar altul una foarte scăzută. Ce riscuri specifice are fiecare?",
+          "opts": [
+            "Primul, amețeli și greață; al doilea, dereglări de echilibru",
+            "Primul, dereglări de echilibru; al doilea, amețeli și greață",
+            "Primul, oboseală kinestezică; al doilea, mișcări sacadate",
+            "Primul, sinestezii vizuale; al doilea, amețeli și greață"
+          ],
+          "correct": 0,
+          "explain": "Optim e un nivel mediu al sensibilității vestibulare: unul foarte ridicat predispune la disconfort (amețeli, greață), unul foarte scăzut la dereglări frecvente ale echilibrului ortostatic și locomotor (ca în ebrietate). Varianta inversată e capcana; prin exercițiu treptat, impulsurile vestibulare pot fi aduse în limitele toleranței.",
+          "tag": "Sensibilitatea vestibulară",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Un voluntar cu stomacul încă plin primește peptone injectate în sânge și spune că îi e foame; un altul simte foamea abia mult după ce stomacul i s-a golit. Ce teorie slăbesc aceste date și ce rămâne valabil din ea?",
+          "opts": [
+            "Cea centristă; rămâne rolul chimismului sângelui în semnalul foamei",
+            "Cea periferistă; rămâne rolul receptorilor gastrici în semnalul foamei",
+            "Cea periferistă; stomacul rămâne doar locul în care e proiectată foamea",
+            "Cea centristă; rămâne ideea că foamea pornește de la golirea stomacului"
+          ],
+          "correct": 1,
+          "explain": "Datele contrazic teoria periferistă (foamea = golirea stomacului) și susțin teoria centristă (semnalul vine din compoziția chimică a sângelui). Totuși, capitolul nu exclude semnalele de la tubul digestiv: receptorii din mucoasa și musculatura stomacului informează permanent despre conținutul lui. A reduce stomacul la loc de proiecție e o generalizare excesivă.",
+          "tag": "Senzația de foame",
+          "tip": "model",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Doi naufragiați: unul are apă, dar nu are mâncare; celălalt are mâncare, dar nu are apă. Cum evoluează, în orele următoare, senzația dominantă a fiecăruia?",
+          "opts": [
+            "Setea primului poate coborî sub prag; foamea celuilalt practic nu dispare",
+            "Foamea și setea scad după 20–30 de minute, prin adaptare",
+            "Foamea primului poate coborî sub prag; setea celuilalt practic nu dispare",
+            "Foamea și setea cresc continuu, fiind greu adaptabile, ca durerea"
+          ],
+          "correct": 2,
+          "explain": "Foamea crește până la un maxim (45–60 de minute), se menține 20–30 de minute, apoi se poate diminua sub pragul conștientizării, locul ei fiind luat de sete și de senzații gustative. Setea persistă mult mai mult și practic nu dispare: satisfacerea trebuinței de apă e mai urgentă (supraviețuirea fără apă e de circa șase ori mai scurtă).",
+          "tag": "Senzația de sete",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "La o înțepătură bruscă de ac, un subiect legat la ochi poate spune doar unde îl doare; la o apăsare lentă și treptată a aceluiași ac, spune că e un obiect subțire și ascuțit. Ce arată diferența?",
+          "opts": [
+            "Bruscă, durerea e egoreferențială; lentă, permite identificarea stimulului",
+            "Durerea e o senzație specifică, legată de natura substanțială a stimulului",
+            "Apăsarea treptată produce adaptare, care șterge componenta afectivă a durerii",
+            "Înțepătura bruscă depășește pragul inferior, iar apăsarea lentă nu îl atinge"
+          ],
+          "correct": 0,
+          "explain": "Durerea ne leagă de propriul organism: doare locul vătămat, nu acul. Dacă excitația e treptată, senzația algică permite uneori identificarea categorială a stimulului; la acțiune bruscă, e trăită doar zona lezată. Durerea e nespecifică — legată de intensitatea și durata stimulului, nu de natura lui — iar în ambele cazuri pragul a fost depășit.",
+          "tag": "Senzația de durere",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un pacient cu colici renale spune că durerea e mult mai greu de suportat noaptea, iar în ziua în care a aflat o veste foarte bună aproape n-a simțit-o. Ce explică cele două observații?",
+          "opts": [
+            "Noaptea focarul algic domină; emoțiile puternice atenuează durerea",
+            "Noaptea oboseala profundă amplifică durerea; bucuria îi scade pragul",
+            "Noaptea receptorii se sensibilizează; bucuria produce adaptare la durere",
+            "Noaptea durerile viscerale scad; bucuria mută atenția spre alte dureri"
+          ],
+          "correct": 0,
+          "explain": "Ziua, stimulii care distrag atenția cresc suportabilitatea; noaptea focarul algic rămâne singur dominant, iar durerile musculaturii netede a organelor (rinichi, intestin) sunt mai puternice noaptea. Stările emoționale puternice — bucurie, tristețe, furie — au efect algotranchilizant. Oboseala obișnuită amplifică durerea, dar oboseala profundă o atenuează; un prag scăzut ar însemna mai multă durere.",
+          "tag": "Factori care modulează durerea",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un inginer propune pentru astronauți un costum care să „oprească” temporar semnalele proprioceptive, ca să nu-i obosească în misiunile lungi. Ce obiecție ar ridica cineva care a înțeles capitolul?",
+          "opts": [
+            "Semnalele proprioceptive se sting oricum în somn, deci costumul ar fi inutil",
+            "Propriocepția e mediu adaptabilă, ca văzul, deci oboseala nu apare în misiune",
+            "Fără ele s-ar pierde doar mișcările fine, coordonate de receptorii kinestezici",
+            "Sunt greu adaptabile fiindcă asigură controlul posturii și unitatea Eului fizic"
+          ],
+          "correct": 3,
+          "explain": "Sensibilitatea proprioceptiv-kinestezică e greu adaptabilă din necesitatea controlului central permanent asupra tonusului, posturii și mișcărilor; blocarea ei ar afecta stabilitatea corpului și unitatea Eului fizic. Recepția proprioceptivă funcționează și în somnul profund; mișcările fine țin de semnalele kinestezice, deci pierderea celor proprioceptive ar afecta în primul rând postura.",
+          "tag": "Proprioceptiv vs kinestezic",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        }
+      ]
+    }
+  ],
+  "harta": {
+    "centru": "Procesele senzoriale (I). Senzația",
+    "ramuri": [
+      {
+        "titlu": "Concepții despre senzație",
+        "noduri": [
+          {
+            "t": "Senzualism, empirism, raționalism",
+            "d": "Senzația e sursa primară a cunoștințelor. Senzualiștii răspund raționaliștilor, care postulau idei înnăscute; empirismul și raționalismul apriorist se despart apoi asupra valorii ei: temelie a cunoașterii sau barieră între noi și lume.",
+            "liste": [
+              {
+                "t": "Pozițiile",
+                "el": [
+                  {
+                    "t": "Senzualismul (Locke)",
+                    "d": "„nimic nu e în intelect care să nu fi fost înainte în simțuri”, împotriva ideilor înnăscute ale raționaliștilor"
+                  },
+                  {
+                    "t": "Empirismul pozitivist",
+                    "d": "senzația e temelia cunoașterii și sursa unor adevăruri incontestabile"
+                  },
+                  {
+                    "t": "Raționalismul apriorist (Kant)",
+                    "d": "minimalizează valoarea senzației: simțurile dau doar aspecte fenomenale; „lucrul în sine” rămâne incognoscibil"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Asociaționismul și teoria nucleu–context",
+            "d": "Până în a doua decadă a sec. XX, senzația e „cărămida” vieții psihice, legată de celelalte prin asociații; procesele superioare se explică prin reducere la senzații. Taine: viața psihică e „un polipier de senzații”.",
+            "liste": [
+              {
+                "t": "Legile asocierii",
+                "el": [
+                  "similitudine",
+                  "contrast",
+                  "contiguitate"
+                ]
+              },
+              {
+                "t": "Teoria nucleu–context (Titchener, core-context)",
+                "el": [
+                  "asociațiile sunt selective, nu mecanice",
+                  "senzații principale (nucleu) și secundare (context)",
+                  "roluri interșanjabile, după situație și după dispoziția subiectului"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Gestaltismul",
+            "d": "Orientarea configuraționist-structuralistă declară artificială senzația ca entitate proprie: prima structură psihică e percepția."
+          },
+          {
+            "t": "Teorii agnostice",
+            "d": "Neagă că senzația informează despre proprietățile obiective ale lucrurilor. Au fost favorizate de împărțirea însușirilor în primare și secundare (Aristotel, reluată de Hume).",
+            "liste": [
+              {
+                "t": "Variante",
+                "el": [
+                  {
+                    "t": "Teoria energiilor specifice",
+                    "d": "senzația informează despre stările organelor de simț și ale nervilor"
+                  },
+                  {
+                    "t": "Teoria semnului („hieroglifei”)",
+                    "d": "senzația e un semn local sau central — o „hieroglifă” — fără asemănare cu stimulul"
+                  }
+                ]
+              },
+              {
+                "t": "Însușiri primare vs secundare",
+                "el": [
+                  {
+                    "t": "Primare",
+                    "d": "volum, greutate, consistență"
+                  },
+                  {
+                    "t": "Secundare",
+                    "d": "culoare, miros, gust"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Teorii gnostice",
+            "d": "Pornesc de la reflectare și imagine: senzația reflectă însușiri reale ale obiectelor.",
+            "liste": [
+              {
+                "t": "Direcțiile",
+                "el": [
+                  {
+                    "t": "Mecanicist-pasivă",
+                    "d": "senzația e „urmă”, „pecete”, „fotografie” a stimulului, subiectul contribuind insignifiant"
+                  },
+                  {
+                    "t": "Designativ-activă",
+                    "d": "omul e subiect activ, teleonomic; senzația e imagine subiectivă ideală, cu corespondență designativă, mediată de prelucrare; stările interne pot amplifica sau diminua veridicitatea"
+                  }
+                ]
+              },
+              {
+                "t": "Sursele direcției mecanicist-pasive",
+                "el": [
+                  {
+                    "t": "Materialismul francez (sec. XVIII)",
+                    "d": "La Mettrie, Helvetius, Holbach"
+                  },
+                  {
+                    "t": "Reflexologia (sec. XIX)",
+                    "d": "Secenov, Behterev, Pflüger, Sherrington"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Definiție, factori, calități",
+        "noduri": [
+          {
+            "t": "Definiția senzației",
+            "d": "Reflectarea activ-selectivă și ideal-subiectivă a însușirilor particulare și singulare ale stimulilor modali specifici, în forma unui cod-imagine. Dă o informație secvențială, fragmentară: nu permite identificarea obiectului, ci doar discriminarea în interiorul aceleiași însușiri (intensitate, durată, greutate, temperatură)."
+          },
+          {
+            "t": "Factorii senzației",
+            "d": "Senzația depinde de stimul, de context și de starea celui care simte.",
+            "liste": [
+              {
+                "t": "Factori externi (ai stimulului)",
+                "el": [
+                  {
+                    "t": "Modalitatea",
+                    "d": "vizuală, auditivă etc."
+                  },
+                  {
+                    "t": "Intensitatea",
+                    "d": "proprietatea bazală: orice stimul are nevoie de un minimum de energie"
+                  },
+                  {
+                    "t": "Durata"
+                  },
+                  {
+                    "t": "Rata stimulării",
+                    "d": "frecvența apariției"
+                  },
+                  {
+                    "t": "Proprietățile intramodale",
+                    "d": "lungimea de undă la lumină, frecvența și forma la sunet, structura moleculară la gust și miros"
+                  }
+                ]
+              },
+              {
+                "t": "Contextul",
+                "el": [
+                  "iluminatul",
+                  "zgomotul",
+                  "temperatura",
+                  "umiditatea"
+                ]
+              },
+              {
+                "t": "Factori subiectivi",
+                "el": [
+                  "nivelul sensibilității și starea funcțională a analizatorului",
+                  "stările afectiv-motivaționale",
+                  "experiența perceptivă anterioară",
+                  "scopul activității"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Calitățile senzației",
+            "d": "Opt calități generale, prezente la toate modalitățile.",
+            "liste": [
+              {
+                "t": "Cele opt calități",
+                "el": [
+                  {
+                    "t": "Modalitatea",
+                    "d": "categoria: vizuală, auditivă…"
+                  },
+                  {
+                    "t": "Reflectarea-designarea",
+                    "d": "desemnează o anumită însușire a stimulului"
+                  },
+                  {
+                    "t": "Referențialitatea",
+                    "d": "ne raportează la lumea externă; funcție de cunoaștere"
+                  },
+                  {
+                    "t": "Instrumentalitatea-reglarea",
+                    "d": "comandă reacții adaptative"
+                  },
+                  {
+                    "t": "Intensitatea"
+                  },
+                  {
+                    "t": "Durata"
+                  },
+                  {
+                    "t": "Diversitatea intramodală",
+                    "d": "nuanța, înălțimea, timbrul"
+                  },
+                  {
+                    "t": "Culturalitatea",
+                    "d": "integrează influențe socio-culturale"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Sensibilitatea și legile psihofizice",
+        "noduri": [
+          {
+            "t": "Excitabilitate, sensibilitate, semnalizare",
+            "d": "Excitabilitatea înregistrează doar stimulii biologic necesari. Sensibilitatea, proprie regnului animal, receptează și stimuli neutri, care devin semnale ale celor vitali: funcția de semnalizare marchează începutul psihicului. Pe parcursul evoluției se diferențiază structurile receptoare și neuronale."
+          },
+          {
+            "t": "Aferentația dominantă",
+            "d": "Principiu nou la om: la fiecare individ, după organizarea internă și contextul socio-cultural, se impune ca dominantă o modalitate (vizuală, auditivă, tactilă, kinestezică). La animale, dominanta e a speciei, fixată genetic, la fel la toți indivizii.",
+            "liste": [
+              {
+                "t": "Om vs animal: direcția perfecționării",
+                "el": [
+                  {
+                    "t": "Animale",
+                    "d": "perfecționarea e în intensiune, unidimensională: acuitate pentru formă, mișcare, miros (vulturul vede un șoarece de la mare înălțime, dar extrage mai puțină informație)"
+                  },
+                  {
+                    "t": "Om",
+                    "d": "în extensiune, globală: mai multe însușiri și raporturi; sensibilitatea umană se dezvoltă și în raport cu mediul socio-cultural, prin învățare și profesie"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Pragurile senzoriale",
+            "d": "Fiecare modalitate e un continuum între pragul absolut inferior și cel superior; înăuntru, treptele sunt separate de pragurile diferențiale (ΔS). Deci: sensibilitate absolută și sensibilitate diferențială.",
+            "liste": [
+              {
+                "t": "Tipuri de prag",
+                "el": [
+                  {
+                    "t": "Pragul absolut inferior",
+                    "d": "intensitatea minimă care produce o senzație abia conștientizabilă"
+                  },
+                  {
+                    "t": "Pragul absolut superior",
+                    "d": "peste el, senzația specifică e înlocuită de durere"
+                  },
+                  {
+                    "t": "Pragul diferențial (ΔS)",
+                    "d": "cea mai mică diferență sesizabilă dintre doi stimuli"
+                  }
+                ]
+              },
+              {
+                "t": "Două sensibilități",
+                "el": [
+                  {
+                    "t": "Absolută",
+                    "d": "legată de pragurile absolute"
+                  },
+                  {
+                    "t": "Diferențială",
+                    "d": "legată de pragurile diferențiale"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Legea Bouguer-Weber",
+            "d": "Se aplică pragurilor absolute: valoarea pragului e invers proporțională cu nivelul sensibilității (prag de două ori mai mic = sensibilitate de două ori mai mare). Textul manualului e trunchiat imediat după acest enunț."
+          },
+          {
+            "t": "Legea Weber-Fechner",
+            "d": "Fechner ia diferențele abia perceptibile drept unități egale și exprimă intensitatea senzației ca sumă a lor, de la pragul inferior: senzația crește în progresie aritmetică, iar stimulul în progresie geometrică (E = k log S + C)."
+          },
+          {
+            "t": "Limitele legii Weber-Fechner. Stevens",
+            "d": "Legea e valabilă doar pentru intensitățile medii. Helmholtz și Lazarev au propus formule mai complicate.",
+            "liste": [
+              {
+                "t": "Unde nu se aplică",
+                "el": [
+                  {
+                    "t": "Intensitățile extreme",
+                    "d": "Stevens: acolo acționează o lege de tip exponențial — spre limite, pragurile diferențiale cresc"
+                  },
+                  {
+                    "t": "Sensibilitatea protopatică",
+                    "d": "primară, difuză, cea mai veche; urmează legea „tot sau nimic” (Bowditch)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Legile psihofiziologice",
+        "noduri": [
+          {
+            "t": "Legea adaptării",
+            "d": "Deplasarea în sus sau în jos a pragurilor sub acțiunea prelungită a stimulului sau în absența lui (scădere și creștere a sensibilității), prin interacțiunea verigii corticale cu cea periferică. Scăderea e mare pentru stimulii indiferenți și mică pentru cei semnificativi.",
+            "liste": [
+              {
+                "t": "Grupele lui Adrian (1928)",
+                "el": [
+                  {
+                    "t": "Rapid și puternic adaptabili",
+                    "d": "tactul, mirosul"
+                  },
+                  {
+                    "t": "Mediu adaptabili",
+                    "d": "văzul"
+                  },
+                  {
+                    "t": "Greu și slab adaptabili",
+                    "d": "propriocepția, sensibilitatea algică"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Legea contrastului",
+            "d": "Creșterea sensibilității prin interacțiunea unor stimuli de intensități diferite, în același analizator.",
+            "liste": [
+              {
+                "t": "Contrastul simultan",
+                "el": [
+                  "stimulii acționează în același moment",
+                  "diferența nu trebuie să fie prea mare (apare alternanța, „lupta câmpurilor”) sau prea mică (apare fuziunea)",
+                  "sferă mai redusă: greu la gust și miros, slab la auz, pregnant la văz"
+                ]
+              },
+              {
+                "t": "Contrastul succesiv",
+                "el": [
+                  "un stimul urmează acțiunii prelungite a altuia",
+                  "apare la toate modalitățile; pregnant la gust, miros, temperatură, văz",
+                  {
+                    "t": "Exemple",
+                    "d": "dulce → acru; roșu → verde (Granit); rece → cald"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Legea sensibilizării și depresiei",
+            "d": "Creșterea sau scăderea sensibilității unui analizator, prin interacțiunea câmpurilor lui receptoare sau cu alți analizatori (Kravkov, Stevens).",
+            "liste": [
+              {
+                "t": "Exemple",
+                "el": [
+                  "sunetele de 1.000–3.000 Hz cresc sensibilitatea bastonașelor, alte frecvențe o scad",
+                  "lumina submedie sensibilizează auzul",
+                  "frigul pe față crește sensibilitatea vizuală și auditivă"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Legea sinesteziei",
+            "d": "Calitățile senzațiilor unei modalități sunt transferate alteia, fără ca aceasta să fie stimulată. E considerată o componentă a aptitudinilor artistice.",
+            "liste": [
+              {
+                "t": "Exemple",
+                "el": [
+                  "„auzul colorat” (Schubert, Ceaikovski, Berlioz)",
+                  "„culori moi”, „sunete dulci”"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Legea oboselii",
+            "d": "Analizatorii consumă o energie stocată, limitată: oboseala scade sensibilitatea și capacitatea rezolutivă și aduce disconfort.",
+            "liste": [
+              {
+                "t": "Fatigabilitatea",
+                "el": [
+                  {
+                    "t": "Cei mai fatigabili",
+                    "d": "vizual, kinestezic, auditiv"
+                  },
+                  {
+                    "t": "Cel mai puțin fatigabil",
+                    "d": "gustativ"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "tabel": {
+          "cap": [
+            "Analizator",
+            "Adaptare (Adrian)",
+            "Oboseală",
+            "Contrast"
+          ],
+          "randuri": [
+            [
+              "Tactil",
+              "rapidă și puternică",
+              "—",
+              "—"
+            ],
+            [
+              "Olfactiv",
+              "rapidă și puternică (omogenă, eterogenă)",
+              "—",
+              "simultan greu; succesiv pregnant"
+            ],
+            [
+              "Gustativ",
+              "rapidă și puternică (dulce și sărat cel mai repede)",
+              "cel mai puțin fatigabil",
+              "simultan greu; succesiv pregnant"
+            ],
+            [
+              "Vizual",
+              "medie",
+              "printre cei mai fatigabili",
+              "simultan cel mai pregnant; succesiv pregnant"
+            ],
+            [
+              "Auditiv",
+              "—",
+              "printre cei mai fatigabili",
+              "simultan slab"
+            ],
+            [
+              "Proprioceptiv-kinestezic",
+              "greu și slab adaptabil",
+              "kinestezicul, printre cei mai fatigabili",
+              "—"
+            ],
+            [
+              "Algic",
+              "greu și slab adaptabil",
+              "—",
+              "—"
+            ]
+          ]
+        }
+      },
+      {
+        "titlu": "Legile socio-culturale",
+        "noduri": [
+          {
+            "t": "Forme secundare ale sensibilității",
+            "d": "Legile psihofizice și psihofiziologice acționează în tot regnul animal; cele socio-culturale sunt proprii omului.",
+            "liste": [
+              {
+                "t": "Forme secundare, proprii omului",
+                "el": [
+                  "sensibilitatea muzicală",
+                  "sensibilitatea fonematică",
+                  "sensibilitatea culinară",
+                  "sensibilitatea cromatică diferențială"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Legea conștientizării",
+            "d": "Continuumul sensibilității se definește prin raportare la starea vigilă („a simți” ≈ „a fi conștient”). Pragul de detecție e mai scăzut pentru un stimul așteptat („montajul conștient de întâmpinare”, setul).",
+            "liste": [
+              {
+                "t": "Ce aduce conștientizarea",
+                "el": [
+                  {
+                    "t": "Obiectualitatea fluxului senzorial"
+                  },
+                  {
+                    "t": "Adresabilitatea",
+                    "d": "reacția e orientată spre stimul, „în afară”"
+                  },
+                  {
+                    "t": "Verificarea-corecția",
+                    "d": "datele simțurilor sunt supuse controlului"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Legea exercițiului selectiv",
+            "d": "„Profesionalizarea”: nivelul diferitelor forme de sensibilitate depinde de învățare și de activitatea dominantă.",
+            "liste": [
+              {
+                "t": "Exemple",
+                "el": [
+                  {
+                    "t": "Copilul",
+                    "d": "își adaptează experiența la stimuli socio-culturali: litere, cifre, note, semne de circulație"
+                  },
+                  {
+                    "t": "Adultul",
+                    "d": "dezvoltă preferențial forma cerută de profesie: pictori, muzicieni, specialiști textili, degustători"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Legea estetizării și semantizării",
+            "d": "Două legi înrudite: senzațiile primesc o valoare estetică și o semnificație.",
+            "liste": [
+              {
+                "t": "Estetizarea",
+                "el": [
+                  "senzațiile se evaluează după criterii frumos–urât, agreabil–dezagreabil",
+                  "văzul și auzul se structurează pe etaloane estetice; gustul și mirosul, mai ales pe plăcut–neplăcut",
+                  "diferențe individuale: același stimul poate fi frumos pentru unul și urât pentru altul"
+                ]
+              },
+              {
+                "t": "Semantizarea",
+                "el": [
+                  "legături de designare între însușirile a doi stimuli (semnificat–semnificant) sau între un stimul și o acțiune",
+                  "nota de pe portativ și sunetul; litera și sunetul verbal; semnul de circulație și comportamentul"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Legea verbalizării",
+            "d": "Cuvântul reglează direct sensibilitatea și poate amplifica sau reduce chiar efectele legilor psihofizice și psihofiziologice; sensibilitatea se „logicizează”.",
+            "liste": [
+              {
+                "t": "Căile",
+                "el": [
+                  "instructajul și comenzile verbale modifică pragurile și optimizează recepția",
+                  "fixarea în cuvânt stabilizează senzațiile în conștiință și memorie"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Clasificarea; senzațiile cutanate și vizuale",
+        "lat": true,
+        "noduri": [
+          {
+            "t": "Criteriile de clasificare",
+            "d": "Criteriile sunt complementare.",
+            "liste": [
+              {
+                "t": "După conținutul informațional",
+                "el": [
+                  {
+                    "t": "Exterocepție",
+                    "d": "însușirile stimulilor externi"
+                  },
+                  {
+                    "t": "Propriocepție",
+                    "d": "poziția segmentelor corpului"
+                  },
+                  {
+                    "t": "Interocepție",
+                    "d": "mediul intern"
+                  }
+                ]
+              },
+              {
+                "t": "După analizator",
+                "el": [
+                  "cutano-tactile",
+                  "vizuale",
+                  "auditive",
+                  "vibratorii",
+                  "olfactive",
+                  "gustative",
+                  "proprioceptiv-kinestezice",
+                  "vestibulare",
+                  "organice"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Senzațiile cutanate",
+            "d": "Prima sensibilitate în filogeneză; din ea se desprind celelalte forme ale exterocepției. Reflectă materialitatea obiectelor.",
+            "liste": [
+              {
+                "t": "Însușiri reflectate",
+                "el": [
+                  "consistența",
+                  "duritatea",
+                  "substanțialitatea",
+                  "rugozitatea",
+                  "greutatea",
+                  "temperatura"
+                ]
+              },
+              {
+                "t": "Trei grupe",
+                "el": [
+                  {
+                    "t": "Tactile"
+                  },
+                  {
+                    "t": "Termice",
+                    "d": "diferența dintre temperatura pielii și a obiectului"
+                  },
+                  {
+                    "t": "De durere"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Spectrul vizibil",
+            "d": "Lumina între ~390 și ~800 mμ. Newton: 7 culori spectrale, o împărțire relativă (succesiunea e continuă; omul distinge 150–200 de nuanțe). Intervalele sunt inegale: roșu 179 mμ, verde 54, galben doar 14.",
+            "liste": [
+              {
+                "t": "Ce dă fiecare caracteristică a undei",
+                "el": [
+                  {
+                    "t": "Lungimea",
+                    "d": "tonul cromatic"
+                  },
+                  {
+                    "t": "Amplitudinea",
+                    "d": "claritatea culorii"
+                  },
+                  {
+                    "t": "Forma",
+                    "d": "saturația"
+                  }
+                ]
+              },
+              {
+                "t": "În afara spectrului",
+                "el": [
+                  "infraroșiile dăunează",
+                  "ultravioletele ajung prea slabe pentru a excita receptorii"
+                ]
+              }
+            ],
+            "figuri": [
+              {
+                "titlu": "Cât de „late” sunt culorile în spectru",
+                "nota": "Datele din tabelul capitolului (390–800 mμ). Fâșia îngustă a galbenului înseamnă că acolo culoarea se schimbă cel mai repede cu lungimea de undă; roșul și verdele sunt cele mai „constante”.",
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 204\" role=\"img\" aria-label=\"Lățimea fâșiilor de culoare din spectrul vizibil: roșul cea mai largă (179), galbenul cea mai îngustă (14)\" font-family=\"Georgia, serif\" font-size=\"13\"><text x=\"92.0\" y=\"14.0\" text-anchor=\"start\" fill=\"#6b6760\" font-size=\"10.2\">lățimea fâșiei (mμ)</text><text x=\"86.0\" y=\"36.0\" text-anchor=\"end\" fill=\"#2c2a26\" font-size=\"10.8\">Violet</text><rect x=\"92.0\" y=\"26.0\" width=\"60.0\" height=\"14.0\" fill=\"#7b4fb0\"><title>Violet: 390–450 mμ, lățime 60 mμ</title></rect><text x=\"157.0\" y=\"37.0\" text-anchor=\"start\" fill=\"#6b6760\" font-size=\"10.2\">60</text><text x=\"86.0\" y=\"58.0\" text-anchor=\"end\" fill=\"#2c2a26\" font-size=\"10.8\">Indigo</text><rect x=\"92.0\" y=\"48.0\" width=\"29.0\" height=\"14.0\" fill=\"#3f4fa8\"><title>Indigo: 451–480 mμ, lățime 29 mμ</title></rect><text x=\"126.0\" y=\"59.0\" text-anchor=\"start\" fill=\"#6b6760\" font-size=\"10.2\">29</text><text x=\"86.0\" y=\"80.0\" text-anchor=\"end\" fill=\"#2c2a26\" font-size=\"10.8\">Albastru</text><rect x=\"92.0\" y=\"70.0\" width=\"39.0\" height=\"14.0\" fill=\"#2a78d6\"><title>Albastru: 481–520 mμ, lățime 39 mμ</title></rect><text x=\"136.0\" y=\"81.0\" text-anchor=\"start\" fill=\"#6b6760\" font-size=\"10.2\">39</text><text x=\"86.0\" y=\"102.0\" text-anchor=\"end\" fill=\"#2c2a26\" font-size=\"10.8\">Verde</text><rect x=\"92.0\" y=\"92.0\" width=\"54.0\" height=\"14.0\" fill=\"#1baf7a\"><title>Verde: 521–575 mμ, lățime 54 mμ</title></rect><text x=\"151.0\" y=\"103.0\" text-anchor=\"start\" fill=\"#6b6760\" font-size=\"10.2\">54</text><text x=\"86.0\" y=\"124.0\" text-anchor=\"end\" fill=\"#2c2a26\" font-size=\"10.8\">Galben</text><rect x=\"92.0\" y=\"114.0\" width=\"14.0\" height=\"14.0\" fill=\"#d8b21c\"><title>Galben: 576–590 mμ, lățime 14 mμ</title></rect><text x=\"111.0\" y=\"125.0\" text-anchor=\"start\" fill=\"#6b6760\" font-size=\"10.2\">14</text><text x=\"86.0\" y=\"146.0\" text-anchor=\"end\" fill=\"#2c2a26\" font-size=\"10.8\">Portocaliu</text><rect x=\"92.0\" y=\"136.0\" width=\"29.0\" height=\"14.0\" fill=\"#eb6834\"><title>Portocaliu: 591–620 mμ, lățime 29 mμ</title></rect><text x=\"126.0\" y=\"147.0\" text-anchor=\"start\" fill=\"#6b6760\" font-size=\"10.2\">29</text><text x=\"86.0\" y=\"168.0\" text-anchor=\"end\" fill=\"#2c2a26\" font-size=\"10.8\">Roșu</text><rect x=\"92.0\" y=\"158.0\" width=\"179.0\" height=\"14.0\" fill=\"#b5453a\"><title>Roșu: 621–800 mμ, lățime 179 mμ</title></rect><text x=\"276.0\" y=\"169.0\" text-anchor=\"start\" fill=\"#6b6760\" font-size=\"10.2\">179</text><line x1=\"92.0\" y1=\"182.0\" x2=\"272.0\" y2=\"182.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><line x1=\"92.0\" y1=\"182.0\" x2=\"92.0\" y2=\"186.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><text x=\"92.0\" y=\"197.0\" text-anchor=\"middle\" fill=\"#6b6760\" font-size=\"10.2\">0</text><line x1=\"152.0\" y1=\"182.0\" x2=\"152.0\" y2=\"186.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><text x=\"152.0\" y=\"197.0\" text-anchor=\"middle\" fill=\"#6b6760\" font-size=\"10.2\">60</text><line x1=\"212.0\" y1=\"182.0\" x2=\"212.0\" y2=\"186.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><text x=\"212.0\" y=\"197.0\" text-anchor=\"middle\" fill=\"#6b6760\" font-size=\"10.2\">120</text><line x1=\"272.0\" y1=\"182.0\" x2=\"272.0\" y2=\"186.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><text x=\"272.0\" y=\"197.0\" text-anchor=\"middle\" fill=\"#6b6760\" font-size=\"10.2\">180</text></svg>"
+              }
+            ]
+          },
+          {
+            "t": "Pragurile vederii",
+            "d": "Văzul are cea mai mare capacitate discriminativă la intensități medii.",
+            "liste": [
+              {
+                "t": "Pragurile absolute",
+                "el": [
+                  {
+                    "t": "Inferior",
+                    "d": "se determină în întuneric, după ~30 de minute de adaptare: 1–2 cuante la 510 mμ"
+                  },
+                  {
+                    "t": "Superior",
+                    "d": "variază cu nivelul anterior al sensibilității: ~100 W după ore de întuneric, până la ~500 W după expunere la lumină; peste el, orbire și durere"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Sensibilitate luminoasă vs cromatică",
+            "d": "Cea luminoasă e primară, comună tuturor animalelor care văd; cea cromatică e secundară, inegal dezvoltată (albinele disting culorile, câinii nu). La om, cea cromatică e cea mai dezvoltată: culoarea influențează tonusul și dispozițiile."
+          },
+          {
+            "t": "Câmpul vizual",
+            "d": "Se măsoară cu campimetrul (perimetrul optic), în grade, și are câteva asimetrii constante.",
+            "liste": [
+              {
+                "t": "Particularități",
+                "el": [
+                  "mai întins pe orizontală decât pe verticală",
+                  "partea externă, mai întinsă decât cea nazală",
+                  "câmpul de detecție, mai larg decât cel de identificare",
+                  "pentru verde și roșu, mai mic decât pentru galben și indigo",
+                  "monocularul, mai restrâns decât binocularul",
+                  "diferențe după sex, profesie, vârstă, temperament (introversie–extraversie)"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Proprietățile culorii",
+            "d": "Culorile sunt acromatice (alb, negru, gri) sau cromatice (de undă lungă, medie, scurtă).",
+            "liste": [
+              {
+                "t": "Cele trei proprietăți",
+                "el": [
+                  {
+                    "t": "Tonul cromatic",
+                    "d": "dat de lungimea de undă"
+                  },
+                  {
+                    "t": "Saturația",
+                    "d": "deosebirea față de alb („șters”, „palid”): maximă la undele scurte, ridicată la cele lungi, minimă la galben (~570 mμ)"
+                  },
+                  {
+                    "t": "Luminozitatea",
+                    "d": "deosebirea față de negru, dată de coeficientul de reflexie (1 − absorbția); catifeaua neagră absoarbe 0,98"
+                  }
+                ]
+              },
+              {
+                "t": "Culori pure și de amestec",
+                "el": [
+                  {
+                    "t": "Pure",
+                    "d": "o singură lungime de undă"
+                  },
+                  {
+                    "t": "De amestec",
+                    "d": "mai multe lungimi de undă"
+                  }
+                ]
+              },
+              {
+                "t": "Diferențierea tonului",
+                "el": [
+                  "crește după adaptarea prelungită la întuneric, scade după lumină puternică",
+                  "e mai fină cu cât unghiul vizual e mai mare"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Senzațiile auditive, olfactive și gustative",
+        "lat": true,
+        "noduri": [
+          {
+            "t": "Sunetul",
+            "d": "Auzul uman cuprinde ~16 (18) – 18.000 (20.000) cicli/s; sub — infrasunete, peste — ultrasunete (percepute de lilieci, câini).",
+            "liste": [
+              {
+                "t": "Ce dă fiecare caracteristică a undei",
+                "el": [
+                  {
+                    "t": "Frecvența",
+                    "d": "înălțimea"
+                  },
+                  {
+                    "t": "Amplitudinea",
+                    "d": "tăria, măsurată logaritmic, în decibeli"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Auz muzical vs fonematic",
+            "d": "Două submodalități proprii omului, formate în raport cu muzica și cu limbajul articulat, cu organizări proprii, adesea antagonice.",
+            "liste": [
+              {
+                "t": "Când se tulbură una dintre ele",
+                "el": [
+                  {
+                    "t": "Limbi intonaționale (chineza, japoneza)",
+                    "d": "cele două structuri sunt apropiate: tulburarea unuia (amuzie, afazie) se răsfrânge asupra celuilalt"
+                  },
+                  {
+                    "t": "Limbi fonematice indo-europene",
+                    "d": "tulburarea afectează preponderent un subsistem, iar celălalt poate compensa parțial"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Auzul muzical: melodic și armonic",
+            "d": "Melodicul: recunoașterea și reproducerea unei structuri monofonice. Armonicul: integrarea acordurilor, pe verticală.",
+            "liste": [
+              {
+                "t": "Stadiile auzului melodic",
+                "el": [
+                  {
+                    "t": "1. Linia melodică",
+                    "d": "urcușuri și coborâșuri; domină timbrul"
+                  },
+                  {
+                    "t": "2. Intervalele",
+                    "d": "trăite estetic; din simțul intervalelor derivă raporturile intramelodice: tendința spre tonică; melodia încheiată pe sunete instabile pare neterminată"
+                  }
+                ]
+              },
+              {
+                "t": "Auzul armonic",
+                "el": [
+                  "fuziune parțială a sunetelor simultane",
+                  "mai complex; se formează mai târziu",
+                  "puțini îl au dezvoltat optim"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Auzul verbal",
+            "d": "Auzul verbal are trei verigi.",
+            "liste": [
+              {
+                "t": "Verigile",
+                "el": [
+                  {
+                    "t": "Fonetică",
+                    "d": "înălțimea, tăria, timbrul vocilor"
+                  },
+                  {
+                    "t": "Semantică",
+                    "d": "legătura imaginii auditive cu obiectul și sensul; se consolidează până la ~14 ani; premisa trecerii la al doilea sistem de semnalizare"
+                  },
+                  {
+                    "t": "Logico-sintactică",
+                    "d": "decodificarea după poziția cuvintelor în propoziție"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Adaptarea olfactivă",
+            "d": "Mirosul e rapid și puternic adaptabil.",
+            "liste": [
+              {
+                "t": "Tipuri",
+                "el": [
+                  {
+                    "t": "Omogenă",
+                    "d": "scade sensibilitatea pentru substanța de bază (5–10 minute într-o cameră cu substanța evaporată)"
+                  },
+                  {
+                    "t": "Eterogenă (pasivă, indirectă)",
+                    "d": "scăderea, mai mică, a sensibilității pentru o altă substanță, după acțiunea celei dintâi"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Sensibilizarea olfactivă",
+            "d": "Stimulări slabe la intervale scurte (30 s – 1 min) scad mult pragurile în 45–60 de minute; efectul se generalizează mai mult la mirosurile apropiate.",
+            "liste": [
+              {
+                "t": "Datele lui Bronstein",
+                "el": [
+                  {
+                    "t": "Cumarina (antrenată)",
+                    "d": "pragul scade cu 45%, după 34 de stimulări"
+                  },
+                  {
+                    "t": "Heraniol",
+                    "d": "+31% sensibilitate"
+                  },
+                  {
+                    "t": "Vanilie",
+                    "d": "+26%"
+                  },
+                  {
+                    "t": "Piridină",
+                    "d": "+9%"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Adaptarea gustativă",
+            "d": "Gustul e rapid și puternic adaptabil, proporțional cu intensitatea; mecanismul e mai ales periferic (Backman: egalizarea concentrațiilor).",
+            "liste": [
+              {
+                "t": "Particularități",
+                "el": [
+                  "cel mai rapid la dulce și sărat",
+                  "aproape nu se generalizează: pentru celelalte gusturi sensibilitatea se menține sau crește",
+                  {
+                    "t": "Revenirea",
+                    "d": "întâi săratul (14–16 s), ultimul amarul (47–50 s)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Calitățile mirosului și gustului",
+            "d": "Mirosul e de ~10.000 de ori mai sensibil decât gustul.",
+            "liste": [
+              {
+                "t": "Mirosul",
+                "el": [
+                  "structura chimică e principalul factor, dar corespondența nu e univocă",
+                  "calități: tonalitatea, intensitatea (optim — medie), durata (scade prin adaptare), semnificația emoțională",
+                  "clasificări psihologice nesatisfăcătoare: prisma lui Henning (6 mirosuri în vârfuri), cele 9 clase ale lui Zwaardemaker (și mai arbitrară)",
+                  "hiposmie, normosmie, hiperosmie"
+                ]
+              },
+              {
+                "t": "Gustul",
+                "el": [
+                  "substanțe sipide și insipide",
+                  {
+                    "t": "Patru gusturi „pure”",
+                    "d": "dulce (zaharina), sărat (clorura de sodiu), acru (acidul clorhidric), amar (chinina)"
+                  },
+                  "intensitatea urmează legile Weber-Fechner și Stevens",
+                  "durata e apreciată imprecis (latență ~1 s, urmă 5–10 s)",
+                  "semnul trăirii însoțitoare asigură selecția alimentelor; contrastul gustativ e foarte pregnant"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Vestibulare, proprio-kinestezice, organice, de durere",
+        "lat": true,
+        "noduri": [
+          {
+            "t": "Sensibilitatea vestibulară",
+            "d": "Reglează pozițiile și traiectoriile în câmpul gravitațional; informația e puțin conștientizată, unidimensională. Optim e un nivel mediu: foarte ridicat — amețeli, greață; foarte scăzut — dereglări de echilibru. Se educă prin exercițiu.",
+            "liste": [
+              {
+                "t": "Stă la baza",
+                "el": [
+                  "reflexele de redresare",
+                  "mișcările compensatorii ale ochilor (obiectul rămâne fixat când întoarcem capul)",
+                  {
+                    "t": "„Reacția vestibulară a locului”",
+                    "d": "genunchii se îndoaie la urcarea liftului, picioarele se întind la coborâre"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Proprioceptiv vs kinestezic",
+            "d": "Poziția fixă e dominată de semnalele proprioceptive, mișcările fine de cele kinestezice. Sensibilitatea e greu adaptabilă: asigură controlul permanent al posturii și unitatea Eului fizic.",
+            "liste": [
+              {
+                "t": "Istoric",
+                "el": [
+                  {
+                    "t": "Bell (1826)",
+                    "d": "„al șaselea simț”, muscular"
+                  },
+                  {
+                    "t": "Bastian (1885)",
+                    "d": "termenul de kinestezie"
+                  },
+                  {
+                    "t": "Sherrington (1894)",
+                    "d": "proprioreceptorii"
+                  },
+                  {
+                    "t": "Pavlov",
+                    "d": "analizatorul motor"
+                  }
+                ]
+              },
+              {
+                "t": "Praguri",
+                "el": [
+                  "scăzute: o presiune de 2–3 g ajunge",
+                  "glezna, mult mai puțin sensibilă decât umărul; șoldul, mai sensibil decât umărul",
+                  "cea mai sensibilă: articulația principală a degetului mare de la picior"
+                ]
+              },
+              {
+                "t": "Funcționare",
+                "el": [
+                  "recepția proprioceptivă e continuă, chiar și în somn",
+                  "cea kinestezică funcționează doar în mișcare"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Senzațiile organice: două niveluri",
+            "d": "Un nivel inconștient specific semnalizează menținerea homeostaziei; unul conștient nespecific se activează la dezechilibru, cu semnale de alarmă.",
+            "liste": [
+              {
+                "t": "Forme",
+                "el": [
+                  "visceroestezia",
+                  "sensibilitatea termică, chimică, algică",
+                  {
+                    "t": "Senzațiile de descărcare",
+                    "d": "defecație și urinare, cu o verigă tensional-incitatoare și una de destensie; controlul cortical al sfincterelor se instalează după 1 – 1½ ani, iar circuitul subcortico-cortico-subcortical se consolidează în primii trei ani"
+                  }
+                ]
+              },
+              {
+                "t": "Cum se studiază",
+                "el": [
+                  {
+                    "t": "Nivelul inconștient",
+                    "d": "înregistrări biofizice și electrofiziologice"
+                  },
+                  {
+                    "t": "Nivelul conștient",
+                    "d": "răspunsuri verbale"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Senzația de foame",
+            "d": "Teoria periferistă (golirea stomacului) e infirmată. Teoria centristă: semnalul vine din compoziția chimică a sângelui; foamea e apoi proiectată în stomac. Receptorii gastrici rămân totuși parte din semnal.",
+            "liste": [
+              {
+                "t": "Argumente contra teoriei periferiste",
+                "el": [
+                  "foamea apare mult după golirea stomacului",
+                  "apare și cu stomacul plin, dacă se injectează peptone în sânge"
+                ]
+              },
+              {
+                "t": "Dinamica",
+                "el": [
+                  "crește 45–60 de minute",
+                  "se menține 20–30 de minute",
+                  "apoi poate coborî sub prag; locul ei îl iau setea și senzațiile gustative"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Senzația de sete",
+            "d": "Ipoteza deshidratării mucoasei bucale și laringeale are puțini susținători; cea acceptată: setea depinde de starea generală a organismului, dar se conștientizează mai ales prin semnalele din faringe și gură. Persistă mult mai mult decât foamea, practic nu dispare."
+          },
+          {
+            "t": "Senzația de durere",
+            "d": "Cea mai veche filogenetic; nespecifică — legată de intensitatea și durata stimulului, nu de natura lui. Ne leagă de propriul corp: doare locul, nu acul; la acțiune bruscă e egoreferențială.",
+            "liste": [
+              {
+                "t": "Calități",
+                "el": [
+                  {
+                    "t": "Intensitatea",
+                    "d": "hipo-, hiperalgici"
+                  },
+                  {
+                    "t": "Durata",
+                    "d": "persistă mult după stimul"
+                  },
+                  {
+                    "t": "Calitatea",
+                    "d": "superficială, profundă, viscerală, centrală"
+                  },
+                  {
+                    "t": "Localizabilitatea"
+                  }
+                ]
+              },
+              {
+                "t": "Alte distincții",
+                "el": [
+                  "senzația de durere (de scurtă durată) vs suferința fizică (durerea cronică)",
+                  "Descartes o nega animalelor"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Factori care modulează durerea",
+            "d": "Durerea e principalul sistem de alarmă al organismului: modifică circulația, respirația, digestia, secrețiile.",
+            "liste": [
+              {
+                "t": "O accentuează",
+                "el": [
+                  "căldura, frigul, umezeala",
+                  "așteptarea, frica",
+                  "oboseala, insomnia",
+                  "noaptea, când focarul algic rămâne singur dominant"
+                ]
+              },
+              {
+                "t": "O atenuează",
+                "el": [
+                  "stimularea moderată tactilă, vizuală, auditivă",
+                  "somnul, oboseala profundă, alcoolul",
+                  "emoțiile puternice (efect algotranchilizant)"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

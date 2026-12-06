@@ -1,0 +1,762 @@
+{
+  "schema": "quiz-capitol-v3",
+  "capitol": 1,
+  "titlu": "Obiectul psihologiei",
+  "sursa": "Manual UTM, Unitatea 1, pp. 9–13",
+  "runde": [
+    {
+      "id": "1",
+      "eticheta": "Runda 1 · Bază",
+      "titlu": "Runda 1 — Concepte de bază",
+      "desc": "Situații scurte: recunoști orientarea, autorul sau conceptul potrivit.",
+      "intrebari": [
+        {
+          "q": "Un student deschide un dicționar etimologic și găsește că „psihologie” e format din grecescul „psyche” și „logos”. Dacă reconstituie sensul inițial, pur etimologic, al cuvântului, ce obține?",
+          "opts": [
+            "Știința proceselor inconștiente",
+            "Studiul organizării psihocomportamentale",
+            "Discurs sau vorbire despre psihic (suflet)",
+            "Știința comportamentului observabil și măsurabil"
+          ],
+          "correct": 2,
+          "explain": "Până în sec. XVIII termenul era decodificat pur etimologic: psyche = psihic (suflet), logos = vorbire despre. Celelalte variante sunt obiecte atribuite psihologiei mult mai târziu: comportamentul de Watson, inconștientul de Freud, organizarea psihocomportamentală de definiția de după anii ’50.",
+          "tag": "Goclenius și etimologia",
+          "tip": "concept"
+        },
+        {
+          "q": "La un seminar de istoria psihologiei, profesorul desenează o axă a timpului cu trei repere: sec. XVI, 1879 și 1913. Ce eveniment trebuie trecut în dreptul anului 1879?",
+          "opts": [
+            "Introducerea termenului de psihologie",
+            "Desprinderea psihologiei de filosofie",
+            "Apariția orientării psihanalitice",
+            "Respingerea conștiinței ca obiect"
+          ],
+          "correct": 1,
+          "explain": "1879 e anul desprinderii de filosofie, de la care începe reflecția sistematică asupra obiectului. Termenul e mult mai vechi (sec. XVI, Goclenius), iar respingerea conștiinței ca unică realitate psihologică vine în 1913, cu articolul lui Watson; psihanaliza nu e legată de acest an.",
+          "tag": "1879 – desprinderea de filosofie",
+          "tip": "istoric"
+        },
+        {
+          "q": "Într-o dezbatere, un coleg susține: „Cuvântul psihologie l-a inventat Watson, când a cerut ca știința să studieze comportamentul.” Cine a introdus, de fapt, termenul și când?",
+          "opts": [
+            "Învățatul german R. Goclenius, în sec. XVI",
+            "W. Wundt, odată cu desprinderea de filosofie din 1879",
+            "Th. Lipps, în perioada introspecționistă",
+            "S. Freud, la începutul secolului XX"
+          ],
+          "correct": 0,
+          "explain": "Termenul a fost introdus de învățatul german Rodolphe Goclenius (în manual „Goglenius”), în sec. XVI. Wundt, Lipps și Freud apar în unitate ca autori care au propus obiecte diferite psihologiei, nu ca autori ai termenului; Watson a schimbat obiectul, nu numele disciplinei.",
+          "tag": "Goclenius și etimologia",
+          "tip": "autor"
+        },
+        {
+          "q": "Un cercetător de la sfârșitul sec. XIX consideră că viața psihică e o entitate subiectivă internă și o identifică întru totul cu conștiința. Ce obiect îi atribuie, consecvent, psihologiei?",
+          "opts": [
+            "Comportamentul ca ansamblu de reacții",
+            "Exclusiv sfera conștiinței",
+            "Inconștientul ca nucleu al vieții psihice",
+            "Relația dintre intern și extern"
+          ],
+          "correct": 1,
+          "explain": "În prima perioadă după 1879, obiectul rămâne tributar tradiției filosofice care asimila viața psihică integral conștiinței; psihologia își fixează ca obiect exclusiv conștiința. Comportamentul (Watson), inconștientul (Freud) și relația circulară intern–extern (definiția actuală) vin ulterior, tocmai ca reacții la această limitare.",
+          "tag": "Conștiința ca obiect exclusiv",
+          "tip": "concept"
+        },
+        {
+          "q": "Un psiholog descompune conștiința în funcții și procese particulare — senzații, imagini, sentimente —, consideră că fiecare are o existență de sine stătătoare și caută legile după care se asociază. Ce poziție ilustrează?",
+          "opts": [
+            "Substanțialismul asociaționist (Wundt, Titchener)",
+            "Epifenomenalismul spiritualist (Th. Lipps)",
+            "Behaviorismul radical, de tip watsonian (J.B. Watson)",
+            "Orientarea psihanalitică (S. Freud)"
+          ],
+          "correct": 0,
+          "explain": "Conștiința văzută ca un conglomerat de funcții și procese cu existență proprie e substanțialismul, în varianta asociaționistă a lui Wundt și Titchener. Epifenomenalismul spiritualist vede, dimpotrivă, conștiința ca lume spirituală unitară, închisă; behaviorismul și psihanaliza nu mai pun conștiința în centru.",
+          "tag": "Substanțialismul",
+          "tip": "curent"
+        },
+        {
+          "q": "Un filosof-psiholog susține că trăirile formează o lume spirituală pură, închisă în sine, fără nicio legătură cauzală cu lumea externă, și că le poate cunoaște doar cel care le trăiește, privind în interior. Ce poziție susține și ce cale de acces admite?",
+          "opts": [
+            "Substanțialism asociaționist; experimentul",
+            "Behaviorism; observarea reacțiilor",
+            "Psihanaliză; analiza inconștientului",
+            "Epifenomenalism spiritualist; doar introspecția"
+          ],
+          "correct": 3,
+          "explain": "Conștiința ca lume subiectivă pură, de natură spirituală, ermetic închisă și accesibilă numai prin introspecție e epifenomenalismul spiritualist (Th. Lipps). Substanțialismul descompune conștiința în procese de sine stătătoare; behaviorismul și psihanaliza mută obiectul în afara conștiinței.",
+          "tag": "Epifenomenalismul spiritualist",
+          "tip": "curent"
+        },
+        {
+          "q": "Un student citește un articol din 1913 în care autorul declară conștiința o simplă ficțiune și cere ca psihologia să studieze numai reacțiile organismului la stimuli. Cine e autorul?",
+          "opts": [
+            "S. Freud, inițiatorul psihanalizei",
+            "W. Wundt, reprezentant al asociaționismului",
+            "Th. Lipps, adept al introspecției",
+            "J.B. Watson, inițiatorul behaviorismului"
+          ],
+          "correct": 3,
+          "explain": "În 1913, americanul J.B. Watson respinge teza conștiinței ca unică realitate psihologică și pune în locul ei comportamentul. Wundt și Lipps fac parte din psihologia conștiinței, pe care Watson o atacă; Freud nu neagă conștiința, ci arată că psihicul include și inconștientul.",
+          "tag": "Manifestul lui Watson (1913)",
+          "tip": "autor"
+        },
+        {
+          "q": "Un behaviorist notează la un subiect: clipitul la un zgomot, răspunsul „da” la o întrebare și retragerea mâinii de pe o plită fierbinte. Ce au în comun cele trei, din punctul lui de vedere?",
+          "opts": [
+            "Sunt reacții ale organismului ca întreg la stimuli",
+            "Sunt stări ale conștiinței, aflate prin introspecție",
+            "Sunt manifestări ale unor conținuturi inconștiente",
+            "Sunt variabile intermediare între stimul și reacție"
+          ],
+          "correct": 0,
+          "explain": "Pentru Watson, realitatea psihologică autentică e comportamentul: ansamblul reacțiilor de răspuns ale organismului ca întreg la stimulii externi, motorii (clipitul, retragerea mâinii) sau verbo-motorii (răspunsul „da”). Varianta cu variabilele intermediare aparține behaviorismului revizuit, nu lui Watson.",
+          "tag": "Comportamentul",
+          "tip": "concept"
+        },
+        {
+          "q": "O cercetătoare behavioristă măsoară câte milisecunde trec de la aprinderea unui bec până la apăsarea unui buton și cu ce forță e apăsat butonul. Ce cerință watsoniană satisface în primul rând?",
+          "opts": [
+            "Predictibilitatea: din reacție se deduce stimulul",
+            "Introspecția: subiectul își descrie propria trăire",
+            "Interiorizarea: acțiunea devine structură internă",
+            "Obiectivitatea: reacția e observabilă și măsurabilă"
+          ],
+          "correct": 3,
+          "explain": "Obiectivitatea era satisfăcută, după Watson, prin faptul că reacțiile pot fi observate nemijlocit și au proprietăți cuantificabile — latența și intensitatea de aici. Predictibilitatea e cealaltă cerință, legată de legătura cauzală S–R; introspecția e exact ce respinge Watson, iar interiorizarea ține de definiția actuală.",
+          "tag": "Obiectivitatea",
+          "tip": "principiu"
+        },
+        {
+          "q": "Un behaviorist strict vede un câine salivând în laborator și afirmă că poate spune exact ce stimul a declanșat reacția. Pe ce cerință a modelului watsonian se bazează?",
+          "opts": [
+            "Obiectivitatea, prin observarea directă a reacției",
+            "Predictibilitatea, prin legătura cauzală R → S",
+            "Interiorizarea, prin legătura acțiune → structură",
+            "Introspecția, prin relatarea trăirii interne"
+          ],
+          "correct": 1,
+          "explain": "Predictibilitatea se sprijinea pe postularea legăturii cauzale S–R în ambele sensuri: dat stimulul, prevezi reacția; observând reacția, indici stimulul care a provocat-o — cazul de aici. Observarea directă a salivației ține de obiectivitate, dar ea singură nu spune nimic despre stimul.",
+          "tag": "Predictibilitatea",
+          "tip": "principiu"
+        },
+        {
+          "q": "Un behaviorist timpuriu susține că, atunci când rezolvi „în minte” o problemă de aritmetică, de fapt îți miști imperceptibil laringele și organele vorbirii. Ce reproș i s-a adus unei asemenea poziții?",
+          "opts": [
+            "Mecanicism",
+            "Epifenomenalism",
+            "Reducționism",
+            "Substanțialism"
+          ],
+          "correct": 2,
+          "explain": "Reducerea gândirii la fluxul reacțiilor laringeale și articulatorii e exemplul de reducționism simplist reproșat behaviorismului. Mecanicismul e un alt reproș: aplicarea aceleiași scheme S–R oricărui comportament. Epifenomenalismul și substanțialismul descriu psihologia conștiinței, nu behaviorismul.",
+          "tag": "Reducționismul",
+          "tip": "eroare"
+        },
+        {
+          "q": "Un critic observă că un manual behaviorist explică la fel clipitul la un zgomot și alegerea unei profesii: în ambele cazuri, un stimul urmat de o reacție. Ce reproș formulează criticul?",
+          "opts": [
+            "Reducționism",
+            "Mecanicism",
+            "Spiritualism",
+            "Asociaționism"
+          ],
+          "correct": 1,
+          "explain": "Așezarea întregului comportament, indiferent de complexitate, pe aceeași schemă cauzală S–R e mecanicismul. Reducționismul ar fi reducerea unui proces complex (gândirea) la reacții elementare (laringeale); spiritualismul și asociaționismul sunt poziții ale psihologiei conștiinței.",
+          "tag": "Mecanicismul",
+          "tip": "eroare"
+        },
+        {
+          "q": "Un critic al behaviorismului îi spune unui adept al lui Watson: „Ați scos din psihologie tocmai ceea ce o făcea psihologie: ce simte și ce gândește omul.” La ce reproș se referă?",
+          "opts": [
+            "Negarea planului subiectiv intern, a conștiinței",
+            "Folosirea exclusivă a introspecției",
+            "Ignorarea componentei inconștiente",
+            "Reducerea gândirii la fluxul reacțiilor laringeale"
+          ],
+          "correct": 0,
+          "explain": "Primul reproș adus behaviorismului a fost negarea planului subiectiv intern, a conștiinței ca realitate — o „psihologie fără suflet”. Reducerea gândirii la reacții laringeale e reducționismul, alt reproș; introspecția e metoda psihologiei conștiinței, respinsă de Watson.",
+          "tag": "Psihologie fără suflet",
+          "tip": "eroare"
+        },
+        {
+          "q": "Neobehavioriștii constată că doi șobolani pun în fața aceluiași stimul reacționează diferit și admit, în cele din urmă, că între stimul și reacție intervin stări interne. Sub ce denumire au acceptat aceste stări?",
+          "opts": [
+            "Conținuturi inconștiente",
+            "Reacții laringeale",
+            "Variabile intermediare",
+            "Epifenomene ale conștiinței"
+          ],
+          "correct": 2,
+          "explain": "Sub presiunea criticilor, behavioriștii au recunoscut stările subiective interne sub denumirea de variabile intermediare. „Conținuturi inconștiente” e limbajul psihanalizei; reacțiile laringeale țin de reducționismul timpuriu; „epifenomen” e tocmai statutul pe care Watson îl dădea conștiinței.",
+          "tag": "Variabilele intermediare",
+          "tip": "concept"
+        },
+        {
+          "q": "Un medic vienez de la începutul sec. XX arată, pe cazuri concrete, că dorințe și amintiri de care pacienții nu sunt conștienți le influențează simptomele și conduita. Ce adaugă această orientare la obiectul psihologiei?",
+          "opts": [
+            "Comportamentul ca reacție la stimuli",
+            "Conștiința ca lume spirituală închisă",
+            "Componenta inconștientă a realității psihice",
+            "Variabilele dintre stimul și reacție"
+          ],
+          "correct": 2,
+          "explain": "Orientarea psihanalitică (S. Freud) a demonstrat pe fapte concrete că realitatea psihică nu se reduce la conștiință, ci include o importantă componentă inconștientă, care trebuie să devină obiect al psihologiei. Comportamentul e obiectul behaviorist, conștiința închisă — al epifenomenalismului.",
+          "tag": "Inconștientul ca obiect",
+          "tip": "curent"
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Un istoric constată că, deși termenul de psihologie exista din sec. XVI, apare foarte rar în lucrări timp de aproape două secole. Până când a avut folosirea lui un caracter sporadic?",
+          "opts": [
+            "Până în secolul al XVIII-lea",
+            "Până în secolul al XVII-lea",
+            "Până la desprinderea din 1879",
+            "Până la articolul din 1913"
+          ],
+          "correct": 0,
+          "explain": "Introdus în sec. XVI, termenul a fost folosit sporadic până în sec. XVIII, cu un sens pur etimologic. 1879 marchează desprinderea de filosofie, iar 1913 articolul lui Watson — repere ale obiectului, nu ale răspândirii cuvântului.",
+          "tag": "Goclenius și etimologia",
+          "tip": "istoric"
+        },
+        {
+          "q": "Un clinician observă că pacientul său repetă comportamente pe care nu și le poate explica și conchide că adevăratele cauze ale conduitei stau în ceea ce omul nu conștientizează. Încotro ar trebui mutat, în logica lui, centrul de greutate al cercetării psihologice?",
+          "opts": [
+            "De la conștiință la inconștient",
+            "De la conștiință la comportament",
+            "De la comportament la conștiință",
+            "De la inconștient la schema S–R"
+          ],
+          "correct": 0,
+          "explain": "Pentru Freud, inconștientul era componenta esențială a vieții psihice, cu rol determinant în personalitate și comportament; de aceea, centrul de greutate trebuia deplasat de la conștiință la inconștient, iar psihologia să devină știință a inconștientului. Mutarea spre comportament e mișcarea lui Watson, nu a lui Freud.",
+          "tag": "Știința inconștientului",
+          "tip": "curent"
+        },
+        {
+          "q": "Un psiholog descrie omul ca pe o organizare internă unică în care conștientul și inconștientul coexistă, se influențează și uneori intră în contradicție. Cum numește unitatea această organizare?",
+          "opts": [
+            "Schema cauzalității univoce S–R",
+            "Conglomeratul de funcții asociate",
+            "Lumea subiectivă pură și închisă",
+            "Sistemul psihic uman (SPU)"
+          ],
+          "correct": 3,
+          "explain": "Particularizat la om, obiectul psihologiei e organizarea psihică internă în unitatea contradictorie a conștientului și inconștientului — sistemul psihic uman (SPU). „Conglomeratul de funcții” e substanțialismul, „lumea subiectivă închisă” e epifenomenalismul, iar schema S–R e behavioristă.",
+          "tag": "Sistemul psihic uman (SPU)",
+          "tip": "structura"
+        },
+        {
+          "q": "Un filosof compară gândurile cu fumul unei locomotive: apar odată cu procesele reale, dar nu cauzează nimic, deci nu merită studiate de știință. Ce statut atribuie el gândurilor, folosind un cuvânt-cheie al unității?",
+          "opts": [
+            "Variabilă",
+            "Epifenomen",
+            "Substanță",
+            "Reacție reflexă"
+          ],
+          "correct": 1,
+          "explain": "Un epifenomen e un fenomen secundar, care însoțește alte procese fără să le cauzeze; așa declara Watson conștiința, „un epifenomen de care știința nu se poate ocupa”. Variabila intermediară e, dimpotrivă, o stare internă care influențează reacția; reacția de răspuns e obiectul behaviorist.",
+          "tag": "Cuvintele-cheie",
+          "tip": "concept"
+        },
+        {
+          "q": "Un profesor își deschide prima prelegere spunând că psihologia are „un trecut lung, dar o istorie scurtă”. Ce idee exprimă formula, pusă în legătură cu reperele unității?",
+          "opts": [
+            "Știință veche, dar cu puține descoperiri recente",
+            "Experimente vechi, dar teorie încă insuficientă",
+            "Preocupări vechi pentru psihic, dar știință recentă",
+            "Obiect clar de mult, dar metode încă nesigure"
+          ],
+          "correct": 2,
+          "explain": "Interpretarea uzuală: reflecția despre suflet e veche (filosofie, termenul din sec. XVI), dar psihologia ca știință independentă datează abia din 1879. Varianta cu „obiect clar de mult” contrazice unitatea, care spune că obiectul a fost mult timp nedeterminat și disputat.",
+          "tag": "Trecut lung, istorie scurtă",
+          "tip": "istoric"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "eticheta": "Runda 2 · Aplicații",
+      "titlu": "Runda 2 — Scenarii și raționament",
+      "desc": "Situații cu mai mulți pași: compari orientări, deduci consecințe, judeci un plan de cercetare.",
+      "intrebari": [
+        {
+          "q": "O cercetătoare vrea să studieze gelozia în cuplu și ezită între două planuri. Planul 1: participanții își descriu trăirile, iar studiul se oprește la aceste descrieri. Planul 2: se înregistrează doar ce fac (verifică telefonul partenerului, pun întrebări), fără nicio referire la trăiri. Ce rezultă, judecând după obiectul actual al psihologiei?",
+          "opts": [
+            "Primul e corect, căci psihicul e în esență o lume subiectivă internă",
+            "Al doilea e corect, căci doar comportamentul e măsurabil",
+            "Ambele greșesc, căci gelozia ține doar de inconștient",
+            "Ambele sunt incomplete: primul e formal, al doilea mecanicist"
+          ],
+          "correct": 3,
+          "explain": "Definiția actuală cuprinde atât organizarea psihică internă, cât și relația circulară cu actele externe. Un studiu doar al trăirilor riscă formalismul, unul doar al comportamentului riscă mecanicismul simplist. Varianta „primul e corect” reia psihologia conștiinței, „al doilea e corect” — behaviorismul, iar cea cu inconștientul generalizează excesiv poziția lui Freud.",
+          "tag": "Definiția de după anii ’50",
+          "tip": "principiu",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un psiholog studiază concentrarea elevilor doar prin ce relatează ei despre propria atenție și refuză să urmărească ce fac efectiv când își scriu temele. Ce anume nu va putea explica niciodată, după argumentul unității?",
+          "opts": [
+            "Valoarea adaptativ-transformatoare a acțiunilor lor zilnice",
+            "Cum se formează psihicul, prin acțiune și interiorizare",
+            "Conținuturile inconștiente ale atenției",
+            "Legătura previzibilă dintre stimul și reacție"
+          ],
+          "correct": 1,
+          "explain": "O psihologie închisă în lumea subiectivă internă devine formală și își retează perspectiva explicației genetice, care se poate întemeia doar pe principiul acțiunii și al interiorizării. Pierderea valorii adaptativ-transformatoare a acțiunii e capcana opusă — a psihologiei care studiază exclusiv comportamentul; e varianta tentantă pentru cine a reținut doar că ambele extreme pierd ceva.",
+          "tag": "Capcana subiectivistă",
+          "tip": "principiu",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O firmă își evaluează angajații numai după numărul de sarcini încheiate pe zi și nu se întreabă niciodată ce urmăresc sau ce gândesc ei. Un psiholog avertizează că firma va rămâne la o imagine mecanică a muncii. Ce nu va putea înțelege, după argumentul unității?",
+          "opts": [
+            "Valoarea adaptativ-transformatoare a acțiunii",
+            "Formarea psihicului prin acțiune și interiorizare",
+            "Accesul la conștiință prin introspecție",
+            "Precizia reacțiilor observabile și măsurabile"
+          ],
+          "correct": 0,
+          "explain": "O psihologie limitată la comportamentul extern devine mecanicist-simplistă și își închide posibilitatea de a înțelege valoarea adaptativ-transformatoare a acțiunii. Explicația genetică prin interiorizare e ce pierde capcana opusă, subiectivistă. Măsurarea reacțiilor e tocmai ce păstrează abordarea firmei.",
+          "tag": "Capcana comportamentalistă",
+          "tip": "principiu",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un adolescent care se teme să vorbească în public intră, la insistența profesorului, într-un club de dezbateri. După câteva luni vorbește mai liber, teama scade, iar teama mai mică îl face să se înscrie și la alte concursuri. Ce aspect al obiectului actual al psihologiei ilustrează succesiunea?",
+          "opts": [
+            "Cauzalitatea univocă, de la stimul la reacția observabilă",
+            "Determinarea conduitei exclusiv de conținutul inconștient",
+            "Relația circulară dintre psihicul intern și actele externe",
+            "Independența conștiinței față de evenimentele lumii externe"
+          ],
+          "correct": 2,
+          "explain": "Acțiunea externă (dezbaterile) modifică structura internă (teama), care la rândul ei produce noi acțiuni (alte concursuri): relația circulară intern–extern, parte a obiectului actual. Schema S–R e univocă, într-un singur sens; varianta cu conștiința independentă de lumea externă e epifenomenalismul spiritualist.",
+          "tag": "Relația circulară intern–extern",
+          "tip": "principiu",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un behaviorist strict primește două sarcini. Întâi i se spune că un copil a auzit un tunet puternic și trebuie să anticipeze ce va face copilul. Apoi vede un alt copil ascunzându-se sub masă și trebuie să spună ce s-a întâmplat. Cum ar evalua Watson cele două sarcini?",
+          "opts": [
+            "Doar prima: de la reacție nu se ajunge la stimul",
+            "Ambele sunt rezolvabile, datorită legăturii cauzale S–R",
+            "Doar a doua: reacția viitoare depinde de conștiința copilului",
+            "Niciuna: între S și R intervin stări interne"
+          ],
+          "correct": 1,
+          "explain": "Predictibilitatea watsoniană funcționa în ambele sensuri: dat stimulul, prevezi reacția; observând reacția, indici stimulul. Varianta „între S și R intervin stări interne” e corectă pentru behaviorismul revizuit (variabilele intermediare), dar e importată aici din alt moment; Watson nu o admitea.",
+          "tag": "Predictibilitatea",
+          "tip": "principiu",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Doi cercetători studiază reacția la o veste neașteptată. Primul notează latența, durata și amplitudinea tresăririi. Al doilea le cere participanților să descrie ce au simțit și consideră descrierile singurul acces posibil la fenomen. Cărui cadru aparține fiecare?",
+          "opts": [
+            "Primul – asociaționism; al doilea – psihanaliză",
+            "Primul – behaviorism; al doilea – psihologia conștiinței",
+            "Primul – psihanaliză; al doilea – behaviorism",
+            "Primul – psihologia conștiinței; al doilea – behaviorism"
+          ],
+          "correct": 1,
+          "explain": "Măsurarea proprietăților reacției (latență, durată, intensitate) e cerința de obiectivitate a lui Watson. Introspecția ca unică cale de acces la trăiri e semnul psihologiei conștiinței, în varianta lui Lipps. Inversarea celor două e eroarea tipică.",
+          "tag": "Obiectivitatea",
+          "tip": "curent",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Doi psihologi ai conștiinței polemizează. Primul: conștiința e alcătuită din funcții și procese particulare, fiecare de sine stătătoare. Al doilea: conștiința e o lume spirituală unitară, ermetic închisă, fără legătură cauzală cu exteriorul. Ce au în comun, deși se opun?",
+          "opts": [
+            "Amândoi acceptă comportamentul ca obiect legitim",
+            "Amândoi admit o componentă inconștientă determinantă",
+            "Amândoi resping introspecția ca metodă",
+            "Amândoi reduc obiectul psihologiei la conștiință"
+          ],
+          "correct": 3,
+          "explain": "Substanțialismul (Wundt, Titchener) și epifenomenalismul spiritualist (Lipps) sunt cele două poli între care a oscilat interpretarea conștiinței — dar ambii o iau drept obiect exclusiv al psihologiei. Comportamentul și inconștientul sunt aduse abia de Watson și Freud; Lipps, în plus, sprijinea introspecția.",
+          "tag": "Conștiința ca obiect exclusiv",
+          "tip": "curent",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un istoric explică apariția behaviorismului spunând că psihologia conștiinței „se închisese singură într-o cameră fără ferestre”. Ce înseamnă metafora, în termenii unității?",
+          "opts": [
+            "Conștiința fusese deja dovedită a fi o simplă ficțiune științifică",
+            "Concepția despre conștiință bloca metodele obiective",
+            "Inconștientul fusese descoperit drept nucleul vieții psihice",
+            "Psihologia nu se desprinsese încă definitiv de filosofie"
+          ],
+          "correct": 1,
+          "explain": "O conștiință văzută ca lume subiectivă închisă, accesibilă doar prin introspecție, limita drastic posibilitatea metodelor obiective; de aici reluarea disputei în jurul obiectului. Că ar fi conștiința o ficțiune e teza lui Watson, consecința disputei, nu cauza ei; desprinderea de filosofie avusese loc din 1879.",
+          "tag": "Limita metodelor obiective",
+          "tip": "istoric",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O studentă răsfoiește trei manuale din anii 1920: unul prezintă psihologia ca știință a conștiinței, altul ca știință a comportamentului, al treilea ca știință a inconștientului. Ce caracterizează perioada, potrivit unității?",
+          "opts": [
+            "Lipsa unui obiect unitar: fiecare școală avea propriul obiect",
+            "Consens asupra obiectului, cu diferențe doar de metodă",
+            "Trecerea încheiată la definiția integrativă actuală",
+            "Dominația exclusivă a psihologiei conștiinței"
+          ],
+          "correct": 0,
+          "explain": "În această etapă, psihologia nu dispunea de un obiect clar și unitar; fiecare școală își determina propriul obiect, adesea opusul celui ales de alta. Definiția larg acceptată apare abia după anii ’50, iar diferențele dintre manuale privesc chiar obiectul, nu doar metoda.",
+          "tag": "Etapa școlilor rivale",
+          "tip": "istoric",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Compară obiectul atribuit psihologiei de Wundt (conștiința), de Watson (comportamentul) și de Freud (inconștientul) cu cel acceptat larg după anii ’50. Ce relație se vede între ele?",
+          "opts": [
+            "Definiția actuală le integrează, fără să reducă psihicul la una",
+            "Definiția actuală preia obiectul behaviorist și îl extinde la animale",
+            "Definiția actuală revine la conștiință, cu metode obiective",
+            "Definiția actuală adoptă inconștientul ca obiect central"
+          ],
+          "correct": 0,
+          "explain": "Obiectul actual cuprinde, la om, unitatea conștient–inconștient (SPU) și relația circulară cu comportamentul extern — deci reunește ce fiecare școală luase separat. Faptul că definiția vorbește de scară animală și umană nu o face behavioristă: ea include explicit organizarea psihică internă.",
+          "tag": "Definiția de după anii ’50",
+          "tip": "concept",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un neobehaviorist studiază de ce copiii din două culturi diferite reacționează diferit la aceeași laudă a profesorului și avertizează că rezultatele obținute pe porumbei nu pot fi extinse automat la oameni. Ce revizuiri ale modelului watsonian aplică?",
+          "opts": [
+            "Reducerea gândirii la reacții și schema univocă S–R",
+            "Primatul inconștientului și introspecția ca metodă",
+            "Rolul factorilor socio-culturali și diferențele om–animal",
+            "Negarea conștiinței și măsurarea latenței reacțiilor"
+          ],
+          "correct": 2,
+          "explain": "Modelul watsonian amendat a recunoscut existența diferențelor calitative dintre psihicul uman și cel animal și a reconsiderat rolul factorilor socio-culturali. Reducerea gândirii la reacții și negarea conștiinței sunt tocmai trăsăturile criticate ale modelului inițial, nu revizuiri ale lui.",
+          "tag": "Revizuirile modelului",
+          "tip": "curent",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un pacient nu știe de ce evită lifturile; nu a avut niciodată vreun incident într-un lift. Îl analizează, pe rând, un behaviorist watsonian și un psihanalist. Ce ar căuta fiecare, fidel orientării sale?",
+          "opts": [
+            "Behavioristul, trăirea prin introspecție; psihanalistul, latența",
+            "Amândoi, stimulul extern, numit doar în termeni diferiți",
+            "Behavioristul, variabilele intermediare; psihanalistul, conștiința",
+            "Behavioristul, stimulul reacției; psihanalistul, cauza inconștientă"
+          ],
+          "correct": 3,
+          "explain": "Pentru Watson, reacția (evitarea) se explică prin stimulul care a provocat-o, după schema S–R. Pentru Freud, inconștientul are rol determinant în comportament, deci cauza trebuie căutată acolo. Introspecția e respinsă de Watson, iar variabilele intermediare apar abia în behaviorismul revizuit.",
+          "tag": "Inconștientul ca obiect",
+          "tip": "curent",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un student obiectează: „Dacă psihologia se ocupă de om, de ce studiile despre cum învață șobolanii un labirint apar în reviste de psihologie?” Ce răspuns e coerent cu definiția actuală a obiectului psihologiei?",
+          "opts": [
+            "Șobolanii sunt doar un model; psihologia rămâne strict umană",
+            "E o moștenire behavioristă, respinsă de definiția actuală",
+            "Obiectul include organizarea psihocomportamentală și la animale",
+            "Comportamentul animal ține de biologie, preluat temporar"
+          ],
+          "correct": 2,
+          "explain": "Definiția de după anii ’50 vorbește despre legile generale ale organizării psihocomportamentale „pe scară animală și umană”; numai particularizat la om obiectul devine SPU. Varianta cu „strict umană” confundă particularizarea la om cu întregul obiect.",
+          "tag": "Definiția de după anii ’50",
+          "tip": "concept",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O comisie trebuie să decidă dacă un domeniu nou, „neuroestetica”, merită statut de știință. Membrii verifică ce studiază domeniul, ce regularități a stabilit, cum își explică datele și cu ce instrumente lucrează. Ce criterii aplică, în spiritul concluziilor unității?",
+          "opts": [
+            "Vechimea, numărul de adepți, prestigiul și utilitatea",
+            "Etimologia, istoria, școlile și controversele lui",
+            "Obiectul, legile, explicația și metodele domeniului",
+            "Introspecția, observația, experimentul și testul"
+          ],
+          "correct": 2,
+          "explain": "Concluziile unității numesc obiectul, legile, explicația și metodele drept condiții indispensabile pentru legitimarea unui domeniu ca știință. Vechimea sau etimologia nu legitimează nimic — psihologia are „un trecut lung”, dar statutul de știință i l-au adus obiectul și metodele, nu vechimea.",
+          "tag": "Condițiile legitimării ca știință",
+          "tip": "principiu",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un discipol al lui Watson trebuie să convingă un fizician sceptic că psihologia poate fi la fel de obiectivă ca fizica. Ce argument ar folosi, fidel lui Watson?",
+          "opts": [
+            "Reacțiile se observă direct și au proprietăți măsurabile",
+            "Conștiința poate fi descrisă exact de subiect, din interior",
+            "Stimulul și reacția sunt legate cauzal, deci previzibil",
+            "Stările interne se deduc din variabilele intermediare"
+          ],
+          "correct": 0,
+          "explain": "Watson considera obiectivitatea asigurată prin faptul că reacțiile motorii și verbo-motorii pot fi observate și înregistrate nemijlocit și au proprietăți cuantificabile. Legătura cauzală S–R e argumentul pentru cealaltă cerință, predictibilitatea — alegerea celui care a înțeles pe jumătate. Introspecția și variabilele intermediare sunt străine modelului inițial.",
+          "tag": "Obiectivitatea",
+          "tip": "principiu",
+          "exemplu_nou": true
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Doi copii aud același tunet: unul se ascunde sub masă, celălalt râde și fuge la fereastră. Ce ar fi fost obligat să admită un behaviorist după revizuirea modelului watsonian?",
+          "opts": [
+            "Fiecare copil a reacționat la alt stimul, neobservat",
+            "Între stimul și reacție intervin stări interne",
+            "Reacțiile nu pot fi măsurate, deci nici comparate",
+            "Diferența ține exclusiv de inconștientul fiecăruia"
+          ],
+          "correct": 1,
+          "explain": "Același stimul, reacții diferite: behaviorismul revizuit a explicat asta admițând stările subiective interne ca variabile intermediare. „Alt stimul, neobservat” e răspunsul unui watsonian strict, care își salvează schema univocă; varianta cu inconștientul importă explicația psihanalitică.",
+          "tag": "Variabilele intermediare",
+          "tip": "concept",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un gânditor din sec. XIX susține că sufletul e o lume spirituală închisă, fără nicio legătură cauzală cu exteriorul. Un psiholog de azi obiectează că o asemenea psihologie nu ar putea explica niciodată cum ajunge un copil să scrie fluent. Pe ce se sprijină obiecția?",
+          "opts": [
+            "Deprinderile sunt simple reacții S–R, fără componentă internă",
+            "Deprinderile țin de inconștient, inaccesibil introspecției",
+            "Formarea psihicului se explică doar prin acțiune și interiorizare",
+            "Spiritul poate fi studiat numai cu metodele riguroase ale biologiei"
+          ],
+          "correct": 2,
+          "explain": "O psihologie închisă în lumea subiectivă internă își retează perspectiva explicației genetice, care se poate întemeia doar pe principiul acțiunii și al interiorizării: scrisul se formează prin acțiuni repetate care devin structuri interne. Varianta S–R cade în capcana opusă, mecanicistă.",
+          "tag": "Capcana subiectivistă",
+          "tip": "principiu",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un student afirmă: „Imediat după desprinderea de filosofie, psihologia a rupt complet cu tradiția filosofică în privința obiectului ei.” Ce îi poți răspunde, pe baza unității?",
+          "opts": [
+            "Fals: obiectul a rămas cel din filosofie, conștiința",
+            "Adevărat: din 1879 obiectul a fost comportamentul măsurabil",
+            "Fals: ruptura s-a produs abia odată cu psihanaliza",
+            "Adevărat: Wundt a respins conștiința ca obiect"
+          ],
+          "correct": 0,
+          "explain": "După 1879, circumscrierea obiectului a rămas tributară tradiției filosofice care considera viața psihică o entitate subiectivă internă și o asimila conștiinței. Comportamentul devine obiect abia cu Watson (1913); Wundt e tocmai un reprezentant al psihologiei conștiinței.",
+          "tag": "1879 – desprinderea de filosofie",
+          "tip": "istoric",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un psiholog analizează un sportiv care cedează nervos în finale. Ia în calcul ce gândește sportivul conștient, temerile pe care acesta nu și le recunoaște și felul în care fiecare eșec îi întărește temerile. Ce face analiza compatibilă cu obiectul actual al psihologiei, și nu cu o singură școală?",
+          "opts": [
+            "Reunește conștientul, inconștientul și cercul intern–extern",
+            "Se limitează la ce poate relata sportivul despre trăiri",
+            "Mută centrul de greutate doar în temerile neconștientizate",
+            "Tratează eșecul ca stimul și cedarea ca reacție univocă"
+          ],
+          "correct": 0,
+          "explain": "La om, obiectul actual e SPU — unitatea contradictorie conștient–inconștient — plus relația circulară dintre structurile interne și actele externe. Fiecare variantă greșită descrie ce ar fi reținut o singură școală: conștiința, inconștientul sau schema S–R.",
+          "tag": "Sistemul psihic uman (SPU)",
+          "tip": "principiu",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un pianist spune că un behaviorist i-ar putea măsura cu precizie mișcările degetelor pe clape, dar n-ar avea nimic de spus despre emoția cu care cântă. Cu ce reproș istoric se aliniază observația și cum a răspuns ulterior școala behavioristă?",
+          "opts": [
+            "Reducționism; apoi renunțarea completă la schema S–R",
+            "Mecanicism; apoi adoptarea introspecției ca metodă",
+            "Ignorarea inconștientului; apoi preluarea integrală a modelului freudian",
+            "Negarea subiectivului; apoi admiterea variabilelor intermediare"
+          ],
+          "correct": 3,
+          "explain": "Observația pianistului reia reproșul „psihologiei fără suflet”: negarea planului subiectiv intern. Behavioriștii au răspuns admițând stările subiective interne ca variabile intermediare. Ei nu au abandonat schema S–R, nu au adoptat introspecția și nu au preluat psihanaliza.",
+          "tag": "Psihologie fără suflet",
+          "tip": "eroare",
+          "exemplu_nou": true
+        }
+      ]
+    }
+  ],
+  "harta": {
+    "centru": "Obiectul psihologiei",
+    "ramuri": [
+      {
+        "titlu": "Termenul și desprinderea de filosofie",
+        "noduri": [
+          {
+            "t": "Goclenius și etimologia",
+            "d": "Termenul de psihologie a fost introdus de învățatul german Rodolphe Goclenius (în manual: „Goglenius”), în sec. XVI. Până în sec. XVIII a fost folosit sporadic și înțeles pur etimologic: psyche = psihic (suflet), logos = vorbire despre → „discurs despre psihic”."
+          },
+          {
+            "t": "1879 – desprinderea de filosofie",
+            "d": "Din 1879 psihologia devine știință independentă și începe reflecția sistematică asupra propriului obiect. Prima circumscriere rămâne însă tributară filosofiei: viața psihică = entitate subiectivă internă, identificată integral cu conștiința."
+          },
+          {
+            "t": "Un obiect mereu revizuit",
+            "d": "Obiectul psihologiei a fost frecvent amendat și revizuit; fiecare redefinire a schimbat problematica studiată într-o etapă și statutul disciplinei în sistemul științelor."
+          }
+        ]
+      },
+      {
+        "titlu": "Psihologia conștiinței",
+        "noduri": [
+          {
+            "t": "Conștiința ca obiect exclusiv",
+            "d": "La debutul ca știință independentă, psihologia își fixează ca obiect exclusiv sfera conștiinței. Interpretarea conștiinței oscilează între doi poli: substanțialismul și epifenomenalismul spiritualist."
+          },
+          {
+            "t": "Substanțialismul",
+            "d": "Conștiința = conglomerat de funcții și procese particulare, fiecare cu existență de sine stătătoare. Orientarea asociaționistă, în variantele lui W. Wundt și E. Titchener."
+          },
+          {
+            "t": "Epifenomenalismul spiritualist",
+            "d": "Conștiința = lume subiectivă pură, independentă, de natură spirituală, ermetic închisă în sine, fără legătură cauzală cu lumea externă și accesibilă numai prin introspecție (Th. Lipps)."
+          },
+          {
+            "t": "Limita metodelor obiective",
+            "d": "O asemenea înțelegere limita drastic folosirea metodelor obiective de cercetare. De aceea, din a doua decadă a sec. XX, obiectul psihologiei redevine teren de dispută."
+          }
+        ]
+      },
+      {
+        "titlu": "Behaviorismul watsonian",
+        "noduri": [
+          {
+            "t": "Manifestul lui Watson (1913)",
+            "d": "J.B. Watson publică un articol devenit istoric (titlul e redat în manual „The Psychology from the Stand point of a Behaviorist”; articolul e cunoscut ca „Psychology as the Behaviorist Views It”). Respinge teza conștiinței ca unică realitate psihologică: conștiința e o ficțiune, un epifenomen de care știința nu se poate ocupa."
+          },
+          {
+            "t": "Comportamentul",
+            "d": "Realitatea psihologică autentică e comportamentul: ansamblul reacțiilor de răspuns ale organismului ca întreg („as a whole”) la stimulii externi — reacții motorii și verbo-motorii."
+          },
+          {
+            "t": "Schema S–R",
+            "d": "Psihologia se ocupă exclusiv de comportament, pe baza cauzalității univoce stimul → reacție. Pentru Watson, schema asigura integral obiectivitatea și predictibilitatea."
+          },
+          {
+            "t": "Obiectivitatea",
+            "d": "Reacțiile pot fi observate și înregistrate nemijlocit și au proprietăți măsurabile: intensitate, latență, durată, viteză, direcție, traiectorie."
+          },
+          {
+            "t": "Predictibilitatea",
+            "d": "Se sprijină pe postulatul legăturii cauzale S–R, în ambele sensuri: (a) dat fiind stimulul, se poate prevedea precis reacția; (b) observând reacția, se poate indica stimulul care a provocat-o."
+          }
+        ]
+      },
+      {
+        "titlu": "Criticile și revizuirea behaviorismului",
+        "noduri": [
+          {
+            "t": "Psihologie fără suflet",
+            "d": "Primul reproș: negarea planului subiectiv intern, a conștiinței ca realitate."
+          },
+          {
+            "t": "Reducționismul",
+            "d": "Reducționism simplist: un fenomen complex e redus la reacții elementare — de pildă, gândirea redusă la fluxul reacțiilor laringeale și articulatorii."
+          },
+          {
+            "t": "Mecanicismul",
+            "d": "Întregul comportament, indiferent de gradul de complexitate, e așezat pe aceeași schemă cauzală S–R (de la un reflex la o decizie de viață)."
+          },
+          {
+            "t": "Variabilele intermediare",
+            "d": "Sub presiunea criticilor, behavioriștii admit stările subiective interne, sub denumirea de variabile intermediare (care intervin între S și R)."
+          },
+          {
+            "t": "Revizuirile modelului",
+            "d": "Modelul watsonian amendat recunoaște și diferențele calitative dintre psihicul uman și cel animal și reconsideră rolul factorilor socio-culturali în determinarea psihicului uman."
+          }
+        ]
+      },
+      {
+        "titlu": "Psihanaliza (S. Freud)",
+        "noduri": [
+          {
+            "t": "Inconștientul ca obiect",
+            "d": "Psihanaliza arată, pe fapte concrete, că realitatea psihică nu se reduce la conștiință: include o importantă componentă inconștientă, care trebuie să devină obiect al psihologiei."
+          },
+          {
+            "t": "Știința inconștientului",
+            "d": "Pentru Freud, inconștientul e componenta esențială a vieții psihice, cu rol determinant în dinamica personalității și a comportamentului. Centrul de greutate al cercetării trebuie mutat de la conștiință la inconștient."
+          },
+          {
+            "t": "Etapa școlilor rivale",
+            "d": "În a treia etapă a evoluției, psihologia nu avea un obiect clar și unitar: fiecare școală își fixa propriul obiect, adesea exact opusul celui ales de alta (conștiință, comportament, inconștient)."
+          }
+        ]
+      },
+      {
+        "titlu": "Definiția actuală (după anii ’50)",
+        "noduri": [
+          {
+            "t": "Definiția de după anii ’50",
+            "d": "În a patra etapă (după anii ’50) apare o circumscriere larg acceptată: psihologia studiază legile generale ale devenirii, funcționării și mecanismelor organizării psihocomportamentale, pe scară animală și umană."
+          },
+          {
+            "t": "Sistemul psihic uman (SPU)",
+            "d": "Particularizat la om, obiectul e organizarea psihică internă în unitatea contradictorie a conștientului și inconștientului — sistemul psihic uman (SPU)."
+          },
+          {
+            "t": "Relația circulară intern–extern",
+            "d": "Obiectului îi aparține și relația circulară dintre structurile psihice interne și actele comportamentale externe: interiorul produce acțiuni, iar acțiunile se interiorizează și schimbă interiorul (explicitarea e a noastră)."
+          },
+          {
+            "t": "Capcana subiectivistă",
+            "d": "O psihologie limitată la lumea subiectivă internă devine formală și își retează perspectiva explicației genetice (cum se formează psihicul), care se poate întemeia doar pe principiul acțiunii și al interiorizării."
+          },
+          {
+            "t": "Capcana comportamentalistă",
+            "d": "O psihologie limitată la comportamentul extern devine mecanicist-simplistă și nu mai poate înțelege valoarea adaptativ-transformatoare a acțiunii."
+          }
+        ]
+      },
+      {
+        "titlu": "Orientările comparate",
+        "tabel": {
+          "cap": [
+            "Orientarea",
+            "Obiectul psihologiei",
+            "Limita semnalată în unitate"
+          ],
+          "randuri": [
+            [
+              "Asociaționism (Wundt, Titchener)",
+              "Conștiința — conglomerat de funcții și procese de sine stătătoare",
+              "Limitează drastic metodele obiective"
+            ],
+            [
+              "Epifenomenalism spiritualist (Lipps)",
+              "Conștiința — lume spirituală închisă, accesibilă doar prin introspecție",
+              "Limitează drastic metodele obiective"
+            ],
+            [
+              "Behaviorism (Watson, 1913)",
+              "Comportamentul — reacții ale organismului ca întreg la stimuli (S–R)",
+              "„Fără suflet”, reducționism, mecanicism"
+            ],
+            [
+              "Psihanaliza (Freud)",
+              "Inconștientul — componenta esențială a vieții psihice",
+              "Unitatea nu formulează critici"
+            ],
+            [
+              "Definiția actuală (după anii ’50)",
+              "Organizarea psihocomportamentală; la om: SPU + relația circulară intern–extern",
+              "Evită ambele capcane: formalismul și mecanicismul"
+            ]
+          ]
+        },
+        "noduri": []
+      },
+      {
+        "titlu": "Drama psihologiei (concluzii)",
+        "noduri": [
+          {
+            "t": "Trecut lung, istorie scurtă",
+            "d": "Despre psihologie s-a spus că are „un trecut lung, dar o istorie scurtă”; i s-au contestat obiectul, legile și metodele. Lectura uzuală a formulei (nu e explicată în manual): preocupări vechi pentru psihic, dar știință independentă abia din 1879."
+          },
+          {
+            "t": "Drama psihologiei (Pavelcu)",
+            "d": "Vasile Pavelcu, psiholog român, a scris despre „biografia” dramatică a disciplinei în lucrarea „Drama psihologiei”."
+          },
+          {
+            "t": "Condițiile legitimării ca știință",
+            "d": "Obiectul, legile și explicația, precum și metodele sunt condiții indispensabile pentru legitimarea unui domeniu ca știință."
+          },
+          {
+            "t": "Cuvintele-cheie",
+            "d": "psyche (psihic, suflet) · epifenomen (fenomen secundar, care însoțește alte procese fără să le cauzeze; statutul dat conștiinței de Watson) · spiritualism (conștiința ca realitate spirituală închisă) · reducționism (complexul redus la elementar). Glosele sunt ale noastre; manualul dă doar termenii."
+          }
+        ]
+      }
+    ]
+  }
+}

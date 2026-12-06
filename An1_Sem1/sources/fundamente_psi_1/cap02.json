@@ -1,0 +1,938 @@
+{
+  "schema": "quiz-capitol-v3",
+  "capitol": 2,
+  "titlu": "Psihicul uman. Caracterizare generală",
+  "sursa": "Manual UTM Fundamentele psihologiei I, unitatea de studiu 2, pp. 14–38",
+  "runde": [
+    {
+      "id": "1",
+      "eticheta": "Runda 1 · Bază",
+      "titlu": "Runda 1 — Concepte de bază",
+      "desc": "Situații scurte: recunoști concepția, nivelul sau etapa potrivită.",
+      "intrebari": [
+        {
+          "q": "Un antropolog descrie un trib care crede că râul, piatra și vântul au fiecare în ele o forță vie care le pune în mișcare, iar la moarte sufletul omului pleacă odată cu ultima suflare, ca un abur. Ce concepție despre psihic ilustrează aceste credințe?",
+          "opts": [
+            "Monismul idealist, cu spiritul aflat în afara lucrurilor",
+            "Dualismul, cu suflet și corp neintersectabile",
+            "Animismul, cu însuflețirea întregii naturi",
+            "Materialismul dialectic, cu psihicul ca însușire"
+          ],
+          "correct": 2,
+          "explain": "Forța activă pusă în fiecare lucru (panpsihism) și sufletul legat de respirație sunt semnele animismului primitiv. Monismul idealist mută principiul activ în afara lucrurilor, în spirite supranaturale; dualismul și materialismul dialectic sunt construcții filosofice mult mai târzii.",
+          "tag": "Animismul",
+          "tip": "curent"
+        },
+        {
+          "q": "Un neurolog declară la o conferință: „Gândul nu e nimic altceva decât reacțiile biochimice din neuroni; nu are nicio calitate care să nu se explice complet prin ele.” Ce poziție despre psihic exprimă?",
+          "opts": [
+            "Materialismul dialectic",
+            "Materialismul vulgar",
+            "Idealismul subiectiv",
+            "Dualismul epistemologic"
+          ],
+          "correct": 1,
+          "explain": "Identificarea totală a psihicului cu procesele biofizice și biochimice ale creierului e definiția materialismului vulgar (reducționism regresiv). Materialismul dialectic, deși tot monist, spune că psihicul nu e materie propriu-zisă, ci o însușire ideală a creierului — distincția pe care neurologul o ignoră.",
+          "tag": "Monismul materialist",
+          "tip": "curent"
+        },
+        {
+          "q": "O echipă de cercetare decide ca, din motive de metodă, să studieze trăirile cu instrumentele psihologiei și creierul cu cele ale neuroștiințelor, fără să afirme că ar exista două substanțe separate. Ce poziție adoptă?",
+          "opts": [
+            "Dualismul susținut azi în plan epistemologic",
+            "Dualismul ontologic al sufletului separat de corp",
+            "Monismul materialist, cu reducționism regresiv",
+            "Monismul idealist, cu reducționism proiectiv"
+          ],
+          "correct": 0,
+          "explain": "Echipa separă psihicul de creier doar „în scop epistemologic”, ca la Eccles, fără să susțină două entități reale. Dualismul ontologic, cu două substanțe distincte, e tocmai ce s-a respins; variantele moniste ar reduce una dintre realități la cealaltă, ceea ce echipa evită.",
+          "tag": "Dualismul",
+          "tip": "curent"
+        },
+        {
+          "q": "Un câine învață că sunetul unui clopoțel anunță hrana și începe să caute castronul de îndată ce îl aude. Ce criteriu al apariției psihicului ilustrează legătura stabilită între sunet și hrană?",
+          "opts": [
+            "Lipsa proprietăților sensibile ale informației psihice",
+            "Funcția de semnalizare, între un stimul neutru și unul vital",
+            "Reducționismul regresiv al proceselor superioare",
+            "Conservarea informației prin regenerarea suportului"
+          ],
+          "correct": 1,
+          "explain": "Semnalizarea înseamnă legarea, cu sens adaptativ, a unui stimul secundar neutru (sunetul) de unul primar, biologic esențial (hrana). Lipsa proprietăților sensibile și conservarea pe suport reînnoit sunt alte analogii psihic–informație, iar reducționismul regresiv e o poziție filosofică, nu un criteriu.",
+          "tag": "Funcția de semnalizare",
+          "tip": "principiu"
+        },
+        {
+          "q": "O pianistă a susținut sute de concerte și, în loc să se simtă „golită”, constată că repertoriul și trăirile ei artistice s-au îmbogățit. Ce proprietate comună psihicului și informației ilustrează?",
+          "opts": [
+            "Nu se uzează prin desfășurare, ci se consolidează",
+            "Depinde de energie, dar o domină în orice proces",
+            "Se conservă doar cât timp suportul nu se uzează",
+            "Se înregistrează direct, prin proprietăți sensibile"
+          ],
+          "correct": 0,
+          "explain": "Ca informația, psihicul nu se epuizează prin comunicare, ci se întărește — ca scriitorul care nu-și „golește sufletul” prin cărți. Dominanța asupra energiei nu e generală (în emoții tensiunile energetice domină), iar psihicul e lipsit de proprietăți sensibile, deci nu se înregistrează direct.",
+          "tag": "Psihicul și comunicarea",
+          "tip": "principiu"
+        },
+        {
+          "q": "Un autor explică agresivitatea omului doar prin instinct, iar „gelozia” câinelui său prin iubire și intenție deliberată. Ce tendință din compararea psihicului uman cu cel animal ilustrează?",
+          "opts": [
+            "Absolutizarea deosebirilor, de inspirație teologică",
+            "Discontinuitatea evolutivă dintre om și animal",
+            "Complementaritatea interdisciplinară a nivelurilor",
+            "Absolutizarea asemănărilor, de inspirație darwinistă"
+          ],
+          "correct": 3,
+          "explain": "Transferul fără rezerve în ambele sensuri — voință și iubire la animal, instinct și iraționalitate la om — e marca tendinței care declară deosebirile pur cantitative. Absolutizarea deosebirilor ar interzice orice transfer, iar discontinuitatea evolutivă e tocmai poziția de mijloc, care respinge ambele exagerări.",
+          "tag": "Absolutizarea asemănărilor",
+          "tip": "curent"
+        },
+        {
+          "q": "Doi gemeni identici sunt crescuți de mici în culturi foarte diferite și ajung să gândească și să interpreteze lumea în moduri distincte. În termenii analogiei informatice, ce diferă între ei?",
+          "opts": [
+            "Hardware-ul, adică creierul și poziția bipedă",
+            "Inconștientul colectiv, moștenit de la specie",
+            "Cenestezia, adică informațiile din organism",
+            "Software-ul, elaborat de mediul sociocultural"
+          ],
+          "correct": 3,
+          "explain": "Gemenii au același „hardware” biologic (creier, poziție bipedă); ce diferă sunt programele interne de procesare și interpretare, adică software-ul elaborat de mediul sociocultural. Inconștientul colectiv și cenestezia țin de ce e comun speciei sau organismului, nu de cultura în care au crescut.",
+          "tag": "Hardware și software",
+          "tip": "model"
+        },
+        {
+          "q": "Un inginer de 55 de ani a trebuit să-și refacă de trei ori cunoștințele și obiceiurile de lucru de la terminarea facultății, deși creierul lui nu diferă anatomic de al strămoșilor. Ce caracteristică a psihicului uman ilustrează?",
+          "opts": [
+            "Dinamismul evolutiv, deschis chiar într-o generație",
+            "Complexitatea structurală, prin procese superioare",
+            "Organizarea pe verticală, pe trei niveluri ierarhice",
+            "Continuumul psihic comun cu întreaga serie animală"
+          ],
+          "correct": 0,
+          "explain": "Evoluția biologică a omului e considerată încheiată, dar cea psihică rămâne deschisă, iar ritmul schimbărilor socioculturale obligă aceeași generație să se restructureze de mai multe ori. Complexitatea și organizarea pe niveluri sunt alte caracteristici, care nu explică schimbarea în timpul vieții.",
+          "tag": "Dinamismul evolutiv",
+          "tip": "concept"
+        },
+        {
+          "q": "Un cercetător din secolul al XIX-lea studiază relația dintre intensitatea stimulului și claritatea senzației și descrie stimuli prea slabi pentru a fi conștientizați, care totuși întăresc sau slăbesc senzațiile conștiente. Ce noțiune a introdus?",
+          "opts": [
+            "Raționamentele inconștiente (Helmholtz)",
+            "Arhetipurile moștenite (Jung)",
+            "Actele ratate și lapsusurile (Freud)",
+            "Senzațiile subliminale (Fechner)"
+          ],
+          "correct": 3,
+          "explain": "Legătura dintre intensitatea stimulului și senzație, plus influența prin potențare sau diminuare, sunt specifice „senzațiilor subliminale” ale lui Fechner. Helmholtz a vorbit despre raționamente inconștiente (explicând insight-ul), Jung despre arhetipuri, iar Freud a interpretat actele ratate.",
+          "tag": "Precursorii ideii de inconștient",
+          "tip": "autor"
+        },
+        {
+          "q": "Un student vrea să spună „declar ședința deschisă” și îi scapă „declar ședința închisă”. În interpretarea lui Freud, din ce sferă provine acest lapsus?",
+          "opts": [
+            "Inconștientul secundar, ca autocenzură morală",
+            "Inconștientul primar, ca exprimare deghizată",
+            "Subconștientul, ca deprindere automatizată",
+            "Conștientul, ca alegere deliberată de cuvinte"
+          ],
+          "correct": 1,
+          "explain": "Lapsusurile, actele ratate și visele sunt pentru Freud „software-ul” inconștientului primar: exprimări simbolice, deghizate, ale unor conținuturi profunde, cu semnificație precisă dar ascunsă. Inconștientul secundar e frâna morală, nu sursa dorinței, iar o deprindere automatizată nu are această semnificație ascunsă.",
+          "tag": "Inconștientul primar",
+          "tip": "concept"
+        },
+        {
+          "q": "Un om flămând vede un fruct pe taraba unui vânzător și, fără să se gândească, își retrage mâna: frâna funcționează automat, ca un reflex învățat. Cărei instanțe freudiene îi corespunde această frână?",
+          "opts": [
+            "Sinelui, ca inconștient primar și înnăscut",
+            "Eului, ca arbitru conștient între instanțe",
+            "Supra-Eului, ca inconștient secundar dobândit",
+            "Inconștientului colectiv, ca arhetip al speciei"
+          ],
+          "correct": 2,
+          "explain": "Normele sociale integrate ca frâne interne cu funcționare automată formează inconștientul secundar, „conștiința morală a societății”, care corespunde Supra-Eului. Sinele e sursa impulsului (foamea), nu a frânei, iar Eul ar presupune o deliberare, pe când aici frâna acționează fără gândire.",
+          "tag": "Inconștientul secundar",
+          "tip": "concept"
+        },
+        {
+          "q": "O șoferiță cu experiență conduce până acasă discutând aprins la telefon și nu-și mai amintește apoi nicio schimbare de viteză. Ce nivel psihic a condus de fapt mașina?",
+          "opts": [
+            "Inconștientul primar, prin pulsiuni",
+            "Subconștientul, prin deprinderi active",
+            "Inconștientul colectiv, prin arhetipuri",
+            "Conștientul, în punctul de claritate"
+          ],
+          "correct": 1,
+          "explain": "Din subconștient, doar automatismele, deprinderile și obișnuințele sunt active în comportament în afara câmpului conștiinței — exact cazul condusului automatizat. Pulsiunile și arhetipurile nu explică o deprindere învățată, iar conștiința era ocupată cu discuția.",
+          "tag": "Latent și activ",
+          "tip": "concept"
+        },
+        {
+          "q": "Un profesor descrie conștiința ca pe o scenă luminată de un reflector: în centru totul e clar, iar spre margini tot mai obscur. Ce orientare în interpretarea funcțională a conștiinței ilustrează?",
+          "opts": [
+            "Orientarea statică, a conștiinței ca „câmp”",
+            "Orientarea dinamică, a torentului conștiinței",
+            "Abordarea dinamic-constructivistă a semnului",
+            "Definiția sumativă a proceselor psihice"
+          ],
+          "correct": 0,
+          "explain": "Imaginea câmpului cu zone de claritate diferită aparține orientării statice (Wundt, Bühler, gestaltiștii). Orientarea dinamică pune accentul pe curgere și temporalitate (James), iar definiția sumativă ține de latura structurală, nu de cea funcțională.",
+          "tag": "Orientarea statică",
+          "tip": "curent"
+        },
+        {
+          "q": "O adolescentă își pune în cameră posterul unei cercetătoare celebre, își spune „vreau să fiu ca ea” și își schimbă obiceiurile după modelul ales. Ce etapă a conștiinței de sine ilustrează?",
+          "opts": [
+            "Cenestezia, ca trăire a unității organice",
+            "Individualizarea perceptivă, prin comparare",
+            "Autoportretizarea, cu funcția ei proiectivă",
+            "Emergența tensională, ca forță de acțiune"
+          ],
+          "correct": 2,
+          "explain": "Alegerea unui model în care te proiectezi atitudinal și comportamental („vreau să fiu asemenea cutăruia”) e funcția proiectivă a autoportretizării, cea mai activă în adolescență. Individualizarea perceptivă doar compară și delimitează, fără proiecție într-un ideal; cenestezia e mult mai timpurie.",
+          "tag": "Autoportretizarea",
+          "tip": "etapa"
+        },
+        {
+          "q": "Un om aflat într-o explozie de furie face lucruri pe care, calm, nu le-ar face niciodată, iar după aceea nu le poate explica. Ce relație dintre conștient și inconștient descrie situația?",
+          "opts": [
+            "Relația circulară, cu revenirea conținuturilor",
+            "Relația de coordonare, cu motive de forță egală",
+            "Subordonarea inversă, cu conștientul abolit temporar",
+            "Subordonarea normală, sub controlul conștient"
+          ],
+          "correct": 2,
+          "explain": "În starea de afect, ca în somn sau ebrietate avansată, inconștientul domină absolut, iar conștientul e temporar abolit — subordonare în sens invers, episodică și improprie omului. Subordonarea normală e controlul inconștientului de către conștient, adică opusul; coordonarea presupune echilibru.",
+          "tag": "Relațiile de subordonare",
+          "tip": "concept"
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Un filosof susține că lumea externă nu e decât complexul senzațiilor sale, iar obiectele nu fac altceva decât să declanșeze exteriorizarea stărilor lui interne. Ce poziție despre psihic exprimă?",
+          "opts": [
+            "Idealismul subiectiv (Avenarius, Hume, Mach)",
+            "Idealismul obiectiv (spiritul universal, Hegel)",
+            "Materialismul dialectic (însușire a creierului)",
+            "Animismul primitiv (forța vie din fiecare lucru)"
+          ],
+          "correct": 0,
+          "explain": "Psihicul ca dat imanent al individului, proiectat asupra lumii în forma complexelor de senzații, e idealismul subiectiv. Idealismul obiectiv pune înaintea individului un spirit universal, iar materialismul dialectic leagă psihicul de creier, nu de proiecția senzațiilor.",
+          "tag": "Monismul idealist",
+          "tip": "curent"
+        },
+        {
+          "q": "Un psiholog compară două situații: un student care rezolvă calm o problemă de logică și un șofer cuprins de un acces de furie în trafic. În care situație tensiunile energetice tind să domine, iar autonomia informației e mai puțin vizibilă?",
+          "opts": [
+            "La șoferul furios, ca în stările emoționale",
+            "La student, ca în gândirea logică abstractă",
+            "În ambele la fel, energia fiind mereu egală",
+            "În niciuna, psihicul nefiind legat de energie"
+          ],
+          "correct": 0,
+          "explain": "Psihicul e ireductibil la energie, dar dependent de ea; în gândire autonomia informației iese mai puternic în evidență, iar în stările emoționale și motivaționale domină tensiunile energetice. A spune că psihicul nu depinde de energie confundă „ireductibil” cu „independent”.",
+          "tag": "Psihicul și energia",
+          "tip": "principiu"
+        },
+        {
+          "q": "O terapeută caută originea conflictelor unui client în relațiile lui cu ceilalți și în nevoia lui de siguranță, nu în lupta internă dintre pulsiuni și normele morale. Ce autor urmează?",
+          "opts": [
+            "Alfred Adler",
+            "Erich Fromm",
+            "Sigmund Freud",
+            "Karen Horney"
+          ],
+          "correct": 3,
+          "explain": "Horney interpretează inconștientul prin sentimentul de securitate și opusul lui, anxietatea, cu originea conflictelor în relația cu mediul social. La Freud conflictul e strict intern (sine–Supra-Eu), Adler pune în centru inferioritatea și compensarea, iar Fromm nevoia de înrădăcinare a Eului în lume.",
+          "tag": "Adler, Horney, Fromm",
+          "tip": "autor"
+        },
+        {
+          "q": "Un pacient cu amnezie retrogradă totală nu mai știe cine este, nu-și recunoaște trecutul și se raportează confuz la lumea din jur. Ce funcție a subconștientului e cel mai direct afectată?",
+          "opts": [
+            "Reglarea ciclică a trebuințelor biologice",
+            "Asigurarea continuității în timp a Eului",
+            "Reducerea tensiunii după principiul plăcerii",
+            "Atribuirea de valoare obiectelor externe"
+          ],
+          "correct": 1,
+          "explain": "Subconștientul permite conștiinței să integreze trecutul, prezentul și viitorul sub semnul identității de sine; în amneziile totale identitatea e puternic alterată. Principiul plăcerii ține de inconștientul primar, iar atribuirea de valoare e componenta axiologică a conștiinței lumii obiective.",
+          "tag": "Rolurile subconștientului",
+          "tip": "concept"
+        },
+        {
+          "q": "Un bebeluș de câteva săptămâni își trăiește foamea, digestia și respirația ca pe o unitate a propriului corp, fără nicio comparație cu ceilalți. Ce etapă a conștiinței de sine e implicată?",
+          "opts": [
+            "Sinteza interioară, cu Eul subiect",
+            "Raționalitatea, cu judecata de identitate",
+            "Cenestezia, conștiința de sine primară",
+            "Autoportretizarea, cu idealul de viață"
+          ],
+          "correct": 2,
+          "explain": "Integrarea informațiilor despre mediul intern al organismului dă conștiința de sine primară — trăirea unității organice, prezentă și la animale. Celelalte etape presupun comunicarea cu lumea externă, comparare și judecată, imposibile la câteva săptămâni.",
+          "tag": "Cenestezia",
+          "tip": "etapa"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "eticheta": "Runda 2 · Aplicații",
+      "titlu": "Runda 2 — Scenarii și raționament",
+      "desc": "Situații cu mai mulți pași: ce rezultă, ce greșește un raționament, de ce o explicație și nu alta.",
+      "intrebari": [
+        {
+          "q": "O studentă rezolvă o ecuație cu necunoscute abstracte, pentru care nu are nicio imagine a vreunui obiect real. Un coleg susține că psihicul e doar „reflectarea” lumii, adică o copie asemănătoare a ei. De ce explică definiția informațională mai bine ce face studenta?",
+          "opts": [
+            "Gândirea formală nu depinde de creier, deci iese din orice teorie",
+            "Reflectarea e falsă, deci psihicul nu mai e legat de lumea externă reală",
+            "Informația are proprietăți sensibile, pe care imaginea nu le are",
+            "Gândirea formală operează pe simboluri construite, nu pe asemănare"
+          ],
+          "correct": 3,
+          "explain": "Interpretată strict, reflectarea se sprijină pe asemănare și pe imagine, care nu mai funcționează în gândirea formal-abstractă; definiția informațională rezonează cu simbolizarea și construcția. A trage concluzia că reflectarea e „falsă” sau că gândirea ar fi independentă de creier transformă o limită într-o respingere totală; iar psihicul, ca informația, e lipsit de proprietăți sensibile.",
+          "tag": "Limita teoriei reflectării",
+          "tip": "principiu",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un cercetător constată că un cimpanzeu folosește bețe ca unelte și învață câteva zeci de semne. Un coleg conchide: „Diferența dintre om și cimpanzeu e la fel de mică precum cea dintre cimpanzeu și delfin.” Ce greșește colegul?",
+          "opts": [
+            "Nimic: asemănările observate arată că deosebirile sunt doar cantitative",
+            "Ignoră saltul calitativ: distanța om–cimpanzeu e mult mai mare",
+            "Exagerează invers: om și cimpanzeu nu au trăsături comune",
+            "Greșește doar ordinea: delfinul e mai aproape de om"
+          ],
+          "correct": 1,
+          "explain": "Cimpanzeul e treapta cea mai apropiată de om, totuși diferența dintre ei e incomparabil mai mare, cantitativ și calitativ, decât cea dintre antropoide și delfini: apariția omului e un moment de discontinuitate. A declara deosebirile doar cantitative reia absolutizarea asemănărilor; a nega orice trăsătură comună e exagerarea opusă.",
+          "tag": "Discontinuitatea evolutivă",
+          "tip": "principiu",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Comparând cele trei niveluri ale psihicului, un student observă că nivelul conștient poate rezolva situații noi, pe care automatismele nu le pot rezolva. Ce trăsătură a organizării explică această capacitate superioară?",
+          "opts": [
+            "Diversitatea elementelor și densitatea legăturilor cresc spre conștient",
+            "Conștientul are cele mai puține elemente, deci e cel mai flexibil",
+            "Subconștientul e cel mai întins ca sferă, deci are și cea mai mare adaptare",
+            "Nivelurile sunt omogene și diferă doar prin cantitatea de energie"
+          ],
+          "correct": 0,
+          "explain": "Gradul de diversitate și saturația în legături interne și externe cresc de la inconștient la conștient, ceea ce îi dă nivelului superior cea mai mare capacitate adaptativ-rezolutivă. Subconștientul e într-adevăr cel mai întins ca sferă, dar întinderea (rezervorul latent) nu înseamnă capacitate de rezolvare; nivelurile nu sunt omogene, ci eterogene modal.",
+          "tag": "Organizarea pe orizontală",
+          "tip": "structura",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un psiholog observă că în miturile unor culturi care nu au comunicat niciodată între ele apar aceleași figuri: eroul, mama protectoare, umbra amenințătoare. Ce interpretare ar da Jung acestei potriviri?",
+          "opts": [
+            "Amintiri refulate din copilăria fiecărui povestitor în parte",
+            "Deprinderi culturale învățate și păstrate în subconștient",
+            "Tipare moștenite ale speciei, care ghidează personalitatea din interior",
+            "Simple coincidențe, fiindcă straturile colective sunt doar o platformă neutră"
+          ],
+          "correct": 2,
+          "explain": "Pentru Jung, inconștientul colectiv, conservat în straturile profunde ale memoriei speciei, se organizează în arhetipuri care ghidează imperativ personalitatea. Amintirile refulate individuale țin de inconștientul individual al lui Freud, iar ideea de „platformă neutră” e chiar poziția lui Freud despre inconștientul colectiv, opusă lui Jung.",
+          "tag": "Inconștientul colectiv",
+          "tip": "concept",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un istoric al psihologiei spune: „Introspecționiștii studiau doar conștiința; Freud a corectat greșeala.” Un coleg obiectează că Freud a repetat aceeași greșeală, doar în oglindă. La ce se referă colegul?",
+          "opts": [
+            "Freud a negat inconștientul, la fel ca introspecționiștii",
+            "Freud a făcut din inconștient adevăratul obiect al psihologiei",
+            "Freud a redus inconștientul la conștiință, prin verbalizarea conținuturilor",
+            "Freud a studiat inconștientul numai prin introspecție directă"
+          ],
+          "correct": 1,
+          "explain": "Meritul lui Freud a fost includerea inconștientului ca componentă bazală, dar a căzut într-o limitare inversă: a declarat inconștientul adevăratul obiect al psihologiei, pe linia iraționalismului. Negarea inconștientului ar fi opusul contribuției lui, iar accesul la inconștient l-a căutat prin interpretarea manifestărilor simbolice, nu prin introspecție.",
+          "tag": "Freud și inconștientul",
+          "tip": "autor",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un om își verifică de mai multe ori pe zi încuietoarea ușii, fără să știe de ce; ritualul s-a automatizat de mult și nu a fost niciodată o decizie conștientă. Ce arată acest caz despre subconștient?",
+          "opts": [
+            "Conține doar ce a fost cândva conștient și apoi s-a automatizat prin repetare",
+            "Comunică și cu inconștientul, nu doar cu ce a trecut prin conștiință",
+            "Este o entitate statică, fără nicio mișcare interioară proprie",
+            "Este identic cu inconștientul, deci distincția nu mai e utilă"
+          ],
+          "correct": 1,
+          "explain": "Comportamentele „finaliste” cu motiv neconștientizat și automatismele susținute de pulsiuni arată că subconștientul încorporează și elemente ale inconștientului. A-l reduce la ce a fost cândva conștient e chiar eroarea semnalată în capitol; a-l declara identic cu inconștientul sare peste diferențele de conținut și rol.",
+          "tag": "Legătura cu inconștientul",
+          "tip": "concept",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un autor susține că un om e conștient doar dacă toate procesele lui — percepție, memorie, gândire, emoție — lucrează împreună. Ce obiecție principală se aduce acestei definiții a conștiinței?",
+          "opts": [
+            "Explică întregul printr-una dintre părți, ca morala sau gândirea",
+            "Neagă realitatea conștiinței, la fel ca behaviorismul lui Watson",
+            "Reduce conștiința la punctul de maximă claritate descris de Wundt",
+            "Fiecare proces poate fi conștient și luat separat, nu doar în sumă"
+          ],
+          "correct": 3,
+          "explain": "Definiția sumativă condiționează conștientul de prezența întregii „sume”, deși senzația, percepția sau trăirea sunt conștiente și separat. Obiecția „explică întregul printr-o parte” e cea adusă definiției rezumativ-selective — cine le confundă a reținut ambele critici, dar nu și cărei definiții îi aparține fiecare.",
+          "tag": "Definiția sumativă și rezumativ-selectivă",
+          "tip": "concept",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un vorbitor e întrerupt exact între două idei, când „simțea” deja încotro merge fraza, iar apoi nu-și mai poate relua coerent firul. Ce explicație ar oferi William James?",
+          "opts": [
+            "S-a pierdut o stare substantivă, deci gândul nu mai are opriri",
+            "S-a curmat o stare tranzitivă, care ducea spre următoarea oprire",
+            "Conștiința e ireversibilă, deci nimic trăit nu se mai reface mental",
+            "Ideea a trecut în inconștient prin refulare, din cauza tensiunii"
+          ],
+          "correct": 1,
+          "explain": "Stările tranzitive sunt „zborurile” care împing fluxul spre o nouă stare substantivă; curmarea lor alterează cursivitatea și coerența actului psihic. Starea substantivă (oprirea) fusese atinsă înainte de întrerupere; ireversibilitatea totală e o generalizare pe care capitolul o limitează, iar refularea e alt mecanism.",
+          "tag": "Stări substantive și tranzitive",
+          "tip": "concept",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un șahist reface mental, mutare cu mutare de la final spre început, o partidă pierdută, ca să găsească greșeala. Ce susține autorul capitolului pe baza unor astfel de situații?",
+          "opts": [
+            "Conștiința aduce reversibilitate în conținut, deși trăirea e ireversibilă",
+            "Torentul conștiinței e pe deplin reversibil, inclusiv ca trăire a momentului",
+            "Reversibilitatea e opera subconștientului, nu a conștiinței",
+            "Conștiința e un câmp static, deci ordinea mutărilor nu contează"
+          ],
+          "correct": 0,
+          "explain": "Funcția recursivă — refacerea mentală a unei serii de transformări în ordine inversă — arată că ireversibilitatea e valabilă pentru momentul trăirii, nu pentru conținutul informațional; aceasta e interpretarea autorului, adăugată la James. A extinde reversibilitatea și la trăire sau a o atribui subconștientului depășește ce susține capitolul.",
+          "tag": "Funcția recursivă",
+          "tip": "principiu",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un student știe exact ce vrea să devină, are un model admirat și își cunoaște bine calitățile, dar nu reușește să treacă la fapte: amână, rămâne pasiv, nu se poate mobiliza. Ce etapă a conștiinței de sine pare slab dezvoltată?",
+          "opts": [
+            "Emergența tensională, care face din Eu o forță motrice",
+            "Raționalitatea, care dă unitatea Eului prin judecată",
+            "Autoportretizarea, care fixează un model de urmat",
+            "Sinteza interioară, care integrează autocunoașterea"
+          ],
+          "correct": 0,
+          "explain": "Tensiunea interioară activează structurile psihice și îl face pe om apt să treacă la acțiune; absența ei se manifestă prin pasivism, depresie, abulie. Studentul are deja modelul (autoportretizarea) și autocunoașterea (sinteza interioară), deci nu acolo e lipsa.",
+          "tag": "Emergența tensională",
+          "tip": "etapa",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Doi colegi vizitează același apartament de închiriat. Amândoi îi descriu corect suprafața și camerele, dar pentru unul e „exact ce-i trebuie”, iar pentru celălalt „fără valoare”, fiindcă are alte scopuri. Prin ce componentă a conștiinței lumii obiective se deosebesc?",
+          "opts": [
+            "Cognitivă, prin care descriu însușirile obiectului",
+            "Volitivă, prin care își mobilizează forțele de acțiune",
+            "Axiologică, prin care atribuie valoare în funcție de scopuri",
+            "Afectivă, prin emoțiile plăcute sau neplăcute trăite la vizită"
+          ],
+          "correct": 2,
+          "explain": "Componenta axiologică stabilește semnificația și valoarea lucrurilor prin raportare la motivația și scopurile subiectului. Componenta cognitivă e identică la cei doi (descriu corect apartamentul), iar emoțiile pot urma evaluarea, dar diferența descrisă e de valoare raportată la scop.",
+          "tag": "Conștiința lumii obiective",
+          "tip": "structura",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Doi teoreticieni compară două modele ale nivelurilor psihice. În primul, nivelurile se ciocnesc și e nevoie de un arbitru între ele; în al doilea, se modelează reciproc în ambele sensuri. Ce rezultă pentru statutul conștiinței în fiecare model?",
+          "opts": [
+            "În ambele, conștiința e arbitrul care împacă instanțele ostile",
+            "În primul conștiința domină total, iar în al doilea reglează doar inconștientul",
+            "În al doilea, fiecare nivel e o entitate finită, de sine stătătoare",
+            "În primul e un adaus artificial; în al doilea, nivelul reglator superior"
+          ],
+          "correct": 3,
+          "explain": "Primul e modelul-agregat al lui Freud: niveluri închise, o barieră între conștient și inconștient, Eul ca tampon, iar conștiința ca abatere de la natura biologică. În modelul sistemic nivelurile derivă unul din altul și se restructurează reciproc, iar conștientul preia reglarea globală. „Entitatea finită, de sine stătătoare” descrie tocmai agregatul.",
+          "tag": "Agregat și sistem",
+          "tip": "model",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un bebeluș de 8 luni își organizează aproape tot comportamentul după foame, somn și confort; la 7 ani, același copil își amână masa ca să termine un joc cu reguli. Ce s-a schimbat în organizarea lui psihică?",
+          "opts": [
+            "Inconștientul a dispărut treptat, fiind înlocuit complet de nivelul conștient",
+            "Inconștientul a devenit dominant, întărit de experiența acumulată",
+            "Conștientul a preluat reglarea globală, iar inconștientul reglează local",
+            "Subconștientul a preluat reglarea globală de la celelalte niveluri"
+          ],
+          "correct": 2,
+          "explain": "Până pe la un an–un an și jumătate inconștientul e mecanismul dominant; apoi conștientul se impune ca factor reglator supraordonat, iar inconștientului îi rămâne o reglare locală, subsistemică. Inconștientul nu dispare — într-un sistem niciun nivel nu e de prisos.",
+          "tag": "Principiul ierarhizării",
+          "tip": "principiu",
+          "exemplu_nou": true
+        },
+        {
+          "q": "La un pacient cu o boală neurodegenerativă, medicul observă că primele afectate sunt planificarea, autocontrolul și judecata, în timp ce reacțiile vegetative și automatismele rămân mult timp intacte. Ce principiu ilustrează?",
+          "opts": [
+            "Regresia urmează evoluția: întâi inconștientul, apoi conștientul",
+            "Nivelurile sunt independente, deci se pot altera în orice ordine",
+            "Regresia merge invers evoluției: întâi conștientul, apoi inconștientul",
+            "Subordonarea normală: inconștientul controlează conștientul"
+          ],
+          "correct": 2,
+          "explain": "Evoluția integratoare merge de la inferior la superior, iar procesul involutiv în sens invers: transformările afectează întâi conținuturile conștientului și abia apoi pe ale inconștientului. A presupune ordinea evoluției inversează relația; independența nivelurilor contrazice modelul sistemic.",
+          "tag": "Regresia",
+          "tip": "principiu",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O ingineră nu reușește seara să găsească o eroare în proiect, renunță și se culcă; dimineața, la cafea, soluția îi apare dintr-odată, completă. Ce relație dintre niveluri ilustrează?",
+          "opts": [
+            "Relația circulară: problema a trecut în inconștient și a revenit rezolvată",
+            "Subordonarea inversă: în timpul somnului, inconștientul a abolit conștientul",
+            "Coordonarea: motivele celor două niveluri au avut forță egală",
+            "Rolul subconștientului de a păstra continuitatea Eului în timp"
+          ],
+          "correct": 0,
+          "explain": "O activitate mintală începută conștient și nefinalizată poate continua la nivel inconștient și reveni încheiată în conștiință — relația circulară. Subordonarea inversă presupune abolirea conștientului (somn, afect), nu o soluție găsită; coordonarea privește echilibrul motivelor, nu rezolvarea de probleme.",
+          "tag": "Relațiile circulare",
+          "tip": "concept",
+          "exemplu_nou": true
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Un scriitor de SF imaginează un om ai cărui neuroni uzați sunt înlocuiți treptat, din mers, cu alții noi, fără ca funcționarea creierului să se întrerupă vreodată. Ce ar rezulta, după analogia psihic–informație?",
+          "opts": [
+            "Psihicul s-ar pierde, fiindcă e identic cu neuronii de la început",
+            "Structura psihică s-ar perpetua, ca informația pe un suport reînnoit",
+            "Psihicul ar rămâne neschimbat chiar și fără vreun suport fizic",
+            "Psihicul s-ar uza tot mai repede, fiindcă se consumă prin funcționare"
+          ],
+          "correct": 1,
+          "explain": "Informația fixată pe un suport perisabil se poate conserva la infinit dacă suportul e regenerat sau înlocuit pe măsura uzării; capitolul atribuie aceeași proprietate structurii psihice. Identificarea psihicului cu neuronii e materialismul vulgar; existența fără niciun suport contrazice dependența de materie; iar psihicul nu se uzează prin funcționare.",
+          "tag": "Conservarea structurii psihice",
+          "tip": "principiu",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un copil de patru ani observă că e mai înalt decât fratele, că are părul altfel decât mama și că jucăria lui nu e a colegului; așa își conturează imaginea propriei persoane. Față de etapa care urmează, ce îi lipsește încă?",
+          "opts": [
+            "Comparația cu ceilalți după însușiri care apropie sau depărtează",
+            "Informațiile cenestezice despre starea propriului organism",
+            "Detașarea analitică din grup, cu credința în propriul Eu",
+            "Orice formă de delimitare față de obiectele din jur"
+          ],
+          "correct": 2,
+          "explain": "Copilul se află în individualizarea perceptivă: discriminare, comparare și identificare, prin care se delimitează de semeni și obiecte. Etapa următoare, autoportretizarea, adaugă credința în propriul Eu și detașarea analitică („Eu nu pot fi Tu”). Comparația și delimitarea le are deja, iar cenestezia e etapa anterioară.",
+          "tag": "Individualizarea perceptivă",
+          "tip": "etapa",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Într-o comunitate descrisă de etnografi, membrii poartă cu toții numele totemului, iar pentru furtul comis de un om poate fi pedepsit oricare membru al clanului, chiar și un copil. Ce rezultă despre conștiința de sine în această comunitate?",
+          "opts": [
+            "Nu e încă delimitată, fiindcă actul și agentul nu-și corespund",
+            "E foarte dezvoltată, fiindcă fiecare răspunde pentru ceilalți",
+            "E completă, dar e reprimată de inconștientul colectiv al tribului",
+            "Îi lipsește doar componenta cognitivă, nu și cea morală"
+          ],
+          "correct": 0,
+          "explain": "Lipsa individualizării prin nume și a răspunderii individuale, fuziunea cu clanul și sentimentul participațiunii arată un stadiu în care actul și agentul nu corespund — deci nu se poate vorbi de conștiința de sine a Eului. Răspunderea colectivă nu e un semn de conștiință de sine dezvoltată, ci tocmai absența ei.",
+          "tag": "Societatea primitivă",
+          "tip": "istoric",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Doi cercetători compară un inginer dintr-o metropolă occidentală cu un călugăr dintr-o comunitate orientală tradițională: la primul precumpănesc componentele cognitiv-instrumentale, la al doilea cele afectiv-morale. Ce rezultă despre legile care le-au format conștiința?",
+          "opts": [
+            "Legile sunt comune, dar conținuturile și efectele diferă cu cultura",
+            "Legile diferă de la o cultură la alta, deci nu se pot compara",
+            "Legile și conținuturile sunt identice, doar limbajul e diferit",
+            "Conștiința lor e aceeași, fiind un dat înnăscut al speciei"
+          ],
+          "correct": 0,
+          "explain": "Legile psihologice generale de elaborare a conștiinței sunt comune tuturor oamenilor; conținuturile asupra cărora acționează și rezultatele lor diferă larg între cadre socioculturale și între indivizi. Conștiința are caracter dobândit, elaborat în ontogeneză, deci nu e un dat înnăscut identic.",
+          "tag": "Conștiința ca nivel emergent",
+          "tip": "principiu",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Privindu-și fotografiile de la 5, 15 și 40 de ani și amintindu-și cât de diferit gândea atunci, o femeie conchide: „Am schimbat multe, dar toate astea sunt ale mele, sunt tot eu.” Ce îi asigură, dincolo de memorie, unitatea Eului?",
+          "opts": [
+            "Memoria singură, suficientă pentru continuitatea vieții psihice",
+            "Cenestezia, care îi dă trăirea unității organice a corpului",
+            "Autoportretizarea, prin care se identifică cu un model ales",
+            "O judecată de identitate, care leagă schimbările de același Eu"
+          ],
+          "correct": 3,
+          "explain": "Memoria de sine e necesară, dar nu suficientă; unitatea Eului o dă raționamentul despre noi înșine — o judecată de identitate care arată că schimbările și constantele aparțin aceleiași individualități (etapa raționalității). Cenestezia ține doar de unitatea organică, iar autoportretizarea de proiecția într-un model.",
+          "tag": "Raționalitatea",
+          "tip": "etapa",
+          "exemplu_nou": true
+        }
+      ]
+    }
+  ],
+  "harta": {
+    "centru": "Psihicul uman. Caracterizare generală",
+    "ramuri": [
+      {
+        "titlu": "Concepții despre psihic",
+        "tabel": {
+          "cap": [
+            "Poziția",
+            "Ce este psihicul",
+            "Tip de reducție"
+          ],
+          "randuri": [
+            [
+              "Animism (panpsihism)",
+              "forța activă din fiecare lucru; sufletul legat de respirație",
+              "—"
+            ],
+            [
+              "Materialism vulgar",
+              "identic cu procesele biofizice și biochimice ale creierului",
+              "regresivă (superior → inferior)"
+            ],
+            [
+              "Materialism dialectic",
+              "însușire reflectorie, ideală, a materiei superior organizate (creierul)",
+              "regresivă, atenuată"
+            ],
+            [
+              "Idealism obiectiv (Hegel)",
+              "manifestare a spiritului universal, care precede individul",
+              "proiectivă (ascendentă)"
+            ],
+            [
+              "Idealism subiectiv (Avenarius, Hume, Mach)",
+              "dat imanent al individului, proiectat în complexe de senzații",
+              "proiectivă (ascendentă)"
+            ],
+            [
+              "Dualism (azi epistemologic, Eccles)",
+              "suflet și corp studiate fiecare în sine",
+              "fără reducție"
+            ]
+          ]
+        },
+        "noduri": [
+          {
+            "t": "Animismul",
+            "d": "Omul primitiv, impresionat de mișcare, pune în fiecare lucru o forță interioară animatoare (panpsihism). Sufletul (anima) e o substanță ascunsă, întreținută de respirație, care la moarte pleacă sub formă de abur, de duh."
+          },
+          {
+            "t": "Monismul materialist",
+            "d": "Linia lui Democrit, Heraclit, Epicur (atomii focului). Reducționism regresiv: psihicul e redus la procese materiale de nivel inferior. Două variante: materialismul vulgar (psihicul = procese biochimice ale creierului) și materialismul dialectic (psihicul = însușire ideală a creierului)."
+          },
+          {
+            "t": "Monismul idealist",
+            "d": "De la Platon la Hegel; principiul activ e în afara lucrurilor (spirite, zeități). Reducționism proiectiv/ascendent: materia e proiecția spiritului. Idealismul obiectiv (spiritul universal precede individul) și idealismul subiectiv (psihicul, dat imanent, se proiectează în complexe de senzații; obiectele doar declanșează)."
+          },
+          {
+            "t": "Dualismul",
+            "d": "Sufletul și corpul ca entități distincte, ireductibile, neintersectabile. Respins în plan ontologic, se susține azi în plan epistemologic (Eccles, 1980): psihicul și creierul se studiază fiecare în sine."
+          },
+          {
+            "t": "Complementaritatea interdisciplinară",
+            "d": "Aceeași realitate poate fi abordată la niveluri și din unghiuri diferite; cu cât e mai complexă, cu atât crește numărul unghiurilor de abordare."
+          }
+        ]
+      },
+      {
+        "titlu": "Psihicul ca informație",
+        "noduri": [
+          {
+            "t": "Definiția informațională",
+            "d": "Pornind de la noțiunea de informație din cibernetică (N. Wiener, 1948), psihicul e o modalitate informațională specifică, legată de sistemul nervos, a cărui funcție principală e semnalizarea, designarea, simbolizarea. Esența psihicului: conținutul informațional și semnificațiile semnalelor procesate de creier."
+          },
+          {
+            "t": "Funcția de semnalizare",
+            "d": "Criteriul apariției psihicului: legătura cu sens adaptativ între stimuli primari, biologic esențiali (hrană, pericol, reproducere), și stimuli secundari neutri (sunete, lumini), plus explorarea mediului. Apare odată cu trecerea de la existența fixă a plantei la cea mobilă a animalului, care trebuie să-și caute hrana dispersată în spațiu."
+          },
+          {
+            "t": "Lipsa proprietăților sensibile",
+            "d": "Ca informația, psihicul nu se înregistrează direct, ci prin modificările pe care le produce în comportament. Ca și ea, e factor de reglare a relației organismului cu lumea."
+          },
+          {
+            "t": "Psihicul și energia",
+            "d": "Ireductibil la materie și energie, dar dependent de ele (mecanism neurofiziologic, transformări energetice). În gândire autonomia informației e mai evidentă; în emoții și motivație domină tensiunile energetice."
+          },
+          {
+            "t": "Psihicul și comunicarea",
+            "d": "Psihicul se constituie și se exprimă doar în comunicarea cu lumea externă („laboratorul” vieții psihice). Nu se uzează prin comunicare, ci se consolidează: scriitorul nu-și „golește sufletul” prin cărți, ci și-l îmbogățește."
+          },
+          {
+            "t": "Conservarea structurii psihice",
+            "d": "Informația pe un suport perisabil se poate păstra la infinit dacă suportul e regenerat sau înlocuit; la fel, structura psihică s-ar putea perpetua dacă suportul ei ar fi înlocuibil din mers."
+          },
+          {
+            "t": "Limita teoriei reflectării",
+            "d": "„Psihicul e reflectarea ideal-subiectivă a lumii obiective.” Luată strict, reflectarea se bazează pe asemănare și imagine și nu explică gândirea formal-abstractă. Doar definiția informațională rezonează cu constructivismul, simbolizarea și formalizarea."
+          }
+        ]
+      },
+      {
+        "titlu": "Caracteristicile psihicului uman",
+        "noduri": [
+          {
+            "t": "Continuumul psihic",
+            "d": "Psihicul e un continuum cu nenumărate trepte; psihicul uman e segmentul superior, sub care se întinde psihicul animal. Trăsături comune: natura informațională, funcție a sistemului nervos, constituire în comunicare, semnalizare cu rol reglator."
+          },
+          {
+            "t": "Absolutizarea deosebirilor",
+            "d": "Tendință de inspirație idealistă și teologică: psihicul uman și cel animal sunt realități distincte, neraportabile. Metodologic, exclude orice transfer de date între ele."
+          },
+          {
+            "t": "Absolutizarea asemănărilor",
+            "d": "Tendință de origine darwinistă: deosebirile sunt pur cantitative. Permite transferul în ambele sensuri — voință, iubire, ură la animal; instinct, iraționalitate la om."
+          },
+          {
+            "t": "Discontinuitatea evolutivă",
+            "d": "Poziția de mijloc: omul face parte din continuum, dar reprezintă un salt calitativ. Distanța om–cimpanzeu e incomparabil mai mare decât cea dintre antropoide și maimuțele inferioare sau delfini."
+          },
+          {
+            "t": "Hardware și software",
+            "d": "Evoluția biologică a dat „hardware-ul”: creierul și poziția bipedă (orizont vizual larg, mâini libere pentru unelte). Mediul sociocultural elaborează „software-ul”: programele interne de procesare și interpretare."
+          },
+          {
+            "t": "Dinamismul evolutiv",
+            "d": "Prima caracteristică definitorie. Organizarea psihică umană s-a constituit istoric, multistadial, și se schimbă de la o epocă la alta; azi informația se dublează la ~10 ani, iar aceeași generație se restructurează de mai multe ori. Evoluția biologică e încheiată, cea psihică rămâne deschisă."
+          },
+          {
+            "t": "Complexitatea",
+            "d": "A doua caracteristică: psihicul uman e cel mai complex sistem cunoscut, structural și funcțional. Pe lângă componentele primare, are procese secundare superioare: gândire logică, imaginație creatoare, memorie istorică, limbaj articulat, voință, motivație socioculturală, sentimente superioare."
+          },
+          {
+            "t": "Organizarea pe verticală",
+            "d": "Ierarhică: trei niveluri — inconștient, subconștient, conștient. Ideea organizării multinivelare vine de la Freud (sine, Eu, Supra-Eu); azi se aplică și proceselor particulare, de la senzație la gândire."
+          },
+          {
+            "t": "Organizarea pe orizontală",
+            "d": "Eterogenitatea modală a fiecărui nivel: elemente cognitive, motivațional-energetice, afective, instrumental-executive. Diversitatea elementelor și saturația în legături cresc de la inconștient spre conștient, de unde capacitatea adaptativă maximă a conștientului."
+          },
+          {
+            "t": "Componentele modale și intramodale",
+            "d": "Din „Concluzii”: componentele se delimitează după 5 criterii (conținut informațional propriu, natura lui, rol reglator-adaptativ, loc în sistem, complexitate). Componente modale: cognitivă, comunicațională, mnezică, afectivă, motivațională, volitivă, atențională, instrumental-acțională; în interiorul lor, componente intramodale (de ex. senzația, percepția, reprezentarea, gândirea, în cea cognitivă)."
+          }
+        ]
+      },
+      {
+        "titlu": "Inconștientul",
+        "noduri": [
+          {
+            "t": "Precursorii ideii de inconștient",
+            "d": "Leibniz (sec. XVII) — „percepțiile mici”, sub pragul conștiinței; Maine de Biran — „percepții obscure”, despre care subiectul nu poate relata; Fechner — „senzații subliminale”, care potențează sau diminuează senzațiile conștiente; Helmholtz — raționamente inconștiente, care explică insight-ul. În filosofie: Schelling, Schopenhauer, Nietzsche, Hartmann."
+          },
+          {
+            "t": "Freud și inconștientul",
+            "d": "Prima analiză științifică coerentă a inconștientului, inclus ca componentă bazală a personalității. Freud adoptă linia iraționalismului și cade într-o limitare inversă celei a psihologiei conștiinței: declară inconștientul adevăratul obiect al psihologiei."
+          },
+          {
+            "t": "Inconștientul colectiv",
+            "d": "Elemente afective, motivaționale, cognitive și scheme de răspuns formate în istoria speciei și conservate în memoria ei profundă. Pentru Freud e o platformă mai mult sau mai puțin neutră; pentru Jung e determinant și se organizează în arhetipuri (tipare care ghidează personalitatea; „destinul”)."
+          },
+          {
+            "t": "Inconștientul primar",
+            "d": "Înnăscut, exprimă natura biologică: pulsiuni și instincte de supraviețuire, după principiul plăcerii; în centru, libidoul (în sens larg, energie vitală). „Software-ul” său: vise, lapsusuri, acte ratate — exprimări simbolice, deghizate, calea de acces la inconștient. Energie mare, dinamism; corespunde sinelui."
+          },
+          {
+            "t": "Inconștientul secundar",
+            "d": "Dobândit: norme socioculturale integrate ca frâne interne automate — „conștiința morală a societății”, mecanism de autocenzură. Corespunde Supra-Eului. Pentru Freud, ambele inconștiente sunt stabile, de aceea conflictul sine–Supra-Eu e permanent și cere instanța Eului."
+          },
+          {
+            "t": "Adler, Horney, Fromm",
+            "d": "Adler desexualizează: inconștientul = cuplul sentimentul inferiorității – reacția de compensare. Horney: securitate vs. anxietate, cu originea conflictelor în relația cu mediul social (la Freud originea e strict internă). Fromm: inconștientul ca forță de înrădăcinare a Eului în lume."
+          },
+          {
+            "t": "Tipurile lui Wilber",
+            "d": "K. Wilber (1984) distinge cinci tipuri: fundament (conținuturi care pot deveni oricând conștiente), arhaic (structuri primitive moștenite), submergent (rezultat al refulării), „pecete” (conținuturi nerefulate, dar refulabile), emergent (structuri prezente de la naștere, neproiectate încă la suprafață)."
+          },
+          {
+            "t": "Substantiv sau adjectiv",
+            "d": "Inconștientul e o entitate distinctă (substantiv) sau un atribut al organizării psihice (adjectiv)? Lui Freud i s-a reproșat că l-a luat ca substantiv, creând o fractură de netrecut între conștiință și inconștient."
+          }
+        ]
+      },
+      {
+        "titlu": "Subconștientul",
+        "noduri": [
+          {
+            "t": "Conținutul subconștientului",
+            "d": "Conținutul memoriei de lungă durată neantrenat în fluxul operativ al conștiinței, dar conștientizabil: informații, amintiri, automatisme, deprinderi, ticuri, stări de set, fond dispozițional, motive. Ca sferă, mai întins decât inconștientul și conștientul."
+          },
+          {
+            "t": "Latent și activ",
+            "d": "Cea mai mare parte e latentă — rezervorul activității conștiente; doar automatismele, deprinderile și obișnuințele sunt active în comportament în afara câmpului conștiinței. Chiar și conținutul latent influențează pregătirea psihică generală, de la percepție la gândire."
+          },
+          {
+            "t": "Legătura cu inconștientul",
+            "d": "Subconștientul nu conține doar ce a trecut prin conștiință: comunică și cu inconștientul. Argumente: comportamentele „finaliste” cu motiv neconștientizat; automatismele declanșate și susținute de pulsiuni."
+          },
+          {
+            "t": "Autonomia subconștientului",
+            "d": "Organizare dinamică (reașezări, reevaluări, programe pentru activități viitoare): reminiscență, reproducere selectivă și fabulatorie. Are mecanisme proprii, stimulate de sus (conștiința, în veghe) și de jos (inconștientul, în somn, ebrietate, narcotice). Visele pornesc din inconștient, dar se depozitează în etajul superior al subconștientului, de aceea pot fi relatate la trezire."
+          },
+          {
+            "t": "Rolurile subconștientului",
+            "d": "1) Continuitatea în timp a Eului — în amneziile totale identitatea e alterată; 2) sens adaptativ învățării, prin stocarea experienței; 3) consistența și durabilitatea conștiinței, care altfel ar fi o succesiune de clipe. Totuși, conștiința cere și comunicare senzorială: izolarea senzorială de peste 5–6 zile o perturbă."
+          }
+        ]
+      },
+      {
+        "titlu": "Conștientul",
+        "noduri": [
+          {
+            "t": "Între absolutizare și negare",
+            "d": "Istoric, conștiința a fost absolutizată (psihologia introspecționistă: psihic = fapte de conștiință) sau negată ca epifenomen (behaviorismul watsonian). Azi: nimeni nu reduce psihicul la conștiință și nimeni nu o neagă; e componenta cea mai nouă filogenetic și cea mai complexă."
+          },
+          {
+            "t": "Caracteristicile conștiinței",
+            "d": "Acord cvasiunanim asupra trăsăturilor: discriminare, disociere, mediere, delimitare, opoziția Eu–lume, decentrare (raportarea la sine de pe poziția altuia), evaluare–autoevaluare, orientare spre scop anticipat, creare de semnificații, afirmarea identității Eului."
+          },
+          {
+            "t": "Definiția sumativă și rezumativ-selectivă",
+            "d": "Sumativă: conștiința = ansamblul tuturor proceselor psihice — greșit, fiindcă fiecare proces e conștient și separat. Rezumativ-selectivă: ponderea principală o au gândirea, valorile sau morala („știință fără conștiință…”) — greșit, fiindcă explică întregul printr-o parte."
+          },
+          {
+            "t": "Conștiința ca nivel emergent",
+            "d": "Soluția autorului: nivel specific, calitativ superior, cu emergență integrativă ireductibilă. Dobândită, evoluează istoric și se elaborează în ontogeneză; subsistemul cel mai deschis la schimbare; susținută de principiul verbalizării (rolul limbajului). Legile sunt comune, conținuturile diferă: la occidentali precumpănesc componentele cognitiv-instrumentale, la orientali cele afectiv-morale."
+          },
+          {
+            "t": "Orientarea statică",
+            "d": "Conștiința ca „câmp” sau „scenă iluminată” cu zone de claritate. Wundt: câmpul de privire (Blickfeld) și punctul de maximă claritate (Blickpunkt); Bühler: „efect de iluminare”; gestaltiștii: „efect de echilibru” prin izomorfism. Henri Ey (1963): greu de evitat cuvântul „câmp”, dar important să nu-l folosești. Statică e doar schema de organizare; conștientul trăit e dinamic."
+          },
+          {
+            "t": "Torentul conștiinței",
+            "d": "Orientarea dinamică: W. James, „The Stream of Consciousness” (1881) — trăsătura esențială e curgerea. Patru ipostaze: fiecare stare tinde spre o conștiință individuală; stările se schimbă mereu; conștiința e sensibil continuă; conștiința selectează (primește unele elemente, respinge altele). Torentul e continuu, compact, eterogen, ireversibil ca trăire."
+          },
+          {
+            "t": "Stări substantive și tranzitive",
+            "d": "James: stările substantive sunt „opririle”, cele tranzitive — „zborurile” conștiinței, care împing fluxul spre o nouă stare substantivă. Curmarea stării tranzitive alterează coerența actului psihic (percepție, reprezentare, gândire)."
+          },
+          {
+            "t": "Funcția recursivă",
+            "d": "Interpretarea autorului: ireversibilitatea e valabilă pentru trăire, nu pentru conținutul informațional. Conștiința poate reface mental o serie de transformări în ordine inversă (T1→…→Tn, apoi Tn→…→T1) și face analiză retroactivă; orizontul ei temporal are și sensul viitor→prezent→trecut."
+          },
+          {
+            "t": "Abordarea dinamic-constructivistă",
+            "d": "Wallon: o stare de conștiință nu e absolută, ci rezultă dintr-un concurs de factori. Vâgotski: mișcarea conștiinței urmează un obiectiv evolutiv sau unul finalist; torentul conștiinței e mediat de semn și construiește sisteme de semnificații. Concluzie: latura structurală și cea funcțională sunt indisociabile."
+          },
+          {
+            "t": "Eșantioane corelate",
+            "d": "Conștiința se descrie legată de comportament (altfel devine speculație). Nu prin minimum, mediu sau maximum, ci prin „eșantioane corelate”; deductiv, pe criterii comportamental-performanțiale, se poate construi un model-etalon ideal al conștiinței la limita superioară, util diagnostic."
+          }
+        ]
+      },
+      {
+        "titlu": "Conștiința de sine și conștiința lumii",
+        "noduri": [
+          {
+            "t": "Conștiința de sine",
+            "d": "Modelul informațional al propriului Eu (date despre corp și psihic, plus autoestimare realistă, supra- sau subestimată), corelat cu modelul lumii externe; modul lor de coordonare indică integrarea conștientului. Se constituie etapizat și multinivelar."
+          },
+          {
+            "t": "Societatea primitivă",
+            "d": "Conștiința de sine apare târziu istoric. În comunitatea primitivă: omogenitate, conformism, fuziune cu tribul, sentimentul participațiunii; fără nume individual (numele clanului sau totemului), fără răspundere individuală (oricine din clan poate fi pedepsit, chiar și morții sau animalele). Actul și agentul nu corespund."
+          },
+          {
+            "t": "Sursele conștiinței de sine",
+            "d": "Două surse: realitatea bioconstituțională (fluxuri viscerale, proprioceptive, vestibulare, kinestezice, tactile, vizuale — imaginea Eului fizic) și sursa externă (compararea cu ceilalți și imitația modelelor, reale sau ideale)."
+          },
+          {
+            "t": "Cenestezia",
+            "d": "Prima etapă: ansamblul informațiilor despre mediul intern (organe, funcții biologice de bază). Dă conștiința de sine primară — trăirea unității organice, prezentă și la animale; începe de la naștere și e fondul pe care se grefează etapele de interacțiune."
+          },
+          {
+            "t": "Individualizarea perceptivă",
+            "d": "Prima etapă de interacțiune: operații de discriminare, combinare, identificare prin care individul se delimitează de semeni și de obiecte, comparându-se după însușiri care îl apropie sau îl îndepărtează de alții."
+          },
+          {
+            "t": "Autoportretizarea",
+            "d": "Formarea credinței în propriul Eu și detașarea analitică din grup: „Eu sunt Eu, nu sunt nici Tu, nici El” (triada Eu–Tu–El). Nevoia de originalitate pentru a-ți păstra identitatea. Funcția proiectivă: alegi un model în care te proiectezi („vreau să fiu ca…”); cel mai activă în adolescență, când se formează idealul de viață."
+          },
+          {
+            "t": "Sinteza interioară",
+            "d": "Integrarea proceselor legate de propria persoană (autocunoaștere, iubire și satisfacție de sine, motivele Eului) în Eul subiect, opus Eului obiect, mai elementar; distincție sprijinită de cazurile de personalități alternante (M. Ralea). Apare sentimentul de identitate; memoria de sine e necesară, dar nu suficientă."
+          },
+          {
+            "t": "Raționalitatea",
+            "d": "Raționamentul despre noi înșine: unitatea Eului e dată de o judecată de identitate care arată că schimbările și constantele aparțin aceleiași individualități."
+          },
+          {
+            "t": "Emergența tensională",
+            "d": "Activează structurile psihice și îl face pe individ apt să treacă la acțiune spre scop; tensiunea interioară învinge obstacolele și dă activismul teleonomic („a exista pentru a acționa”). Absența ei: depresie, pasivism, abulie."
+          },
+          {
+            "t": "Voința reflectată",
+            "d": "Autocontrolul: reorganizarea conștiinței de sine după intenționalitatea deliberativă. „Voința de sine” gestionează potențialul personalității, dându-i forță sau slăbiciune, independență sau dependență."
+          },
+          {
+            "t": "Conștiința lumii obiective",
+            "d": "Cinci componente: cognitivă (cunoștințe despre obiecte, independent de motivație), axiologică (atribuirea de semnificație și valoare după motive și scopuri), motivațională (trebuințe satisfăcute de surse externe), afectivă (emoții, dispoziții, sentimente), volitivă (mobilizarea forțelor de acțiune)."
+          }
+        ]
+      },
+      {
+        "titlu": "Interacțiunea conștient–inconștient",
+        "tabel": {
+          "cap": [
+            "Criteriu",
+            "Modelul-agregat (Freud)",
+            "Modelul sistemic"
+          ],
+          "randuri": [
+            [
+              "Nivelurile",
+              "entități finite, de sine stătătoare",
+              "derivă unul din altul, se restructurează reciproc"
+            ],
+            [
+              "Comunicarea",
+              "ciocnire, respingere, barieră",
+              "interacțiune în ambele sensuri"
+            ],
+            [
+              "Mecanism de legătură",
+              "Eul ca tampon, arbitru",
+              "principiul ierarhizării"
+            ],
+            [
+              "Inconștientul",
+              "neevolutiv, nereorganizabil",
+              "premisă a conștientului, apoi reglare locală"
+            ],
+            [
+              "Conștiința",
+              "adaus artificial, abatere de la natura biologică",
+              "nivel reglator supraordonat"
+            ]
+          ]
+        },
+        "noduri": [
+          {
+            "t": "Agregat și sistem",
+            "d": "Freud a dat prima imagine a ierarhizării, dar după principiul agregatului: niveluri închise, opuse ireconciliabil, cu Eul ca arbitru. În abordarea sistemică niciun nivel nu e de prisos, iar sistemul are calități noi, de integralitate."
+          },
+          {
+            "t": "Principiul ierarhizării",
+            "d": "Nivelul inferior se integrează și se subordonează celui superior, care preia reglarea globală. Până la 1–1,5 ani inconștientul e dominant; apoi conștientul devine reglatorul supraordonat, iar inconștientul face o „reglare locală” (de ex. ciclicitatea trebuințelor biologice)."
+          },
+          {
+            "t": "Atestarea inconștientului",
+            "d": "Pentru individ, inconștientul se atestă prin conștient (conștientizare, verbalizare); în somn profund sau comă subiectul nu-și dă seama de el. Un observator extern îl poate deduce din manifestări inconștiente: vise, reacții vegetative, deliruri, automatisme motorii."
+          },
+          {
+            "t": "Regresia",
+            "d": "Evoluția merge de la inferior la superior; procesul involutiv în sens invers: afectează întâi conștientul și abia apoi inconștientul. Locul și ponderea elementelor din cele trei niveluri variază cu timpul (vârsta), situația și frecvența actului."
+          },
+          {
+            "t": "Relațiile circulare",
+            "d": "Conținuturi conștiente trec în inconștient și revin, nu neapărat integral (și invers, prin reprimare și amânare). O problemă nerezolvată conștient poate fi continuată inconștient și revine rezolvată; unele descoperiri s-au actualizat în vise."
+          },
+          {
+            "t": "Relațiile de subordonare",
+            "d": "Normal, conștientul controlează inconștientul, chiar când motivul e de origine inconștientă — de aceea omul e definit ca ființă conștientă. Subordonarea inversă e episodică: somn (vise, somnambulism), ebrietate avansată, afect (furie)."
+          },
+          {
+            "t": "Relațiile de coordonare",
+            "d": "Echilibru: motivele conștiente și cele inconștiente au semnificație egală sau apropiată, iar subiectul le prețuiește la fel. Rezultă un comportament echilibrat, ambivert („nimic din ce e omenesc nu-mi e străin”)."
+          }
+        ]
+      }
+    ]
+  }
+}

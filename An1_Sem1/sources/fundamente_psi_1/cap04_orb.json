@@ -1,0 +1,506 @@
+{
+ "R1V01": {
+  "amprenta": "39a1e20fe8b0",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "ghicit",
+  "eliminate": [
+   "A",
+   "D"
+  ],
+  "motiv": "Vederea pare modalitatea cea mai „în oglindă”, deci reflectarea ar convinge cel mai puțin la miros, gust și auz.",
+  "tag": "Definiția reflectorie"
+ },
+ "R1V02": {
+  "amprenta": "5ae1f8e3de56",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "ghicit",
+  "eliminate": [
+   "A",
+   "D"
+  ],
+  "motiv": "A e cantitativ, D e despre coduri; între B și C am ales B, fiindcă C pare mai degrabă valoare pentru subiect decât sens.",
+  "tag": "Cele trei dimensiuni ale informației"
+ },
+ "R1V03": {
+  "amprenta": "e2a7638946b1",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "C",
+   "D"
+  ],
+  "motiv": "Prag diferențial înseamnă cea mai mică diferență sesizabilă, ceea ce sună a discriminare.",
+  "tag": "Discriminarea"
+ },
+ "R1V04": {
+  "amprenta": "88a7bbe25f9a",
+  "pica": false,
+  "slaba": false,
+  "corect": true,
+  "incredere": "ghicit",
+  "eliminate": [],
+  "motiv": "Nu cunosc niciunul dintre autori în legătură cu codurile discrete/analogice; am ales perechea cu un nume românesc care mi-ar putea suna din curs, dar e pură ghicire.",
+  "tag": "Codurile discrete și analogice"
+ },
+ "R1V05": {
+  "amprenta": "035816a5ba55",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "ghicit",
+  "eliminate": [
+   "C",
+   "D"
+  ],
+  "motiv": "Mirosul nu cere contact direct, deci C pică, iar D desparte artificial gustul de miros; gustul și mirosul par să se desfășoare în timp, nu ca o imagine simultană.",
+  "tag": "Explorarea"
+ },
+ "R1V06": {
+  "amprenta": "fda7d94e4281",
+  "pica": false,
+  "slaba": false,
+  "corect": false,
+  "incredere": "ghicit",
+  "eliminate": [
+   "D",
+   "C"
+  ],
+  "motiv": "0,55 e aproape de întâmplare, 0,95–0,99 pare prea strict pentru o detecție „obișnuită”; am ales între A și B.",
+  "tag": "Detecția și raportul semnal/zgomot"
+ },
+ "R1V07": {
+  "amprenta": "e958fdc7fd72",
+  "pica": false,
+  "slaba": false,
+  "corect": true,
+  "incredere": "ghicit",
+  "eliminate": [
+   "C"
+  ],
+  "motiv": "Impulsurile sunt de tip totul-sau-nimic (digitale), deci un cod analogic ar ține de variații continue ale unei stări stabile.",
+  "tag": "Codurile discrete și analogice"
+ },
+ "R1V08": {
+  "amprenta": "b4c071d81f04",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "ghicit",
+  "eliminate": [
+   "C",
+   "D"
+  ],
+  "motiv": "3–5 s e prea mult, 10–20 ms prea puțin; formularea „care pare instantanee” sugerează o durată surprinzător de mare, deci intervalul mai lung.",
+  "tag": "Caracterul procesual"
+ },
+ "R1V09": {
+  "amprenta": "553ede647f7f",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "B",
+   "A"
+  ],
+  "motiv": "Durata stimulului se leagă cel mai firesc de rapiditate, adică de mobilitate și inerție.",
+  "tag": "Durata stimulului"
+ },
+ "R1V10": {
+  "amprenta": "7ea81202a64d",
+  "pica": false,
+  "slaba": false,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "D"
+  ],
+  "motiv": "Cine analizează detaliu cu detaliu are nevoie de mai multe date și de mai mult timp.",
+  "tag": "Stilul cognitiv analitic vs sintetic"
+ },
+ "R1V11": {
+  "amprenta": "e73ac012d77a",
+  "pica": false,
+  "slaba": false,
+  "corect": false,
+  "incredere": "ghicit",
+  "eliminate": [
+   "B",
+   "D"
+  ],
+  "motiv": "Decentrarea vine mai târziu, iar copilul mic pare să bage totul în schemele pe care le are deja.",
+  "tag": "Acomodare-asimilare"
+ },
+ "R1V12": {
+  "amprenta": "47ac7412d987",
+  "pica": false,
+  "slaba": false,
+  "corect": false,
+  "incredere": "ghicit",
+  "eliminate": [
+   "D"
+  ],
+  "motiv": "„Începe să se manifeste” sugerează o vârstă timpurie, așa că am exclus 7–11 ani ca prea târziu; între restul am ales cea mai timpurie.",
+  "tag": "Legea constanței"
+ },
+ "R1V13": {
+  "amprenta": "5eb0ec9a96d7",
+  "pica": false,
+  "slaba": false,
+  "corect": true,
+  "incredere": "ghicit",
+  "eliminate": [
+   "C"
+  ],
+  "motiv": "Percepția integrează mai multe însușiri, deci ar reda toate dimensiunile culorii, iar senzația doar una.",
+  "tag": "Legea integralității"
+ },
+ "R1V14": {
+  "amprenta": "c976799b34d9",
+  "pica": false,
+  "slaba": false,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "D"
+  ],
+  "motiv": "Practica, adică reușita acțiunii, e criteriul clasic al corectitudinii cunoașterii.",
+  "tag": "Legea obiectualității"
+ },
+ "R1V15": {
+  "amprenta": "2477c63eb491",
+  "pica": false,
+  "slaba": false,
+  "corect": false,
+  "incredere": "probabil",
+  "eliminate": [
+   "D"
+  ],
+  "motiv": "Gestaltiștii, printre care Köhler, au fost cunoscuți ca adversari ai asociaționismului.",
+  "tag": "Legile asociației"
+ },
+ "R1H01": {
+  "amprenta": "c5f93192edb7",
+  "pica": false,
+  "slaba": false,
+  "corect": true,
+  "incredere": "ghicit",
+  "eliminate": [
+   "C"
+  ],
+  "motiv": "După ceva dulce, fructele acre par mai acre; așa știu din experiență.",
+  "tag": "Efecte de câmp în alte modalități"
+ },
+ "R1H02": {
+  "amprenta": "422bcf383b66",
+  "pica": false,
+  "slaba": false,
+  "corect": false,
+  "incredere": "probabil",
+  "eliminate": [
+   "C"
+  ],
+  "motiv": "Din Piaget-ul popular, gândirea logică (operațională) apare pe la 7 ani.",
+  "tag": "Originea ontogenetică"
+ },
+ "R1H03": {
+  "amprenta": "136b6560c78f",
+  "pica": false,
+  "slaba": false,
+  "corect": false,
+  "incredere": "ghicit",
+  "eliminate": [
+   "A",
+   "C"
+  ],
+  "motiv": "2 m e prea puțin, iar la sute de metri obiectele par clar mai mici; 10–20 m sună rezonabil.",
+  "tag": "Legea constanței"
+ },
+ "R1H04": {
+  "amprenta": "2b144d7f4e0f",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "A",
+   "C"
+  ],
+  "motiv": "O probabilitate apriorică la primul pas înseamnă câte elemente au însușirea căutată din totalul elementelor; A e un rezultat aflat după.",
+  "tag": "Timpul de detecție"
+ },
+ "R1H05": {
+  "amprenta": "611c4e7165f0",
+  "pica": false,
+  "slaba": false,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [],
+  "motiv": "„Genetic” se opune firesc unui structuralism dat de la început (imanentist), adică altui structuralism.",
+  "tag": "Structuralismul genetic (Piaget)"
+ },
+ "R2V01": {
+  "amprenta": "f17be4922157",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "A",
+   "B"
+  ],
+  "motiv": "I și III sunt evidente, II e logică; asimilarea și acomodarea nu par să aibă legătură cu cazul.",
+  "tag": "Etalon individual vs categorial"
+ },
+ "R2V02": {
+  "amprenta": "13c70eed6267",
+  "pica": false,
+  "slaba": false,
+  "corect": false,
+  "incredere": "probabil",
+  "eliminate": [
+   "C",
+   "D"
+  ],
+  "motiv": "Afirmația IV (diferențele de sex mai mari decât cele de vârstă) mi se pare exagerată; II și III corespund ideilor populare (femeile – culori, bărbații – spațial), iar I e nesigură.",
+  "tag": "Sexul"
+ },
+ "R2V03": {
+  "amprenta": "02afd74e014f",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "B",
+   "D"
+  ],
+  "motiv": "Cercul nu e privit oblic și nimeni nu se înșală; e o convenție acceptată conștient.",
+  "tag": "Convenționalul"
+ },
+ "R2V04": {
+  "amprenta": "96318b3ca5b6",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "B",
+   "D"
+  ],
+  "motiv": "E același roșu, deci diferă semnificația învățată (regula de circulație), nu detecția.",
+  "tag": "Interpretarea"
+ },
+ "R2V05": {
+  "amprenta": "9f47a5d4b43e",
+  "pica": false,
+  "slaba": false,
+  "corect": true,
+  "incredere": "ghicit",
+  "eliminate": [
+   "C"
+  ],
+  "motiv": "I e evident potrivită, deci am exclus varianta fără I; III mi se pare ciudată (frecvența pare mai degrabă o caracteristică a stimulului), așa că am ales varianta fără III.",
+  "tag": "Frecvența apariției"
+ },
+ "R2V06": {
+  "amprenta": "4d20186822ba",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "C",
+   "D"
+  ],
+  "motiv": "Tufele există în realitate și sunt doar percepute greșit, deci e mai degrabă o iluzie decât o halucinație, așa că am exclus variantele cu IV; I și II sunt clar adevărate, iar III (starea de fond influențează percepția) pare plauzibilă după bun-simț.",
+  "tag": "Motivația și dispoziția afectivă"
+ },
+ "R2V07": {
+  "amprenta": "98411c302a91",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "A",
+   "C"
+  ],
+  "motiv": "Experiența de 20 de ani sugerează o deprindere stabilă a atenției, nu o reacție la noutate.",
+  "tag": "Starea atenției"
+ },
+ "R2V08": {
+  "amprenta": "981804d6f33e",
+  "pica": false,
+  "slaba": false,
+  "corect": false,
+  "incredere": "probabil",
+  "eliminate": [
+   "C",
+   "D"
+  ],
+  "motiv": "Între 5 și 10 luni se potrivește luna a 8-a, nu a 4-a sau a 12-a; din Piaget știu că stadiul senzorio-motor se încheie pe la 2 ani, deci 18 luni e mai plauzibil decât 3 ani.",
+  "tag": "Memoria și experiența anterioară"
+ },
+ "R2V09": {
+  "amprenta": "eb40a144e330",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "ghicit",
+  "eliminate": [
+   "C",
+   "D"
+  ],
+  "motiv": "D e implauzibil, pentru că nervul optic lezat nu se repară prin adaptare, iar C nu are legătură cu cazul; adâncimea cere doi ochi, dar „normal” din B mi s-a părut prea optimist.",
+  "tag": "Starea analizatorului"
+ },
+ "R2V10": {
+  "amprenta": "088248cc8b49",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "C",
+   "D"
+  ],
+  "motiv": "Așteptarea creată schimbă clar ce se citește, deci nu e marginală; e o stare a subiectului, nu doar instructajul.",
+  "tag": "Setul și expectația"
+ },
+ "R2V11": {
+  "amprenta": "a41a0f291716",
+  "pica": false,
+  "slaba": false,
+  "corect": false,
+  "incredere": "ghicit",
+  "eliminate": [
+   "B",
+   "D"
+  ],
+  "motiv": "IV contrazice ideea de figură dublă care basculează; III, cu „a milioana parte”, nu pare să explice alegerea între vază și fețe.",
+  "tag": "Legea selectivității"
+ },
+ "R2V12": {
+  "amprenta": "d342c7359521",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "B",
+   "C"
+  ],
+  "motiv": "IV contrazice situația (eroarea arată asimilare, nu acomodare dominantă); între rest, „false identificări” descrie bine eroarea, deci am ales varianta cu I, II și III.",
+  "tag": "Acomodare-asimilare"
+ },
+ "R2V13": {
+  "amprenta": "bb6185e55a4e",
+  "pica": false,
+  "slaba": false,
+  "corect": false,
+  "incredere": "probabil",
+  "eliminate": [
+   "B",
+   "D"
+  ],
+  "motiv": "IV e contrazisă de scenariu (copilul greșește din cauza felului în care privește, nu din afect); I și II descriu direct situația, iar III e o lege de specialitate pe care n-o pot verifica.",
+  "tag": "Centrare-decentrare"
+ },
+ "R2V14": {
+  "amprenta": "d83da07fe4cd",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "A",
+   "D"
+  ],
+  "motiv": "O a doua imagine înseamnă dedublare; dacă e deasupra, mirajul ar fi „superior”; vâsla frântă e o deformare.",
+  "tag": "Iluziile de formă și de mărime"
+ },
+ "R2V15": {
+  "amprenta": "1860ad1b8787",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "B",
+   "C"
+  ],
+  "motiv": "Diferența vine din modul activ sau pasiv de explorare, nu dintr-o instrucțiune sau o boală.",
+  "tag": "Efecte de câmp în alte modalități"
+ },
+ "R2H01": {
+  "amprenta": "355230e3537c",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "C",
+   "D"
+  ],
+  "motiv": "Efectul combinat depășește suma, deci e interacțiune, iar mărimea lui arată că nu e de neglijat.",
+  "tag": "Inventarul variabilelor-subiect"
+ },
+ "R2H02": {
+  "amprenta": "61c19da0744b",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "A",
+   "D"
+  ],
+  "motiv": "Pragurile mai mari și timpii mai lungi înseamnă declin, adică involuție, nu compensare.",
+  "tag": "Vârsta: trei segmente"
+ },
+ "R2H03": {
+  "amprenta": "3e7fb0dd66b6",
+  "pica": false,
+  "slaba": false,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "B"
+  ],
+  "motiv": "Copilul generalizează acțiunea de a scutura la toate obiectele asemănătoare.",
+  "tag": "Integrarea intermodală"
+ },
+ "R2H04": {
+  "amprenta": "6e99807d4940",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "C",
+   "D"
+  ],
+  "motiv": "Percepția are loc când obiectul e prezent; ce rămâne după ar fi o reprezentare sau o amintire.",
+  "tag": "Legea obiectualității"
+ },
+ "R2H05": {
+  "amprenta": "c141891da7c6",
+  "pica": false,
+  "slaba": true,
+  "corect": true,
+  "incredere": "probabil",
+  "eliminate": [
+   "C",
+   "B"
+  ],
+  "motiv": "Lumina e stimulul specific al ochiului, nu al pielii, de aceea pe piele nu produce o percepție vizuală.",
+  "tag": "Specificitatea (modalitatea)"
+ }
+}

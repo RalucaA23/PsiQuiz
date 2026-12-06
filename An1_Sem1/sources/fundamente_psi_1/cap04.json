@@ -1,0 +1,1263 @@
+{
+  "schema": "quiz-capitol-v3",
+  "capitol": 4,
+  "titlu": "Procesele senzoriale (II). Percepția",
+  "sursa": "Manual UTM (Fundamentele psihologiei I), Unitatea 4, pp. 76–97",
+  "runde": [
+    {
+      "id": "1",
+      "eticheta": "Runda 1 · Bază",
+      "titlu": "Runda 1 — Concepte de bază",
+      "desc": "Teorie: concepte, deosebiri, condiții și legi, în întrebări directe.",
+      "intrebari": [
+        {
+          "q": "Pentru ce modalități consideră autorul că definiția reflectorie a percepției devine cea mai puțin convingătoare?",
+          "opts": [
+            "Percepția vizuală, tactilă și kinestezică",
+            "Percepția tactilă, kinestezică și vestibulară",
+            "Percepția auditivă, olfactivă și gustativă",
+            "Percepția vizuală, auditivă și tactilă"
+          ],
+          "correct": 2,
+          "explain": "Definiția reflectorie cere ca imaginea să semene cu obiectul. La auz, miros și gust nu există asemănare, ci doar corespondență designativă. Văzul și tactul sunt chiar modalitățile din care s-a construit noțiunea de imagine, deci acolo definiția funcționează cel mai bine.",
+          "tag": "Definiția reflectorie",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce evaluează dimensiunea semantică a informației din imaginea perceptivă?",
+          "opts": [
+            "Cantitatea de informație, după numărul însușirilor obiectului",
+            "Fidelitatea, relevanța și reprezentativitatea informațiilor integrate",
+            "Valoarea obiectului pentru trebuințele și scopurile subiectului",
+            "Corespondența dintre codurile modale și un cod de rang superior"
+          ],
+          "correct": 1,
+          "explain": "Dimensiunea semantică arată cât de fidel, relevant și reprezentativ e perceptul. Cantitatea de informație (log₂ Nx) ține de dimensiunea statistico-matematică, iar valoarea pentru trebuințe ține de cea pragmatică. Codul de rang superior apare la integrarea intermodală.",
+          "tag": "Cele trei dimensiuni ale informației",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "În ce fază a percepției se cere ca diferența dintre obiect și fond să atingă pragul diferențial al analizatorului?",
+          "opts": [
+            "În discriminare",
+            "În detecție",
+            "În explorare",
+            "În identificare"
+          ],
+          "correct": 0,
+          "explain": "Discriminarea stabilește inegalități (A ≠ B, A > B), deci cere ca diferența obiect–fond să fie cel puțin egală cu pragul diferențial (pragul din Cap. 3 (Procesele senzoriale (I). Senzația)). Detecția doar surprinde că există un semnal pe fondul zgomotului, iar identificarea compară perceptul cu un etalon din memorie.",
+          "tag": "Discriminarea",
+          "tip": "etapa",
+          "noutate": "nou"
+        },
+        {
+          "q": "Pe ce autori se sprijină capitolul în distincția dintre codurile discrete și analogice ale sistemelor aferente?",
+          "opts": [
+            "J. Swets și H. Simon",
+            "M. Golu și F. Varela",
+            "P. Lindsay și D. Norman",
+            "W. S. Stiles și P. Fraisse"
+          ],
+          "correct": 1,
+          "explain": "Codurile discrete și analogice sunt prezentate după M. Golu (1975, 1981) și F. Varela (1989). Swets și Simon sunt citați pentru raportul semnal/zgomot în detecție, Lindsay și Norman pentru condiția discriminării, iar Stiles și Fraisse apar la senzațiile vizuale, în Cap. 3 (Procesele senzoriale (I). Senzația).",
+          "tag": "Codurile discrete și analogice",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce tip de explorare atribuie capitolul percepției gustative și olfactive?",
+          "opts": [
+            "Temporală, ca la auz, prin urmărirea serială a stimulilor",
+            "Spațială, ca la văz, prin inspecția simultană a elementelor",
+            "Spațială, ca la tact, prin contactul direct cu sursa",
+            "Temporală la gust și spațială la miros, după tipul de receptor"
+          ],
+          "correct": 0,
+          "explain": "Explorarea temporală urmărește un câmp organizat serial: e proprie în primul rând auzului, apoi gustului și mirosului. Explorarea spațială, cu inspecția simultană a mai multor elemente, aparține văzului și tactului; contactul direct cu sursa nu e criteriul folosit de carte.",
+          "tag": "Explorarea",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "De la ce probabilitate de relevare a semnalului pe fondul zgomotului devine o detecție obișnuită satisfăcătoare?",
+          "opts": [
+            "De la aproximativ 0,85–0,90",
+            "De la aproximativ 0,70–0,75",
+            "De la aproximativ 0,95–0,99",
+            "De la aproximativ 0,55–0,60"
+          ],
+          "correct": 3,
+          "explain": "În sarcinile obișnuite, detecția e satisfăcătoare de la p = 0,55–0,60. Pragul de 0,85–0,90 (tinzând spre 1) e cerut doar când percepția servește unei sarcini importante. La p = 0,50 (raport semnal/zgomot egal cu 1) incertitudinea e maximă.",
+          "tag": "Detecția și raportul semnal/zgomot",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Cum se obțin codurile analogice cu care operează sistemele aferente?",
+          "opts": [
+            "Prin îmbinarea caracteristicilor de impuls ale descărcărilor neuronale",
+            "Prin varierea frecvenței descărcărilor de impuls ale fibrelor aferente",
+            "Prin compararea modelului actual cu un model-etalon din memorie",
+            "Prin varierea amplitudinii și frecvenței unei microstructuri de stare stabilă"
+          ],
+          "correct": 3,
+          "explain": "Codurile analogice provin din variația în amplitudine și frecvență a unei microstructuri stabile, generată la joncțiunile neuronale. Codurile discrete se obțin din caracteristicile de impuls ale descărcărilor neuronale; frecvența impulsurilor ține tot de această latură de impuls. Comparația cu etalonul e identificarea.",
+          "tag": "Codurile discrete și analogice",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Cât durează, la adult, desfășurarea unei percepții obișnuite, care pare instantanee?",
+          "opts": [
+            "Între 0,5 și 1,5–2 secunde",
+            "Între 50 și 100 de milisecunde",
+            "Între 3 și 5 secunde",
+            "Între 10 și 20 de milisecunde"
+          ],
+          "correct": 0,
+          "explain": "Percepția pare un act automat, instantaneu, dar are o desfășurare procesuală de 0,5–2 secunde. La sarcini dificile poate ajunge la zeci de minute sau poate rămâne nefinalizată. De aici concluzia cursului: percepția are un caracter fazic.",
+          "tag": "Caracterul procesual",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce trăsături tipologice ale percepției se determină, în laborator, în raport cu durata stimulilor?",
+          "opts": [
+            "Stilul analitic sau sintetic al prelucrării informației",
+            "Dispoziția realistă, optimistă sau pesimistă a subiectului",
+            "Explorarea spontan-haotică sau selectiv-dirijată",
+            "Mobilitatea și inerția (tipul perceptiv mobil sau inert)"
+          ],
+          "correct": 3,
+          "explain": "Durata e variabila independentă de bază pentru aspectele dinamice ale percepției; în raport cu ea se stabilesc tipul perceptiv mobil și cel inert. Stilul analitic/sintetic ține de personalitate, dispozițiile de afectivitate, iar formele explorării de gradul de reglaj superior.",
+          "tag": "Durata stimulului",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce le trebuie subiecților cu stil cognitiv analitic în sarcinile de identificare, comparativ cu cei sintetici?",
+          "opts": [
+            "Un volum mai mic de informație, dar un timp mai lung",
+            "Un volum mai mare de informație și un timp mai lung",
+            "Un volum mai mare de informație, dar un timp mai scurt",
+            "Un volum mai mic de informație și un timp mai scurt"
+          ],
+          "correct": 1,
+          "explain": "Tipul analitic, centrat pe detalii, desprinde ușor însușiri singulare, dar pentru a identifica are nevoie de mai multă informație și de mai mult timp. Tipul sintetic, centrat pe configurația globală, e mai bun la probele slab structurate, lacunare sau cu figuri mascate.",
+          "tag": "Stilul cognitiv analitic vs sintetic",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce latură predomină în schemele perceptive în primii 3–5 ani de viață, după Piaget?",
+          "opts": [
+            "Asimilarea, prin includerea obiectelor noi în schemă",
+            "Decentrarea, prin explorarea tuturor elementelor",
+            "Acomodarea, prin modificarea schemei după obiect",
+            "Coordonarea verticală, între niveluri inferioare și superioare"
+          ],
+          "correct": 2,
+          "explain": "În primii 3–5 ani, schema se modifică după obiect (acomodare), până își formează invarianții. Abia schema consolidată asimilează și alte obiecte asemănătoare, iar raportul se inversează în favoarea asimilării. Decentrarea și coordonarea sunt alte legi ale genezei structurilor.",
+          "tag": "Acomodare-asimilare",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "În jurul cărei vârste începe constanța perceptivă să se manifeste, după cercetările lui Piaget?",
+          "opts": [
+            "În jurul vârstei de 12–18 luni",
+            "În jurul vârstei de 2–6 ani",
+            "Între 2 ani și jumătate și 3 ani",
+            "În jurul vârstei de 7–11 ani"
+          ],
+          "correct": 1,
+          "explain": "Cursul spune că constanța apare în jurul vârstei de 2–6 ani, iar consolidarea ei mai cere încă pe atât. Cursul n-o plasează la 12–18 luni; 2 ani și jumătate–3 ani e perioada centrărilor unilaterale; 7–11 ani sunt operațiile concrete, care nu apar în capitol.",
+          "tag": "Legea constanței",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce diferență calitativă apare între senzație și percepție în cazul culorii?",
+          "opts": [
+            "Senzația redă tonul; percepția, tonul, saturația și luminozitatea",
+            "Senzația redă luminozitatea; percepția adaugă tonul și saturația",
+            "Senzația redă culoarea pură; percepția, culorile de amestec",
+            "Senzația redă culoarea; percepția adaugă forma și conturul"
+          ],
+          "correct": 0,
+          "explain": "Legea integralității: senzația redă o singură însușire (tonul cromatic), percepția redă unitar toate caracteristicile cromatice — ton, saturație, luminozitate. Diferența e calitativă, nu o simplă adunare. Culorile de amestec sunt discutate la senzațiile vizuale, în Cap. 3 (Procesele senzoriale (I). Senzația).",
+          "tag": "Legea integralității",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Care este criteriul fundamental de apreciere a obiectualității percepției?",
+          "opts": [
+            "Gradul de asemănare dintre imaginea perceptivă și obiect",
+            "Rezistența imaginii la variațiile contextului de prezentare",
+            "Reușita și eficiența acțiunilor cu obiectele percepute",
+            "Cantitatea de informație extrasă din obiectul perceput"
+          ],
+          "correct": 2,
+          "explain": "Un percept veridic se asociază cu un comportament adecvat, unul eronat cu un comportament care ne abate de la scop: de aceea criteriul e succesul acțiunii. Asemănarea e condiția definiției reflectorii, rezistența la context descrie constanța, iar cantitatea de informație e dimensiunea statistico-matematică.",
+          "tag": "Legea obiectualității",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Cum considera Köhler legile asociației, în raport cu legea organizării?",
+          "opts": [
+            "Ca explicații depășite, incompatibile cu organizarea",
+            "Ca legi ale gândirii, nu ale organizării perceptive",
+            "Ca premise sau verigi intermediare ale organizării",
+            "Ca trepte finale, care desăvârșesc organizarea"
+          ],
+          "correct": 2,
+          "explain": "Deși au respins paradigma asociaționistă, gestaltiștii n-au renunțat la legile asociației: Köhler le vedea ca premise ale organizării, verigi pe continuumul legii universale a organizării. De aceea cartea spune că orice percepție trece printr-o grupare asociativă înainte de structura emergentă.",
+          "tag": "Legile asociației",
+          "tip": "autor",
+          "noutate": "nou"
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Ce efect de câmp apare în percepția gustativă?",
+          "opts": [
+            "Acrul accentuat după dulce, săratul după dulce și amar",
+            "Dulcele accentuat după sărat, amarul după acru și dulce",
+            "Săratul atenuat după dulce, acrul după amar și sărat",
+            "Amarul accentuat după dulce, dulcele după acru și amar"
+          ],
+          "correct": 0,
+          "explain": "La gust, cursul dă ca efect de câmp accentuarea acrului după dulce și a săratului după dulce și amar. Celelalte variante inversează sau schimbă perechile. Efectele de câmp apar în toate modalitățile, nu doar la văz.",
+          "tag": "Efecte de câmp în alte modalități",
+          "tip": "fenomen",
+          "noutate": "nou"
+        },
+        {
+          "q": "După ce vârstă se așază percepția, după Piaget, pe mecanisme organizate logic, care compensează efectele de câmp?",
+          "opts": [
+            "După vârsta de 3 ani",
+            "După vârsta de 7 ani",
+            "După vârsta de 18 luni",
+            "După vârsta de 11–12 ani"
+          ],
+          "correct": 0,
+          "explain": "Între 2 ani și jumătate și 3 ani percepția stă sub semnul centrărilor unilaterale; după 3 ani apar coordonarea transformărilor și explorarea echilibrată, adică decentrarea. Vârstele de 7 și 11–12 ani sunt ale stadiilor operaționale ale lui Piaget, nu ale decentrării perceptive din curs.",
+          "tag": "Originea ontogenetică",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Până la ce distanță continuă un obiect care se îndepărtează să fie perceput în aceeași mărime?",
+          "opts": [
+            "Până la aproximativ 2 m",
+            "Până la 10–20 m, în funcție de context",
+            "Până la 200–300 m, în funcție de context",
+            "Până la 50–100 m, în funcție de context"
+          ],
+          "correct": 3,
+          "explain": "Imaginea retiniană scade progresiv peste 2 m, dar mărimea percepută rămâne constantă până la 50–100 m: imaginea-etalon corectează fluctuațiile imaginii retiniene. Valoarea de 2 m e pragul de la care începe micșorarea imaginii retiniene, nu limita constanței.",
+          "tag": "Legea constanței",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Cum se calculează probabilitatea apriorică a reușitei la primul pas al căutării, de care depinde timpul de detecție?",
+          "opts": [
+            "Semnalele detectate corect, raportate la toate semnalele prezentate",
+            "Elementele cu însușirea căutată, raportate la toate elementele",
+            "Intensitatea semnalului, raportată la intensitatea zgomotului de fond",
+            "Însușirile extrase, raportate la toate însușirile obiectului perceput"
+          ],
+          "correct": 1,
+          "explain": "pa = M/N: elementele care au însușirea dată, raportate la numărul total de elemente ale câmpului. Timpul de detecție depinde de N, de pa și de factorii psihofiziologici ai subiectului. Raportul semnal/zgomot e alt determinant al detecției, iar însușirile obiectului intră în cantitatea de informație.",
+          "tag": "Timpul de detecție",
+          "tip": "calcul",
+          "noutate": "nou"
+        },
+        {
+          "q": "Cărei orientări i se opune structuralismul genetic al lui Piaget?",
+          "opts": [
+            "Structuralismul introspectiv al lui Edward Titchener",
+            "Asociaționismul elementarist al lui Wilhelm Wundt",
+            "Structuralismul imanentist al gestaltismului clasic",
+            "Behaviorismul mecanicist al lui John B. Watson"
+          ],
+          "correct": 2,
+          "explain": "Piaget arată cum se formează structurile perceptive treptat, prin dezvoltare; gestaltismul clasic le considera date, imanente. Structuralismul lui Titchener poartă același nume, dar e o psihologie a conștiinței, din Cap. 1 (Obiectul psihologiei), nu o teorie a structurilor perceptive.",
+          "tag": "Structuralismul genetic (Piaget)",
+          "tip": "curent",
+          "noutate": "nou"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "eticheta": "Runda 2 · Aplicații",
+      "titlu": "Runda 2 — Scenarii și raționament",
+      "desc": "Situații în care recunoști faza, variabila sau legea percepției.",
+      "intrebari": [
+        {
+          "q": "Un drumeț vede de departe o siluetă pe un deal. Apropiindu-se, spune pe rând: „e un om”, „e un bărbat”, „pare tânăr”, „e Andrei, vecinul meu”. Ce se schimbă în identificare la ultimul pas?",
+          "opts": [
+            "Trec în prim-plan însușirile comune clasei, iar cele proprii lui Andrei devin fond",
+            "Se trece de la discriminare la detecție, pe măsură ce crește raportul semnal/zgomot",
+            "Schema se modifică după obiect, prin acomodare, ca în fața unei persoane noi",
+            "Trec în prim-plan însușirile proprii lui Andrei, iar cele comune clasei devin fond"
+          ],
+          "correct": 3,
+          "explain": "E exemplul siluetei din curs: de la identificarea categorială („om”), cea mai extinsă și vagă, la cea individuală, nominală. În identificarea individuală trec în prim-plan însușirile proprii obiectului, iar cele comune clasei devin fond; ea cere un etalon individual, deci o percepție anterioară. Detecția precede discriminarea, nu invers.",
+          "tag": "Etalon individual vs categorial",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un psiholog compară, la mai multe probe perceptive, un grup de femei și unul de bărbați de aceeași vârstă. Ce tipar al rezultatelor ar fi în acord cu datele citate în capitol?",
+          "opts": [
+            "Femeile, mai rapide la sarcini spațiale și sonore; bărbații, la stimuli cromatici și la cei metrici",
+            "Femeile, mai rapide la stimuli sonori și cromatici; bărbații, la sarcini spațiale și metrice",
+            "Femeile, mai rapide la stimuli cromatici și metrici; bărbații, la stimuli sonori și spațiali",
+            "Diferențe mari la toate probele, mai pregnante decât cele dintre grupele de vârstă"
+          ],
+          "correct": 1,
+          "explain": "Capitolul spune că femeile sunt mai rapide în identificări și reacții la stimuli sonori și cromatici, iar bărbații rezolvă mai eficient problemele spațiale și de evaluare metrică. Influența sexului e însă mai puțin relevantă decât cea a vârstei.",
+          "tag": "Sexul",
+          "tip": "variabila",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un profesor desenează de mână, pe tablă, un „cerc” vizibil turtit și neînchis, apoi spune: „fie cercul C”. Nimeni din clasă nu protestează și toți îl tratează ca pe un cerc. Ce explică această acceptare?",
+          "opts": [
+            "Stabilitatea etaloanelor permite gândirii o includere convențională în clasă",
+            "Legea constanței corectează forma, ca în cazul unui cerc privit oblic",
+            "Centrarea pe elementul principal subestimează abaterile de la periferie",
+            "Forța de asimilare a schemei produce aici o falsă identificare a formei"
+          ],
+          "correct": 0,
+          "explain": "Cursul folosește chiar acest exemplu pentru convențional: stabilitatea semantică a modelelor perceptive permite gândirii să includă instrumental în clasă obiecte care se abat de la etalon. Falsa identificare ar însemna că elevii chiar cred că văd un cerc perfect; constanța privește același obiect văzut din alt unghi.",
+          "tag": "Convenționalul",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un șofer vede semaforul trecând pe roșu și frânează fără să se gândească. Același roșu, pe un panou publicitar, nu-i schimbă comportamentul. Ce fază a percepției diferă între cele două situații și pe ce se sprijină în prima?",
+          "opts": [
+            "Identificarea, sprijinită pe un etalon individual al semaforului",
+            "Detecția, sprijinită pe raportul semnal/zgomot mai mare al semaforului",
+            "Interpretarea, sprijinită pe o legătură stabilită prin consemne",
+            "Orientarea, sprijinită pe reacția generalizată la stimulii noi"
+          ],
+          "correct": 2,
+          "explain": "Culoarea e detectată și identificată la fel în ambele cazuri; diferă evaluarea importanței pentru activitate. Cursul dă chiar semnele de circulație ca exemplu de legătură funcțională stabilită prin consemne și programe între un semnal și comportamentul cerut.",
+          "tag": "Interpretarea",
+          "tip": "etapa",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un instructor vrea ca stagiarii lui să recunoască mai repede un defect rar al unor piese, fără să schimbe iluminatul atelierului. Ce procedeu ar recomanda capitolul?",
+          "opts": [
+            "Să le dea mai puține piese, dar să le examineze pe fiecare cât mai îndelung",
+            "Să crească frecvența cu care piesele cu defect le apar în câmpul perceptiv",
+            "Să le arate piesele cu defect doar la final, ca să nu se obișnuiască cu ele",
+            "Să-i lase să descopere singuri defectul, fără exemple, printr-o explorare liberă"
+          ],
+          "correct": 1,
+          "explain": "Percepția se optimizează proporțional cu frecvența apariției stimulului: cu cât e mai familiar, cu atât e perceput mai rapid; cursul dă creșterea frecvenței ca procedeu practic. Prelungirea fiecărei expuneri are o limită maximă, peste care apar saturația și habituarea, iar explorarea spontan-haotică e cea mai puțin eficientă.",
+          "tag": "Frecvența apariției",
+          "tip": "variabila",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Doi prieteni se rătăcesc noaptea într-o pădure. Unul, speriat, vede în fiecare tufă un animal care îi pândește și aude pași în spate; celălalt, calm, vede doar tufe. Cum explică capitolul percepția primului?",
+          "opts": [
+            "O halucinație: percepe obiecte care nu există, fără un stimul prezent",
+            "O trăire emoțională puternică, ce poate schimba radical conținutul perceptului",
+            "Un efect de câmp: tufele mari sunt supraestimate prin contrastul cu cele mici din jur",
+            "O iluzie optico-geometrică, de tipul Müller-Lyer, corectabilă prin măsurare"
+          ],
+          "correct": 1,
+          "explain": "E exemplul cursului: noaptea, sub teamă, tufele iau forme de animale sau oameni care ne pândesc, iar alterările vizuale se însoțesc adesea de cele auditive. Înaintea emoțiilor propriu-zise acționează și dispoziția afectivă de fond (realist, optimist, pesimist). Nu e halucinație: stimulul (tufa) e prezent, doar perceptul lui e deformat.",
+          "tag": "Motivația și dispoziția afectivă",
+          "tip": "fenomen",
+          "noutate": "nuanta",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un ornitolog cu 20 de ani de teren remarcă, într-o plimbare obișnuită, păsări pe care însoțitorii lui nu le observă, deși în acel moment nu le caută. Ce este această capacitate a lui?",
+          "opts": [
+            "O formă a atenției involuntare, declanșată de elementele noi din câmp",
+            "O stare de set de moment, indusă de expectația de a întâlni păsări",
+            "Un stil cognitiv sintetic, centrat pe configurații globale ale câmpului",
+            "O schemă stabilă a atenției voluntare de lungă durată, devenită trăsătură"
+          ],
+          "correct": 3,
+          "explain": "E spiritul de observație, forma superioară a percepției: o schemă funcțională integrată la nivelul atenției voluntare de lungă durată, care prin repetare devine atribut al personalității. Atenția involuntară reacționează la nou și la schimbare, iar setul e o pregătire de moment.",
+          "tag": "Starea atenției",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O mamă observă că bebelușul ei de 5 luni nu caută jucăria acoperită cu un șervețel, iar la 10 luni o caută. Ce explicație dă capitolul și ce adaugă despre complexele senzori-motorii?",
+          "opts": [
+            "Obiectul permanent apare spre luna a 8-a; complexele senzori-motorii se articulează la 18 luni",
+            "Obiectul permanent apare spre luna a 8-a; complexele senzori-motorii se articulează la 3 ani",
+            "Obiectul permanent apare spre luna a 12-a; complexele senzori-motorii se articulează la 3 ani",
+            "Obiectul permanent apare spre luna a 4-a; complexele senzori-motorii se articulează la 2 ani"
+          ],
+          "correct": 1,
+          "explain": "Schemele logico-operaționale ale experienței perceptive se formează treptat: schema obiectului permanent începe să funcționeze spre sfârșitul lunii a 8-a, iar complexele senzori-motorii se articulează abia la finele vârstei de 3 ani. Performanța perceptivă depinde direct de nivelul acestor scheme.",
+          "tag": "Memoria și experiența anterioară",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un pilot cu mii de ore de zbor își pierde vederea la un ochi, în urma unei leziuni a nervului optic. Colegii lui fac predicții despre aterizările din lunile următoare. Care predicție corespunde capitolului?",
+          "opts": [
+            "Va aprecia serios perturbat adâncimea, deși experiența compensează parțial",
+            "Va aprecia normal adâncimea, experiența lui suplinind efectul binocular",
+            "Va aprecia corect adâncimea, dar va identifica mai greu forma pistei",
+            "Va avea dificultăți doar câteva zile, până se adaptează receptorii"
+          ],
+          "correct": 0,
+          "explain": "A treia dimensiune se percepe vizual prin corelarea imaginilor celor doi ochi (efectul binocular). Cursul spune că lezarea nervului optic la un ochi perturbă serios aprecierea adâncimii, în pofida influenței compensatorii a experienței anterioare, exercitate cortical: exemplul pentru starea analizatorului.",
+          "tag": "Starea analizatorului",
+          "tip": "variabila",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Unui grup i se spune că va vedea „nume de animale”, altuia „nume de ambarcațiuni”. Ambelor li se arată 0,1 s același cuvânt scris neclar, care poate fi citit „foca” sau „barca”, iar grupurile îl citesc diferit. Ce statut are variabila manipulată aici?",
+          "opts": [
+            "E cea mai studiată, unii autori văzând-o ca determinant principal al perceptului",
+            "E o variabilă externă, ținând de instructajul primit, nu de subiectul care percepe",
+            "E o formă a atenției involuntare, declanșată de reacția de orientare",
+            "E o variabilă respinsă de teoriile actuale, cu un rol marginal în percepție"
+          ],
+          "correct": 0,
+          "explain": "Instructajul induce un set (o stare de pregătire și expectație). Cursul spune că setul e variabila intermediară cea mai studiată, cu tendința de a fi considerat determinantul principal al imaginii perceptive (teoria setului, 1945–1960). Setul e o stare a subiectului, chiar dacă e indus din afară.",
+          "tag": "Setul și expectația",
+          "tip": "variabila",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Participanții privesc o figură dublă, care poate fi văzută ca vază sau ca două profiluri. Grupul A o privește fără vreo instrucțiune; grupul B e rugat dinainte să caute „fețe”. Ce va decide figura în fiecare grup?",
+          "opts": [
+            "În A, factorii psihologici, prin set; în B, elementele obiective mai pregnante",
+            "În ambele, elementele obiective; instrucțiunea schimbă doar viteza răspunsului dat",
+            "În A, elementele obiective mai pregnante; în B, factorii psihologici, prin set",
+            "În ambele, dispoziția afectivă de fond a fiecărui participant în parte"
+          ],
+          "correct": 2,
+          "explain": "Legea selectivității: fără un scop anume, figura e impusă mai ales de elementele obiective (cele mai puternice, mai neobișnuite); când subiectul se orientează anticipat, printr-un set, selecția e dominată de factori psihologici. Selecția e necesară fiindcă analizatorul vizual preia doar a milioana parte din informație.",
+          "tag": "Legea selectivității",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O ornitologă foarte experimentată, care a văzut mii de vrăbii, raportează în grabă o „vrabie”; fotografia arată o specie rară, asemănătoare. Ce explică această eroare?",
+          "opts": [
+            "Predominarea acomodării, care modifică schema după fiecare pasăre nou întâlnită",
+            "Un efect de câmp, produs prin centrarea unilaterală pe un singur element al păsării",
+            "Lipsa unui model-etalon pentru vrabie, ca în cazul unei agnozii vizuale",
+            "Forța de asimilare a unei scheme foarte consolidate, cu o falsă identificare"
+          ],
+          "correct": 3,
+          "explain": "O schemă ajunsă la un grad înalt de consolidare asimilează și obiecte doar asemănătoare și dă perceptului categorialitate; uneori forța asimilării produce „false identificări”. Acomodarea ar fi dus tocmai la observarea diferenței, centrarea unilaterală e proprie vârstelor timpurii, iar etalonul vrabiei există.",
+          "tag": "Acomodare-asimilare",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un copil mic compară două bețișoare egale și îl declară „mai mare” pe cel la care se uită insistent; câțiva ani mai târziu privește alternativ capetele ambelor și răspunde corect. Ce descrie capitolul prin această schimbare?",
+          "opts": [
+            "Trecerea de la acomodare la asimilare, prin consolidarea schemei bețișorului",
+            "Instalarea constanței mărimii, care corectează micșorarea imaginii retiniene",
+            "Trecerea de la centrare, cu efecte de câmp, la decentrare, prin compararea elementelor",
+            "Trecerea de la explorarea spațială la cea temporală, prin parcurgerea succesivă a capetelor"
+          ],
+          "correct": 2,
+          "explain": "Legea centrării-decentrării: centrarea pe un element îl supraestimează și le subestimează pe cele periferice, producând efecte de câmp; decentrarea compară criterial toate elementele și le corectează. La obiectele noi, chiar și adultul trece din nou prin faza centrării.",
+          "tag": "Centrare-decentrare",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Pe mare, un excursionist vede deasupra unui vapor îndepărtat o a doua imagine a acestuia, plutind în aer. Apoi, la barcă, observă că vâsla introdusă în apă pare frântă la suprafață. Cum se clasifică aceste două iluzii de formă?",
+          "opts": [
+            "Prima e de modificare (deformare); a doua, de dedublare",
+            "Prima e de dedublare (miraj inferior); a doua, de modificare",
+            "Prima e de dedublare (miraj superior); a doua, de modificare",
+            "Prima e de modificare (miraj superior); a doua, de dedublare"
+          ],
+          "correct": 2,
+          "explain": "Iluziile de formă sunt de dedublare (mirajul: o imagine reală și una ireală) sau de modificare (bagheta frântă în apă). Imaginea ireală situată deasupra celei reale e mirajul superior; sub ea, răsturnată, e mirajul inferior.",
+          "tag": "Iluziile de formă și de mărime",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un participant legat la ochi apreciază lungimea unei bare: o dată o parcurge activ cu degetul, o dată experimentatorul i-o trece pe sub deget. Estimările lui diferă constant. Cum se încadrează fenomenul?",
+          "opts": [
+            "Un efect de câmp kinestezico-tactil, după perceperea activă sau pasivă",
+            "O iluzie tactilă de dedublare, analogă mirajului din percepția vizuală",
+            "O agnozie tactilă, prin lipsa unui model-etalon pentru lungimea barei",
+            "Un efect al setului, indus de instructajul primit de la experimentator"
+          ],
+          "correct": 0,
+          "explain": "Cursul arată că efectele de câmp apar și în alte modalități; în percepția kinestezico-tactilă, lungimile sunt supra- sau subestimate după cum sunt percepute activ sau pasiv. Agnozia ar împiedica recunoașterea barei, iar dedublarea presupune două imagini ale aceluiași obiect.",
+          "tag": "Efecte de câmp în alte modalități",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Un studiu arată că oboseala singură scade puțin performanța perceptivă, vârsta înaintată singură tot puțin, dar la vârstnicii obosiți scăderea e mult mai mare decât suma celor două. Ce tip de influență e aceasta și ce importanță are?",
+          "opts": [
+            "Influență de interacțiune, mai puțin importantă decât influențele individuale",
+            "Influență de interacțiune, la fel de importantă ca influențele individuale",
+            "Influență individuală cumulată, fiindcă ambele sunt variabile de fond",
+            "Efect de câmp, rezultat din contrastul dintre cele două variabile"
+          ],
+          "correct": 1,
+          "explain": "Cursul deosebește influențele individuale (fiecare variabilă separat) de cele de interacțiune (când se conjugă două sau mai multe variabile) și spune că ambele sunt la fel de frecvente și de importante. Efectele de câmp privesc elementele stimulului, nu variabilele subiectului.",
+          "tag": "Inventarul variabilelor-subiect",
+          "tip": "variabila",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "La un bărbat de 78 de ani, testele arată praguri senzoriale mai ridicate și timpi mai lungi de prelucrare decât la 40 de ani. Cum se descrie segmentul curbei evolutive în care se află și natura transformărilor?",
+          "opts": [
+            "Segment de stabilitate, cu consolidarea achizițiilor anterioare",
+            "Segment descendent, cu transformări compensatorii, antientropice",
+            "Segment descendent, cu transformări involutive, entropice",
+            "Segment ascendent târziu, cu mecanisme logico-operaționale noi"
+          ],
+          "correct": 2,
+          "explain": "Pe segmentul descendent se acumulează transformări involutive, entropice: cresc pragurile și timpii, scade fidelitatea transmisiei. Transformările antientropice și mecanismele logico-operaționale caracterizează segmentul ascendent; consolidarea, segmentul de stabilitate.",
+          "tag": "Vârsta: trei segmente",
+          "tip": "variabila",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un copil care a văzut, a auzit și a ținut în mână mai multe zornăitoare începe să scuture orice obiect mic și tare pe care îl găsește, așteptând un sunet. Ce efect al perceptului plurimodal ilustrează cazul?",
+          "opts": [
+            "Universalizarea practicabilității: acțiunea se leagă de o clasă de obiecte",
+            "Constanța perceptivă: imaginea rămâne aceeași când se schimbă contextul",
+            "Convenționalul: obiectul e acceptat ca reprezentant al clasei, deși diferă",
+            "Falsa identificare: schema consolidată duce la o recunoaștere eronată"
+          ],
+          "correct": 0,
+          "explain": "Integrarea intermodală produce o entitate nouă, care schimbă starea conștiinței: perceptul plurimodal pare să ofere o cunoaștere mai amplă și posibilități mai mari de folosire; acțiunea se leagă de o clasă de obiecte asemănătoare. Convenționalul e o integrare cerută de gândire, iar falsa identificare e o eroare de recunoaștere.",
+          "tag": "Integrarea intermodală",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Ana susține că imaginea perceptivă a unui măr rămâne în minte și după ce mărul e luat de pe masă; Radu susține că imaginea perceptivă dispare odată cu acțiunea obiectului, iar ce rămâne e altceva. Cine are dreptate și de ce?",
+          "opts": [
+            "Radu: imaginea, determinată „aici și acum”, dispare când obiectul nu acționează",
+            "Ana: prin constanță, imaginea perceptivă persistă după dispariția stimulului",
+            "Ana: memoria senzorială primară păstrează perceptul până la revenirea mărului pe masă",
+            "Radu: imaginea dispare fiindcă perceptul se confundă cu obiectul însuși"
+          ],
+          "correct": 0,
+          "explain": "Legea obiectualității: imaginea perceptivă e determinată de obiect hic et nunc, rămâne orientată spre el și dispare când el încetează să acționeze; totuși nu se confundă cu obiectul. Ce rămâne după aceea e reprezentarea, din Cap. 5 (Reprezentarea). Constanța privește variațiile obiectului prezent.",
+          "tag": "Legea obiectualității",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un fascicul de lumină slabă cade pe dosul palmei unui voluntar legat la ochi, care nu raportează nimic. Același fascicul, îndreptat spre ochi, produce o percepție clară. Ce caracteristică a stimulului explică diferența și ce determină ea?",
+          "opts": [
+            "Intensitatea operațională, care e mult mai mică la nivelul pielii decât al ochiului",
+            "Semnificația, care lipsește când stimulul ajunge la receptorii cutanați",
+            "Durata minimă, care nu e atinsă la nivelul receptorilor cutanați",
+            "Specificitatea, care determină și natura modală a procesului și a perceptului"
+          ],
+          "correct": 3,
+          "explain": "Specificitatea (modalitatea) face ca stimulul să impresioneze doar analizatorul specializat filogenetic pentru forma lui de energie; ea determină natura modală a procesului (analizatorul) și a perceptului (aspect cromatic, acustic etc.). Intensitatea și durata contează doar în cadrul analizatorului potrivit.",
+          "tag": "Specificitatea (modalitatea)",
+          "tip": "variabila",
+          "noutate": "nou",
+          "exemplu_nou": true
+        }
+      ]
+    }
+  ],
+  "harta": {
+    "centru": "Procesele senzoriale (II). Percepția",
+    "ramuri": [
+      {
+        "titlu": "Definirea percepției",
+        "noduri": [
+          {
+            "t": "Percepție vs senzație",
+            "d": "Percepția reflectă obiectul în unitatea însușirilor și părților lui; senzația redă însușiri izolate. De aceea percepția permite nu doar discriminări, ci și identificare și clasificare: răspunde la întrebarea „ce este acest obiect?”."
+          },
+          {
+            "t": "Definiția reflectorie",
+            "d": "Dominantă în manualele românești (Roșca, Popescu-Neveanu, Zlate): reflectare subiectivă nemijlocită, în formă de imagine, a obiectelor prezente. Accentul pe asemănarea imagine–obiect o face șubredă la auz, miros și gust, unde există doar corespondență designativă."
+          },
+          {
+            "t": "Definiția informațională",
+            "d": "Percepția e comunicare directă între subiect și lume, mediată de operații sintactice, semantice și pragmatice; imaginea e un model informațional izomorf sau homomorf al obiectului. Cele două definiții sunt complementare, dar cea informațională e mai generală și mai riguroasă."
+          },
+          {
+            "t": "Cele trei dimensiuni ale informației",
+            "d": "Perceptul, ca entitate informațională, se poate evalua obiectiv pe trei dimensiuni.",
+            "liste": [
+              {
+                "t": "Dimensiunile",
+                "el": [
+                  {
+                    "t": "Statistico-matematică",
+                    "d": "cantitatea de informație, Ii = log₂ Nx (Nx = numărul însușirilor); obiectele familiare cer mai puțină informație"
+                  },
+                  {
+                    "t": "Semantică",
+                    "d": "fidelitatea, relevanța și reprezentativitatea informației; deficitul ei duce la întârzieri și erori de identificare"
+                  },
+                  {
+                    "t": "Pragmatică",
+                    "d": "legătura cu motivația și scopurile: obiectul cunoscut prin valoarea lui pentru noi, nu doar așa cum este"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Model informațional, nu imagine",
+            "d": "Noțiunea de imagine s-a format pe văz și tact și sugerează o copie sau o fotografie; de aceea autorul preferă „model informațional” sau „cod perceptiv”. Percepția are o latură procesuală (dinamică) și una rezultativă (produsul final)."
+          },
+          {
+            "t": "Caracterul procesual",
+            "d": "La adult pare instantanee, dar durează 0,5–2 secunde; la sarcini dificile poate ajunge la zeci de minute sau poate rămâne nefinalizată (eșec sau răspuns eronat). De aici caracterul ei fazic."
+          }
+        ]
+      },
+      {
+        "titlu": "Fazele percepției: orientare, explorare, detecție",
+        "noduri": [
+          {
+            "t": "Cele șase faze",
+            "d": "Cercetările de laborator au evidențiat o succesiune de faze.",
+            "liste": [
+              {
+                "t": "În ordine",
+                "el": [
+                  "1. Orientarea",
+                  "2. Explorarea",
+                  "3. Detecția",
+                  "4. Discriminarea",
+                  "5. Identificarea",
+                  "6. Interpretarea"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Orientarea",
+            "d": "Acordarea aparatului de recepție după locul și natura sursei; e prima reacție la orice stimul și inhibă întâi activitatea curentă. În percepția deliberată i se adaugă setul și motivația.",
+            "liste": [
+              {
+                "t": "Cele două forme",
+                "el": [
+                  {
+                    "t": "Generalizată",
+                    "d": "facilitează transmisia oricărui input nou"
+                  },
+                  {
+                    "t": "Focalizată",
+                    "d": "filtru comutator: favorizează canalul solicitat, le reduce pe celelalte"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Explorarea",
+            "d": "Parcurgerea senzori-motorie a câmpului, pentru a găsi coordonatele stimulului; o asigură veriga motorie a fiecărui analizator.",
+            "liste": [
+              {
+                "t": "După reglaj",
+                "el": [
+                  {
+                    "t": "Spontan-haotică",
+                    "d": "fără program; la adult, rar, doar la obiecte cu totul noi"
+                  },
+                  {
+                    "t": "Selectiv-dirijată",
+                    "d": "program algoritmic sau euristic (ex. operatorii de la tablourile de comandă)"
+                  }
+                ]
+              },
+              {
+                "t": "După analizator",
+                "el": [
+                  {
+                    "t": "Spațială",
+                    "d": "văz și tact; inspecția simultană a mai multor elemente"
+                  },
+                  {
+                    "t": "Temporală",
+                    "d": "auz în primul rând, apoi gust și miros; câmp organizat serial"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Detecția și raportul semnal/zgomot",
+            "d": "Surprinderea existenței stimulului și extragerea lui din fond; răspunsul e „este un semnal”. Claritatea ei depinde de raportul semnal/zgomot (Swets), dar și de timpul de expunere, semnalele concurente, starea receptorului și motivație.",
+            "liste": [
+              {
+                "t": "Valori ale detecției",
+                "el": [
+                  {
+                    "t": "s/z < 1",
+                    "d": "semnalul e acoperit de zgomot"
+                  },
+                  {
+                    "t": "s/z = 1",
+                    "d": "incertitudine maximă: 50% erori în ambele sensuri"
+                  },
+                  {
+                    "t": "p = 0,55–0,60",
+                    "d": "detecție satisfăcătoare în sarcini obișnuite"
+                  },
+                  {
+                    "t": "p = 0,85–0,90 → 1",
+                    "d": "cerut în sarcini importante"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Timpul de detecție",
+            "d": "Intervalul dintre apariția semnalului și înregistrarea lui: cu cât e mai scurt, cu atât mai bine. Tdet = f(N, pa, Fp), unde pa = M/N (elementele cu însușirea căutată, raportate la toate elementele)."
+          },
+          {
+            "t": "Codurile discrete și analogice",
+            "d": "Semnalul detectat e codificat încă de la receptor. Codurile discrete vin din caracteristicile de impuls ale descărcărilor neuronale; cele analogice, din varierea amplitudinii și frecvenței unei microstructuri de stare stabilă, la joncțiunile neuronale (M. Golu)."
+          }
+        ]
+      },
+      {
+        "titlu": "Fazele percepției: discriminare, identificare, interpretare",
+        "tabel": {
+          "cap": [
+            "Criteriu",
+            "Identificare individuală",
+            "Identificare categorială"
+          ],
+          "randuri": [
+            [
+              "Etalonul",
+              "model individual",
+              "model categorial"
+            ],
+            [
+              "În prim-plan",
+              "însușirile proprii obiectului",
+              "însușirile comune clasei"
+            ],
+            [
+              "Devine fond",
+              "însușirile comune",
+              "însușirile individualizatoare"
+            ],
+            [
+              "Condiția",
+              "obiectul perceput anterior (recunoaștere)",
+              "includerea în clasă"
+            ],
+            [
+              "Exemplul siluetei",
+              "„e persoana cutare”",
+              "„e un om”"
+            ]
+          ]
+        },
+        "noduri": [
+          {
+            "t": "Discriminarea",
+            "d": "Informația ajunge pentru a desprinde obiectul de fond și a nu-l confunda cu altele: se stabilesc inegalități (A ≠ B, A > B). Condiția: diferența obiect–fond ≥ pragul diferențial (Lindsay și Norman). E mai ușoară când stimulii diferă pe mai multe dimensiuni."
+          },
+          {
+            "t": "Identificarea",
+            "d": "Determinările cantitative devin calitative, semantice: se răspunde la „ce este acesta?”. Se face prin testarea coincidenței dintre modelul actual și un model-etalon păstrat în memoria de lungă durată."
+          },
+          {
+            "t": "Etalon individual vs categorial",
+            "d": "Etalonul individual identifică obiectul singular (recunoaștere, doar pentru obiecte deja percepute); cel categorial îl include într-o clasă. Exemplul siluetei: om → sex → vârstă → „e persoana cutare”."
+          },
+          {
+            "t": "Funcția de compensare",
+            "d": "Când schemele sunt consolidate, identificarea e aproape automată, iar etaloanele reconstituie intern însușirile omise și le corectează pe cele greșite.",
+            "liste": [
+              {
+                "t": "Ce face posibil",
+                "el": [
+                  {
+                    "t": "Informație minimală",
+                    "d": "figuri lacunare, obiecte mascate, iluminat slab"
+                  },
+                  {
+                    "t": "Convenționalul",
+                    "d": "la cererea gândirii, includem în clasă obiecte care se abat de la etalon (cercul desenat de mână pe tablă)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Interpretarea",
+            "d": "Evaluarea importanței și utilității obiectului, prin raportare la motivație și scopuri; se încheie cu o judecată valorizatoare. Legăturile pot fi directe sau convenționale, stabilite prin consemne (semnele de circulație).",
+            "liste": [
+              {
+                "t": "Rezultatele judecății",
+                "el": [
+                  {
+                    "t": "Indiferent",
+                    "d": "percepția devine inutilă, atenția se mută pe alt obiect"
+                  },
+                  {
+                    "t": "Semnificație negativă",
+                    "d": "comportament de respingere sau de apărare"
+                  },
+                  {
+                    "t": "Semnificație pozitivă",
+                    "d": "„obiect de consum” sau „mijloc” pentru un scop"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Perceptul",
+            "d": "Produsul final: un model informațional imagistic sau figural-designativ, structurat spațio-temporal (configurațional sau serial) și logico-semantic, care permite diferențierea și identificarea obiectelor prezente."
+          }
+        ]
+      },
+      {
+        "titlu": "Variabilele obiectului",
+        "noduri": [
+          {
+            "t": "Interacțiunea a două mulțimi de variabile",
+            "d": "Percepția nu e nici efectul pasiv al stimulului, nici un act subiectiv independent. Postulatul metodologic: Py = f(Xi, Zk), interacțiunea variabilelor externe (stimul) cu cele interne (subiect)."
+          },
+          {
+            "t": "Specificitatea (modalitatea)",
+            "d": "Natura calitativă a stimulului, care impresionează doar analizatorul specializat filogenetic pentru acea formă de energie. Determină natura modală a procesului și a perceptului (cromatic, acustic, odorific etc.)."
+          },
+          {
+            "t": "Intensitatea reală vs operațională",
+            "d": "Intensitatea slabă, liminală, dă o imagine vagă și cere efort de atenție; cea optimă dă o percepție clară. Intensitatea reală e cea dată obiectiv; cea operațională e cea care stimulează efectiv și variază de la un subiect la altul și de la un moment la altul."
+          },
+          {
+            "t": "Durata stimulului",
+            "d": "Merge de la zecimi de secundă (percepția rapidă) la ore (supravegherea). Există o durată minimă și una maximă, peste care apar saturația, habituarea și oboseala. În laborator e variabila de bază: după ea se stabilesc tipul perceptiv mobil și cel inert."
+          },
+          {
+            "t": "Frecvența apariției",
+            "d": "Dă gradul de noutate sau de familiaritate al stimulului. Stimulii familiari sunt percepuți mai rapid și mai eficient, deci creșterea frecvenței e un procedeu practic de perfecționare a percepției."
+          },
+          {
+            "t": "Relația figură-fond",
+            "d": "Desprinderea elementului-obiect din câmp depinde de raportul lui de intensitate și pregnanță cu celelalte și de competența subiectului; un element mascat sau bruiat se percepe greu. Arată caracterul activ-selectiv al percepției."
+          },
+          {
+            "t": "Semnificația stimulului",
+            "d": "Calitatea obiectului de a corespunde expectațiilor, motivației sau scopurilor subiectului. Stimulii semnificativi sunt percepuți superior celor indiferenți, deci e util să conferim obiectului o semnificație, imediată sau de perspectivă."
+          }
+        ]
+      },
+      {
+        "titlu": "Variabilele subiectului",
+        "noduri": [
+          {
+            "t": "Inventarul variabilelor-subiect",
+            "d": "Subiectul nu e o placă fotografică sau o tabula rasa. Influențele sunt individuale (fiecare variabilă) și de interacțiune (mai multe conjugate), la fel de frecvente și de importante.",
+            "liste": [
+              {
+                "t": "Variabilele luate în calcul",
+                "el": [
+                  "vârsta",
+                  "sexul",
+                  "tipul de personalitate",
+                  "stările motivaționale",
+                  "stările afective",
+                  "starea atenției",
+                  "starea memoriei",
+                  "experiența perceptivă anterioară",
+                  "starea psihofiziologică generală",
+                  "starea analizatorilor",
+                  "setul și expectația"
+                ]
+              },
+              {
+                "t": "Două variabile de fond",
+                "el": [
+                  {
+                    "t": "Starea psihofiziologică generală",
+                    "d": "oboseala, anxietatea, boala o perturbă; halucinații în schizofrenie sau isterie; ebrietatea și drogurile"
+                  },
+                  {
+                    "t": "Starea analizatorului",
+                    "d": "lezarea nervului optic la un ochi strică aprecierea adâncimii (efect binocular), în ciuda compensării prin experiență"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Vârsta: trei segmente",
+            "d": "Efectele ei diferă pe cele trei segmente ale curbei evolutive.",
+            "liste": [
+              {
+                "t": "Segmentele",
+                "el": [
+                  {
+                    "t": "Ascendent",
+                    "d": "transformări antientropice: mecanisme secundare, logico-operaționale"
+                  },
+                  {
+                    "t": "Stabilitate optimă",
+                    "d": "consolidarea achizițiilor, funcționarea cea mai bună"
+                  },
+                  {
+                    "t": "Descendent",
+                    "d": "transformări involutive, entropice: praguri și timpi mai mari"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Sexul",
+            "d": "Mai puțin relevant decât vârsta, dar pregnant: femeile sunt mai rapide la stimulii sonori și cromatici; bărbații rezolvă mai eficient sarcinile spațiale și de evaluare metrică."
+          },
+          {
+            "t": "Stilul cognitiv analitic vs sintetic",
+            "d": "Tipul de personalitate privit ca stil cognitiv (al doilea aspect, deschiderea comunicațională, nu e dezvoltat).",
+            "liste": [
+              {
+                "t": "Cele două stiluri",
+                "el": [
+                  {
+                    "t": "Analitic",
+                    "d": "centrat pe detalii; la identificare cere mai multă informație și mai mult timp"
+                  },
+                  {
+                    "t": "Sintetic",
+                    "d": "centrat pe configurația globală; mai bun la probe slab structurate, lacunare, cu figuri mascate"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Motivația și dispoziția afectivă",
+            "d": "O trebuință actualizată creează o predispoziție selectivă spre un obiect. Dispoziția afectivă de fond e o constantă a personalității; o emoție puternică (teama noaptea în pădure) poate schimba radical perceptul.",
+            "liste": [
+              {
+                "t": "Tipurile după dispoziție",
+                "el": [
+                  {
+                    "t": "Realist",
+                    "d": "cea mai mare obiectivitate a perceptului"
+                  },
+                  {
+                    "t": "Optimist",
+                    "d": "evaluare în hiper, supraestimarea însușirilor pozitive"
+                  },
+                  {
+                    "t": "Pesimist",
+                    "d": "evaluare în hipo, accentuarea însușirilor negative"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Starea atenției",
+            "d": "Condiție bazală a percepției: în absența psihică sau în stupoare, comunicarea senzorială cu lumea e blocată.",
+            "liste": [
+              {
+                "t": "Formele implicate",
+                "el": [
+                  {
+                    "t": "Atenția involuntară",
+                    "d": "reacția de orientare („se întâmplă”) la nou și la schimbare"
+                  },
+                  {
+                    "t": "Atenția voluntară",
+                    "d": "necesară la obiectele obișnuite, neinteresante în sine"
+                  },
+                  {
+                    "t": "Spiritul de observație",
+                    "d": "forma superioară a percepției: schemă a atenției voluntare de lungă durată, devenită trăsătură a personalității"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Memoria și experiența anterioară",
+            "d": "Memoria intervine în două feluri; experiența anterioară are două laturi. Efectul familiarității crește cu complexitatea obiectului.",
+            "liste": [
+              {
+                "t": "Rolurile memoriei",
+                "el": [
+                  {
+                    "t": "Memoria senzorială primară",
+                    "d": "păstrează secvențele în ordinea transmisiei; fără ea, senzații izolate"
+                  },
+                  {
+                    "t": "Modelele-etalon",
+                    "d": "permit identificarea și recunoașterea; fără ele, agnozii"
+                  }
+                ]
+              },
+              {
+                "t": "Laturile experienței",
+                "el": [
+                  {
+                    "t": "Schemele logico-operaționale",
+                    "d": "obiectul permanent spre luna a 8-a; complexele senzori-motorii la 3 ani"
+                  },
+                  {
+                    "t": "Volumul și diversitatea perceptelor",
+                    "d": "obiecte familiare, moderat frecvente, nefamiliare"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Setul și expectația",
+            "d": "Variabila cea mai studiată, uneori considerată determinantul principal al perceptului. Teoria setului (1945–1960: Boring, Allport, Gibson, Carmichael, Uznadze, Fraisse) afirmă caracterul activ și anticipativ al comportamentului: între stimul și răspuns stă o stare de pregătire."
+          }
+        ]
+      },
+      {
+        "titlu": "Legile asociației și ale genezei structurilor",
+        "noduri": [
+          {
+            "t": "Legile asociației",
+            "d": "Legi generale, valabile în orice modalitate. Înaintea structurii emergente există o grupare asociativă. Nici gestaltiștii nu le-au respins: Köhler le vedea ca premise sau verigi intermediare ale organizării.",
+            "liste": [
+              {
+                "t": "Tipurile de asociație",
+                "el": [
+                  {
+                    "t": "Similitudine",
+                    "d": "elementele asemănătoare dau mai repede o structură"
+                  },
+                  {
+                    "t": "Contrast",
+                    "d": "elementele contrastante intră în aceeași structură"
+                  },
+                  {
+                    "t": "Contiguitate",
+                    "d": "elementele apropiate în spațiu sau timp se grupează"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Structuralismul genetic (Piaget)",
+            "d": "Cursul prezintă, sub titlul legilor gestaltului, legile genezei structurilor ale lui Piaget. Structuralismul genetic arată formarea treptată a structurilor; i se opune structuralismul imanentist al gestaltismului clasic."
+          },
+          {
+            "t": "Diferențierea stadială",
+            "d": "Structurile trec de la stări amorfe, difuze, la stări diferențiate și individualizate, de la scheme deschise la scheme închise, stabile (vizibil în primii 2–3 ani). Primul semn: schema obiectului permanent."
+          },
+          {
+            "t": "Centrare-decentrare",
+            "d": "Întâi, explorarea fixează un element, care e supraestimat, iar cele periferice sunt subestimate: apar efectele de câmp. Apoi decentrarea compară criterial toate elementele și corectează aceste efecte. La obiectele noi, se trece din nou prin faza centrării."
+          },
+          {
+            "t": "Acomodare-asimilare",
+            "d": "Raportul dintre transformarea și conservarea schemelor. În primii 3–5 ani predomină acomodarea (schema se modifică după obiect); apoi schema consolidată asimilează obiecte asemănătoare și dă categorialitate. O asimilare prea puternică produce „false identificări”."
+          },
+          {
+            "t": "Coordonarea transformărilor",
+            "d": "Codificările, recodificările, descompunerile și recompunerile se coordonează orizontal (același nivel) și vertical (între niveluri), serial (limbaj, muzică) sau simultan (însușiri spațiale). Rezultatul e schema perceptivă; percepția devine componentă a inteligenței (schemele senzori-motorii)."
+          }
+        ]
+      },
+      {
+        "titlu": "Legile percepției optime",
+        "noduri": [
+          {
+            "t": "Legea integralității",
+            "d": "Perceptul are individualitate și emergență proprii, ireductibile la suma senzațiilor. Exemplul culorii: senzația redă tonul, percepția redă unitar tonul, saturația și luminozitatea. Percepția devine o structură închisă, autoreglabilă."
+          },
+          {
+            "t": "Integrarea intermodală",
+            "d": "Modele plurimodale, de complexitate mai mare, realizate cortical de zonele asociative terțiare, care colectează de la zonele secundare.",
+            "liste": [
+              {
+                "t": "Cele două transformări",
+                "el": [
+                  {
+                    "t": "Comprimarea",
+                    "d": "homomorfă, a codurilor modale într-un cod de rang superior"
+                  },
+                  {
+                    "t": "Relaționarea discursivă",
+                    "d": "o entitate nouă: acțiunea se leagă de o clasă de obiecte (universalizarea practicabilității)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Legea selectivității",
+            "d": "Capacitatea analizatorilor e limitată (vizualul preia a milioana parte din informație), deci selecția e impusă. Fără un scop, figura o impun elementele mai puternice, mai neobișnuite; cu un set, factorii psihologici (persoana căutată în mulțime, instrumentul urmărit în orchestră)."
+          },
+          {
+            "t": "Legea semnificației",
+            "d": "Percepția reflectă obiectul și din perspectiva utilității lui; obiectele sunt semnificative sau indiferente, dar departajarea nu e absolută (coaja de pâine uscată pentru cel flămând)."
+          },
+          {
+            "t": "Legea constanței",
+            "d": "Imaginea rămâne stabilă când variază însușirile secundare sau contextul. Apare în jurul vârstei de 2–6 ani (Piaget), iar consolidarea mai cere încă pe atât. Imaginea-etalon corectează input-ul.",
+            "liste": [
+              {
+                "t": "Constanțe tipice",
+                "el": [
+                  {
+                    "t": "Mărimea",
+                    "d": "imaginea retiniană scade peste 2 m, dar mărimea percepută rămâne constantă până la 50–100 m"
+                  },
+                  {
+                    "t": "Forma și culoarea",
+                    "d": "celelalte constanțe vizuale pregnante"
+                  },
+                  {
+                    "t": "Auditive",
+                    "d": "structurile melodice și timbrul vocilor apropiate"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Legea obiectualității",
+            "d": "Percepția se proiectează asupra obiectului și deschide conștiința spre lumea externă. Imaginea nu se confundă cu obiectul; e determinată hic et nunc și dispare când obiectul încetează să acționeze. Criteriul obiectualității: reușita acțiunilor cu obiectele percepute."
+          }
+        ]
+      },
+      {
+        "titlu": "Efectele de câmp și iluziile",
+        "noduri": [
+          {
+            "t": "Efectele de câmp",
+            "d": "Abateri de la realitate prin inducție negativă și contrast între elementele stimulului: unele sunt supraestimate, altele subestimate. Au la bază mai ales legea raporturilor de intensitate (ex. iluzia Müller-Lyer, desenată la „Iluziile optico-geometrice”)."
+          },
+          {
+            "t": "Efecte de câmp în alte modalități",
+            "d": "Efectele de câmp nu țin doar de văz.",
+            "liste": [
+              {
+                "t": "Exemplele cursului",
+                "el": [
+                  {
+                    "t": "Auditive",
+                    "d": "contrastul de înălțime și intensitate, mascarea"
+                  },
+                  {
+                    "t": "Kinestezico-tactile",
+                    "d": "lungimi supra- sau subestimate după perceperea activă sau pasivă"
+                  },
+                  {
+                    "t": "Gustative",
+                    "d": "acrul accentuat după dulce, săratul după dulce și amar"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Originea ontogenetică",
+            "d": "Efectele de câmp caracterizează etapele timpurii: între 2 ani și jumătate și 3 ani domină centrările unilaterale (Piaget). După 3 ani, percepția se așază pe mecanisme logice și le compensează (decentrarea)."
+          },
+          {
+            "t": "Iluzii vs halucinații și agnozii",
+            "d": "Iluziile sunt mai ales efectul subiectiv al efectelor de câmp: modifică în hiper sau hipo părți ale obiectului, dar nu duc la confundarea sau falsa recunoaștere a lui, ca halucinațiile și agnoziile (patologice). Se corectează prin măsurători sau gândire și scad cu vârsta."
+          },
+          {
+            "t": "Iluziile de formă și de mărime",
+            "d": "Cele mai pregnante sunt vizuale: de formă, mărime și mișcare. La mărime, obiectul mai mare pare și mai mare, cel mic și mai mic (omul înalt lângă cel scund).",
+            "liste": [
+              {
+                "t": "Iluziile de formă",
+                "el": [
+                  {
+                    "t": "De dedublare",
+                    "d": "mirajul: imaginea ireală sub cea reală, răsturnată (inferior) sau deasupra ei (superior)"
+                  },
+                  {
+                    "t": "De modificare",
+                    "d": "bagheta din apă pare frântă la suprafață"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Iluziile optico-geometrice",
+            "d": "Cele mai potrivite pentru demonstrații experimentale.",
+            "liste": [
+              {
+                "t": "Exemplele cursului",
+                "el": [
+                  "Müller-Lyer",
+                  "Poggendorff",
+                  "cubul lui Necker",
+                  "pătratul înscris în cerc",
+                  "perspectiva",
+                  "Zöllner",
+                  "obiectele imposibile",
+                  "spirala lui Plateau (autocinetică)"
+                ]
+              }
+            ],
+            "figuri": [
+              {
+                "titlu": "Iluzia Müller-Lyer (efect de câmp global)",
+                "nota": "Unghiurile deschise spre exterior „dilată” dreapta A; cele deschise spre interior o „comprimă” pe B. Desen refăcut după descrierea din manual (figura 7 lipsește din text).",
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 156\" role=\"img\" aria-label=\"Iluzia Müller-Lyer: două drepte egale, una cu aripioare deschise spre exterior, cealaltă cu aripioare deschise spre interior\" font-family=\"Georgia, serif\" font-size=\"13\"><line x1=\"80.0\" y1=\"22.0\" x2=\"80.0\" y2=\"132.0\" stroke=\"#b9b0a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"240.0\" y1=\"22.0\" x2=\"240.0\" y2=\"132.0\" stroke=\"#b9b0a0\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"80.0\" y1=\"48.0\" x2=\"240.0\" y2=\"48.0\" stroke=\"#2a78d6\" stroke-width=\"2.2\"/><line x1=\"80.0\" y1=\"48.0\" x2=\"62.0\" y2=\"36.0\" stroke=\"#2a78d6\" stroke-width=\"2.2\"/><line x1=\"80.0\" y1=\"48.0\" x2=\"62.0\" y2=\"60.0\" stroke=\"#2a78d6\" stroke-width=\"2.2\"/><line x1=\"240.0\" y1=\"48.0\" x2=\"258.0\" y2=\"36.0\" stroke=\"#2a78d6\" stroke-width=\"2.2\"/><line x1=\"240.0\" y1=\"48.0\" x2=\"258.0\" y2=\"60.0\" stroke=\"#2a78d6\" stroke-width=\"2.2\"/><line x1=\"80.0\" y1=\"104.0\" x2=\"240.0\" y2=\"104.0\" stroke=\"#eb6834\" stroke-width=\"2.2\"/><line x1=\"80.0\" y1=\"104.0\" x2=\"98.0\" y2=\"92.0\" stroke=\"#eb6834\" stroke-width=\"2.2\"/><line x1=\"80.0\" y1=\"104.0\" x2=\"98.0\" y2=\"116.0\" stroke=\"#eb6834\" stroke-width=\"2.2\"/><line x1=\"240.0\" y1=\"104.0\" x2=\"222.0\" y2=\"92.0\" stroke=\"#eb6834\" stroke-width=\"2.2\"/><line x1=\"240.0\" y1=\"104.0\" x2=\"222.0\" y2=\"116.0\" stroke=\"#eb6834\" stroke-width=\"2.2\"/><text x=\"30.0\" y=\"52.0\" text-anchor=\"middle\" fill=\"#2a78d6\" font-size=\"12.0\">A</text><text x=\"30.0\" y=\"108.0\" text-anchor=\"middle\" fill=\"#eb6834\" font-size=\"12.0\">B</text><text x=\"160.0\" y=\"72.0\" text-anchor=\"middle\" fill=\"#2a78d6\" font-size=\"10.8\">pare mai lungă</text><text x=\"160.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#eb6834\" font-size=\"10.8\">pare mai scurtă</text><text x=\"160.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#6b6760\" font-size=\"10.2\">liniile punctate: capetele coincid, A = B</text></svg>"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

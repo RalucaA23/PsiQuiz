@@ -1,0 +1,1212 @@
+{
+  "schema": "quiz-capitol-v3",
+  "capitol": 5,
+  "titlu": "Reprezentarea",
+  "sursa": "Manual UTM, Unitatea 5, pp. 98–105",
+  "runde": [
+    {
+      "id": "1",
+      "eticheta": "Runda 1 · Bază",
+      "titlu": "Runda 1 — Concepte de bază",
+      "desc": "Teorie: concepte, deosebiri, condiții și proprietăți, în întrebări directe.",
+      "intrebari": [
+        {
+          "q": "Din ce surse provin, deopotrivă, reprezentarea-produs și reprezentarea-proces?",
+          "opts": [
+            "Din percepția actuală și din memoria de scurtă durată",
+            "Din gândire și din memoria de lungă durată",
+            "Din memoria de lungă durată și din imaginație",
+            "Din imaginație și din percepția actuală"
+          ],
+          "correct": 2,
+          "explain": "Cursul dă aceleași două surse pentru produs și proces: memoria de lungă durată (care păstrează și reactualizează informația structurată inițial în imaginile perceptive) și imaginația. Percepția actuală e tocmai ce lipsește în reprezentare, iar gândirea e un proces vecin, nu o sursă.",
+          "tag": "Sursele: memoria și imaginația",
+          "tip": "concept",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "Potrivit ipotezei cognitiviste din 1956, din ce face parte integrantă reprezentarea?",
+          "opts": [
+            "Din memorie, ca păstrare a urmelor perceptive",
+            "Din inteligență, ca procesare și operare cu simboluri",
+            "Din imaginație, ca recombinare a imaginilor vechi",
+            "Din percepție, ca prelungire a imaginii prezente"
+          ],
+          "correct": 1,
+          "explain": "Cercetătorii în inteligență artificială (Simon, Chomsky, Minsky, McCarthy) au propus că reprezentarea e parte integrantă a inteligenței și poate fi interpretată ca operare cu simboluri. Memoria și imaginația sunt sursele reprezentării în viziunea clasică, nu ideea nouă a cognitivismului.",
+          "tag": "Ipoteza cognitivistă (1956)",
+          "tip": "model",
+          "noutate": "nou"
+        },
+        {
+          "q": "Prin ce devine un element simbol, în ipoteza cognitivistă a reprezentării?",
+          "opts": [
+            "Prin faptul că reprezintă ce i s-a pus în corespondență",
+            "Prin faptul că e un cuvânt cu un înțeles convențional",
+            "Prin faptul că poartă o încărcătură afectivă colectivă",
+            "Prin faptul că păstrează forma intuitivă a obiectului real"
+          ],
+          "correct": 0,
+          "explain": "Simbolul e un element (sau o mulțime de elemente) care reprezintă ceea ce i s-a pus în corespondență; nu trebuie să fie un cuvânt și nici să semene cu obiectul. Încărcătura afectivă colectivă ține de alt sens al cuvântului (arhetipurile lui Jung, din Cap. 2 (Psihicul uman. Caracterizare generală)).",
+          "tag": "Simbolul",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce face ca procesul și produsul reprezentațional să se asocieze cu intenționalitatea, în viziunea cognitivistă?",
+          "opts": [
+            "Producerea voluntară a imaginii, la cererea subiectului",
+            "Conștientizarea legăturii dintre simbol și ce desemnează",
+            "Încărcătura afectiv-motivațională a obiectului reprezentat",
+            "Integrarea imaginii în schema unei acțiuni aflate în curs"
+          ],
+          "correct": 1,
+          "explain": "Intenționalitatea vine din faptul că subiectul știe că simbolul stă pentru altceva. Producerea voluntară, semnificația motivațională și integrarea într-o acțiune sunt condiții ale stabilității reprezentării, nu ale intenționalității ei.",
+          "tag": "Corespondența conștientizată și intenționalitatea",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce rezultă din prelucrarea imaginilor singular-situaționale, în formarea reprezentărilor?",
+          "opts": [
+            "O imagine selectivă, cu însușirile semnificative și frecvente",
+            "O imagine completă, care păstrează toate detaliile percepției",
+            "O noțiune abstractă, desprinsă de suportul ei intuitiv",
+            "O imagine nouă, care combină elemente din obiecte diferite"
+          ],
+          "correct": 0,
+          "explain": "Fie spontan, fie prin învățare, imaginile singulare sunt prelucrate până rezultă o imagine selectivă generalizată. Ea nu păstrează toate detaliile (completitudinea e mai mică decât la percepție) și nu devine noțiune: rămâne intuitivă. Combinarea de elemente noi ține de imaginație.",
+          "tag": "Imaginea selectivă generalizată",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce prelucrează și filtrează conținutul reprezentării chiar când aceasta se formează neintenționat?",
+          "opts": [
+            "Pragurile senzoriale și adaptarea analizatorilor implicați",
+            "Memoria de scurtă durată și fluctuațiile atenției involuntare",
+            "Limbajul interior și operațiile logice ale gândirii verbale",
+            "Experiența anterioară și stările afectiv-motivaționale"
+          ],
+          "correct": 3,
+          "explain": "Formarea reprezentării e activă și selectivă: structurile experienței cognitive anterioare și stările afectiv-motivaționale filtrează conținutul și când nu ne propunem să-l reținem. Pragurile și adaptarea țin de senzație (Cap. 3 (Procesele senzoriale (I). Senzația)).",
+          "tag": "Caracterul activ și selectiv",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Prin ce se apropie reprezentările memoriei de percepție și prin ce de gândire?",
+          "opts": [
+            "De percepție prin mecanismele operatorii, de gândire prin conținutul intuitiv",
+            "De percepție prin obiectul prezent, de gândire prin simbolurile verbale",
+            "De percepție prin legătura directă, de gândire prin caracterul abstract",
+            "De percepție prin conținutul intuitiv, de gândire prin mecanismele operatorii"
+          ],
+          "correct": 3,
+          "explain": "Prin conținut (obiecte reale, caracter intuitiv), reprezentarea ține de percepție; prin operații și criterii de selecție-grupare (relevanță, comunalitate), se apropie de gândire. Obiectul prezent și legătura directă sunt tocmai ce o deosebește de percepție.",
+          "tag": "Aproape de gândire: mecanismele",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Pe axa calității semantice, ce reprezentări se intersectează cu percepțiile?",
+          "opts": [
+            "Reprezentările slab relevante",
+            "Reprezentările individuale",
+            "Reprezentările înalt relevante",
+            "Reprezentările de specie"
+          ],
+          "correct": 0,
+          "explain": "Pe axa relevanței, reprezentările înalt relevante se apropie de noțiuni, iar cele slab relevante se intersectează cu percepțiile. Individuale și de specie sunt trepte pe cealaltă axă, a generalității.",
+          "tag": "Axele de ierarhizare",
+          "tip": "structura",
+          "noutate": "nou"
+        },
+        {
+          "q": "Care dintre factori NU se numără printre determinanții intensității unei reprezentări?",
+          "opts": [
+            "Numărul contactelor perceptive anterioare cu obiectul",
+            "Frecvența cu care imaginea a fost reactualizată",
+            "Predispoziția imagistică individuală a subiectului",
+            "Diversitatea situațiilor în care a fost întâlnit obiectul"
+          ],
+          "correct": 3,
+          "explain": "Intensitatea depinde de fixarea în memoria de lungă durată, de numărul contactelor perceptive, de frecvența actualizării și de predispoziția imagistică a persoanei. Diversitatea situațiilor determină gradul de generalitate.",
+          "tag": "Determinanții intensității",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Cât durează, de regulă, menținerea unei reprezentări în câmpul clar al conștiinței?",
+          "opts": [
+            "Cât timp obiectul rămâne în câmpul senzorial",
+            "Secunde sau fracțiuni de secundă",
+            "Câteva minute, ca memoria de scurtă durată",
+            "Cât timp subiectul își fixează atenția pe ea"
+          ],
+          "correct": 1,
+          "explain": "Reprezentarea e relativ instabilă: e dislocată repede de alte reprezentări sau de impresiile senzoriale actuale, oricât de dorit ar fi obiectul. Durata „cât acționează obiectul” e a percepției; minutele sunt durata memoriei de scurtă durată din Cap. 8 (Memoria).",
+          "tag": "Stabilitatea",
+          "tip": "fenomen",
+          "noutate": "nou"
+        },
+        {
+          "q": "După raportul mobilitate–inerție, la ce persoane reprezentările se mențin mai mult?",
+          "opts": [
+            "La cele de tip mobil",
+            "La cele cu stil formal-abstract",
+            "La cele de tip inert",
+            "La cele cu memorie verbal-abstractă"
+          ],
+          "correct": 2,
+          "explain": "La tipul mobil stabilitatea reprezentărilor e mai mică decât la tipul inert. Stilul formal-abstract scade stabilitatea (o crește cel intuitiv-imagistic), iar memoria verbal-abstractă ține de completitudine.",
+          "tag": "Stabilitatea: condiții legate de persoană",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "După modul de producere, ce reprezentări sunt mai puțin stabile?",
+          "opts": [
+            "Cele produse intenționat, voluntar",
+            "Cele care apar spontan, involuntar",
+            "Cele integrate în schema unei acțiuni",
+            "Cele legate de obiecte familiare"
+          ],
+          "correct": 1,
+          "explain": "Reprezentările actualizate spontan se mențin mai puțin decât cele voluntare. Integrarea într-o acțiune și familiaritatea obiectului cresc, ambele, stabilitatea.",
+          "tag": "Stabilitatea: condiții legate de obiect",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce condiționează, în principiu, gradul de completitudine al unei reprezentări?",
+          "opts": [
+            "Tipul dominant de memorie și familiaritatea obiectului",
+            "Numărul contactelor perceptive și frecvența actualizării",
+            "Diversitatea situațiilor și numărul cazurilor întâlnite",
+            "Tipul nervos și capacitatea de autoreglare voluntară"
+          ],
+          "correct": 0,
+          "explain": "Completitudinea e mai mare când predomină memoria intuitiv-imagistică și când obiectul e familiar. Celelalte perechi țin de alte proprietăți: contactele și actualizarea de intensitate, diversitatea cazurilor de generalitate, tipul nervos și autoreglarea de stabilitate.",
+          "tag": "Condițiile completitudinii",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Care proprietate deosebește și distanțează cel mai mult reprezentarea de percepție?",
+          "opts": [
+            "Gradul de relevanță",
+            "Caracterul legăturii designative",
+            "Gradul de generalitate",
+            "Gradul de completitudine"
+          ],
+          "correct": 2,
+          "explain": "Cursul numește explicit generalitatea drept dimensiunea care distanțează cel mai mult reprezentarea de percepție: reține însușirile repetabile și comune ale mai multor cazuri. Legătura designativă e „foarte importantă pentru definire”, dar nu e numită ca deosebirea cea mai mare.",
+          "tag": "Gradul de generalitate",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "În legătura designativă mijlocită, cărei realități i se aplică transformările?",
+          "opts": [
+            "Obiectului real, prezent și activ în câmpul senzorial",
+            "Noțiunii obiectului, așa cum a fost formulată verbal",
+            "Imaginii perceptive a obiectului, păstrate în memorie",
+            "Simbolului convențional care numește obiectul absent"
+          ],
+          "correct": 2,
+          "explain": "Legătura mijlocită (a reprezentării și, mai mult, a gândirii) constă din transformări aplicate nu obiectului real, ci imaginii lui perceptive păstrate în memorie. Obiectul prezent ține de legătura directă a percepției.",
+          "tag": "Legătura indirectă (mijlocită)",
+          "tip": "concept",
+          "noutate": "nou"
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "De ce sunt reprezentările vizuale cele mai bine structurate și delimitate?",
+          "opts": [
+            "Analizatorul vizual unifică întreaga experiență senzorială",
+            "Analizatorul vizual are cele mai mici praguri diferențiale",
+            "Imaginile vizuale se fixează cel mai durabil în memoria de lungă durată",
+            "Văzul redă simultan forma, culoarea și poziția obiectelor"
+          ],
+          "correct": 0,
+          "explain": "Cursul explică primatul reprezentărilor vizuale (forme, spațialitate, topografie) prin rolul analizatorului vizual de mecanism integrator, unificator al experienței senzoriale. Pragurile și durabilitatea fixării nu sunt invocate.",
+          "tag": "După modalitatea senzorială",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Care proprietate a reprezentărilor are o funcție de sistematizare-ierarhizare?",
+          "opts": [
+            "Generalitatea, care leagă polii individual și general",
+            "Relevanța, care ordonează reprezentările după semnificație",
+            "Completitudinea, care le ordonează după volumul de informație",
+            "Stabilitatea, care le ordonează după durata menținerii"
+          ],
+          "correct": 0,
+          "explain": "Pe baza generalității, reprezentările se organizează într-un sistem unitar, cu activitate în circuit închis între individual și general; de aici finalitatea cognitivă proprie și coerența logică. Relevanța și completitudinea au și ele niveluri, dar textul nu le dă funcția de sistematizare.",
+          "tag": "Funcția de sistematizare",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce s-ar întâmpla dacă obiectul reprezentat ar fi plasat în sfera percepției actuale?",
+          "opts": [
+            "Reprezentarea ar deveni o iluzie perceptivă",
+            "Reprezentarea s-ar transforma în percepție",
+            "Reprezentarea ar trece în imaginație",
+            "Reprezentarea ar trece în halucinație"
+          ],
+          "correct": 3,
+          "explain": "Reprezentarea recunoaște obiectul absent și îl raportează la experiența trecută sau viitoare; plasat în percepția actuală, ar deveni halucinație. Iluzia, din Cap. 4 (Procesele senzoriale (II). Percepția), deformează un obiect prezent.",
+          "tag": "Reprezentare vs halucinație",
+          "tip": "fenomen",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "Ce variabilă individuală, alături de cele obiective, influențează intensitatea reprezentării?",
+          "opts": [
+            "Capacitatea de autoreglare voluntară a subiectului",
+            "Sensibilitatea și predispoziția imagistică a subiectului",
+            "Stilul cognitiv, intuitiv sau formal-abstract, al subiectului",
+            "Tipul de memorie dominant al subiectului"
+          ],
+          "correct": 1,
+          "explain": "Cursul adaugă variabilei obiective o variabilă individuală (notată y): nivelul de sensibilitate și predispoziție imagistică; valorile mari dau reprezentări vii. Autoreglarea și stilul cognitiv țin de stabilitate, tipul de memorie de completitudine.",
+          "tag": "Determinanții intensității",
+          "tip": "variabila",
+          "noutate": "nou"
+        },
+        {
+          "q": "Prin ce se deosebesc reprezentările dinamice de cele statice?",
+          "opts": [
+            "Redau mișcarea propriului corp, nu forma obiectelor externe",
+            "Se produc spontan, fără intenția subiectului",
+            "Redau obiectul într-o succesiune ordonată de poziții",
+            "Cuprind mai multe obiecte sau mai multe dimensiuni deodată"
+          ],
+          "correct": 2,
+          "explain": "Reprezentarea dinamică e o serie ordonată de transformări, fiecare stare decurgând din cea anterioară. Mișcarea propriului corp definește reprezentările kinestezice, apariția spontană pe cele involuntare, iar mai multe obiecte sau dimensiuni pe cele complexe — alte criterii.",
+          "tag": "Reprezentări statice vs dinamice",
+          "tip": "concept",
+          "noutate": "nou"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "eticheta": "Runda 2 · Aplicații",
+      "titlu": "Runda 2 — Situații și raționament",
+      "desc": "Situații descrise: recunoști proprietatea, condiția sau tipul de reprezentare.",
+      "intrebari": [
+        {
+          "q": "Ana își evocă, în tren, bucătăria bunicii: vede perdelele și masa, dar după câteva clipe imaginea dispare, când trenul intră într-o gară zgomotoasă și plină de lume. Ce explică dispariția rapidă?",
+          "opts": [
+            "Urma din memoria de lungă durată s-a șters treptat",
+            "Analizatorul vizual s-a adaptat la stimularea prelungită",
+            "Imaginea evocată avea un grad scăzut de completitudine",
+            "Dislocarea imaginii de impresiile senzoriale actuale"
+          ],
+          "correct": 3,
+          "explain": "Reprezentarea durează secunde și e dislocată ușor de alte reprezentări sau de impresiile senzoriale actuale (aici, gara). Ștergerea urmei ar însemna uitare, iar adaptarea privește un stimul care acționează efectiv asupra analizatorului (Cap. 3 (Procesele senzoriale (I). Senzația)).",
+          "tag": "Stabilitatea",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Mihai a trecut zilnic, ani la rând, prin piața orașului și se gândește des la ea; Ioana a văzut-o de două ori, acum cinci ani, și n-a mai evocat-o. Amândurora piața le e indiferentă. Rugați s-o evoce, Mihai are o imagine vie, cu contururi clare. Ce explică diferența?",
+          "opts": [
+            "Diversitatea situațiilor și numărul cazurilor individuale",
+            "Numărul contactelor perceptive și frecvența reactualizării",
+            "Semnificația motivațională a pieței pentru fiecare dintre ei",
+            "Producerea voluntară a imaginii, la cererea cuiva"
+          ],
+          "correct": 1,
+          "explain": "Vivacitatea și claritatea contururilor arată intensitatea, care crește cu numărul contactelor perceptive și cu frecvența actualizării. Diversitatea cazurilor determină generalitatea; semnificația e egală, iar evocarea e voluntară la amândoi, deci nu pot explica diferența.",
+          "tag": "Determinanții intensității",
+          "tip": "variabila",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Doi frați au crescut cu același tablou în sufragerie, l-au văzut la fel de des și și-l amintesc la fel de rar. Radu îl evocă viu, ca și cum l-ar privi; Sorin, palid și estompat. Ce poate explica diferența?",
+          "opts": [
+            "Predispoziția imagistică diferită a fiecăruia",
+            "Stilul cognitiv diferit, intuitiv sau formal-abstract",
+            "Tipul de memorie dominant, imagistică sau verbală",
+            "Tipul nervos diferit, mobil sau inert"
+          ],
+          "correct": 0,
+          "explain": "Când variabilele obiective (contacte, actualizare) sunt egale, intensitatea mai depinde de variabila individuală: sensibilitatea și predispoziția imagistică. Stilul cognitiv și tipul nervos influențează stabilitatea (cât se menține imaginea), iar tipul de memorie completitudinea (câte detalii are).",
+          "tag": "Determinanții intensității",
+          "tip": "variabila",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Înaintea unei curse, un pilot de raliu parcurge voit, în minte, fiecare viraj, ca parte a planului de manevre. Seara, aceeași imagine a unui viraj îi apare fără să vrea, cât citește, și se pierde imediat. Ce explică faptul că dimineața imaginea se menține mai mult?",
+          "opts": [
+            "Familiaritatea traseului și semnificația lui motivațională",
+            "Tipul nervos și stilul cognitiv al pilotului",
+            "Producerea voluntară și includerea ei într-o acțiune",
+            "Numărul contactelor perceptive și frecvența actualizării"
+          ],
+          "correct": 2,
+          "explain": "Între cele două momente se schimbă doar modul de producere (voluntar vs spontan) și locul imaginii în activitate (integrată în planul cursei vs izolată). Familiaritatea, trăsăturile pilotului și istoria contactelor sunt aceleași, deci nu pot explica diferența.",
+          "tag": "Stabilitatea: condiții legate de obiect",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Irina gândește aproape numai în formule și scheme abstracte și trece repede de la o activitate la alta; Dana gândește în imagini concrete și rămâne mult timp „prinsă” de o idee. Amândouă își reprezintă holul facultății, la fel de cunoscut. Care va menține imaginea mai mult?",
+          "opts": [
+            "Irina, prin stilul formal și tipul nervos mobil",
+            "Dana, prin stilul intuitiv și tipul nervos inert",
+            "Irina, pentru că tipul mobil reactualizează imaginea mai ușor",
+            "La fel de mult, pentru că holul le e la fel de familiar"
+          ],
+          "correct": 1,
+          "explain": "Stabilitatea e mai mare la stilul intuitiv-imagistic și la tipul nervos inert. Mobilitatea ajută la trecerea rapidă între conținuturi, nu la menținerea unuia; familiaritatea egală nu anulează diferențele individuale.",
+          "tag": "Stabilitatea: condiții legate de persoană",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un student a fost o singură dată într-o sală de concert. Întrebat cum arăta, spune doar că era „mare și luminoasă”: nu-și amintește scena, culoarea scaunelor sau lojele. Ce proprietate e slabă aici și ce o explică?",
+          "opts": [
+            "Completitudinea, din cauza memoriei intuitiv-imagistice",
+            "Completitudinea, din cauza nefamiliarității sălii",
+            "Relevanța, din cauza caracterului selectiv al imaginii",
+            "Generalitatea, pentru că privește o sală anume"
+          ],
+          "correct": 1,
+          "explain": "Puținele elemente reținute arată o completitudine scăzută, iar obiectele rar întâlnite au reprezentări mai puțin complete. Memoria intuitiv-imagistică ar crește completitudinea, nu ar scădea-o; generalitatea scăzută a unei imagini individuale nu explică lipsa detaliilor.",
+          "tag": "Condițiile completitudinii",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un student la medicină desenează din memorie inima: schema are puține detalii față de o fotografie, dar toate cele patru cavități, valvele și vasele mari sunt la locul lor. Cum se raportează reprezentarea lui la percepția inimii?",
+          "opts": [
+            "E mai completă și are un grad de relevanță mai mare",
+            "E mai puțin completă și are un grad de relevanță mai mic",
+            "E la fel de completă, dar are un grad de generalitate mai mare",
+            "E mai puțin completă, dar cu un grad de relevanță mai mare"
+          ],
+          "correct": 3,
+          "explain": "Ca regulă, reprezentarea e mai puțin completă decât percepția (schematică), dar mai relevantă: reține însușirile semnificative, definitorii. Varianta „mai puțin completă și mai puțin relevantă” confundă schematizarea cu sărăcirea.",
+          "tag": "Gradul de relevanță",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un copil a cunoscut un singur câine, pe cel al familiei, cu care se joacă zilnic; un medic veterinar a văzut sute de câini, de rase și în situații foarte diferite. Imaginea „câinelui” a veterinarului reține doar ce au în comun toți. Ce explică diferența?",
+          "opts": [
+            "Numărul contactelor perceptive cu același animal, zi de zi",
+            "Diversitatea situațiilor și numărul cazurilor individuale",
+            "Familiaritatea obiectului și tipul de memorie dominant",
+            "Frecvența cu care fiecare își reactualizează imaginea"
+          ],
+          "correct": 1,
+          "explain": "Gradul de generalitate e determinat de diversitatea situațiilor și de numărul cazurilor individuale din experiența anterioară. Copilul are mai multe contacte cu același câine, ceea ce crește intensitatea imaginii lui, nu generalitatea.",
+          "tag": "Ce determină generalitatea",
+          "tip": "variabila",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un emigrant își evocă „casa părintească”, cu pridvorul și nucul din curte; un arhitect, întrebat ce înseamnă „o casă”, evocă acoperiș, pereți, uși și ferestre, fără trăsăturile vreunei case anume. Cum se raportează cele două imagini?",
+          "opts": [
+            "Prima are sfera unui singur obiect, a doua subsumează o clasă",
+            "Prima e o percepție reactivată, a doua o noțiune abstractă",
+            "Prima e a memoriei, a doua e produsă de imaginație",
+            "Prima e mai relevantă, prin însușirile definitorii reținute"
+          ],
+          "correct": 0,
+          "explain": "Ca în exemplul din curs, casa părintească are un grad de generalitate scăzut, iar „casa în general” fixează însușirile comune ale multor case. Ambele sunt reprezentări ale memoriei (intuitive, nu noțiuni); relevanța mai mare o are a doua, care reține însușirile definitorii.",
+          "tag": "Gradul de generalitate",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un pacient spune că își vede mama stând pe pat și îi vorbește, deși ea e în alt oraș; fiica lui și-o imaginează pe bunică în bucătăria ei, știind că e departe. Ce le deosebește?",
+          "opts": [
+            "Plasarea obiectului absent în sfera percepției actuale",
+            "Intensitatea mai mare a imaginii trăite de pacient",
+            "Lipsa unei experiențe senzoriale anterioare cu obiectul",
+            "Apariția spontană, involuntară a imaginii la pacient"
+          ],
+          "correct": 0,
+          "explain": "Reprezentarea recunoaște obiectul ca absent; dacă l-ar plasa în percepția actuală, ar trece în halucinație. Intensitatea și apariția spontană variază și la reprezentările obișnuite, iar experiența anterioară cu persoana există în ambele cazuri.",
+          "tag": "Reprezentare vs halucinație",
+          "tip": "fenomen",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un student care nu a fost în Islanda își face o imagine despre gheizere după ce citește descrierea lor; o scriitoare își imaginează dragonul dintr-un basm pe care îl scrie. Cum se clasifică cele două?",
+          "opts": [
+            "Prima vine din memorie, a doua din imaginație",
+            "Ambele vin din memorie, prin recombinarea percepțiilor",
+            "Ambele sunt ale imaginației: una reală, cealaltă ideală",
+            "Ambele sunt ideale, fără obiect real care să le corespundă"
+          ],
+          "correct": 2,
+          "explain": "Reprezentările imaginației pot privi obiecte reale pe care nu le-am perceput (știute din lecturi sau povestiri) sau obiecte ideale, ca personajele din basme. Gheizerul e real, dar nu a fost perceput, deci nu poate veni din memorie.",
+          "tag": "Reprezentările imaginației",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "La un test, i se arată unei persoane o figură și alta alături, iar ea trebuie să decidă dacă a doua e aceeași figură rotită cu 90°, „întorcând-o” în minte pas cu pas. Ce fel de reprezentare folosește?",
+          "opts": [
+            "Statică, pentru că figura rămâne aceeași în ambele imagini",
+            "Complexă, pentru că implică două obiecte în același timp",
+            "Kinestezică, pentru că redă mișcarea propriului corp",
+            "Dinamică, o serie ordonată de transformări ale aceleiași figuri"
+          ],
+          "correct": 3,
+          "explain": "Testele figurale de rotație și translație, amintite în curs, cer derivarea mentală a unui șir de transformări de la starea inițială la cea finală: reprezentare dinamică. Kinestezicele privesc corpul propriu, iar complexitatea e alt criteriu.",
+          "tag": "Reprezentări statice vs dinamice",
+          "tip": "concept",
+          "noutate": "nuanta",
+          "exemplu_nou": false
+        },
+        {
+          "q": "La geometrie, un elev își imaginează voit un cub pe care îl „taie” în minte cu un plan, urmărind cum se schimbă forma secțiunii pe măsură ce planul coboară. Cum se clasifică reprezentarea lui?",
+          "opts": [
+            "Tehnică, neintenționată și statică",
+            "Științifică, neintenționată și dinamică",
+            "Științifică, intenționată și dinamică",
+            "Artistică, intenționată și statică"
+          ],
+          "correct": 2,
+          "explain": "După domeniu, geometria dă reprezentări științifice; după modul de generare, e voluntară; după criteriul static–dinamic, urmărește o succesiune de stări. Reprezentările tehnice privesc mecanisme și agregate.",
+          "tag": "Criteriile tipologiei",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un șofer se orientează după harta mentală a orașului, construită acum zece ani. Între timp s-au schimbat sensurile mai multor străzi, iar el greșește traseul, deși e atent și odihnit. Cum explică viziunea cognitivistă greșelile?",
+          "opts": [
+            "Reprezentarea lui are un grad prea mare de generalitate",
+            "Reprezentarea a fost generată de imaginație, nu de memorie",
+            "Modelul intern nu mai redă fidel situația externă",
+            "Legătura designativă a devenit directă, ca în percepție"
+          ],
+          "correct": 2,
+          "explain": "Adecvarea comportamentului depinde, la condiții egale, de fidelitatea reprezentării interne. Atenția și odihna sunt egale, deci rămâne neconcordanța dintre model și realitate; harta vine din memorie, iar legătura rămâne mijlocită.",
+          "tag": "Fidelitate și adecvare",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Doi suporteri, unul al gazdelor și unul al oaspeților, își reprezintă a doua zi același fault, fără să-și fi propus să-l rețină: primul îl vede ca pe o simulare, al doilea ca pe o lovitură brutală. Ce ilustrează?",
+          "opts": [
+            "Filtrarea conținutului prin stările afectiv-motivaționale",
+            "Reprezentarea dinamică, ce redă faza ca succesiune",
+            "Legătura designativă directă, proprie percepției",
+            "Gradul diferit de generalitate al celor două imagini"
+          ],
+          "correct": 0,
+          "explain": "Și reprezentările formate involuntar sunt prelucrate și filtrate de experiența anterioară și de stările afectiv-motivaționale (aici, atașamentul față de echipă). Caracterul dinamic nu explică diferența de conținut, iar a doua zi legătura e mijlocită.",
+          "tag": "Caracterul activ și selectiv",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Doi colegi, la fel de familiarizați cu harta Europei și la fel de interesați de ea, încearcă s-o țină în minte într-o sală zgomotoasă. Unul reușește, readucându-și forțat atenția de fiecare dată când imaginea îi scapă; celălalt renunță repede. Ce condiție îi deosebește?",
+          "opts": [
+            "Tipul nervos mobil al celui care reușește",
+            "Capacitatea de autoreglare voluntară",
+            "Semnificația motivațională mai mare a hărții",
+            "Generalitatea mai mare a imaginii primului"
+          ],
+          "correct": 1,
+          "explain": "Concentrarea autoimpusă ține de capacitatea de autoreglare voluntară, care prelungește menținerea reprezentării. Tipul mobil scade stabilitatea, iar interesul e egal la cei doi.",
+          "tag": "Stabilitatea: condiții legate de persoană",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O profesoară de biologie are despre „mamifer” o imagine care reține doar trăsăturile esențiale ale clasei; un copil are imaginea pisicii lui, cu pata albă de pe bot. Unde se situează cele două pe axele de ierarhizare?",
+          "opts": [
+            "Prima e înalt relevantă și individuală, a doua slab relevantă și generală",
+            "Prima e slab relevantă și generală, a doua înalt relevantă și individuală",
+            "Prima e înalt relevantă și generală, a doua slab relevantă și individuală",
+            "Amândouă sunt reprezentări de specie, cu relevanță medie"
+          ],
+          "correct": 2,
+          "explain": "Imaginea care reține esențialul unei clase e sus pe ambele axe și se apropie de noțiune; imaginea unei pisici anume, cu detalii nesemnificative, e individuală și puțin relevantă, aproape de percepție.",
+          "tag": "Axele de ierarhizare",
+          "tip": "structura",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Înainte de săritură, o gimnastă își „derulează” în minte succesiunea mișcărilor propriului corp, de la elan până la aterizare. Cum se clasifică reprezentarea, după modalitate și după criteriul static–dinamic?",
+          "opts": [
+            "Kinestezică și dinamică",
+            "Vizuală și statică",
+            "Kinestezică și statică, fiind o imagine fixă",
+            "Vizuală și dinamică"
+          ],
+          "correct": 0,
+          "explain": "Mișcările propriului corp dau reprezentări kinestezice, pregnante la persoanele cu aptitudini sportive; succesiunea ordonată de poziții o face dinamică.",
+          "tag": "După modalitatea senzorială",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un bucătar gustă sosul și simte că e prea puțin sărat; seara, acasă, își amintește gustul aceluiași sos. Ce caracterizează prima situație, spre deosebire de a doua?",
+          "opts": [
+            "Imaginea e proiectată pe sosul care acționează direct",
+            "Transformările se aplică imaginii fixate în memorie",
+            "Imaginea e raportată la o întâlnire viitoare cu obiectul",
+            "Imaginea reține doar însușirile repetabile ale sosurilor"
+          ],
+          "correct": 0,
+          "explain": "Când sosul e gustat, legătura designativă e directă: obiectul acționează asupra analizatorului, iar imaginea proiectată pe el îi semnalează prezența și îl identifică. Celelalte variante descriu reprezentarea de seară (legătura mijlocită, generalitatea).",
+          "tag": "Legătura directă (nemijlocită)",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Cineva își reprezintă întâi un trandafir, apoi „o floare în general”, cu elementele comune tuturor speciilor de flori. Ce o deosebește pe a doua?",
+          "opts": [
+            "E o reprezentare individuală, a unei flori anume",
+            "E o noțiune, pentru că nu mai are suport intuitiv",
+            "E o reprezentare a imaginației, despre un obiect ideal",
+            "E o reprezentare de gen, mai sus pe axa generalității"
+          ],
+          "correct": 3,
+          "explain": "Exemplul din curs: trandafirul e o reprezentare de specie, floarea în general una de gen (clasă). Rămâne reprezentare, adică imagine intuitivă, nu noțiune, și se formează din experiența perceptivă, nu din imaginație.",
+          "tag": "După generalitate și complexitate",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": false
+        }
+      ]
+    }
+  ],
+  "harta": {
+    "centru": "Reprezentarea",
+    "ramuri": [
+      {
+        "titlu": "Produs și proces",
+        "noduri": [
+          {
+            "t": "Reprezentarea ca produs",
+            "d": "Imaginea sau modelul informațional intern, actualizat, al unor obiecte, fenomene, evenimente sau situații percepute anterior, care în momentul dat pot lipsi din câmpul senzorial."
+          },
+          {
+            "t": "Reprezentarea ca proces",
+            "d": "Producerea și utilizarea mentală a imaginilor unor obiecte în absența lor."
+          },
+          {
+            "t": "Reprezentare vs percepție: obiectul",
+            "d": "Percepția informează doar despre obiectele prezente, care acționează acum asupra analizatorilor; reprezentarea oferă informații și în absența obiectului de referință."
+          },
+          {
+            "t": "Sursele: memoria și imaginația",
+            "d": "Produsul și procesul au aceleași surse. Memoria înmagazinează, păstrează și reactualizează informația structurată inițial în imaginile perceptive.",
+            "liste": [
+              {
+                "t": "Cele două surse",
+                "el": [
+                  "memoria de lungă durată",
+                  "imaginația"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Viziunea cognitivistă",
+        "noduri": [
+          {
+            "t": "Ipoteza cognitivistă (1956)",
+            "d": "Avansată de cercetători în inteligența artificială: reprezentarea e parte integrantă a inteligenței și poate fi interpretată ca procesare și operare cu simboluri.",
+            "liste": [
+              {
+                "t": "Autorii ipotezei",
+                "el": [
+                  "H. Simon",
+                  "N. Chomsky",
+                  "M. Minsky",
+                  "J. McCarthy"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Simbolul",
+            "d": "Un element sau o mulțime de elemente care reprezintă ceea ce le este pus în corespondență."
+          },
+          {
+            "t": "Corespondența conștientizată și intenționalitatea",
+            "d": "Pentru că relația de corespondență e conștientizată, atât procesul, cât și produsul reprezentațional se asociază cu intenționalitatea."
+          },
+          {
+            "t": "Comportamentul inteligent (Searle, Varela)",
+            "d": "Inteligent e comportamentul în care se realizează, într-un anume fel, reprezentarea internă a lumii externe (J. Searle, 1985; F.G. Varela, 1989)."
+          },
+          {
+            "t": "Fidelitate și adecvare",
+            "d": "Cu cât reprezentarea internă a situației externe e mai fidelă, cu atât comportamentul e mai adecvat, toate celelalte condiții fiind egale."
+          }
+        ]
+      },
+      {
+        "titlu": "Formarea reprezentărilor",
+        "noduri": [
+          {
+            "t": "Spontan și prin învățare",
+            "d": "Imaginile-reprezentări se constituie în parte spontan (engramarea e activată de semnale din mediul intern sau extern) și în parte printr-un proces special de învățare.",
+            "liste": [
+              {
+                "t": "Reprezentări învățate, în științe",
+                "el": [
+                  "anatomie",
+                  "zoologie",
+                  "botanică",
+                  "geografie",
+                  "geometrie"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Imaginea selectivă generalizată",
+            "d": "În ambele cazuri, imaginile singular-situaționale sunt prelucrate și transformate; rezultă o imagine care reține însușirile mai semnificative și mai frecvent întâlnite în percepție."
+          },
+          {
+            "t": "Reprezentările imaginației",
+            "d": "Imaginația produce și ea reprezentări, care pot privi două feluri de obiecte.",
+            "liste": [
+              {
+                "t": "Ce pot desemna",
+                "el": [
+                  {
+                    "t": "Obiecte reale nepercepute",
+                    "d": "locuri și lucruri despre care am citit sau am auzit povestindu-se"
+                  },
+                  {
+                    "t": "Obiecte ideale",
+                    "d": "ce urmează să creăm sau ce nu poate dobândi realitate sensibilă (personajele din basme)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Caracterul activ și selectiv",
+            "d": "Chiar când reprezentarea se formează neintenționat (involuntar), conținutul ei e prelucrat și filtrat activ.",
+            "liste": [
+              {
+                "t": "Ce filtrează conținutul",
+                "el": [
+                  "structurile experienței cognitive anterioare",
+                  "stările afectiv-motivaționale"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Între percepție și gândire",
+        "tabel": {
+          "cap": [
+            "Criteriu",
+            "Percepția",
+            "Reprezentarea"
+          ],
+          "randuri": [
+            [
+              "Obiectul",
+              "prezent, acționează asupra analizatorilor",
+              "absent"
+            ],
+            [
+              "Legătura designativă",
+              "directă (nemijlocită)",
+              "indirectă (mijlocită)"
+            ],
+            [
+              "Durata",
+              "cât timp obiectul acționează",
+              "secunde sau fracțiuni de secundă"
+            ],
+            [
+              "Completitudinea",
+              "mai mare",
+              "mai mică (selectivă, schematică)"
+            ],
+            [
+              "Relevanța",
+              "mai mică",
+              "mai mare (însușiri definitorii)"
+            ],
+            [
+              "Generalitatea",
+              "imagine singulară",
+              "însușiri repetabile și comune"
+            ]
+          ]
+        },
+        "noduri": [
+          {
+            "t": "Aproape de percepție: conținutul",
+            "d": "După conținutul informațional, reprezentările memoriei, derivate din percepție, se leagă întotdeauna de obiecte reale și au caracter intuitiv."
+          },
+          {
+            "t": "Aproape de gândire: mecanismele",
+            "d": "După mecanismele operatorii, reprezentările se îndepărtează de percepție și se apropie de gândire.",
+            "liste": [
+              {
+                "t": "Mecanismele operatorii",
+                "el": [
+                  "tipul operațiilor de prelucrare a informației",
+                  "criteriile de selecție-grupare"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Criteriile de relevanță și comunalitate",
+            "d": "Dau reprezentării valențe cognitive superioare percepției: centrarea pe însușirile semnificative și comune (repetabile)."
+          },
+          {
+            "t": "Axele de ierarhizare",
+            "d": "În organizarea lor internă, reprezentările se ierarhizează pe două axe (coordonate).",
+            "liste": [
+              {
+                "t": "Calitatea semantică (epistemică)",
+                "el": [
+                  {
+                    "t": "Înalt relevante",
+                    "d": "se apropie de noțiuni"
+                  },
+                  {
+                    "t": "Mediu relevante",
+                    "d": "nivelul intermediar"
+                  },
+                  {
+                    "t": "Slab relevante",
+                    "d": "se intersectează cu percepțiile"
+                  }
+                ]
+              },
+              {
+                "t": "Gradul de generalitate",
+                "el": [
+                  {
+                    "t": "Individuale",
+                    "d": "un singur obiect"
+                  },
+                  {
+                    "t": "Particulare sau de specie",
+                    "d": "un trandafir"
+                  },
+                  {
+                    "t": "Generale sau de clasă",
+                    "d": "o floare în general, cu elementele comune tuturor speciilor"
+                  }
+                ]
+              }
+            ],
+            "figuri": [
+              {
+                "titlu": "Cele două axe ale ierarhizării",
+                "nota": "Schemă ilustrativă după textul cursului: relevanța (calitatea semantică) pe verticală, generalitatea pe orizontală.",
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 204\" role=\"img\" aria-label=\"Grilă cu două axe: relevanța pe verticală (slab, mediu, înalt) și generalitatea pe orizontală (individuale, de specie, de gen)\" font-family=\"Georgia, serif\" font-size=\"13\"><line x1=\"92.0\" y1=\"14.0\" x2=\"92.0\" y2=\"164.0\" stroke=\"#e6e0d4\" stroke-width=\"1\"/><line x1=\"92.0\" y1=\"14.0\" x2=\"308.0\" y2=\"14.0\" stroke=\"#e6e0d4\" stroke-width=\"1\"/><line x1=\"164.0\" y1=\"14.0\" x2=\"164.0\" y2=\"164.0\" stroke=\"#e6e0d4\" stroke-width=\"1\"/><line x1=\"92.0\" y1=\"64.0\" x2=\"308.0\" y2=\"64.0\" stroke=\"#e6e0d4\" stroke-width=\"1\"/><line x1=\"236.0\" y1=\"14.0\" x2=\"236.0\" y2=\"164.0\" stroke=\"#e6e0d4\" stroke-width=\"1\"/><line x1=\"92.0\" y1=\"114.0\" x2=\"308.0\" y2=\"114.0\" stroke=\"#e6e0d4\" stroke-width=\"1\"/><line x1=\"308.0\" y1=\"14.0\" x2=\"308.0\" y2=\"164.0\" stroke=\"#e6e0d4\" stroke-width=\"1\"/><line x1=\"92.0\" y1=\"164.0\" x2=\"308.0\" y2=\"164.0\" stroke=\"#e6e0d4\" stroke-width=\"1\"/><rect x=\"92.0\" y=\"14.0\" width=\"216.0\" height=\"50.0\" fill=\"#d6efe4\"><title>reprezentări înalt relevante</title></rect><rect x=\"92.0\" y=\"114.0\" width=\"216.0\" height=\"50.0\" fill=\"#f9e0d5\"><title>reprezentări slab relevante</title></rect><line x1=\"92.0\" y1=\"164.0\" x2=\"308.0\" y2=\"164.0\" stroke=\"#b9b0a0\" stroke-width=\"1.2\"/><line x1=\"92.0\" y1=\"14.0\" x2=\"92.0\" y2=\"164.0\" stroke=\"#b9b0a0\" stroke-width=\"1.2\"/><text x=\"200.0\" y=\"43.0\" text-anchor=\"middle\" fill=\"#1baf7a\" font-size=\"10.8\">se apropie de noțiuni</text><text x=\"200.0\" y=\"143.0\" text-anchor=\"middle\" fill=\"#eb6834\" font-size=\"10.8\">se intersectează cu percepțiile</text><text x=\"86.0\" y=\"43.0\" text-anchor=\"end\" fill=\"#2c2a26\" font-size=\"10.8\">înalt</text><text x=\"86.0\" y=\"93.0\" text-anchor=\"end\" fill=\"#2c2a26\" font-size=\"10.8\">mediu</text><text x=\"86.0\" y=\"143.0\" text-anchor=\"end\" fill=\"#2c2a26\" font-size=\"10.8\">slab</text><text x=\"128.0\" y=\"179.0\" text-anchor=\"middle\" fill=\"#2c2a26\" font-size=\"10.8\">individuale</text><text x=\"200.0\" y=\"179.0\" text-anchor=\"middle\" fill=\"#2c2a26\" font-size=\"10.8\">de specie</text><text x=\"272.0\" y=\"179.0\" text-anchor=\"middle\" fill=\"#2c2a26\" font-size=\"10.8\">de gen</text><text x=\"200.0\" y=\"196.0\" text-anchor=\"middle\" fill=\"#6b6760\" font-size=\"10.2\">gradul de generalitate →</text><text x=\"16.0\" y=\"89.0\" text-anchor=\"middle\" fill=\"#6b6760\" font-size=\"10.2\" transform=\"rotate(-90 16 89.0)\">relevanța →</text></svg>"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Intensitatea și stabilitatea",
+        "noduri": [
+          {
+            "t": "Cele șase proprietăți",
+            "d": "Derivă din locul reprezentării în subsistemul cognitiv; au semnificație și pentru cunoașterea personalității (aspecte generale și diferențiale).",
+            "liste": [
+              {
+                "t": "Proprietățile",
+                "el": [
+                  "a. intensitatea",
+                  "b. stabilitatea",
+                  "c. gradul de completitudine",
+                  "d. gradul de relevanță",
+                  "e. gradul de generalitate",
+                  "f. caracterul legăturii designative"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Intensitatea",
+            "d": "Forța sau pregnanța imaginii.",
+            "liste": [
+              {
+                "t": "Se vede în",
+                "el": [
+                  "vivacitate",
+                  "prospețime",
+                  "claritatea liniilor de contur",
+                  "contrastul figură-fond"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Baza neurofiziologică a intensității",
+            "d": "Intensitatea e condiționată de cât de bine s-a conservat în memoria de lungă durată urma percepției anterioare și de activarea rețelei neuronale care pune în circulație conținutul ei."
+          },
+          {
+            "t": "Determinanții intensității",
+            "d": "Cursul îi scrie ca IR = f(h, Ne, Z), la care adaugă o variabilă individuală, y.",
+            "liste": [
+              {
+                "t": "Intensitatea crește cu",
+                "el": [
+                  {
+                    "t": "h",
+                    "d": "cât de bine e fixată și păstrată imaginea în memoria de lungă durată"
+                  },
+                  {
+                    "t": "Ne",
+                    "d": "numărul contactelor perceptive anterioare cu obiectul"
+                  },
+                  {
+                    "t": "Z",
+                    "d": "frecvența actualizării imaginii de la ultimul contact până la evocarea actuală"
+                  },
+                  {
+                    "t": "y",
+                    "d": "sensibilitatea și predispoziția imagistică a persoanei (mare: imagini vii; mică: imagerie slabă)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Stabilitatea",
+            "d": "Durata menținerii în câmpul clar al conștiinței. Percepția durează cât acționează obiectul; reprezentarea, doar secunde sau fracțiuni de secundă, oricât de dorit ar fi obiectul.",
+            "liste": [
+              {
+                "t": "O dislocă",
+                "el": [
+                  "reprezentările altor obiecte, asemănătoare sau contrastante",
+                  "fluxul impresiilor senzoriale actuale"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Stabilitatea: condiții legate de obiect",
+            "d": "Durata variază semnificativ de la o reprezentare la alta.",
+            "liste": [
+              {
+                "t": "Sunt mai stabile reprezentările",
+                "el": [
+                  {
+                    "t": "intense",
+                    "d": "o reprezentare puternică se menține mai mult decât una slabă"
+                  },
+                  {
+                    "t": "semnificative",
+                    "d": "obiecte cu valențe motivaționale pozitive"
+                  },
+                  {
+                    "t": "familiare",
+                    "d": "obiecte cu care avem des de a face"
+                  },
+                  {
+                    "t": "voluntare",
+                    "d": "cele spontane, involuntare, sunt mai puțin stabile"
+                  },
+                  {
+                    "t": "integrate într-o acțiune",
+                    "d": "cele singulare, din afara oricărei activități, sunt mai puțin stabile"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Stabilitatea: condiții legate de persoană",
+            "d": "Durata depinde și de particularitățile celui care își reprezintă obiectul.",
+            "liste": [
+              {
+                "t": "Reprezentările sunt mai stabile la",
+                "el": [
+                  {
+                    "t": "tipul nervos inert",
+                    "d": "la tipul mobil, stabilitatea e mai mică"
+                  },
+                  {
+                    "t": "stilul intuitiv-imagistic",
+                    "d": "față de stilul formal-abstract"
+                  },
+                  {
+                    "t": "autoreglarea voluntară bine dezvoltată",
+                    "d": "concentrarea autoimpusă menține imaginea"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Completitudine, relevanță, generalitate",
+        "noduri": [
+          {
+            "t": "Gradul de completitudine",
+            "d": "Volumul de informație al reprezentării, după numărul elementelor și însușirilor reținute. Ca regulă, e mai mic decât la percepție: reprezentarea e o reflectare selectivă și schematică.",
+            "liste": [
+              {
+                "t": "Niveluri",
+                "el": [
+                  {
+                    "t": "Înalt",
+                    "d": "tind să se suprapună peste percepție"
+                  },
+                  {
+                    "t": "Mediu",
+                    "d": "nivelul intermediar"
+                  },
+                  {
+                    "t": "Scăzut",
+                    "d": "sărace în date și note discriminante"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Condițiile completitudinii",
+            "d": "Valoarea completitudinii depinde, în principiu, de două condiții.",
+            "liste": [
+              {
+                "t": "E mai mare când",
+                "el": [
+                  {
+                    "t": "predomină memoria intuitiv-imagistică",
+                    "d": "față de cea verbal-abstractă"
+                  },
+                  {
+                    "t": "obiectul e familiar",
+                    "d": "întâlnit permanent în viața cotidiană, nu rar și sporadic"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Gradul de relevanță",
+            "d": "Semnificația informațiilor și însușirilor pe care le conține imaginea. În principiu, e mai ridicat decât la percepție: reprezentarea reflectă însușiri semnificative, definitorii pentru obiect."
+          },
+          {
+            "t": "Gradul de generalitate",
+            "d": "Dimensiunea care deosebește și distanțează cel mai mult reprezentarea de percepție: imaginea selectează însușirile repetabile și comune, subsumând mai multe cazuri individuale asemănătoare."
+          },
+          {
+            "t": "Ce determină generalitatea",
+            "d": "Diversitatea situațiilor și numărul cazurilor individuale din experiența perceptivă anterioară. Sfera merge de la un singur obiect (casa părintească) la clase întregi (casa în general)."
+          },
+          {
+            "t": "Funcția de sistematizare",
+            "d": "Pe baza generalității, reprezentările formează un sistem informațional unitar, cu activitate în circuit închis între polii individual (particular) și general. De aici, finalitatea cognitivă proprie și coerența logică specifică, integrate în planurile de acțiune."
+          }
+        ]
+      },
+      {
+        "titlu": "Legătura designativă",
+        "noduri": [
+          {
+            "t": "Ce este legătura designativă",
+            "d": "Modul în care se stabilește corespondența semantică între modelul informațional intern (imagine, schemă, simbol) și realitatea externă. E foarte importantă pentru definirea reprezentării."
+          },
+          {
+            "t": "Legătura directă (nemijlocită)",
+            "d": "Proprie senzației și percepției: obiectul e prezent și acționează asupra aparatelor senzoriale, iar imaginea elaborată e proiectată asupra lui.",
+            "liste": [
+              {
+                "t": "Proiectarea face posibile",
+                "el": [
+                  "conștientizarea prezenței fizice a obiectului",
+                  "diferențierea și identificarea lui în situația dată"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Legătura indirectă (mijlocită)",
+            "d": "Proprie reprezentării și, într-un grad și mai înalt, gândirii: transformările se aplică nu obiectului real, ci imaginii lui perceptive, așa cum s-a fixat și păstrat în memorie."
+          },
+          {
+            "t": "Obiect absent, identitate recunoscută",
+            "d": "Modelul reprezintă un obiect care acum nu acționează asupra noastră, dar a cărui identitate o recunoaștem și pe care îl raportăm la experiența trecută și, eventual, viitoare (dacă suntem siguri că îl vom mai întâlni)."
+          },
+          {
+            "t": "Reprezentare vs halucinație",
+            "d": "Obiectul reprezentat nu e plasat în sfera percepției actuale; dacă ar fi, reprezentarea ar trece în halucinație."
+          },
+          {
+            "t": "Caracterul mijlocit",
+            "d": "Proprietatea esențială dedusă din legătura designativă. Definiție: reflectarea mijlocită, prin experiența senzorială anterioară, a obiectelor și fenomenelor reale în absența lor."
+          }
+        ]
+      },
+      {
+        "titlu": "Tipurile reprezentărilor",
+        "noduri": [
+          {
+            "t": "Criteriile tipologiei",
+            "d": "Componenta reprezentațională e un sistem complex, care se poate clasifica după mai multe criterii.",
+            "liste": [
+              {
+                "t": "Cele șapte criterii",
+                "el": [
+                  "a. modalitatea senzorială dominantă",
+                  "b. domeniul de referință cognitivă",
+                  "c. gradul de generalitate",
+                  "d. gradul de complexitate",
+                  "e. sursa generativă",
+                  "f. modul de generare",
+                  "g. dimensiunea static–dinamic"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "După modalitatea senzorială",
+            "d": "Cele mai bine structurate sunt reprezentările vizuale (forme, spațialitate, topografie), pentru că analizatorul vizual e mecanismul integrator, unificator al experienței senzoriale. La persoanele cu aptitudini sportive și muzicale devin pregnante cele kinestezice și auditive.",
+            "liste": [
+              {
+                "t": "Clasele",
+                "el": [
+                  "vizuale",
+                  {
+                    "t": "kinestezice",
+                    "d": "mișcarea propriului corp"
+                  },
+                  "tactile",
+                  "auditive",
+                  "olfactive",
+                  "gustative"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "După domeniul de referință",
+            "d": "Domeniul cognitiv din care provine reprezentarea.",
+            "liste": [
+              {
+                "t": "Tipurile",
+                "el": [
+                  {
+                    "t": "științifice",
+                    "d": "matematică, biologie, geografie, fizică, istorie"
+                  },
+                  {
+                    "t": "tehnice",
+                    "d": "mecanisme, componente, agregate mecanice"
+                  },
+                  {
+                    "t": "artistice",
+                    "d": "literare, plastice, muzicale"
+                  },
+                  {
+                    "t": "religioase",
+                    "d": "divinitatea, viața de dincolo, ritualurile"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "După generalitate și complexitate",
+            "d": "Două criterii ale sferei și structurii reprezentării.",
+            "liste": [
+              {
+                "t": "Generalitatea (sfera de cuprindere)",
+                "el": [
+                  "individuale",
+                  "de specie",
+                  "de gen (clasă)"
+                ]
+              },
+              {
+                "t": "Complexitatea",
+                "el": [
+                  {
+                    "t": "simple",
+                    "d": "un singur obiect sau o singură însușire"
+                  },
+                  {
+                    "t": "complexe",
+                    "d": "mai multe dimensiuni sau mai multe obiecte"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "După sursă și mod de generare",
+            "d": "Două criterii cu câte două clase.",
+            "liste": [
+              {
+                "t": "Sursa generativă",
+                "el": [
+                  "ale memoriei",
+                  "ale imaginației"
+                ]
+              },
+              {
+                "t": "Modul de generare",
+                "el": [
+                  "intenționate (voluntare)",
+                  "neintenționate (involuntare)"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Reprezentări statice vs dinamice",
+            "d": "Statice: obiectul într-o singură poziție sau ipostază. Dinamice: obiectul într-o succesiune de poziții și stări, o serie ordonată de transformări, fiecare decurgând logic din cea anterioară. Permit derivarea mentală a transformărilor de la o stare inițială la una finală cerută (testele figurale de rotație și translație).",
+            "figuri": [
+              {
+                "titlu": "Reprezentare dinamică: rotația mentală",
+                "nota": "Figură ilustrativă, în spiritul testelor figurale de rotație: aceeași piesă e transformată pas cu pas până la starea cerută.",
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 156\" role=\"img\" aria-label=\"Aceeași figură în formă de L rotită succesiv cu 0, 90 și 180 de grade\" font-family=\"Georgia, serif\" font-size=\"13\"><rect x=\"36.0\" y=\"34.0\" width=\"16.0\" height=\"16.0\" fill=\"#2a78d6\" stroke=\"#faf8f3\" stroke-width=\"1\"></rect><rect x=\"36.0\" y=\"50.0\" width=\"16.0\" height=\"16.0\" fill=\"#2a78d6\" stroke=\"#faf8f3\" stroke-width=\"1\"></rect><rect x=\"36.0\" y=\"66.0\" width=\"16.0\" height=\"16.0\" fill=\"#2a78d6\" stroke=\"#faf8f3\" stroke-width=\"1\"></rect><rect x=\"52.0\" y=\"66.0\" width=\"16.0\" height=\"16.0\" fill=\"#2a78d6\" stroke=\"#faf8f3\" stroke-width=\"1\"></rect><text x=\"52.0\" y=\"112.0\" text-anchor=\"middle\" fill=\"#2c2a26\" font-size=\"10.8\">0°</text><rect x=\"168.0\" y=\"42.0\" width=\"16.0\" height=\"16.0\" fill=\"#2a78d6\" stroke=\"#faf8f3\" stroke-width=\"1\"></rect><rect x=\"152.0\" y=\"42.0\" width=\"16.0\" height=\"16.0\" fill=\"#2a78d6\" stroke=\"#faf8f3\" stroke-width=\"1\"></rect><rect x=\"136.0\" y=\"42.0\" width=\"16.0\" height=\"16.0\" fill=\"#2a78d6\" stroke=\"#faf8f3\" stroke-width=\"1\"></rect><rect x=\"136.0\" y=\"58.0\" width=\"16.0\" height=\"16.0\" fill=\"#2a78d6\" stroke=\"#faf8f3\" stroke-width=\"1\"></rect><text x=\"160.0\" y=\"112.0\" text-anchor=\"middle\" fill=\"#2c2a26\" font-size=\"10.8\">90°</text><rect x=\"268.0\" y=\"66.0\" width=\"16.0\" height=\"16.0\" fill=\"#1baf7a\" stroke=\"#faf8f3\" stroke-width=\"1\"></rect><rect x=\"268.0\" y=\"50.0\" width=\"16.0\" height=\"16.0\" fill=\"#1baf7a\" stroke=\"#faf8f3\" stroke-width=\"1\"></rect><rect x=\"268.0\" y=\"34.0\" width=\"16.0\" height=\"16.0\" fill=\"#1baf7a\" stroke=\"#faf8f3\" stroke-width=\"1\"></rect><rect x=\"252.0\" y=\"34.0\" width=\"16.0\" height=\"16.0\" fill=\"#1baf7a\" stroke=\"#faf8f3\" stroke-width=\"1\"></rect><text x=\"268.0\" y=\"112.0\" text-anchor=\"middle\" fill=\"#2c2a26\" font-size=\"10.8\">180°</text><line x1=\"92.0\" y1=\"58.0\" x2=\"116.0\" y2=\"58.0\" stroke=\"#6b6760\" stroke-width=\"1.5\"/><polygon points=\"122.0,58.0 114.0,54.0 114.0,62.0\" fill=\"#6b6760\"/><line x1=\"200.0\" y1=\"58.0\" x2=\"224.0\" y2=\"58.0\" stroke=\"#6b6760\" stroke-width=\"1.5\"/><polygon points=\"230.0,58.0 222.0,54.0 222.0,62.0\" fill=\"#6b6760\"/><text x=\"52.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#6b6760\" font-size=\"10.2\">stare inițială</text><text x=\"268.0\" y=\"128.0\" text-anchor=\"middle\" fill=\"#6b6760\" font-size=\"10.2\">stare finală cerută</text><text x=\"160.0\" y=\"146.0\" text-anchor=\"middle\" fill=\"#6b6760\" font-size=\"10.2\">fiecare poziție decurge din cea anterioară</text></svg>"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

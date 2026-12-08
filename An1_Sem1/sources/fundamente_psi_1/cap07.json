@@ -1,0 +1,1055 @@
+{
+  "schema": "quiz-capitol-v3",
+  "capitol": 7,
+  "titlu": "Imaginația",
+  "sursa": "Manual UTM, Fundamentele psihologiei I, Unitatea 7, pp. 134–142",
+  "runde": [
+    {
+      "id": "1",
+      "eticheta": "Runda 1 · Bază",
+      "titlu": "Runda 1 — Concepte de bază",
+      "desc": "Teorie: deosebiri, mecanisme, autori și criterii, în întrebări directe.",
+      "intrebari": [
+        {
+          "q": "Prin ce se deosebește imaginația de reprezentare?",
+          "opts": [
+            "Imaginația lucrează cu imagini vizuale; reprezentarea, cu imagini din toate modalitățile",
+            "Reprezentarea e intenționată; imaginația apare involuntar, fără un scop anume",
+            "Imaginația generează și articulează imagini noi; reprezentarea le expune pe cele constituite",
+            "Imaginația operează cu imageria primară a percepției; reprezentarea, cu imageria secundară"
+          ],
+          "correct": 2,
+          "explain": "Reprezentarea doar expune conștiinței imagini deja constituite; imaginația e, prin excelență, proces de generare, mai mult sau mai puțin activă și intenționată, a imaginilor și de articulare a lor. Imaginația lucrează cu imageria secundară (nu cu cea primară a percepției), iar formele ei merg de la involuntar (visul) la voluntar (creația).",
+          "tag": "Imaginația vs reprezentarea",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce lege guvernează imaginația, spre deosebire de memorie, după capitol?",
+          "opts": [
+            "Legea fidelității",
+            "Legea transformării",
+            "Legea reversibilității",
+            "Legea contiguității"
+          ],
+          "correct": 1,
+          "explain": "Memoria se subordonează legii corespondenței biunivoce și a fidelității (reproducerea trebuie să fie izomorfă cu originalul); imaginația, chiar cea bazată integral pe experiența anterioară, se subordonează legii transformării. Legea reversibilității (recurenței) e o lege a memoriei din Cap. 8 (Memoria), iar contiguitatea e o lege a asociației.",
+          "tag": "Fidelitate vs transformare",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Pe ce mecanism de reglare se sprijină imaginația, în termenii teoriei reglării?",
+          "opts": [
+            "Pe feed-back-ul pozitiv, care îndepărtează produsele de datele primare",
+            "Pe feed-back-ul negativ, care păstrează experiența cât mai nealterată",
+            "Pe dublul feed-back, extern și intern, care controlează pașii unui plan",
+            "Pe feed-forward-ul anticipativ, care corectează eroarea înainte de apariție"
+          ],
+          "correct": 0,
+          "explain": "Memoria e guvernată de feed-back-ul negativ (păstrare și reactualizare cât mai nealterate), imaginația de feed-back-ul pozitiv, care acționează constant spre îndepărtarea produselor imagistice de datele primare; de aici dinamismul ei transformativ. Dublul feed-back extern–intern controlează aplicarea metodei în rezolvarea problemelor, din Cap. 6 (Gândirea).",
+          "tag": "Feed-back pozitiv vs negativ",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce orientări contestă delimitarea imaginației ca proces psihic distinct?",
+          "opts": [
+            "Cea psihanalitică și, mai recent, cea existențialistă",
+            "Cea behavioristă și, mai recent, cea cognitivistă",
+            "Cea asociaționistă și, mai recent, cea gestaltistă",
+            "Cea introspecționistă și, mai recent, cea umanistă"
+          ],
+          "correct": 1,
+          "explain": "Locul imaginației e disputat: Th. Ribot, Th. Lipps, G. Dumas și P. Popescu-Neveanu îi susțin individualitatea și ireductibilitatea, iar autorii behavioriști și, mai recent, cei cognitiviști contestă delimitarea ei ca proces distinct. De aceea, în tratate, imaginația are uneori capitol propriu, alteori e împărțită între memorie, reprezentare și gândire, alteori lipsește.",
+          "tag": "Controversa asupra locului",
+          "tip": "curent",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce trebuie avut în vedere, după autor, la delimitarea imaginației ca proces?",
+          "opts": [
+            "Procedeul și produsul, ambele marcate de ieșirea dintr-un șablon",
+            "Conținutul și forma imaginilor, ambele lipsite de suport perceptiv",
+            "Gradul de control voluntar și intensitatea trăirii afective asociate",
+            "Sursa imaginilor și fidelitatea lor față de obiectele percepute"
+          ],
+          "correct": 0,
+          "explain": "Autorul cere să se aibă în vedere atât modul de operare (procedeul), cât și produsul, iar trăsătura comună a amândurora e ieșirea dintr-un șablon sau dintr-o rutină. Controlul voluntar variază între forme (de la vis la creație), deci nu delimitează imaginația, iar fidelitatea e criteriul memoriei.",
+          "tag": "Procedeu și produs",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Între ce două forme de gândire se interpune imaginația, după capitol?",
+          "opts": [
+            "Între gândirea convergentă și gândirea divergentă, din modelul lui Guilford",
+            "Între gândirea algoritmică și gândirea euristică, din rezolvarea problemelor",
+            "Între gândirea inductivă și gândirea deductivă, din formele de procesare",
+            "Între gândirea realistă, critică, și gândirea autistă, afectivă"
+          ],
+          "correct": 3,
+          "explain": "Toate sensurile termenului desemnează moduri de operare ale intelectului mai puțin racordate la realitate decât gândirea; de aceea imaginația se interpune între gândirea realistă, critică (logică) și gândirea autistă, supusă exclusiv legilor afectivității. Celelalte perechi vin din Cap. 6 (Gândirea) și descriu tipuri de operativitate sau de procesare, nu gradul de racordare la realitate.",
+          "tag": "Între gândirea realistă și cea autistă",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Care dintre următoarele NU este un atribut-cheie al imaginației, după capitol?",
+          "opts": [
+            "Generarea de imagini noi, din experiență sau ex nihilo",
+            "O minimă originalitate a procedeelor și a produsului",
+            "Caracterul convențional, figurativ și simbolic al imaginilor",
+            "Operarea cu imageria primară, specifică percepției"
+          ],
+          "correct": 3,
+          "explain": "Atributele-cheie sunt: generarea de imagini noi (pornind de la faptele naturii sau ex nihilo), operarea în limitele imageriei secundare și ale imaginarului (combinări, amplificări, multiplicări, reordonări), o minimă originalitate a procedeelor și a produsului și caracterul convențional, figurativ și simbolic al funcției designative. Imageria primară e a percepției, nu a imaginației.",
+          "tag": "Atributele-cheie",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "În ce interval al somnului apar visele, după capitol?",
+          "opts": [
+            "În intervalele scurte, de până la 5 minute, ale somnului paradoxal",
+            "În somnul profund, cu ritm lent delta, care ocupă cea mai mare parte a nopții",
+            "În starea semivigilă de toropeală, care face trecerea dintre somn și veghe",
+            "Imediat după adormire, în faza hipnagogică provocată de suprimarea stimulilor"
+          ],
+          "correct": 0,
+          "explain": "Activismul care apare periodic în somn, în intervalele scurte (până la 5 minute) ale somnului superficial, numit paradoxal, favorizează visele, prima formă a imaginației. Starea semivigilă e fondul reveriei, iar scenariile hipnagogice apar în procesele hipnoide.",
+          "tag": "Visul și somnul paradoxal",
+          "tip": "fenomen",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce schimbare bioelectrică însoțește instalarea stării de veghe, pe fondul căreia apare reveria?",
+          "opts": [
+            "Ritmul alfa e înlocuit cu ritmul beta, mai rapid, propriu atenției concentrate",
+            "Ritmul rapid alfa e înlocuit cu ritmul delta, mai lent și de amplitudine mai mare",
+            "Ritmul theta e înlocuit cu ritmul delta, odată cu scăderea activismului cortical",
+            "Ritmul lent delta e înlocuit cu ritmul alfa, mai rapid și de amplitudine mai mică"
+          ],
+          "correct": 3,
+          "explain": "Reveria apare pe fondul unui activism psihofiziologic mai înalt, care instalează starea de veghe; bioelectric, ritmul lent delta e înlocuit cu ritmul alfa, mai rapid și de amplitudine mai mică. Între somn și veghe se interpune starea semivigilă (toropeală, somnolență).",
+          "tag": "Starea semivigilă și ritmul alfa",
+          "tip": "structura",
+          "noutate": "nou"
+        },
+        {
+          "q": "Cum interpreta Kant reveria?",
+          "opts": [
+            "Ca evoluție spre autism, cu o conștiință a ambianței devenită crepusculară",
+            "Ca recădere a sufletului în lasitudine, când nu-și poate atinge scopurile",
+            "Ca funcție de eufemizare, de transpunere în alte ipostaze existențiale",
+            "Ca drum principal de acces la sferele abisale ale vieții psihice"
+          ],
+          "correct": 1,
+          "explain": "Kant vedea în reverie o recădere a sufletului în lasitudine, din cauza imposibilității de a-și atinge scopurile. Evoluția spre autism, cu conștiința crepusculară, e formula lui P. Popescu-Neveanu, eufemizarea e funcția atribuită de Durand, Desoille și Fosdick, iar „calea de acces la sferele abisale” e rolul visului la Freud.",
+          "tag": "Popescu-Neveanu și Kant",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce susține Fosdick despre grijile și starea continuă de frică anxioasă?",
+          "opts": [
+            "Pot fi tratate prin reverie ascensională, cu scene luminoase și elevație",
+            "Sunt o recădere a sufletului în lasitudine, din cauza scopurilor neatinse",
+            "Alimentează o imaginație asemănătoare reveriei, dar inversă ei, terifiantă",
+            "Exprimă deghizat pulsiuni neîmplinite, ca imaginarul inconștient al visului"
+          ],
+          "correct": 2,
+          "explain": "Sub influența psihologiei existențialiste și a experienței clinice, Fosdick ajunge la concluzia că grijile continue devin sursa unei imaginații asemănătoare reveriei, dar inverse ei prin conținut negativ, terifiant; consolidată și automatizată, ea întreține stări morbide. Reveria ascensională e terapia lui R. Desoille, lasitudinea e interpretarea lui Kant, pulsiunile deghizate sunt lectura freudiană a visului.",
+          "tag": "Imaginația anxioasă (Fosdick)",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Pe ce criterii se întemeiază denumirea de imaginație creatoare?",
+          "opts": [
+            "Fluiditatea, flexibilitatea și elaborarea ideilor produse în timp limitat",
+            "Originalitatea, noutatea și importanța socială a produsului final",
+            "Spontaneitatea, libertatea și absența controlului voluntar asupra imaginilor",
+            "Adecvarea la realitate, practicabilitatea și verificarea experimentală"
+          ],
+          "correct": 1,
+          "explain": "Denumirea se sprijină pe criterii calitativ-valorice: gradul de originalitate, gradul de noutate și importanța socială a produsului; transformările materialului se subordonează deliberat acestor criterii. Fluiditatea, flexibilitatea și elaborarea sunt factori ai creativității din alte modele (Guilford, Torrance), nu din capitol; adecvarea la realitate e criteriul planului doar în știință și tehnică.",
+          "tag": "Criteriile imaginației creatoare",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce două fețe ale științei și tehnicii distinge capitolul și pe care dintre ele se mulează imaginația creatoare?",
+          "opts": [
+            "Una reală și una posibilă; imaginația se mulează pe cea posibilă",
+            "Una teoretică și una aplicată; imaginația se mulează pe cea aplicată",
+            "Una reală și una posibilă; imaginația se mulează pe cea reală",
+            "Una teoretică și una aplicată; imaginația se mulează pe cea teoretică"
+          ],
+          "correct": 0,
+          "explain": "Știința și tehnica au o față reală (stadiul și structura lor la momentul dat) și una posibilă (tendința dezvoltării interioare). Imaginația creatoare se mulează pe fața posibilă, pe care o „populează” cu elemente reale noi; de aceea produsul ei nu contrazice legile științei, ci le îmbogățește din unghiuri necunoscute.",
+          "tag": "Știință și tehnică vs artă",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce afirmă unii autori, accentuând distanța dintre imaginație și realitate?",
+          "opts": [
+            "Că imaginație pură există doar în știință, unde produsul e verificabil",
+            "Că în artă nu există imaginație, ci doar reproducerea convențiilor",
+            "Că imaginație pură există doar în artă; în știință e gândire generativă",
+            "Că în știință imaginația e reproductivă, iar în artă e doar reverie"
+          ],
+          "correct": 2,
+          "explain": "Pentru că produsul artistic poate întruchipa irealul și chiar absurdul fără să-și piardă valoarea, unii autori afirmă că de imaginație pură se poate vorbi numai în creația artistică; în creația științifico-tehnică ar fi vorba, cu precădere, de gândire generativă sau combinatoric-flexibilă. Autorul consideră că astfel distanța față de realitate e accentuată mai mult decât trebuie.",
+          "tag": "Imaginație pură doar în artă?",
+          "tip": "curent",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce aduce imaginația reproductivă în forma ei superioară?",
+          "opts": [
+            "Reproduce o percepție anterioară cu toate detaliile ei inițiale",
+            "Creează un produs original, cu importanță socială recunoscută",
+            "Reconstruiește un real necunoscut direct, după o descriere verbală",
+            "Generează imagini ex nihilo, fără legătură cu domeniul realului"
+          ],
+          "correct": 2,
+          "explain": "În forma ei superioară, imaginația reproductivă are o funcție de reconstrucție: ajunge la un real pe care subiectul nu l-a perceput direct, construind reprezentări noi, adecvate unei situații desemnate doar verbal, cu transformări compoziționale. Reproducerea fidelă e a memoriei, importanța socială e criteriul imaginației creatoare, iar crearea ex nihilo e unul dintre sensurile generării de imagini noi.",
+          "tag": "Funcția de reconstrucție",
+          "tip": "concept",
+          "noutate": "nou"
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Ce rol au elementele pulsionale și afective inconștiente în imaginația creatoare?",
+          "opts": [
+            "Unul secundar: sunt integrate de un plan anticipativ, reglat voluntar",
+            "Unul decisiv: conduc procesul, iar controlul voluntar doar îl notează",
+            "Unul egal cu al controlului voluntar, cu care alternează în etape",
+            "Unul inițial: declanșează procesul, apoi se retrag din desfășurarea lui"
+          ],
+          "correct": 0,
+          "explain": "Imaginația creatoare e reglată esențialmente voluntar, conștient; elementele pulsionale și afective inconștiente au caracter secundar și subordonat. Iluminările și ideile spontane sunt controlate și integrate printr-un plan anticipativ general, care îmbină libertatea derulării secvențelor cu direcția dată de temă.",
+          "tag": "Reglare voluntară și plan anticipativ",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "După ce criterii e schițat planul călăuzitor al imaginației creatoare în domeniul artistic?",
+          "opts": [
+            "Convenționalitatea și plauzibilitatea",
+            "Adecvarea la realitate și practicabilitatea",
+            "Fidelitatea și corespondența biunivocă",
+            "Coerența logică și verificabilitatea"
+          ],
+          "correct": 0,
+          "explain": "Planul anticipativ ia forme diferite după domeniu: în știință și tehnică, adecvarea produsului la exigențele realității și practicabilitatea; în artă, convenționalitatea și plauzibilitatea. De aceea produsul artistic poate întruchipa irealul cel mai pur și chiar absurdul. Fidelitatea și corespondența biunivocă sunt legea memoriei.",
+          "tag": "Știință și tehnică vs artă",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce rol are feed-back-ul pozitiv în influența emoțiilor asupra imaginației?",
+          "opts": [
+            "E frâna care împiedică emoțiile să deformeze produsele imaginației",
+            "E mecanismul prin care imaginația revine la datele primare, nealterate",
+            "E rezultatul influenței afective, apărut doar după ce emoția a slăbit",
+            "E amplificatorul fără de care influența motivelor ar rămâne fără efect"
+          ],
+          "correct": 3,
+          "explain": "Peste dinamismul intern al imaginației se poate suprapune unul extern, afectiv-motivațional (frica naște monștri, foamea mese îmbelșugate). Această influență ar rămâne fără efect fără mecanismul amplificator al feed-back-ului pozitiv. Revenirea la datele nealterate descrie feed-back-ul negativ al memoriei.",
+          "tag": "Dinamismul afectiv",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce se întâmplă cu imaginația reproductivă când tema se îndepărtează de concret spre abstractul formal?",
+          "opts": [
+            "Devine mai ușoară, fiindcă se sprijină pe noțiuni, nu pe imagini concrete",
+            "Se confruntă cu dificultăți mai mari și cere tot mai mult efort voluntar",
+            "Se transformă în imaginație creatoare, fiindcă depășește experiența trăită",
+            "Se desfășoară spontan, fără efort, ca un film mental al conceptelor"
+          ],
+          "correct": 1,
+          "explain": "Imaginația reproductivă e de regulă spontană, dar beneficiază și de reglaj voluntar; cu cât materialul și tema-stimul se îndepărtează de concret spre abstractul formal, cu atât dificultățile cresc și e nevoie de mai mult efort voluntar. Tocmai atunci imaginile ilustrative devin puncte de sprijin pentru concepte.",
+          "tag": "Spontan și voluntar",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Între ce limite variază activismul psihic pe fondul căruia se realizează imaginația?",
+          "opts": [
+            "Între minimumul reveriei din veghe și maximumul proceselor hipnoide",
+            "Între minimumul reproductiv al memoriei și maximumul visului paradoxal",
+            "Între minimumul oniric din somnul superficial și maximumul focalizat al creației",
+            "Între minimumul toropelii semivigile și maximumul reveriei ascensionale"
+          ],
+          "correct": 2,
+          "explain": "Imaginația se realizează mereu pe fondul unui activism psihic al cărui registru merge de la minimumul oniric (activismul spontan din somnul superficial) la maximumul focalizat (activismul procesului de creație). Formele imaginației urmează această scară: vis, procese hipnoide, reverie, imaginație reproductivă, imaginație creatoare.",
+          "tag": "Registrul activismului psihic",
+          "tip": "concept",
+          "noutate": "nou"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "eticheta": "Runda 2 · Aplicații",
+      "titlu": "Runda 2 — Scenarii și raționament",
+      "desc": "Situații concrete: recunoști forma imaginației și mecanismul ei.",
+      "intrebari": [
+        {
+          "q": "La fizică, Radu memorează formulele circuitului electric, dar nu-și poate imagina ce se petrece în fire. Colega lui își închipuie curentul ca pe o mulțime de oameni care trece printr-un coridor îngust și înțelege repede rezistența. Ce rol atribuie capitolul unor astfel de imagini?",
+          "opts": [
+            "Sunt un ocoliș: la disciplinele exacte, gândirea abstractă lucrează mai bine fără ele",
+            "Sunt produse ale imaginației creatoare, deci pot contrazice legile fizicii fără pierdere",
+            "Sunt reprezentări reactualizate fidel, fără transformări, din experiența cu mulțimile",
+            "Sunt puncte de sprijin pentru concepte, legându-le de realitate și ajutând înțelegerea"
+          ],
+          "correct": 3,
+          "explain": "Capitolul arată că, dacă la fizică, geografie, biologie sau istorie nu apar modele imagistice ilustrative, conținutul riscă să nu fie înțeles și să nu se lege de realitate; imaginile imaginației reproductive devin puncte de sprijin pentru concepte, mai ales când tema e abstractă. Colega nu creează un produs nou, ci transformă o experiență cunoscută pentru a ilustra un concept.",
+          "tag": "Film mental și imagini ilustrative",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Mai mulți scriitori și istorici au reconstituit răscoalele țărănești din 1907 pe baza acelorași documente, păstrând firul logic al evenimentelor. Tablourile lor diferă totuși vizibil. Ce demonstrează diferențele, după capitol?",
+          "opts": [
+            "Că unii autori au reprodus memorativ documentele, iar alții le-au deformat",
+            "Caracterul transformator al imaginației reproductive, chiar sub un fir logic",
+            "Că reconstituirile istorice țin de imaginația creatoare, nu de cea reproductivă",
+            "Că documentele au fost diferite, de vreme ce produsele nu sunt identice"
+          ],
+          "correct": 1,
+          "explain": "Caracterul transformator al imaginației reproductive se vede în deosebirile interindividuale semnificative pe aceeași temă, ceea ce nu se întâmplă la reproducerea memorativă; capitolul o arată chiar când tema cere păstrarea unui fir logic, ca la reconstituirea răscoalelor din 1907. Diferențele nu înseamnă deformare sau creație: imaginația reproductivă lucrează pe datele experienței, dar le transformă.",
+          "tag": "Subiectivitate și originalitate",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Lordul Kelvin mărturisea că nu a rezolvat niciodată problemele care l-au făcut celebru până nu și-a construit un model mental concret al relațiilor fizice, pe care îl folosea doar ca instrument de lucru, fără să-l facă public. Ce ilustrează exemplul, după capitol?",
+          "opts": [
+            "Nota subiectivă a imaginației reproductive și în științele exacte",
+            "Faptul că imaginația pură ar exista numai în creația artistică",
+            "O reverie pe care Kelvin o controla și o dirija în timpul lucrului",
+            "Rolul memoriei fidele, care reproduce relațiile fizice observate"
+          ],
+          "correct": 0,
+          "explain": "Capitolul dă exemplul lui Kelvin ca dovadă că nota de subiectivitate a imaginației reproductive apare nu doar în artă, ci și în științele exacte: modelul concret, personal, era un instrument de lucru al gândirii creatoare. Reveria nu are scop și nu e controlată, iar memoria fidelă nu construiește un model nou al relațiilor.",
+          "tag": "Subiectivitate și originalitate",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un copil rămâne singur noaptea în casă. Aude un scârțâit și își închipuie un intrus; în câteva minute, imaginea devine tot mai vie și mai înspăimântătoare, cu detalii pe care nu le-a văzut nicăieri. Ce explică această escaladare, după capitol?",
+          "opts": [
+            "Un proces hipnoid, cu conștiința destructurată și imagini halucinatorii",
+            "Imaginația anxioasă descrisă de Fosdick, consolidată și automatizată",
+            "Influența fricii, amplificată de feed-back-ul pozitiv al imaginației",
+            "Feed-back-ul negativ, care readuce imaginea la datele primare"
+          ],
+          "correct": 2,
+          "explain": "Peste dinamismul intern al imaginației se suprapune unul afectiv-motivațional („frica naște monștri”), care ar rămâne fără efect fără mecanismul amplificator al feed-back-ului pozitiv. Imaginația anxioasă a lui Fosdick e o stare continuă, care se consolidează în timp, nu un episod de câteva minute; procesele hipnoide țin de droguri și suprimarea stimulilor.",
+          "tag": "Dinamismul afectiv",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "La proces, un martor trebuie să descrie un accident văzut acum o lună. Avocatul îl avertizează să nu „înfrumusețeze” povestea. În termenii teoriei reglării, ce mecanism trebuie să domine în relatarea martorului?",
+          "opts": [
+            "Feed-back-ul pozitiv, care îndepărtează imaginile de datele primare",
+            "Feed-back-ul negativ, care păstrează experiența cât mai nealterată",
+            "Dublul feed-back, care verifică pașii unui plan de rezolvare",
+            "Planul anticipativ, care integrează ideile spontane într-o temă"
+          ],
+          "correct": 1,
+          "explain": "Martorul trebuie să folosească memoria, guvernată de legea fidelității și de feed-back-ul negativ, care asigură păstrarea și reactualizarea experienței cât mai nealterate. „Înfrumusețarea” ar însemna intervenția imaginației, cu feed-back-ul ei pozitiv, care îndepărtează produsele de datele primare. Planul anticipativ e al imaginației creatoare.",
+          "tag": "Feed-back pozitiv vs negativ",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "În pauza dintre cursuri, Ana privește pe geam și, fără să-și propună, se vede premiată la un concurs internațional, aplaudată de profesorii care acum o critică. Peste zece minute, nu mai știe cum a ajuns la aceste imagini. Ce formă a imaginației descrie scena?",
+          "opts": [
+            "Imaginația creatoare, fiindcă produsul ei este nou și original pentru Ana",
+            "Reveria: producție imagistică liberă, fără control voluntar și fără scop",
+            "Imaginația reproductivă, fiindcă pornește de la experiențe trăite deja",
+            "Visul, ca imaginar inconștient, scăpat de sub comanda deliberatoare"
+          ],
+          "correct": 1,
+          "explain": "Reveria („visarea cu ochii deschiși”) e o producție imagistică liberă, în stare de veghe, fără control voluntar și fără scop anume; prin conținut, ca și visul, realizează deghizat dorințe greu de împlinit. Visul apare în somnul paradoxal, iar imaginația creatoare e reglată voluntar și legată de un plan și de o funcție utilitară.",
+          "tag": "Visarea cu ochii deschiși",
+          "tip": "concept",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un student petrece zilnic ore întregi imaginându-și o viață ideală, în care e celebru și admirat; își neglijează cursurile și prietenii și spune că „acolo e mai bine”. Ce spune capitolul despre această reverie?",
+          "opts": [
+            "E benefică, fiindcă îi detensionează pe plan afectiv-motivațional",
+            "E o imaginație anxioasă, inversă reveriei prin conținutul ei pozitiv",
+            "E o reverie ascensională, care îi revitalizează treptat conștiința",
+            "Devine dăunătoare când e prea frecventă și acaparează existența vigilă"
+          ],
+          "correct": 3,
+          "explain": "Reveria joacă un rol pozitiv (detensionare, autoperfecționare morală, revizuirea planurilor) doar în limite rezonabile de timp și intensitate; când e prea frecventă și tinde să acapareze întreaga existență vigilă, devine dăunătoare. Imaginația anxioasă a lui Fosdick are conținut negativ, terifiant, iar reveria ascensională e o tehnică terapeutică dirijată.",
+          "tag": "Rolul pozitiv și riscul",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un terapeut îi cere unei paciente cu nevroză depresivă, care nu mai reușește să-și imagineze nimic plăcut, să-și închipuie că urcă pe un munte luminos, devenind tot mai ușoară și mai curată. Pe ce idee se sprijină tehnica?",
+          "opts": [
+            "Imaginația creatoare poate fi stimulată printr-un plan dirijat de altcineva",
+            "Reveriile pozitive pot fi restabilite și cultivate, pentru reechilibrare",
+            "Visele paradoxale pot fi dirijate pentru a exprima dorințele neîmplinite",
+            "Imaginația anxioasă poate fi stinsă prin consolidarea ei repetată"
+          ],
+          "correct": 1,
+          "explain": "Durand, Desoille și Fosdick atribuie reveriei o funcție de eufemizare; la persoanele traumatizate sau cu nevroză depresivă, la care reveriile pozitive nu se mai închegă, ele trebuie restabilite și cultivate. R. Desoille propune psihoterapia prin reverie ascensională: scene luminoase de elevație, puritate și inocență, prin care conștiința se revitalizează și se reechilibrează.",
+          "tag": "Funcția de eufemizare",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Ajuns târziu la o întâlnire, Mihai spune că i s-a stricat mașina pe drum, deși a plecat pur și simplu prea târziu de acasă. Cum încadrează capitolul gestul lui?",
+          "opts": [
+            "Ca sens al lui „a inventa”: a recurge la ceva fals pentru a te disculpa",
+            "Ca inovație: modificarea unor elemente cunoscute într-o structură nouă și utilă",
+            "Ca reverie: realizarea deghizată a unei dorințe greu de împlinit în realitate",
+            "Ca reconstrucție: un real neperceput direct, construit după o descriere verbală"
+          ],
+          "correct": 0,
+          "explain": "Capitolul enumeră sensurile lui „a inventa”: a găsi ceva nou la care nimeni nu s-a gândit (tiparul lui Gutenberg), a imagina ceva în scopuri particulare, a compune o istorie și a recurge la ceva fals pentru a te disculpa — chiar exemplul cu pana de mașină. Inovația modifică un obiect existent, iar reveria nu are scopul practic al scuzei.",
+          "tag": "Invenția: patru sensuri",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "O firmă adaugă unei valize clasice două roți și un mâner telescopic. Produsul obținut are proprietăți pe care valiza inițială nu le avea și se vinde foarte bine. Ce formă a imaginației creatoare descrie situația, după capitol?",
+          "opts": [
+            "Inovația: recombinarea unor elemente existente într-o structură nouă",
+            "Descoperirea: relevarea unor relații existente, dar ascunse până atunci",
+            "Invenția: găsirea a ceva la care nimeni nu s-a gândit înainte",
+            "Reconstrucția: un obiect neperceput, construit după o descriere verbală"
+          ],
+          "correct": 0,
+          "explain": "Inovația modifică elemente cunoscute și le recombină într-o nouă schemă, obținând un produs cu proprietăți noi; doza de creativitate e parcelată și focalizată, vizând transformarea a ceva deja existent. Descoperirea dezvăluie relații existente, dar ascunse, iar invenția, în primul ei sens, aduce ceva la care nimeni nu s-a gândit.",
+          "tag": "Inovația",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un scriitor de science-fiction descrie o navă care zboară mai repede decât lumina, iar romanul e premiat. Un inginer care ar propune aceeași navă într-un proiect tehnic ar fi respins. Cum explică capitolul diferența?",
+          "opts": [
+            "Scriitorul folosește imaginația reproductivă, inginerul pe cea creatoare, mai riguroasă",
+            "Scriitorul e într-o reverie fără scop, pe când inginerul lucrează după un plan anticipativ",
+            "Planul artistic urmează convenționalitatea; cel tehnic nu poate contrazice legile științei",
+            "Produsul literar nu are importanță socială, deci nu e supus criteriilor creației"
+          ],
+          "correct": 2,
+          "explain": "Planul anticipativ al imaginației creatoare diferă pe domenii: în știință și tehnică, adecvarea la realitate și practicabilitatea (produsul, oricât de original, nu poate contrazice legile științei); în artă, convenționalitatea și plauzibilitatea, astfel încât produsul poate întruchipa irealul și chiar absurdul fără să-și piardă valoarea. Ambii lucrează cu imaginație creatoare, după un plan.",
+          "tag": "Știință și tehnică vs artă",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O compozitoare are brusc o idee melodică în tramvai. Acasă o notează, o integrează în structura simfoniei pe care o plănuise de luni de zile și renunță la două fragmente spontane care nu se potriveau. Ce arată situația despre reglarea imaginației creatoare?",
+          "opts": [
+            "Inconștientul conduce creația, iar controlul voluntar doar notează ideile",
+            "Creația alternează reverii fără scop cu perioade de imaginație reproductivă",
+            "Iluminarea e etapa decisivă, după care planul inițial devine de prisos",
+            "Ideile spontane sunt controlate și integrate de un plan anticipativ, voluntar"
+          ],
+          "correct": 3,
+          "explain": "Imaginația creatoare e reglată esențialmente voluntar; iluminările, viziunile și ideile spontane, de sorginte afectivă sau inconștientă, au caracter secundar și sunt controlate și integrate printr-un plan anticipativ general al temei sau produsului. Renunțarea la fragmentele nepotrivite arată tocmai această subordonare.",
+          "tag": "Reglare voluntară și plan anticipativ",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un tânăr inventator construiește un aparat foarte complicat și ingenios, care nu răspunde însă la nicio trebuință și pe care nimeni nu-l poate folosi. Juriul unui concurs de creativitate îl depunctează. Pe ce latură a creativității se sprijină decizia juriului?",
+          "opts": [
+            "Modul de transformare și combinare a secvențelor imagistice ale autorului",
+            "Gradul de complexitate tehnică și de dificultate a construirii aparatului",
+            "Legarea produsului de o semnificație, de o funcție utilitară pentru om",
+            "Ieșirea din șablon a procedeului, care ajunge singură pentru creativitate"
+          ],
+          "correct": 2,
+          "explain": "Latura creativă nu se reduce la modul de transformare și combinare a imaginilor; ea presupune legarea produsului de o semnificație, de o funcție utilitară pentru om sau societate, adică o corespondență adaptativă cu trebuințele, de la cele biologice până la cele spirituale. Importanța socială e unul dintre criteriile imaginației creatoare.",
+          "tag": "Corespondența cu trebuințele",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Elena visează că zboară peste orașul copilăriei împreună cu un coleg de liceu pe care nu l-a mai văzut de 15 ani, iar străzile se schimbă în timp ce le privește. Locurile și colegul sunt reale, dar o astfel de scenă nu a trăit niciodată. Ce argument al capitolului ilustrează visul?",
+          "opts": [
+            "Conținutul visului e ireal, deci nu poate avea vreo sursă în experiența ei",
+            "Visul reproduce fidel o amintire, deci ține de memorie, nu de imaginație",
+            "Chiar cu conținut din experiență, combinarea secvențelor e inedită, nu evocare",
+            "Visul e dirijat de un plan anticipativ, ca imaginația ei creatoare din veghe"
+          ],
+          "correct": 2,
+          "explain": "Apartenența viselor la imaginație se susține prin două argumente: adesea conținutul lor e ireal; iar când își are sursa în experiența anterioară, combinarea secvențelor și ipostazele sunt inedite, niciodată simple evocări. Visul Elenei ilustrează al doilea argument. Visele sunt imaginarul inconștient, în afara controlului voluntar.",
+          "tag": "De ce visul ține de imaginație",
+          "tip": "concept",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Rămas fără cric pe un drum de țară, un șofer ridică mașina folosind un buștean drept pârghie și o piatră ca punct de sprijin, o soluție la care alți șoferi blocați acolo nu se gândiseră. Ce înțeles cotidian al imaginației ilustrează?",
+          "opts": [
+            "Imaginația practică: o problemă concretă rezolvată altfel decât de ceilalți",
+            "Imaginația creatoare: un produs nou, cu importanță socială recunoscută public",
+            "Imaginația reproductivă: reproducerea unei soluții deja văzute la altcineva",
+            "Imaginația lingvistică: mijloace originale prin care obții efectul dorit"
+          ],
+          "correct": 0,
+          "explain": "Cotidian, termenul de imaginație are cel puțin trei înțelesuri: practic (cineva rezolvă original o problemă concretă, diferit de ceilalți), lingvistic sau verbal (originalitatea mijloacelor prin care produci efectul dorit asupra auditoriului) și creator, în sens tradițional (Lalande). Imaginația creatoare propriu-zisă cere și importanța socială a produsului.",
+          "tag": "Trei sensuri cotidiene",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "De când a auzit de restructurări, un angajat își imaginează zilnic scene tot mai catastrofale: concedierea, datoriile, familia dezamăgită. După câteva luni, scenele îi vin automat și nu se mai poate concentra la muncă. Cum încadrează capitolul fenomenul?",
+          "opts": [
+            "O reverie obișnuită, cu rol pozitiv în revizuirea planurilor de perspectivă",
+            "Imaginația anxioasă descrisă de Fosdick, care întreține stări morbide",
+            "Un proces hipnoid, cu imagini halucinatorii determinate de motivație",
+            "Imaginația reproductivă în forma ei superioară, de reconstrucție a realului"
+          ],
+          "correct": 1,
+          "explain": "Fosdick arată că grijile și „frica anxioasă” continuă devin sursa unei imaginații asemănătoare reveriei, dar inverse ei, cu conținut negativ, terifiant; când se consolidează și se automatizează, ea întreține stări morbide care periclitează adaptarea. Reveria cu rol pozitiv are conținut de dorință, iar procesele hipnoide țin de droguri.",
+          "tag": "Imaginația anxioasă (Fosdick)",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Reanalizând date vechi ale observatorului, puse într-un alt tip de grafic, o astronomă observă că o stea considerată stabilă își schimbă regulat strălucirea. Variația existase mereu în date, dar nimeni nu o văzuse. Ce formă a imaginației creatoare descrie situația?",
+          "opts": [
+            "Inovația: elemente cunoscute recombinate într-un produs cu proprietăți noi și utile",
+            "Invenția: realizarea a ceva nou, la care nimeni nu s-a gândit înainte",
+            "Descoperirea: o organizare nouă a schemelor dezvăluie relații existente, ascunse",
+            "Reconstrucția: un real neperceput, construit după o descriere verbală"
+          ],
+          "correct": 2,
+          "explain": "Descoperirea constă într-o organizare nouă a schemelor mentale, care relevă aspecte și relații existente, dar ascunse schemelor inițiale; specificul imaginației aici e schimbarea unghiului de abordare (alt grafic). Inovația transformă un obiect existent, invenția aduce ceva ce nu exista.",
+          "tag": "Descoperirea",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un fost consumator de droguri povestește că primele experiențe îi aduceau relaxare și euforie, iar după câțiva ani imaginile au devenit agitate, tulburătoare, de nesuportat. Cum explică capitolul schimbarea?",
+          "opts": [
+            "Prin modificările neurofiziologice ireversibile și dependența care se accentuează",
+            "Prin trecerea de la reverie la vis, odată cu scăderea treptată a activismului psihic",
+            "Prin intervenția planului anticipativ, care selectează imaginile negative",
+            "Prin feed-back-ul negativ, care readuce imaginile spre experiența reală"
+          ],
+          "correct": 0,
+          "explain": "În procesele hipnoide, conținutul scenariilor se schimbă în timp, pe măsură ce cresc modificările neurofiziologice ireversibile produse de droguri și dependența motivațională: în fazele incipiente, imagini pozitive (relaxare, euforie); în fazele avansate, imagini negative (bulversare, agitație, insuportabilitate de sine).",
+          "tag": "Evoluția în timp",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O ingineră concepe un dispozitiv cu totul nou, pentru o problemă la care nimeni nu se gândise și pe care nimeni nu o mai rezolvase, așa cum Gutenberg a creat tiparul. Ce formă a imaginației creatoare ilustrează?",
+          "opts": [
+            "Invenția, în sensul ei principal: a găsi și a realiza ceva nou",
+            "Inovația, fiindcă recombină piese cunoscute într-o structură",
+            "Descoperirea, fiindcă scoate la iveală relații deja existente",
+            "Imaginația practică, fiindcă rezolvă o problemă concretă a ei"
+          ],
+          "correct": 0,
+          "explain": "Primul sens al lui „a inventa” e a găsi și a realiza ceva nou, la care nimeni nu s-a gândit și pe care nimeni nu l-a mai realizat (Gutenberg și tiparul). Inovația transformă ceva existent, cu o creativitate parcelată, iar descoperirea relevă relații care existau deja, ascunse.",
+          "tag": "Invenția: patru sensuri",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Doi ilustratori desenează scenele aceluiași roman, după aceleași descrieri. Criticii laudă la unul noutatea și originalitatea viziunii, iar la celălalt doar corectitudinea redării. Ce spune capitolul despre această diferență?",
+          "opts": [
+            "Primul folosește imaginația creatoare, al doilea memoria, între ele fiind o barieră",
+            "Imaginația reproductivă nu se evaluează după originalitate, ci doar după fidelitate",
+            "Diferența ține de reverie, care îi lipsește celui de-al doilea ilustrator",
+            "Cu cât e mai originală, cu atât imaginația reproductivă se apropie de cea creatoare"
+          ],
+          "correct": 3,
+          "explain": "Deși se numește reproductivă, această formă se evaluează calitativ după noutate și originalitate, în comparație intersubiectivă; cu cât ele sunt mai pregnante, cu atât imaginația reproductivă se apropie de cea creatoare, între ele neexistând o barieră rigidă. Fidelitatea e criteriul memoriei.",
+          "tag": "Subiectivitate și originalitate",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        }
+      ]
+    }
+  ],
+  "harta": {
+    "centru": "Imaginația",
+    "ramuri": [
+      {
+        "titlu": "Locul și definirea imaginației",
+        "noduri": [
+          {
+            "t": "Controversa asupra locului",
+            "d": "Locul imaginației între procesele psihice e disputat. De aceea, în tratate, poziția ei fluctuează: capitol propriu, fragmentare între memorie, reprezentări și gândire sau omisiune. Cauzele: complexitatea și fluiditatea fenomenului și criterii irelevante și variabile.",
+            "liste": [
+              {
+                "t": "Pozițiile",
+                "el": [
+                  {
+                    "t": "îi susțin ireductibilitatea",
+                    "d": "Th. Ribot, Th. Lipps, G. Dumas, P. Popescu-Neveanu"
+                  },
+                  {
+                    "t": "contestă delimitarea ei",
+                    "d": "autorii behavioriști și, mai recent, cei cognitiviști"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Imaginația vs reprezentarea",
+            "d": "Autorul tratează imaginația ca modalitate distinctă de procesare-integrare și utilizare imagistică a informației, alături de percepție, reprezentare și gândire. Reprezentarea doar expune conștiinței imagini deja constituite; imaginația e, prin excelență, generare (mai mult sau mai puțin activă și intenționată) a imaginilor și articulare a lor în variate moduri."
+          },
+          {
+            "t": "Procedeu și produs",
+            "d": "La delimitarea imaginației se au în vedere atât modul de operare (procedeul), cât și produsul. Trăsătura comună a amândurora e ieșirea dintr-un șablon sau dintr-o rutină."
+          },
+          {
+            "t": "Trei sensuri cotidiene",
+            "d": "Termenul e folosit curent în cel puțin trei înțelesuri. Sensul tradițional vine de la Aristotel (care folosea termenul „fantezie”): aptitudinea de a utiliza reprezentări diferite de percepții, ca material al gândirii (gândirea în imagini).",
+            "liste": [
+              {
+                "t": "Înțelesurile",
+                "el": [
+                  {
+                    "t": "imaginație practică",
+                    "d": "rezolvarea originală a unei probleme concrete, diferit de ceilalți"
+                  },
+                  {
+                    "t": "imaginație lingvistică (verbală)",
+                    "d": "originalitatea mijloacelor prin care produci efectul dorit asupra auditoriului"
+                  },
+                  {
+                    "t": "imaginație creatoare (Lalande)",
+                    "d": "combinarea imaginilor în tablouri care imită natura, dar nu reprezintă nimic real"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Între gândirea realistă și cea autistă",
+            "d": "Toate sensurile desemnează moduri de operare ale intelectului mai puțin racordate la realitate decât gândirea. Imaginația se interpune astfel între gândirea realistă, critică (logică) și gândirea autistă, supusă exclusiv legilor afectivității."
+          },
+          {
+            "t": "Atributele-cheie",
+            "d": "Din cele de mai sus, autorul desprinde patru atribute pentru identificarea și definirea imaginației.",
+            "liste": [
+              {
+                "t": "Atributele",
+                "el": [
+                  {
+                    "t": "1. Generarea de imagini noi",
+                    "d": "pornind de la faptele naturii sau ex nihilo (imagini „pure”)"
+                  },
+                  {
+                    "t": "2. Imageria secundară",
+                    "d": "operare în limitele ei (nu a celei primare, perceptive) și ale imaginarului: combinări, amplificări, multiplicări, reordonări"
+                  },
+                  {
+                    "t": "3. O minimă originalitate",
+                    "d": "a procedeelor și a produsului: ieșirea din tipare și șabloane"
+                  },
+                  {
+                    "t": "4. Caracter convențional",
+                    "d": "figurativ și simbolic al funcției designative (semiotice) a imaginilor"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Formele imaginației: privire de ansamblu",
+        "tabel": {
+          "cap": [
+            "Forma",
+            "Fondul de activism",
+            "Controlul voluntar",
+            "Conținutul tipic"
+          ],
+          "randuri": [
+            [
+              "Visul",
+              "somnul paradoxal (până la 5 min)",
+              "absent: imaginar inconștient",
+              "ireal sau combinații inedite"
+            ],
+            [
+              "Procesele hipnoide",
+              "droguri, suprimarea stimulilor",
+              "absent: conștiință destructurată",
+              "imagini de tip halucinator"
+            ],
+            [
+              "Reveria",
+              "veghe, ritm alfa; stare semivigilă",
+              "absent, fără scop",
+              "dorințe realizate deghizat"
+            ],
+            [
+              "Imaginația reproductivă",
+              "veghe; spontană sau voluntară",
+              "posibil, mai ales la abstract",
+              "experiență anterioară transformată"
+            ],
+            [
+              "Imaginația creatoare",
+              "maximumul focalizat al creației",
+              "esențial voluntar, cu plan",
+              "nou, original, cu importanță socială"
+            ]
+          ]
+        },
+        "noduri": [
+          {
+            "t": "Registrul activismului psihic",
+            "d": "Imaginația se realizează mereu pe fondul unui activism psihic al cărui registru merge de la minimumul oniric (activismul spontan din somnul superficial) la maximumul focalizat (activismul procesului de creație)."
+          },
+          {
+            "t": "Ordinea formelor",
+            "d": "Formele sunt prezentate în ordinea crescătoare a activismului și, de la imaginația reproductivă încolo, a valorii instrumental-adaptative la realitate.",
+            "liste": [
+              {
+                "t": "Formele",
+                "el": [
+                  "1. visele",
+                  "2. procesele hipnoide",
+                  "3. reveria",
+                  "4. imaginația reproductivă",
+                  "5. imaginația creatoare"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Visele",
+        "noduri": [
+          {
+            "t": "Visul și somnul paradoxal",
+            "d": "Activismul care apare periodic în somn, în intervalele scurte, de până la 5 minute, ale somnului superficial (paradoxal), favorizează visele, prima formă de realizare a imaginației."
+          },
+          {
+            "t": "Imaginarul inconștient",
+            "d": "Producerea și desfășurarea viselor se află în afara comenzii deliberatoare și a controlului voluntar: visele sunt imaginarul inconștient. Articularea imaginilor are un caracter aparent ilogic, aleator."
+          },
+          {
+            "t": "Interpretarea lui Freud",
+            "d": "Caracterul aparent aleator l-a determinat pe S. Freud să atribuie viselor o funcție simbolică majoră: ele exprimă indirect, deghizat, pulsiuni și dorințe neîmplinite. Conținutul și dinamica lor sunt dictate de inconștient, de aceea devin calea principală de acces la sferele abisale ale vieții psihice."
+          },
+          {
+            "t": "De ce visul ține de imaginație",
+            "d": "Apartenența viselor la imaginație se sprijină pe două argumente principale.",
+            "liste": [
+              {
+                "t": "Argumentele",
+                "el": [
+                  {
+                    "t": "a. Conținut ireal",
+                    "d": "fenomene și evenimente care nu există și nici nu pot exista în realitate"
+                  },
+                  {
+                    "t": "b. Combinare inedită",
+                    "d": "chiar când conținutul vine din experiență, secvențele și ipostazele sunt noi, nu simple evocări"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Procesele hipnoide",
+        "noduri": [
+          {
+            "t": "Condițiile apariției",
+            "d": "A doua formă a imaginației: procesele hipnoide, provocate de droguri și favorizate de suprimarea stimulilor din lumea externă. Conștiința e destructurată și anihilată, iar mecanismele subcorticale ale activismului involuntar, oniric, sunt eliberate."
+          },
+          {
+            "t": "Imagini de tip halucinator",
+            "d": "Ia naștere un ansamblu de imagini și articulări imagistice de tip halucinator, a căror semnificație e determinată direct de dinamismul motivațional și afectiv („scenarii hipnagogice”)."
+          },
+          {
+            "t": "Evoluția în timp",
+            "d": "Conținutul scenariilor și efectul lor asupra trăirii se schimbă pe măsură ce cresc modificările neurofiziologice ireversibile produse de droguri și dependența motivațională.",
+            "liste": [
+              {
+                "t": "Fazele",
+                "el": [
+                  {
+                    "t": "incipiente",
+                    "d": "imagini pozitive: relaxare, transpunere, satisfacție, euforie"
+                  },
+                  {
+                    "t": "avansate",
+                    "d": "imagini negative: bulversare, agitație, insuportabilitate de sine"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Reveria",
+        "noduri": [
+          {
+            "t": "Starea semivigilă și ritmul alfa",
+            "d": "Reveria apare pe fondul unui activism psihofiziologic mai înalt, care instalează starea de veghe; bioelectric, ritmul lent delta e înlocuit cu ritmul alfa, mai rapid și de amplitudine mai mică. Între somn și veghe se interpune starea semivigilă (toropeală, somnolență)."
+          },
+          {
+            "t": "Visarea cu ochii deschiși",
+            "d": "Reveria e o producție imagistică liberă, fără intervenția controlului voluntar și fără un scop anume; de aceea se numește „visare cu ochii deschiși”. Prin conținut, ca și visul, e o formă de realizare deghizată a unor dorințe și aspirații greu sau imposibil de împlinit."
+          },
+          {
+            "t": "Popescu-Neveanu și Kant",
+            "d": "Două interpretări citate în capitol.",
+            "liste": [
+              {
+                "t": "Interpretările",
+                "el": [
+                  {
+                    "t": "P. Popescu-Neveanu",
+                    "d": "reveria marchează o evoluție spre autism; conștiința ambianței devine crepusculară, iar imaginile sunt propulsate de tendințe afective"
+                  },
+                  {
+                    "t": "Im. Kant",
+                    "d": "o recădere a sufletului în lasitudine, din cauza imposibilității de a-și atinge scopurile"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Rolul pozitiv și riscul",
+            "d": "Efectul reveriei depinde de frecvență și intensitate.",
+            "liste": [
+              {
+                "t": "În limite rezonabile, contribuie la",
+                "el": [
+                  "detensionarea afectiv-motivațională",
+                  "autoperfecționarea morală",
+                  "revizuirea și optimizarea planurilor de perspectivă",
+                  "ierarhizarea scopurilor"
+                ]
+              },
+              {
+                "t": "Devine dăunătoare",
+                "el": [
+                  "când se produce prea des",
+                  "când tinde să acapareze întreaga existență vigilă"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Funcția de eufemizare",
+            "d": "După Durand, Desoille și Fosdick, reveria transpune în alte planuri și ipostaze existențiale. La persoanele traumatizate sau cu nevroză depresivă, la care reveriile pozitive nu se mai închegă, ele trebuie restabilite și cultivate. R. Desoille propune psihoterapia prin reverie ascensională: scene luminoase de elevație, puritate și inocență, care revitalizează conștiința."
+          },
+          {
+            "t": "Imaginația anxioasă (Fosdick)",
+            "d": "Sub influența psihologiei existențialiste și a experienței clinice, H. Fosdick arată că grijile, „frica anxioasă” continuă, alimentează o imaginație asemănătoare reveriei, dar inversă ei, cu conținut negativ, terifiant. Consolidată și automatizată, întreține stări morbide care periclitează adaptarea."
+          }
+        ]
+      },
+      {
+        "titlu": "Imaginația reproductivă",
+        "noduri": [
+          {
+            "t": "Reflectarea transformată",
+            "d": "A patra formă, în ordinea valorii instrumental-adaptative: reflectă într-o modalitate transformată elementele experienței anterioare. Nu se confundă cu reactualizarea din memorie: imaginile-amintiri diferă, prin pregnanță și calități subiective, de imaginile acelorași lucruri elaborate de imaginație."
+          },
+          {
+            "t": "Fidelitate vs transformare",
+            "d": "Memoria se subordonează legii corespondenței biunivoce și a fidelității: reproducerea trebuie să fie izomorfă cu originalul. Imaginația, chiar cea bazată integral pe experiența anterioară, se subordonează legii transformării."
+          },
+          {
+            "t": "Feed-back pozitiv vs negativ",
+            "d": "În termenii teoriei reglării, mecanismele celor două procese sunt opuse. De aici modul de a fi al imaginației: dinamic, transformativ.",
+            "liste": [
+              {
+                "t": "Mecanismele",
+                "el": [
+                  {
+                    "t": "memoria: feed-back negativ",
+                    "d": "păstrează și reactualizează experiența cât mai nealterată"
+                  },
+                  {
+                    "t": "imaginația: feed-back pozitiv",
+                    "d": "îndepărtează constant produsele imagistice de datele primare"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Dinamismul afectiv",
+            "d": "Peste dinamismul intern se poate suprapune unul extern, din sfera afectiv-motivațională: frica naște monștri, foamea generează imaginea unor mese îmbelșugate. Fără mecanismul amplificator al feed-back-ului pozitiv, această influență ar rămâne fără efect."
+          },
+          {
+            "t": "Funcția de reconstrucție",
+            "d": "În forma ei superioară, imaginația reproductivă ajunge la un real pe care subiectul nu l-a perceput direct: construiește reprezentări noi, adecvate unei situații desemnate doar verbal, cu transformări compoziționale, nu doar modificarea unei evocări."
+          },
+          {
+            "t": "Film mental și imagini ilustrative",
+            "d": "Exemplul cel mai elocvent: lectura unor texte științifice sau literare, însoțită de un „film mental” care ușurează înțelegerea și îmbogățește experiența afectivă. Fără modele imagistice ilustrative, conținutul fizicii, geografiei, biologiei sau istoriei riscă să nu fie înțeles și legat de realitate; imaginile devin puncte de sprijin pentru concepte."
+          },
+          {
+            "t": "Spontan și voluntar",
+            "d": "De regulă se realizează spontan, dar beneficiază și de reglaj voluntar. Cu cât materialul și tema-stimul se îndepărtează de concret spre abstractul formal, cu atât apar dificultăți mai mari și e nevoie de mai mult efort voluntar."
+          },
+          {
+            "t": "Subiectivitate și originalitate",
+            "d": "Deși se numește reproductivă, se evaluează după noutate și originalitate (în comparație intersubiectivă); cu cât acestea sunt mai pregnante, cu atât se apropie de imaginația creatoare, fără barieră rigidă între ele.",
+            "liste": [
+              {
+                "t": "Dovezi ale caracterului transformator",
+                "el": [
+                  {
+                    "t": "diferențe interindividuale",
+                    "d": "pe aceeași temă, chiar cu fir logic (răscoalele din 1907 la diferiți scriitori și istorici); la memorare nu apar"
+                  },
+                  {
+                    "t": "în științele exacte",
+                    "d": "Lordul Kelvin nu rezolva o problemă până nu-și construia un model mental concret, instrument de lucru nemărturisit"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Imaginația creatoare",
+        "noduri": [
+          {
+            "t": "Criteriile imaginației creatoare",
+            "d": "Forma cea mai înaltă și specifică a imaginației umane. Denumirea se întemeiază pe criterii calitativ-valorice, iar transformările materialului inițial se subordonează deliberat lor.",
+            "liste": [
+              {
+                "t": "Criteriile",
+                "el": [
+                  "gradul de originalitate",
+                  "gradul de noutate",
+                  "importanța socială a produsului final"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Anticiparea noului",
+            "d": "Sub aspect reflectoriu, imaginația creatoare e reprezentare și anticipare a noului, din perspectiva realizabilității lui în plan ideal-intern și material-extern."
+          },
+          {
+            "t": "Corespondența cu trebuințele",
+            "d": "Latura creativă nu se reduce la transformarea și combinarea imaginilor: presupune legarea produsului de o semnificație, de o funcție utilitară pentru om și societate, adică o corespondență adaptativă cu trebuințele, de la cele bazale (biologice, materiale) la cele spirituale (de cunoaștere, estetice)."
+          },
+          {
+            "t": "Reglare voluntară și plan anticipativ",
+            "d": "Imaginația creatoare e reglată esențialmente voluntar, conștient; elementele pulsionale și afective inconștiente au caracter secundar, subordonat. Iluminările, viziunile și ideile spontane sunt controlate și integrate printr-un plan anticipativ general, care îmbină libertatea derulării secvențelor cu direcția temei."
+          },
+          {
+            "t": "Știință și tehnică vs artă",
+            "d": "Planul călăuzitor ia forme diferite după domeniu. Știința și tehnica au o față reală (stadiul la momentul dat) și una posibilă (tendința dezvoltării interioare); imaginația creatoare se mulează pe fața posibilă, pe care o „populează” cu elemente reale noi.",
+            "liste": [
+              {
+                "t": "Criteriile planului",
+                "el": [
+                  {
+                    "t": "știință și tehnică",
+                    "d": "adecvarea la exigențele realității și practicabilitatea; produsul nu poate contrazice legile științei"
+                  },
+                  {
+                    "t": "artă",
+                    "d": "convenționalitatea și plauzibilitatea; produsul poate întruchipa irealul pur și chiar absurdul"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Imaginație pură doar în artă?",
+            "d": "Accentuând mai mult decât trebuie distanța dintre imaginație și realitate, unii autori afirmă că de imaginație pură se poate vorbi numai în creația artistică; în creația științifico-tehnică ar fi vorba, cu precădere, de gândire generativă sau combinatoric-flexibilă."
+          }
+        ]
+      },
+      {
+        "titlu": "Inovație, descoperire, invenție",
+        "noduri": [
+          {
+            "t": "Inovația",
+            "d": "Modificarea unor elemente cunoscute, existente, și recombinarea lor într-o nouă schemă sau structură, obținând un produs cu proprietăți noi, inexistente la obiectul inițial. Doza de creativitate e parcelată și focalizată: vizează transformarea, mai mult sau mai puțin radicală, a ceva deja dat."
+          },
+          {
+            "t": "Descoperirea",
+            "d": "O organizare nouă a schemelor mentale, care relevă aspecte, caracteristici și relații existente, dar ascunse și inaccesibile schemelor inițiale. Specificul imaginației aici: schimbarea unghiului de abordare, punerea fenomenului în ipostaze și relații variate. Capitolul o grupează cu inovația („inovația-descoperirea”), ca o singură formă."
+          },
+          {
+            "t": "Invenția: patru sensuri",
+            "d": "A doua formă a imaginației creatoare. Verbul „a inventa” are, în capitol, patru sensuri.",
+            "liste": [
+              {
+                "t": "A inventa înseamnă",
+                "el": [
+                  {
+                    "t": "a găsi și a realiza ceva nou",
+                    "d": "la care nimeni nu s-a gândit (Gutenberg și tiparul)"
+                  },
+                  {
+                    "t": "a imagina ceva în scopuri particulare",
+                    "d": "o idee aparte (un mijloc de a evada, o ieșire originală)"
+                  },
+                  {
+                    "t": "a extrage ceva din imaginație și a-l compune",
+                    "d": "a inventa o istorie"
+                  },
+                  {
+                    "t": "a recurge la ceva fals pentru a te disculpa",
+                    "d": "a inventa o pană de mașină pentru o întârziere"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

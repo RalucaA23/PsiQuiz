@@ -1,0 +1,1853 @@
+{
+  "schema": "quiz-capitol-v3",
+  "capitol": 6,
+  "titlu": "Gândirea",
+  "sursa": "Manual UTM, Fundamentele psihologiei I, Unitatea 6, pp. 106–133",
+  "runde": [
+    {
+      "id": "1",
+      "eticheta": "Runda 1 · Bază",
+      "titlu": "Runda 1 — Concepte de bază",
+      "desc": "Teorie: concepte, deosebiri, condiții și autori, în întrebări directe.",
+      "intrebari": [
+        {
+          "q": "Ce proprietate a operațiilor mentale marchează, după Piaget, schema logică de bază a operației propriu-zise?",
+          "opts": [
+            "Tranzitivitatea",
+            "Asociativitatea",
+            "Reversibilitatea",
+            "Reflexivitatea"
+          ],
+          "correct": 2,
+          "explain": "Dintre proprietățile operațiilor (reversibilitate, reflexivitate, simetrie, asociativitate, tranzitivitate), reversibilitatea e cea mai importantă (Piaget, 1955) și apare abia în stadiul operațiilor concrete (7–11 ani). Reflexivitatea (A = A) conservă identitatea obiectului, tranzitivitatea deduce A = C din A = B și B = C, asociativitatea permite rearticularea transformărilor; toate sunt proprietăți reale, dar nu cea de bază.",
+          "tag": "Reversibilitatea",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce entități cuprinde dimensiunea „produse” în modelul lui Guilford?",
+          "opts": [
+            "Imagini, simboluri, ansambluri semantice și comportamente",
+            "Elemente, clase, relații, sisteme, transformări și predicții",
+            "Cunoaștere, memorie, gândire convergentă și gândire divergentă",
+            "Noțiuni, judecăți și raționamente, ordonate ierarhic"
+          ],
+          "correct": 1,
+          "explain": "Guilford (1959) are trei dimensiuni: operațiile (cunoaștere, memorie, gândire convergentă, divergentă), conținuturile (imagini, simboluri, ansambluri semantice, comportamente) și produsele (elemente, clase, relații, sisteme, transformări, predicții). Noțiune–judecată–raționament sunt nivelurile componentei informaționale din capitol, nu o dimensiune a lui Guilford.",
+          "tag": "Modelul lui Guilford (1959)",
+          "tip": "model",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce a patra dimensiune adaugă autorul celor trei ale lui Guilford, când adoptă paradigma sistemică?",
+          "opts": [
+            "Dimensiunea relațională",
+            "Dimensiunea genetică",
+            "Dimensiunea acțională",
+            "Dimensiunea informațională"
+          ],
+          "correct": 0,
+          "explain": "În abordarea molecular-descriptivistă, modelul lui Guilford pare complet; în paradigma sistemică, operațiile, conținuturile și produsele nu sunt un conglomerat, ci presupun conexiuni reciproce, deci relația intrastructurală devine o a patra dimensiune (R). „Genetică”, „acțională” și „informațional-negentropică” sunt coordonatele din care e definită gândirea la începutul capitolului, nu dimensiuni ale structurii ei.",
+          "tag": "Dimensiunea relațională",
+          "tip": "model",
+          "noutate": "nou"
+        },
+        {
+          "q": "Prin ce se deosebește sinteza plurimodală (categorială) de sinteza unimodală (individuală)?",
+          "opts": [
+            "Reunește informația venită de la mai mulți analizatori despre un singur obiect",
+            "Reunește elementele comune mai multor grupe și reprezintă o clasă de obiecte",
+            "Se sprijină pe zonele asociative de ordinul II, nu pe cele de ordinul III",
+            "Reface obiectul analizat fără a-i ierarhiza elementele după importanță"
+          ],
+          "correct": 1,
+          "explain": "În capitol, „modal” se referă la omogenitatea grupului de elemente, nu la simțuri: sinteza unimodală lucrează pe elementele unui obiect individual („acest ceasornic”), cea plurimodală selectează ce e comun mai multor grupe și construiește un întreg categorial, valabil pentru o clasă. Varianta cu „mai mulți analizatori” importă sensul din Cap. 3 (Procesele senzoriale (I). Senzația). Orice sinteză conține o schemă evaluativă (principal vs secundar).",
+          "tag": "Sinteza unimodală vs plurimodală",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "De ce e criteriul formei mai valoros gnoseologic decât cel al mărimii, într-o clasificare?",
+          "opts": [
+            "Reflectă invarianții de structură, care țin de determinarea calitativă",
+            "Se percepe mai devreme în ontogeneză decât mărimea sau culoarea obiectelor",
+            "Produce clase care conțin același număr de elemente fiecare",
+            "Poate fi aplicat simultan cu alte criterii, spre deosebire de mărime"
+          ],
+          "correct": 0,
+          "explain": "Valoarea unei clasificări depinde de calitatea criteriului: forma reflectă invarianții de structură (determinarea calitativă), mărimea trimite la determinarea cantitativă, mai puțin esențială pentru „existența categorială” a obiectului. Clasele nu trebuie să fie egale numeric, iar mărimea se poate combina cu alte criterii (culoare, formă și mărime) în clasificările complexe.",
+          "tag": "Ordonarea și clasificarea",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce aduce analiza, spre deosebire de generalizare, în activitatea de cunoaștere?",
+          "opts": [
+            "Dezvoltă cunoașterea în extensiune, asupra tuturor obiectelor de același gen",
+            "Trece gândirea din domeniul sensibilului în cel al extrasensibilului",
+            "Reface obiectul ca întreg mai bogat și filtrat logic, după criterii",
+            "Dezvoltă cunoașterea în intensiune, pătrunzând în structura obiectelor"
+          ],
+          "correct": 3,
+          "explain": "Analiza descompune mental un întreg ca să-i dezvăluie structura și conexiunile („ce?” și „cum?”): cunoaștere în intensiune. Generalizarea extinde însușirile comune asupra tuturor obiectelor de același gen: cunoaștere în extensiune. Trecerea în extrasensibil e rezultatul abstractizării, iar întregul îmbogățit e produsul sintezei.",
+          "tag": "Analiza",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Care este suportul primar al abstractizării?",
+          "opts": [
+            "Reprezentarea, care păstrează însușirile intuitive ale obiectelor absente",
+            "Analizatorii, prin analiza primară a stimulilor pe proprietăți",
+            "Acțiunea externă de descompunere a obiectelor în părțile lor",
+            "Limbajul: extragerea însușirilor se face întâi prin designare verbală"
+          ],
+          "correct": 3,
+          "explain": "Abstractizarea e mediată de analiză, dar suportul ei primar e limbajul: informația reținută se fixează mai întâi prin designare și conotare verbală, apoi prin semne și simboluri formale (limbajele formale, instrumentul gândirii abstracte). Analiza primară a analizatorilor dă senzația, iar acțiunea externă de descompunere e sursa genetică a analizei.",
+          "tag": "Abstractizarea",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce caracterizează operativitatea algoritmică?",
+          "opts": [
+            "O legătură deterministă univocă între transformări și rezultatul final",
+            "O distribuție de probabilități între variantele posibile de transformări",
+            "O legătură ipotetică între premise și concluzie, întemeiată pe asemănări",
+            "Închiderea bruscă a unui circuit întrerupt al câmpului, prin insight"
+          ],
+          "correct": 0,
+          "explain": "La algoritm, dacă transformările se aplică riguros, în ordinea cerută, rezultatul se obține în mod necesar. Distribuția de probabilități caracterizează operativitatea euristică, legătura ipotetică întemeiată pe asemănări e a procesării analogice, iar insight-ul e soluția gestaltistă a problemei.",
+          "tag": "Operativitatea algoritmică",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce caracterizează etapa pseudonoțională în formarea noțiunilor, după Șvacikin și Vâgotski?",
+          "opts": [
+            "Gruparea unor obiecte diferite pe baza unei însușiri accidentale",
+            "Dominația absolută a imaginilor senzoriale asupra gândirii copilului",
+            "Folosirea numelui clasei înainte de a-i stăpâni însușirile esențiale",
+            "Îngustarea sferei noțiunii până la a cuprinde un singur obiect"
+          ],
+          "correct": 3,
+          "explain": "Etapele sunt: prenoțională (domină imaginile senzoriale), a complexelor noționale (obiecte diferite, de pildă lucruri și ființe, puse laolaltă după o însușire accidentală), pseudonoțională (sfera îngustată la un singur obiect), a noțiunilor concrete și a celor abstracte. Varianta cu „numele clasei” e sensul pe care alte manuale îl dau pseudoconceptului la Vâgotski, nu definiția din capitol.",
+          "tag": "Etapele formării noțiunilor",
+          "tip": "etapa",
+          "noutate": "nou"
+        },
+        {
+          "q": "În ce raport se află volumul și sfera unei noțiuni?",
+          "opts": [
+            "Direct: cu cât are mai multe note, cu atât cuprinde mai multe obiecte",
+            "Invers: cu cât are mai multe note, se aplică la mai puține obiecte",
+            "Volumul numără obiectele, sfera numără notele, iar ele cresc împreună",
+            "Volumul ține de logica formală, sfera de experiența individuală"
+          ],
+          "correct": 1,
+          "explain": "Volumul e conținutul noțiunii (numărul de note), sfera e întinderea ei (numărul obiectelor la care se aplică). Raportul e invers: „câine ciobănesc” are mai multe note și se aplică la mai puține animale decât „mamifer”. A treia variantă inversează chiar sensurile celor doi termeni.",
+          "tag": "Volum vs sferă",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Prin ce se deosebește cuvântul-noțiune de cuvântul-imagine?",
+          "opts": [
+            "Prin forma fonetică și gramaticală a cuvântului rostit sau scris",
+            "Prin momentul apariției: în ontogeneză, noțiunea precede cuvântul",
+            "Prin conținutul designativ: codifică însușiri generale și esențiale",
+            "Prin suport: unul se sprijină pe percepție, celălalt pe memoria semantică"
+          ],
+          "correct": 2,
+          "explain": "Fonetic și morfologic, cuvântul e același; diferența e semantică: cuvântul-imagine fixează însușiri senzoriale situațional-individuale (percepție, reprezentare), cuvântul-noțiune însușiri generale și esențiale. În ontogeneză e invers decât spune a treia variantă: cuvântul apare înaintea noțiunii, iar conceptualizarea lui trece prin senzorialitate și reprezentare.",
+          "tag": "Cuvânt-imagine vs cuvânt-noțiune",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce deosebește legea statistică de legea dinamică?",
+          "opts": [
+            "Descrie starea unui fenomen, nu desfășurarea evenimentelor în timp",
+            "Între condiții și eveniment se interpune întâmplarea: legătura e posibilă",
+            "Are o întindere mai mică a domeniului la care se aplică dependența descrisă",
+            "Se obține prin procesare deductivă, nu prin procesare inductivă"
+          ],
+          "correct": 1,
+          "explain": "Ambele sunt dependențe A = f(E) și caracterizează dinamica evenimentelor. La legea dinamică, dat fiind E, A se produce sigur (cauză–efect, ca la dilatarea corpurilor); la legea statistică, întâmplarea poate întări sau slăbi legătura, cu punctul de maximă incertitudine la 50%. Gradul de generalitate ține de întinderea domeniului, nu de tipul legii; ambele sunt obținute prin inducția legilor.",
+          "tag": "Legi dinamice vs statistice",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce condiție obiectivă cere psihologia cibernetică pentru ca o situație să fie problematică?",
+          "opts": [
+            "Cel puțin două variante de alegere, cu probabilități apropiate",
+            "Lipsa unei scheme de răspuns elaborate prin învățare anterioară",
+            "Întreruperea unor verigi ale câmpului relațional subiect–mediu",
+            "Existența unui test neechivoc pentru verificarea soluției găsite"
+          ],
+          "correct": 0,
+          "explain": "Aspectul obiectiv se evaluează prin gradul de nedeterminare: trebuie să existe cel puțin două alternative cu probabilități apropiate (generate de date omise, prezentate în dezordine sau de un prag scăzut de discriminare). Lipsa schemei de răspuns e definiția behavioristă (Hull), verigile întrerupte ale câmpului sunt definiția gestaltistă (Köhler), iar testul neechivoc definește problemele bine definite.",
+          "tag": "Problema în psihologia cibernetică",
+          "tip": "definitie",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce înseamnă că procesul de rezolvare a problemelor este recursiv?",
+          "opts": [
+            "Verigile lui formează un circuit închis: obiectiv, metodă, evaluare, obiectiv",
+            "Dacă metoda aleasă eșuează, subiectul o înlocuiește cu o altă metodă",
+            "Obiectivul neatins poate fi păstrat și reluat după atingerea scopurilor noi",
+            "Soluția se caută pornind de la obiectivul dorit spre starea inițială"
+          ],
+          "correct": 2,
+          "explain": "Recursivitatea leagă comportamente separate în timp: obiectivul inițial rămâne stocat și poate fi reevocat după ce scopurile parțiale au fost atinse (implică mecanismul de control și stocarea scopurilor). Circuitul închis e caracterul iterativ, înlocuirea metodei e caracterul disjunctiv, iar căutarea de la obiectiv spre starea inițială e operatorul „înapoi”.",
+          "tag": "Iterativ, recursiv, disjunctiv",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Cine a introdus în psihologie coordonata acțională a gândirii?",
+          "opts": [
+            "J. Piaget",
+            "H. Wallon",
+            "P. Janet",
+            "P.I. Galperin"
+          ],
+          "correct": 2,
+          "explain": "Coordonata acțională a fost introdusă de P. Janet, promotorul psihologiei conduitei, și dezvoltată apoi, pentru gândire și inteligență, de H. Wallon („De la act la gândire”), J. Piaget, A.N. Leontiev și P.I. Galperin („Teoria acțiunilor mintale”). Toți patru sunt nume reale ale acestei direcții, dar doar Janet e la origine.",
+          "tag": "Coordonata acțională",
+          "tip": "autor",
+          "noutate": "nou"
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Ce asigură activitatea zonelor asociative de ordinul IV în realizarea sintezei?",
+          "opts": [
+            "Trecerea de la sinteza imagistico-reprezentațională la cea simbolică formală",
+            "Sinteza perceptivă monomodală, în cadrul schemei fiecărui analizator în parte",
+            "Sinteza senzorială plurimodală, prin integrarea mai multor analizatori",
+            "Analiza primară a stimulilor fizici, în zonele corticale de proiecție"
+          ],
+          "correct": 0,
+          "explain": "Premisele neurofiziologice ale sintezei sunt etajate: zonele asociative de ordinul II dau sinteza perceptivă monomodală, cele de ordinul III sinteza senzorială plurimodală, iar cele de ordinul IV trecerea la sinteza simbolică formală (semne, alfabete logico-matematice). Analiza primară, în zonele de proiecție, e premisa analizei, nu a sintezei.",
+          "tag": "Premisele neurofiziologice ale sintezei",
+          "tip": "structura",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce expresie marchează o generalizare de ordinul II?",
+          "opts": [
+            "„Majoritatea” sau „cea mai mare parte”",
+            "„Unii” sau „o parte dintre ei”",
+            "„Toți” sau „fiecare dintre ei”",
+            "„Uneori” sau „în anumite cazuri izolate”"
+          ],
+          "correct": 0,
+          "explain": "Generalizarea se face gradat, pe verticală: ordinul I („unii”, „o parte”), ordinul II („majoritatea”, „cea mai mare parte”), ordinul III („toți”). În sfera noțiunilor, gradația corespunde noțiunilor particulare, universale și categoriale. „Uneori” exprimă frecvența în timp, nu o generalizare asupra unei mulțimi.",
+          "tag": "Generalizarea",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "De ce se stochează în gândire relativ puține raționamente ca entități finite?",
+          "opts": [
+            "Sunt neutre față de criteriul adevărului, ca și noțiunile din care pornesc",
+            "Apar ultimele în ontogeneză și rămân instabile și la vârsta adultă",
+            "Se sprijină pe imaginile perceptive, care se șterg rapid din memorie",
+            "Acoperă un câmp relațional complex, deci are o compactitate mai mică"
+          ],
+          "correct": 3,
+          "explain": "Raționamentul e al treilea nivel al conținutului gândirii; tocmai complexitatea relațiilor pe care le prinde (succesiuni, incluziuni, probabilități, cauzalitate) îi scade „compactitatea organizațională” față de judecăți și noțiuni. De aceea se rețin mai ales concluziile (ca judecăți) și schemele logice. Neutră față de adevăr e doar noțiunea.",
+          "tag": "Raționamentul",
+          "tip": "structura",
+          "noutate": "nou"
+        },
+        {
+          "q": "Din ce cercetări provine conceptul de operativitate euristică?",
+          "opts": [
+            "Din studiile psihogenetice ale școlii de la Geneva asupra operațiilor",
+            "Din studiul creativității și din teoria cibernetică a programării și învățării",
+            "Din experimentele behavioriste cu învățarea prin încercare și eroare",
+            "Din cercetările gestaltiste asupra restructurării bruște a câmpului perceptiv-vizual"
+          ],
+          "correct": 1,
+          "explain": "Operativitatea euristică a fost relevată mult mai târziu decât cea algoritmică și își are originea în cercetările asupra creativității și în teoria cibernetică a programării și învățării (Newell și Simon, Roșca, Simon ș.a.). Încercarea și eroarea apar în căutarea euristică, dar nu sunt sursa conceptului; Geneva (Piaget) a studiat reversibilitatea și stadiile.",
+          "tag": "Operativitatea euristică",
+          "tip": "istoric",
+          "noutate": "nou"
+        },
+        {
+          "q": "Care este, din punct de vedere genetic, prima formă de procesare a informației în gândire?",
+          "opts": [
+            "Procesarea deductivă",
+            "Procesarea analogică",
+            "Procesarea inductivă",
+            "Procesarea silogistică"
+          ],
+          "correct": 2,
+          "explain": "Inducția e prima formă genetic: e stimulată direct de percepții și reprezentări și lucrează întâi asupra obiectelor concrete, de la individual spre general. Deducția (cu forma ei silogistică) merge de la general spre particular, iar analogia transferă însușiri între obiecte sau domenii.",
+          "tag": "Procesarea inductivă",
+          "tip": "concept",
+          "noutate": "nou"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "eticheta": "Runda 2 · Aplicații",
+      "titlu": "Runda 2 — Scenarii și raționament",
+      "desc": "Situații concrete: recunoști operația, forma de procesare sau etapa rezolvării.",
+      "intrebari": [
+        {
+          "q": "Un inginer cu 20 de ani de experiență primește un mecanism pe care nu l-a mai văzut. Începe să-i miște piesele una câte una, să încerce combinații și să-și comenteze cu voce tare fiecare pas. Cum interpretează capitolul comportamentul lui?",
+          "opts": [
+            "Arată că gândirea lui nu a atins încă stadiul de autonomizare a operațiilor",
+            "Arată o abordare algoritmică extinsă rigid asupra unei situații nealgoritmizabile",
+            "Arată o rezolvare de tip behaviorist, fără reprezentare internă a problemei",
+            "E firesc: în situații noi și grele, și gândirea constituită revine la acțiune"
+          ],
+          "correct": 3,
+          "explain": "Chiar după autonomizare și automatizare, gândirea nu se rupe de acțiune: în situații problematice noi și dificile, subiectul recurge la acțiuni externe de tip încercare–eroare și la raționarea cu voce tare. E relația circulară acțiune externă – operație internă – acțiune externă, nu un semn de imaturitate. Rigiditatea algoritmică ar însemna să aplice o schemă fixă, nu să exploreze.",
+          "tag": "Relația circulară gândire–acțiune",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Într-un test, participanții trebuie să găsească, în 3 minute, cât mai multe utilizări neobișnuite pentru o agrafă de birou. Cum descrie modelul lui Guilford capacitatea pe care o măsoară sarcina?",
+          "opts": [
+            "Prin operația de gândire divergentă, singura dimensiune pe care o variază testul",
+            "Printr-o operație (gândirea divergentă), un conținut și un produs: o căsuță a modelului",
+            "Prin gândirea convergentă, fiindcă toate utilizările privesc același obiect",
+            "Printr-un factor general al inteligenței, comun tuturor celor trei dimensiuni ale modelului"
+          ],
+          "correct": 1,
+          "explain": "În modelul tridimensional, fiecare căsuță e o capacitate intelectuală descrisă simultan prin operație, conținut și produs; sarcina cu agrafa angajează gândirea divergentă (multe răspunsuri posibile), aplicată unui anumit conținut, cu un anumit tip de produs. Gândirea convergentă caută un singur răspuns corect. Un factor general unic e tocmai ce modelul factorial al lui Guilford descompune.",
+          "tag": "Modelul lui Guilford (1959)",
+          "tip": "model",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un elev demontează un ceas vechi, studiază fiecare piesă, apoi le explică colegilor cum arcul pune în mișcare rotițele și de ce balansierul e piesa care contează cel mai mult pentru precizie. Ce aduce sinteza lui față de ceasul de la care a pornit?",
+          "opts": [
+            "Un întreg mai bogat informațional, cu elemente ierarhizate după importanță",
+            "Același întreg de la care a pornit analiza, refăcut fidel, piesă cu piesă",
+            "Un întreg categorial, valabil pentru întreaga clasă a ceasurilor mecanice cu arc",
+            "O listă a pieselor, ordonată după mărimea și poziția lor în mecanism"
+          ],
+          "correct": 0,
+          "explain": "Sinteza reconstituie mental obiectul dezmembrat prin analiză, dar întregul obținut e calitativ diferit: dezvăluie organizarea internă și conține o schemă evaluativă (principal vs secundar), deci e „filtrat și reorganizat logic”. Fiind vorba de „acest ceasornic”, sinteza e unimodală (individuală); întregul categorial ar cere elementele comune mai multor ceasuri.",
+          "tag": "Sinteza",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O educatoare îi cere lui Matei, 6 ani, să sorteze o cutie de jucării. Matei pune la o parte jucăriile roșii, apoi, pe la jumătatea cutiei, începe să grupeze laolaltă jucăriile mari, indiferent de culoare. Ce problemă are clasificarea lui?",
+          "opts": [
+            "E o clasificare complexă, cu două criterii aplicate deodată",
+            "Clasele obținute au un număr diferit de jucării în fiecare",
+            "Criteriul nu rămâne constant pe toată întinderea clasificării",
+            "Mărimea e un criteriu cantitativ, deci clasificarea e nevalidă"
+          ],
+          "correct": 2,
+          "explain": "O clasificare e corectă doar dacă criteriul (sau criteriile) rămâne același pe durata ei; Matei schimbă criteriul pe parcurs. Clasificarea complexă aplică două criterii simultan și constant (culoare și mărime), nu unul după altul. Clasele nu trebuie să fie egale numeric, iar mărimea e doar mai puțin esențială decât forma, nu interzisă.",
+          "tag": "Ordonarea și clasificarea",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Andrei învață la geometrie formula ariei trapezului și o aplică atent, pas cu pas. După câteva luni în care a folosit-o în zeci de probleme, o aplică automat, ca un simplu pas, în probleme de calcul al volumelor. Ce relație din modelul lui Rubinstein ilustrează?",
+          "opts": [
+            "O operație care, prin repetare, se fixează ca produs al gândirii",
+            "Un produs care, prin utilizare repetată, se convertește în operație",
+            "O acțiune externă care, prin repetare, se interiorizează ca operație",
+            "O schemă algoritmică extinsă rigid asupra unor probleme diferite"
+          ],
+          "correct": 1,
+          "explain": "Rubinstein (1958) propune un model bidimensional, cu operații și produse între care există succesiune și convertibilitate: operația duce la un produs, iar produsul, folosit repetat în situații noi, se poate converti în operație. Formula, produs al unei învățări, devine instrument. Interiorizarea acțiunii externe ține de coordonata acțională, iar formula nu e aplicată rigid acolo unde nu se potrivește.",
+          "tag": "Modelul lui Rubinstein (1958)",
+          "tip": "model",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Unui copil i se arată două pahare identice cu aceeași cantitate de apă, apoi apa dintr-unul e turnată într-un pahar înalt și îngust. Copilul spune: „E tot atâta apă, pentru că, dacă o torni înapoi, ajunge la fel de sus ca înainte.” Pe ce proprietate a operațiilor se sprijină argumentul lui?",
+          "opts": [
+            "Reflexivitatea, care conservă identitatea obiectului când i se schimbă aspectul",
+            "Reversibilitatea, care apare în stadiul operațiilor concrete",
+            "Tranzitivitatea, care deduce o egalitate din alte două egalități",
+            "Simetria, care permite permutarea termenilor fără a anula relația"
+          ],
+          "correct": 1,
+          "explain": "Argumentul „dacă o torni înapoi” e chiar transformarea inversă, adică reversibilitatea, proprietatea de bază a operației (Piaget), apărută pe la 7–11 ani. Reflexivitatea e tentantă, fiindcă și ea conservă identitatea obiectului în pofida schimbărilor perceptibile, dar copilul nu raportează obiectul la el însuși (A = A): anulează mental transformarea.",
+          "tag": "Reversibilitatea",
+          "tip": "principiu",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O contabilă foarte eficientă rezolvă orice situație de la birou aplicând același șir fix de pași. Când doi colegi intră în conflict, le cere să completeze un formular standard și insistă să urmeze procedura, deși conflictul se agravează. Ce descrie capitolul în acest caz?",
+          "opts": [
+            "O operativitate euristică, bazată pe încercare și eroare repetată",
+            "O generalizare de ordinul III, exprimată prin regula ei despre „toți colegii”",
+            "O gândire preponderent analitică, care supraestimează detaliile",
+            "O gândire algoritmică extinsă la situații nealgoritmizabile: rigiditate"
+          ],
+          "correct": 3,
+          "explain": "Când predomină schemele algoritmice, abordarea algoritmică tinde să se generalizeze și asupra situațiilor nealgoritmizabile, forțându-le în scheme prestabilite: rigiditate, inflexibilitate, automatism, perseverații mentale. Euristica ar însemna căutare și explorare într-o situație nouă. Tipul analitic ține de raportul dintre analiză și sinteză, nu de raportul transformare–rezultat.",
+          "tag": "Gândirea algoritmică și rigiditatea",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Pentru bunica Elenei, „planta” e ceva verde care crește în ghiveci sau în grădină și trebuie udat. Elena, studentă la biologie, o definește prin fotosinteză, perete celular din celuloză și creștere nelimitată. Ce explică diferența dintre cele două noțiuni?",
+          "opts": [
+            "O noțiune concretă la bunică vs o noțiune abstractă, imposibil de reprezentat, la Elena",
+            "Criterii pragmatice ale experienței cotidiene vs criterii de esențialitate verificate",
+            "O noțiune rămasă în etapa complexelor la bunică vs una deplin formată la Elena",
+            "Un volum mai mare la bunică, fiindcă noțiunea ei cuprinde mai multe note"
+          ],
+          "correct": 1,
+          "explain": "Noțiunea bunicii e empirică: sistematizează experiența cotidiană după criterii pragmatice, circumstanțiale, mai puțin esențiale; a Elenei e științifică, elaborată prin învățare organizată, pe criterii de esențialitate și generalitate. „Plantă” rămâne reprezentabilă la amândouă (deci concretă), bunica nu grupează lucruri și ființe după însușiri accidentale, iar noțiunea Elenei are, de fapt, mai multe note.",
+          "tag": "Noțiuni empirice vs științifice",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un profesor cere elevilor o definiție a balenei care să respecte cerința logicii pentru o definiție veritabilă. Care dintre răspunsurile primite o respectă?",
+          "opts": [
+            "„Balena e un mamifer marin care naște pui vii și îi alăptează”",
+            "„Balena e animalul rezultat din evoluția unor mamifere terestre”",
+            "„Balena are cap mare, înotătoare, coadă și un orificiu respirator”",
+            "„Balena e animalul din care se obținea untura pentru felinare”"
+          ],
+          "correct": 0,
+          "explain": "Logica recunoaște ca veritabilă definiția prin gen proxim și diferență specifică (mamifer marin + naște pui vii și îi alăptează). Celelalte sunt tipuri folosite curent în practică: genetică (cum a apărut), enumerativ-descriptivă (părțile) și funcțională (la ce folosește). Ele sunt utile, dar nu sunt definiții veritabile în sens logic.",
+          "tag": "Definiția noțiunii",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un pacient poate numi corect un trandafir sau o lalea, dar nu poate spune că amândouă sunt flori, nu le poate grupa împreună și nu poate trece de la „floare” la exemple concrete. Cum explică capitolul tabloul lui?",
+          "opts": [
+            "Fragmentarea sistemului noțional: gândirea coboară sub nivelul conceptualizării",
+            "Regresia la etapa complexelor noționale, cu grupări după însușiri accidentale comune",
+            "Pierderea reversibilității, adică revenirea sub stadiul operațiilor concrete",
+            "Predominanța gândirii analitice, care reține detaliile și pierde întregul"
+          ],
+          "correct": 0,
+          "explain": "În disocierea mentală (diaschisis), conexiunile dintre nivelurile piramidei noțiunilor se întrerup: pacienții nu mai realizează raporturi corecte între noțiuni echivalente sau între general și particular, iar gândirea coboară, cum spune K. Goldstein, sub nivelul conceptualizării. Pacientul nu grupează după însușiri accidentale: nu mai grupează deloc pe verticală.",
+          "tag": "Diaschisis mental (Goldstein)",
+          "tip": "tulburare",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un test de raționament conține itemul: „Avocatul este pentru clientul său ceea ce medicul este pentru: a. bolnav; b. medicină.” Ce formă de procesare evaluează capitolul prin astfel de itemi?",
+          "opts": [
+            "Procesarea analogică: transferul unei însușiri de la un obiect la altul",
+            "Procesarea deductivă liniară: o relație între doi termeni neadiacenți",
+            "Inducția structurilor: o relație între doi termeni, generalizată asupra altora",
+            "Inducția legilor: dependența unui eveniment de un ansamblu de condiții"
+          ],
+          "correct": 2,
+          "explain": "Capitolul prezintă itemii de tip A : B :: C : (D1, D2) (Miclea, 1991) ca teste ale inducției structurilor: o relație specifică între două elemente (avocat–client) e desprinsă ca invariant și aplicată altor elemente (medic–bolnav). Alte manuale îi numesc „analogii verbale”, dar procesarea analogică din capitol transferă o însușire „f” de la A la B pe baza însușirilor comune.",
+          "tag": "Inducția structurilor",
+          "tip": "concept",
+          "noutate": "nuanta",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Din judecata „Toți medicii sunt absolvenți de facultate”, Dan conchide: „Toți absolvenții de facultate sunt medici.” Ce eroare face, potrivit regulilor deducției imediate?",
+          "opts": [
+            "Extensie nepermisă a subiectului, nedistribuit în premisa universală",
+            "Generalizare de ordinul III făcută dintr-o generalizare de ordinul II",
+            "Absența termenului mediu, care ar lega cei doi termeni extremi",
+            "Extensie nepermisă a predicatului, nedistribuit în premisa afirmativă"
+          ],
+          "correct": 3,
+          "explain": "Un termen poate fi distribuit în concluzie doar dacă a fost distribuit și în premisă. În premisa universal afirmativă, S („medicii”) e distribuit, iar P („absolvenți de facultate”) nu (în afirmative nu știm nimic despre întreaga sferă a lui P). În concluzie, „absolvenții” devine subiect universal, deci distribuit: extensie nepermisă a lui P. Termenul mediu ține de silogism, nu de deducția imediată.",
+          "tag": "Deducția imediată",
+          "tip": "eroare",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O medică observă că un virus nou provoacă aceleași cinci simptome ca gripa și presupune că va răspunde la același antiviral. Colegul ei obiectează că sunt simptome comune multor infecții. Ce spune capitolul despre trăinicia concluziei ei?",
+          "opts": [
+            "E necesară, fiindcă ce se aplică clasei gripei se aplică fiecărui caz din ea",
+            "Crește direct cu numărul însușirilor comune observate, indiferent de natura și rolul lor",
+            "Depinde de esențialitatea și diversitatea însușirilor comune și de însușirea transferată",
+            "E nulă, fiindcă analogia transferă doar similitudini formale, de principiu"
+          ],
+          "correct": 2,
+          "explain": "Medica raționează analogic: A și B au în comun mai multe însușiri, A mai are însușirea f, deci și B o are. Legătura premise–concluzie e ipotetică, probabilistă, iar trăinicia ei depinde de esențialitatea, diversitatea și reprezentativitatea însușirilor comune și de natura însușirii transferate; obiecția colegului vizează tocmai esențialitatea. Necesitatea e proprie deducției.",
+          "tag": "Procesarea analogică",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Aceeași ecuație de gradul al II-lea îi cere unui elev de clasa a VIII-a o oră de încercări și îl tulbură vizibil, iar profesorul de matematică o rezolvă pe loc, fără ezitare. Cum explică psihologia cibernetică faptul că pentru unul e problemă, iar pentru celălalt nu?",
+          "opts": [
+            "Prin aspectul obiectiv: ecuația are mai multe alternative pentru elev decât pentru profesor",
+            "Prin tipul problemei: pentru elev e slab definită, iar pentru profesor bine definită",
+            "Prin aspectul subiectiv: profesorul o asimilează fără perturbații în profilul de stare",
+            "Prin forma de prezentare: pentru elev e situațional-intuitivă, pentru profesor simbolică"
+          ],
+          "correct": 2,
+          "explain": "Problema are un aspect obiectiv (gradul de nedeterminare al situației, același pentru amândoi) și unul relațional-subiectiv: întâlnirea dintre entropia situației și organizarea informațională a subiectului. Dacă situația e asimilată pe loc, fără perturbații, nu e problemă pentru acel subiect. Clasificarea în bine/slab definite și forma de prezentare țin de situație, nu de rezolvitor.",
+          "tag": "Problema în psihologia cibernetică",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "În problema celor 9 puncte, așezate pe trei rânduri, care trebuie unite cu patru linii drepte fără a ridica creionul, majoritatea oamenilor eșuează până când își dau seama că liniile pot ieși în afara pătratului format de puncte. Ce arată exemplul, după capitol?",
+          "opts": [
+            "Că rezolvarea poate consta aproape integral în formarea unei reprezentări interne adecvate",
+            "Că rezolvarea depinde mai ales de alegerea unei metode algoritmice potrivite",
+            "Că soluția apare după planificarea ei în termeni generali, înaintea detaliilor",
+            "Că rezolvarea vine din controlul fiecărui pas printr-un dublu feed-back, extern și intern"
+          ],
+          "correct": 0,
+          "explain": "Capitolul dă problema celor 9 puncte ca exemplu de problemă figural-perceptivă în care aproape toată rezolvarea înseamnă formarea unei reprezentări interne adecvate: felul în care subiectul își reprezintă spațiul problemei pune în relief sau elimină soluția. Metoda, planificarea și dublul feed-back sunt și ele verigi reale ale rezolvării, dar nu acestea blochează aici.",
+          "tag": "Reprezentarea internă și metoda",
+          "tip": "fenomen",
+          "noutate": "nuanta",
+          "exemplu_nou": false
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Ioana încearcă să demonstreze o teoremă de geometrie cu metoda folosită la ultimul seminar, dar se blochează. Redesenează figura, adaugă o linie ajutătoare și vede brusc problema ca pe una despre triunghiuri asemenea, după care o rezolvă. Ce posibilitate a ales după eșecul metodei inițiale?",
+          "opts": [
+            "A păstrat reprezentarea inițială și a căutat o altă metodă de rezolvare",
+            "A realizat o altă reprezentare internă, adică a reformulat problema",
+            "A generat o problemă derivată, un scop parțial pe care l-a rezolvat întâi",
+            "A aplicat operatorul „înapoi”, pornind de la concluzia teoremei"
+          ],
+          "correct": 1,
+          "explain": "Când metoda inițială dă greș, subiectul poate: găsi altă metodă, realiza o altă reprezentare internă (deci reformula problema) sau abandona. Ioana schimbă felul în care își reprezintă figura, iar metoda (asemănarea) decurge din noua reprezentare. Scopurile parțiale apar în timpul aplicării unei metode, iar operatorul „înapoi” ține de direcția căutării.",
+          "tag": "Etapele rezolvării",
+          "tip": "etapa",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un meteorolog anunță: „Mâine, 50% șanse de ploaie.” Un coleg spune că anunțul e inutil și că o lege a vremii ar trebui să spună sigur dacă plouă. Cum încadrează capitolul situația?",
+          "opts": [
+            "O lege dinamică, la care întâmplarea anulează dependența",
+            "O lege statistică, cu probabilitate crescută de producere",
+            "O lege statistică, în punctul ei de maximă incertitudine",
+            "O inducție a structurii, generalizată asupra altor zile"
+          ],
+          "correct": 2,
+          "explain": "Legea statistică exprimă o legătură posibilă între condiții și eveniment, cu întâmplarea interpusă; la 50% șanse favorabile și 50% nefavorabile se află punctul de maximă incertitudine (peste 50%, probabilitatea crește, sub 50% scade). Legea dinamică, pe care o cere colegul, ar presupune că, dat fiind E, A se produce sigur.",
+          "tag": "Legi dinamice vs statistice",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "La o problemă de criptaritmetică (SEND + MORE = MONEY, fiecare literă e o cifră), Vlad stabilește întâi că M = 1, apoi alege mereu să continue cu litera despre care știe deja cel mai mult. Ce strategie descrie capitolul în acest mod de lucru?",
+          "opts": [
+            "Căutarea condusă de un gradient: nodul cu cea mai multă informație la momentul dat",
+            "Un algoritm liniar, cu operatori de același fel, într-o ordine invariantă fixată dinainte",
+            "Căutarea după operatorul „înapoi”, de la rezultatul dorit spre datele inițiale",
+            "Planificarea: soluția construită în termeni generali, înaintea detaliilor"
+          ],
+          "correct": 0,
+          "explain": "În criptaritmetică, obiectivul global e acumularea de informație despre sarcină; spațiul problematic are un gradient, se împarte în episoade, iar din graful-arbore se alege nodul cu cea mai multă informație, din care se reconsideră întreaga situație. Nu există o ordine invariantă de pași (deci nu e algoritm liniar), iar Vlad nu pornește de la rezultat spre date.",
+          "tag": "Căutarea și planificarea",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un cercetător testează gândirea logică doar la studenți de 20–25 de ani și publică un model general al „gândirii umane”. Ce exigență a coordonatei genetice ignoră?",
+          "opts": [
+            "Studiul întregii dinamici: segmentul ascendent, cel stabil și cel descendent",
+            "Originea operațiilor în acțiunea directă cu obiectele din câmpul senzorial apropiat",
+            "Evaluarea gândirii prin efectele ei reglatoare în situații problematice",
+            "Introducerea dimensiunii relaționale alături de cele trei ale lui Guilford"
+          ],
+          "correct": 0,
+          "explain": "Coordonata genetică cere ca gândirea să fie studiată și în devenirea ei, pe tot parcursul: ascendent (devenirea), stabil (optimum) și descendent (involutiv), precum și în interacțiunea ereditate–mediu și în diferențele pe verticală și pe orizontală. Originea în acțiunea cu obiectele e coordonata acțională, iar efectul reglator e coordonata informațional-negentropică.",
+          "tag": "Cele trei segmente ale dinamicii",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Rugați să dea repede un exemplu de „pasăre”, aproape toți studenții unei grupe din București spun „vrabie” sau „porumbel”; niciunul nu spune „pinguin” sau „struț”. Cum explică capitolul alegerea lor?",
+          "opts": [
+            "Vrabia are volumul cel mai mare dintre toate speciile de păsări cunoscute de ei",
+            "Noțiunea lor de pasăre e empirică și nu include pinguinii și struții",
+            "Pinguinul și struțul nu satisfac criteriul de esențialitate al noțiunii",
+            "Specia întâlnită frecvent în experiența cotidiană s-a desprins ca prototip"
+          ],
+          "correct": 3,
+          "explain": "Deși o noțiune subordonează multe specii, una dintre ele se desprinde, prin frecvența în experiența cotidiană, ca prototip (M. Miclea, 1995), iar când exemplificăm o noțiune ne referim la el. Pinguinul și struțul sunt păsări cu toate însușirile esențiale; nu sunt excluși din noțiune, ci doar mai puțin familiari.",
+          "tag": "Concrete, abstracte, prototip",
+          "tip": "concept",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        }
+      ]
+    }
+  ],
+  "harta": {
+    "centru": "Gândirea",
+    "ramuri": [
+      {
+        "titlu": "Definirea gândirii: patru coordonate",
+        "noduri": [
+          {
+            "t": "Un termen greu de circumscris",
+            "d": "Termenul a intrat în psihologie din filosofie și logică (a opera cu concepte, a judeca, a raționa); Descartes identifica gândirea cu conștiința („gândesc, deci exist”). Studiată concret, gândirea e extrem de eterogenă, deci se acceptă doar o definiție de aproximare, construită din patru coordonate paradigmatice.",
+            "liste": [
+              {
+                "t": "Planurile eterogenității",
+                "el": [
+                  {
+                    "t": "individual",
+                    "d": "față de sarcini și situații diverse"
+                  },
+                  {
+                    "t": "interindividual",
+                    "d": "față de una și aceeași sarcină"
+                  },
+                  {
+                    "t": "istoric",
+                    "d": "față de epoci diferite"
+                  },
+                  {
+                    "t": "ontogenetic",
+                    "d": "față de vârste și stadii evolutive"
+                  }
+                ]
+              },
+              {
+                "t": "Cele patru coordonate",
+                "el": [
+                  "interacțiunea reflectorie subiect–obiect",
+                  "informațional-negentropică",
+                  "acțională",
+                  "genetică"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Coordonata reflectorie",
+            "d": "Gândirea e o formă specifică de reflectare subiectivă a lumii și a propriului Eu, supusă determinismului extern. Ea continuă cogniția, dar marchează și o discontinuitate: saltul de la senzorial la logic. Definiție: reflectarea mijlocită a proprietăților generale, esențiale, necesare și a relațiilor legice.",
+            "liste": [
+              {
+                "t": "Spre deosebire de senzații și reprezentări, are caracter",
+                "el": [
+                  "mijlocit",
+                  "generalizat",
+                  "esențializat",
+                  "abstract"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Coordonata informațional-negentropică",
+            "d": "Gândirea e o organizare specifică a informației în creier, după criterii logico-gramaticale, orientată antientropic. Latura semantică și pragmatică domină asupra celei cantitative, de unde o redundanță mai mare decât în percepție.",
+            "liste": [
+              {
+                "t": "Criteriile logico-gramaticale",
+                "el": [
+                  "sintactice",
+                  "semantice",
+                  "pragmatice"
+                ]
+              },
+              {
+                "t": "Conținutul ei",
+                "el": [
+                  {
+                    "t": "codificare",
+                    "d": "limbaj natural (cuvinte-noțiuni) sau limbaje formale (logic, matematic, computațional)"
+                  },
+                  {
+                    "t": "dimensiuni definitorii",
+                    "d": "generalitatea și esențialitatea"
+                  },
+                  {
+                    "t": "criterii introduse în procesare",
+                    "d": "generalitate, relevanță, repetabilitate-invarianță, esențialitate"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Efect reglator vs dezorganizator",
+            "d": "Ca informație, gândirea nu poate fi observată direct; se dezvăluie indirect, prin efectele ei reglatoare. De aceea e studiată punând subiectul în fața unor sarcini: rezolvarea corectă e un „efect reglator” (gândirea e prezentă și a funcționat optim), soluția greșită un „efect dezorganizator, entropic” (funcționare defectuoasă în momentul dat)."
+          },
+          {
+            "t": "Coordonata acțională",
+            "d": "Introdusă de P. Janet (psihologia conduitei), împotriva concepției facultăților înnăscute și a caracterului imanent al operațiilor. Schemele gândirii pornesc din acțiunea directă cu obiectele din câmpul apropiat, care, repetată și perfecționată, se interiorizează. Trecerea e îndelungată (ani) și stadială; ultimul stadiu aduce autonomizarea și automatizarea.",
+            "liste": [
+              {
+                "t": "Au dezvoltat-o",
+                "el": [
+                  {
+                    "t": "H. Wallon",
+                    "d": "„De la act la gândire”"
+                  },
+                  {
+                    "t": "J. Piaget",
+                    "d": "„Psihologia inteligenței”, „Construcția realului la copil”"
+                  },
+                  {
+                    "t": "A.N. Leontiev",
+                    "d": "„Probleme ale dezvoltării psihicului”"
+                  },
+                  {
+                    "t": "P.I. Galperin",
+                    "d": "„Teoria acțiunilor mintale”"
+                  }
+                ]
+              },
+              {
+                "t": "Acțiuni care se interiorizează",
+                "el": [
+                  "apucare, prindere, aruncare, împingere",
+                  "aranjare (sortare)",
+                  "descompunere, compunere-combinare",
+                  "comparare-măsurare",
+                  "grupare-clasificare"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Relația circulară gândire–acțiune",
+            "d": "Nici gândirea autonomizată nu se rupe de acțiune. Schema: acțiune externă – operație internă – acțiune externă.",
+            "liste": [
+              {
+                "t": "Cum rămâne legată de acțiune",
+                "el": [
+                  {
+                    "t": "reglare",
+                    "d": "gândirea devine principalul factor de reglare; acțiunea concretizează planurile ei"
+                  },
+                  {
+                    "t": "situații noi și dificile",
+                    "d": "subiectul revine la acțiuni externe (încercări–erori) și la raționarea cu voce tare"
+                  }
+                ]
+              },
+              {
+                "t": "Ordinea celor două",
+                "el": [
+                  {
+                    "t": "genetic",
+                    "d": "acțiunea externă precede și pregătește gândirea"
+                  },
+                  {
+                    "t": "în reglare",
+                    "d": "gândirea precede acțiunea adaptativă"
+                  },
+                  {
+                    "t": "verificare",
+                    "d": "rezultatul acțiunii confirmă sau infirmă calitatea gândirii"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Coordonata genetică",
+            "d": "Se opune concepției caracterului înnăscut al gândirii sau al ideilor generale (Descartes, Kant). Gândirea se studiază în devenire, în planul istoric și în cel ontogenetic, care se condiționează reciproc; se cere și analiza interacțiunii (nemecanice) ereditate–mediu.",
+            "liste": [
+              {
+                "t": "Ce scoate la iveală",
+                "el": [
+                  {
+                    "t": "caracterul stadial",
+                    "d": "al schemelor operatorii și al conținuturilor"
+                  },
+                  {
+                    "t": "diferențe pe verticală",
+                    "d": "între stadiile istorice și ontogenetice"
+                  },
+                  {
+                    "t": "diferențe pe orizontală",
+                    "d": "între indivizi din același stadiu"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Cele trei segmente ale dinamicii",
+            "d": "A treia exigență a coordonatei genetice: psihologia trebuie să cerceteze întreaga dinamică a gândirii, nu doar forma ei constituită la un moment dat.",
+            "liste": [
+              {
+                "t": "Segmentele",
+                "el": [
+                  {
+                    "t": "ascendent",
+                    "d": "devenirea propriu-zisă"
+                  },
+                  {
+                    "t": "stabil",
+                    "d": "optimum"
+                  },
+                  {
+                    "t": "descendent",
+                    "d": "involutiv"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Structura internă și operația",
+        "noduri": [
+          {
+            "t": "Reducții unilaterale",
+            "d": "Multe manuale prezintă formele gândirii ca entități separate, fără a le subordona întregului, sau reduc gândirea la o singură latură.",
+            "liste": [
+              {
+                "t": "Exemple de absolutizare",
+                "el": [
+                  {
+                    "t": "gestaltiștii",
+                    "d": "gândirea e dizolvată în rezolvarea problemelor"
+                  },
+                  {
+                    "t": "J. Piaget",
+                    "d": "gândirea e redusă la un sistem de operații"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Modelul lui Rubinstein (1958)",
+            "d": "Model bidimensional, cu operații și produse. Între ele există succesiune și convertibilitate: operația duce la un produs, iar produsul, folosit repetat în rezolvarea unor situații noi, se poate converti în operație."
+          },
+          {
+            "t": "Modelul lui Guilford (1959)",
+            "d": "Model tridimensional, în spirit factorial: conținuturi, operații și produse. Fiecare căsuță a modelului e o capacitate intelectuală, descrisă prin operație, conținut și produs (factorii se clasifică după punctele de intersecție).",
+            "liste": [
+              {
+                "t": "Operații (4)",
+                "el": [
+                  "cunoaștere",
+                  "memorie",
+                  "gândire convergentă",
+                  "gândire divergentă"
+                ]
+              },
+              {
+                "t": "Conținuturi (4)",
+                "el": [
+                  "imagini",
+                  "simboluri",
+                  "ansambluri semantice",
+                  "comportamente"
+                ]
+              },
+              {
+                "t": "Produse (6)",
+                "el": [
+                  "elemente",
+                  "clase",
+                  "relații",
+                  "sisteme",
+                  "transformări",
+                  "predicții"
+                ]
+              }
+            ],
+            "figuri": [
+              {
+                "titlu": "Modelul tridimensional al lui Guilford (1959)",
+                "nota": "Schemă redesenată de noi (figura 8 lipsește din text). Căsuța colorată: de pildă, gândirea divergentă aplicată unui conținut semantic, cu un anumit produs.",
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 215\" role=\"img\" aria-label=\"Modelul tridimensional al lui Guilford: operații, conținuturi și produse; fiecare căsuță e o capacitate intelectuală\" font-family=\"Georgia, serif\" font-size=\"13\"><line x1=\"96.0\" y1=\"62.0\" x2=\"224.0\" y2=\"62.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><line x1=\"224.0\" y1=\"62.0\" x2=\"224.0\" y2=\"158.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><line x1=\"107.0\" y1=\"55.0\" x2=\"235.0\" y2=\"55.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><line x1=\"235.0\" y1=\"55.0\" x2=\"235.0\" y2=\"151.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><line x1=\"118.0\" y1=\"48.0\" x2=\"246.0\" y2=\"48.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><line x1=\"246.0\" y1=\"48.0\" x2=\"246.0\" y2=\"144.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><line x1=\"129.0\" y1=\"41.0\" x2=\"257.0\" y2=\"41.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><line x1=\"257.0\" y1=\"41.0\" x2=\"257.0\" y2=\"137.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"34.0\" x2=\"268.0\" y2=\"34.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><line x1=\"268.0\" y1=\"34.0\" x2=\"268.0\" y2=\"130.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><line x1=\"151.0\" y1=\"27.0\" x2=\"279.0\" y2=\"27.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><line x1=\"279.0\" y1=\"27.0\" x2=\"279.0\" y2=\"123.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><line x1=\"162.0\" y1=\"20.0\" x2=\"290.0\" y2=\"20.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><line x1=\"290.0\" y1=\"20.0\" x2=\"290.0\" y2=\"116.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><line x1=\"96.0\" y1=\"62.0\" x2=\"162.0\" y2=\"20.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><line x1=\"128.0\" y1=\"62.0\" x2=\"194.0\" y2=\"20.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><line x1=\"160.0\" y1=\"62.0\" x2=\"226.0\" y2=\"20.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><line x1=\"192.0\" y1=\"62.0\" x2=\"258.0\" y2=\"20.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><line x1=\"224.0\" y1=\"62.0\" x2=\"290.0\" y2=\"20.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><line x1=\"224.0\" y1=\"62.0\" x2=\"290.0\" y2=\"20.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><line x1=\"224.0\" y1=\"86.0\" x2=\"290.0\" y2=\"44.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><line x1=\"224.0\" y1=\"110.0\" x2=\"290.0\" y2=\"68.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><line x1=\"224.0\" y1=\"134.0\" x2=\"290.0\" y2=\"92.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><line x1=\"224.0\" y1=\"158.0\" x2=\"290.0\" y2=\"116.0\" stroke=\"#b9b0a0\" stroke-width=\"1\"/><rect x=\"96.0\" y=\"62.0\" width=\"128.0\" height=\"96.0\" fill=\"#2a78d6\" fill-opacity=\"0.08\" stroke=\"#6b6760\" stroke-width=\"1\"></rect><line x1=\"128.0\" y1=\"62.0\" x2=\"128.0\" y2=\"158.0\" stroke=\"#6b6760\" stroke-width=\"1\"/><line x1=\"96.0\" y1=\"86.0\" x2=\"224.0\" y2=\"86.0\" stroke=\"#6b6760\" stroke-width=\"1\"/><line x1=\"160.0\" y1=\"62.0\" x2=\"160.0\" y2=\"158.0\" stroke=\"#6b6760\" stroke-width=\"1\"/><line x1=\"96.0\" y1=\"110.0\" x2=\"224.0\" y2=\"110.0\" stroke=\"#6b6760\" stroke-width=\"1\"/><line x1=\"192.0\" y1=\"62.0\" x2=\"192.0\" y2=\"158.0\" stroke=\"#6b6760\" stroke-width=\"1\"/><line x1=\"96.0\" y1=\"134.0\" x2=\"224.0\" y2=\"134.0\" stroke=\"#6b6760\" stroke-width=\"1\"/><rect x=\"192.0\" y=\"110.0\" width=\"32.0\" height=\"24.0\" fill=\"#eb6834\" fill-opacity=\"0.55\"></rect><text x=\"160.0\" y=\"176.0\" text-anchor=\"middle\" fill=\"#2a78d6\" font-size=\"10.8\">OPERAȚII (4)</text><text x=\"160.0\" y=\"189.0\" text-anchor=\"middle\" fill=\"#6b6760\" font-size=\"10.2\">cunoaștere · memorie · convergentă · divergentă</text><text x=\"88.0\" y=\"106.0\" text-anchor=\"end\" fill=\"#1baf7a\" font-size=\"10.8\">CONȚINUTURI</text><text x=\"88.0\" y=\"119.0\" text-anchor=\"end\" fill=\"#1baf7a\" font-size=\"10.8\">(4)</text><text x=\"193.0\" y=\"12.0\" text-anchor=\"middle\" fill=\"#b5453a\" font-size=\"10.8\">PRODUSE (6) — în adâncime</text></svg>"
+              }
+            ]
+          },
+          {
+            "t": "Dimensiunea relațională",
+            "d": "În abordarea molecular-descriptivistă, modelul lui Guilford pare complet. În paradigma sistemică, autorul adaugă o a patra dimensiune, relațională (R): operațiile, conținuturile și produsele nu sunt un conglomerat, ci presupun conexiuni reciproce; relația intrastructurală e un element constitutiv bazal."
+          },
+          {
+            "t": "Operația ca transformare",
+            "d": "Operația e o transformare (T) aplicată unui operant (O), care îl trece într-o stare nouă, realizată de un operator. Ea dă procesualitatea și discursivitatea gândirii: o înlănțuire orientată de operații, de la o stare inițială la una terminală. Operațiile mentale sunt ideale, nonsubstanțiale.",
+            "liste": [
+              {
+                "t": "Tipuri de transformări",
+                "el": [
+                  {
+                    "t": "cantitative",
+                    "d": "augmentare–diminuare, multiplicare–comprimare"
+                  },
+                  {
+                    "t": "calitative",
+                    "d": "interschimbabilitate modală, senzorial → conceptual, model intern → act comportamental"
+                  },
+                  {
+                    "t": "relaționale",
+                    "d": "<, >, =, incluziune"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Proprietățile operațiilor",
+            "d": "Operațiile se coordonează și se echilibrează reciproc, subordonând șirul transformărilor unei finalități rezolutive unitare.",
+            "liste": [
+              {
+                "t": "Proprietăți",
+                "el": [
+                  {
+                    "t": "reflexivitatea",
+                    "d": "A = A; conservă identitatea obiectului în pofida fluctuațiilor perceptibile"
+                  },
+                  {
+                    "t": "simetria",
+                    "d": "A = B ⇒ B = A; termenii se permută fără a anula relația"
+                  },
+                  {
+                    "t": "asociativitatea",
+                    "d": "A + (B + C) = B + (A + C); transformările se rearticulează fără a schimba rezultatul"
+                  },
+                  {
+                    "t": "tranzitivitatea",
+                    "d": "A = B și B = C ⇒ A = C"
+                  },
+                  {
+                    "t": "reversibilitatea",
+                    "d": "transformarea inversă; cea mai importantă"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Reversibilitatea",
+            "d": "Proprietatea care marchează schema logică de bază a operației propriu-zise (Piaget, 1955). Studiile școlii de la Geneva arată că e o achiziție relativ târzie: apare abia în stadiul operațiilor concrete (7–11 ani)."
+          }
+        ]
+      },
+      {
+        "titlu": "Operațiile generale",
+        "noduri": [
+          {
+            "t": "Analiza",
+            "d": "Descompunerea mentală a unui „întreg” în părți și elemente. Spre deosebire de analiza senzorio-motorie (spontană, reflexă), cea intelectuală e subordonată unui scop, urmează criterii logice și se raportează la un etalon; răspunde la „ce?” și „cum?” și dezvoltă cunoașterea în intensiune. E însoțită de comparație–evaluare–ierarhizare.",
+            "liste": [
+              {
+                "t": "Premise",
+                "el": [
+                  {
+                    "t": "neurofiziologică",
+                    "d": "diferențierea sensibilității și activitatea analizatorilor (senzația = analiză primară în zonele de proiecție)"
+                  },
+                  {
+                    "t": "psihologică",
+                    "d": "acțiunea externă de descompunere a obiectelor, interiorizată prin repetare"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Sinteza",
+            "d": "Transformarea inversă analizei: recompune mental obiectul dezmembrat. Întregul obținut e calitativ diferit de cel inițial: mai bogat informațional (organizare internă, apropiere de esență) și cu o schemă evaluativă, în care elementele sunt etichetate ca principale sau secundare.",
+            "liste": [
+              {
+                "t": "Sprijinul sintezei",
+                "el": [
+                  {
+                    "t": "sursa genetică",
+                    "d": "acțiunea externă de asamblare și construcție"
+                  },
+                  {
+                    "t": "mediatorul intern",
+                    "d": "cuvântul, limbajul interior, care introduce selectivitatea și relevanța"
+                  },
+                  {
+                    "t": "ciclul",
+                    "d": "analiza și sinteza se succed în spirală, aproape la infinit"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Sinteza unimodală vs plurimodală",
+            "d": "Clasificare după „materialul” sintezei („modal” = omogenitatea grupului de elemente, nu simțul implicat).",
+            "liste": [
+              {
+                "t": "Tipuri",
+                "el": [
+                  {
+                    "t": "unimodală (individuală)",
+                    "d": "un grup omogen de elemente ale unui obiect anume („acest ceasornic”)"
+                  },
+                  {
+                    "t": "plurimodală (categorială)",
+                    "d": "mai multe grupe; reține ce e comun și formează un întreg supraordonat, pentru o clasă de obiecte"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Premisele neurofiziologice ale sintezei",
+            "d": "Intrarea în funcțiune și maturizarea zonelor corticale de asociație.",
+            "liste": [
+              {
+                "t": "Zonele asociative",
+                "el": [
+                  {
+                    "t": "ordinul II",
+                    "d": "sinteza perceptivă monomodală"
+                  },
+                  {
+                    "t": "ordinul III",
+                    "d": "sinteza senzorială plurimodală"
+                  },
+                  {
+                    "t": "ordinul IV",
+                    "d": "trecerea la sinteza simbolică formală (alfabete logico-matematice)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Ordonarea și clasificarea",
+            "d": "Operațiile subiacente sintezei: ordonarea aranjează elementele unei mulțimi după un plan; clasificarea le organizează pe grupe. Valoarea unei clasificări depinde de calitatea criteriilor: forma (invarianți de structură, determinare calitativă) e mai importantă decât mărimea (determinare cantitativă).",
+            "liste": [
+              {
+                "t": "Regulile clasificării",
+                "el": [
+                  "criteriul rămâne constant pe toată întinderea clasificării",
+                  "aceeași mulțime admite mai multe clasificări",
+                  "clasele nu trebuie să fie echivalente numeric"
+                ]
+              },
+              {
+                "t": "Tipuri de clasificări",
+                "el": [
+                  {
+                    "t": "simple",
+                    "d": "un singur criteriu (culoare, mărime, formă, utilitate)"
+                  },
+                  {
+                    "t": "complexe",
+                    "d": "două sau mai multe criterii aplicate simultan"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Abstractizarea",
+            "d": "Extragerea și considerarea selectivă a unor însușiri din contextul lor sensibil, transformate în „obiecte” ale gândirii; produsul cel mai important sunt noțiunile abstracte (libertate, bunătate, contradicție). E mediată de analiză, iar suportul ei primar e limbajul: întâi designarea verbală, apoi semne formale. Limbajele formale sunt instrumentul gândirii abstracte.",
+            "liste": [
+              {
+                "t": "Laturile",
+                "el": [
+                  {
+                    "t": "pozitivă",
+                    "d": "extragerea însușirilor esențiale în circumstanța dată"
+                  },
+                  {
+                    "t": "negativă",
+                    "d": "lăsarea deoparte a celor neesențiale"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Generalizarea",
+            "d": "Dezvoltă cunoașterea în extensiune: extinde însușirile comune ale unei mulțimi asupra tuturor obiectelor posibile de același gen, prin asimilare sau incluziune în clasă (exemplul „om”: stațiune bipedă, limbaj, gândire, existență socială). Depășește datul senzorial „hic et nunc”.",
+            "liste": [
+              {
+                "t": "Calitativ",
+                "el": [
+                  {
+                    "t": "nespecifică",
+                    "d": "criterii eterogene, produse contradictorii, de tip conglomerat (generalizare falsă, pripită)"
+                  },
+                  {
+                    "t": "specifică",
+                    "d": "criterii corelate, produse valide"
+                  }
+                ]
+              },
+              {
+                "t": "Gradele (pe verticală)",
+                "el": [
+                  {
+                    "t": "ordinul I",
+                    "d": "„unii”, „o parte” — noțiuni particulare"
+                  },
+                  {
+                    "t": "ordinul II",
+                    "d": "„majoritatea”, „cea mai mare parte” — noțiuni universale"
+                  },
+                  {
+                    "t": "ordinul III",
+                    "d": "„toți” — noțiuni categoriale"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Gândire analitică vs sintetică",
+            "d": "Toate operațiile sunt prezente în orice gândire, dar ponderea lor se schimbă în ontogeneză și una poate deveni dominantă. Diferența are semnificație valorică: influențează performanța în funcție de categoria de sarcini.",
+            "liste": [
+              {
+                "t": "Tipuri",
+                "el": [
+                  {
+                    "t": "analitic",
+                    "d": "disocieri succesive; supraestimează detaliile în defavoarea ansamblului"
+                  },
+                  {
+                    "t": "sintetic",
+                    "d": "surprinde întregul și aspectele generale; subestimează detaliile"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Operativitatea: particulară, algoritmică, euristică",
+        "noduri": [
+          {
+            "t": "Operații generale vs particulare",
+            "d": "Clasificare după extensiune. Operațiile generale intervin în toate sarcinile de cunoaștere (analiza cu comparația, sinteza cu clasificarea, abstractizarea, generalizarea). Cele particulare se elaborează în fiecare știință, ca scheme subordonate: orice știință își construiește un corpus de operanzi (ce se transformă), operatori (cu ce) și condiții logice (cum).",
+            "liste": [
+              {
+                "t": "Exemple de operații particulare",
+                "el": [
+                  {
+                    "t": "matematică",
+                    "d": "operațiile de calcul"
+                  },
+                  {
+                    "t": "fizică",
+                    "d": "măsurarea și evaluarea fenomenelor"
+                  },
+                  {
+                    "t": "biologie",
+                    "d": "experimentarea și modelarea comportamentală"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Operativitatea algoritmică",
+            "d": "Al treilea criteriu de clasificare: raportul dintre transformări (T) și rezultat (R). La algoritm, legătura e deterministă, univocă: transformările aplicate riguros, în ordinea cerută, duc necesar la rezultat. Algoritmul e o mulțime de operanzi, operatori și condiții logice cu ordine invariantă; e eficient la problemele bine definite (matematică, mecanică, fizică, chimie)."
+          },
+          {
+            "t": "Tipurile de algoritmi",
+            "d": "Algoritmii se clasifică după destinație și după alcătuire.",
+            "liste": [
+              {
+                "t": "După destinația funcțională",
+                "el": [
+                  "de clasificare",
+                  "de descompunere (demontare)",
+                  "de asamblare",
+                  "de calcul"
+                ]
+              },
+              {
+                "t": "După alcătuire",
+                "el": [
+                  {
+                    "t": "simpli (liniari)",
+                    "d": "operatori de același fel, fără condiții suplimentare"
+                  },
+                  {
+                    "t": "complecși",
+                    "d": "cu condiții logice (aplici A, testezi P; dacă se verifică, te oprești, altfel reiei A)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Gândirea algoritmică și rigiditatea",
+            "d": "Când predomină schemele algoritmice, gândirea poate fi caracterizată tipologic ca algoritmică. Abordarea tinde atunci să se generalizeze și asupra situațiilor nealgoritmizabile, forțate în scheme prestabilite.",
+            "liste": [
+              {
+                "t": "Manifestări",
+                "el": [
+                  "rigiditate",
+                  "inflexibilitate",
+                  "automatism",
+                  "perseverații mentale"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Operativitatea euristică",
+            "d": "„Euristic” înseamnă căutare, explorare; azi, găsirea independentă a unei soluții cel puțin satisfăcătoare într-o situație nouă sau nedeterminată. Între transformări și rezultat nu e o legătură cauzală directă, ci o distribuție de probabilități: seria aleasă poate chiar îndepărta subiectul de rezultat.",
+            "liste": [
+              {
+                "t": "Originea conceptului",
+                "el": [
+                  "cercetările asupra creativității",
+                  "teoria cibernetică a programării și învățării (Newell, Simon, Roșca ș.a.)"
+                ]
+              },
+              {
+                "t": "Criteriile eficienței",
+                "el": [
+                  "mijloacele consumate: timp, energie, informație",
+                  "valoarea rezultatului, mai ales când există mai multe soluții"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Proba labirintului",
+            "d": "Modelul cel mai concret al euristicii: drumul spre ieșire diferă de la un subiect la altul, după experiența anterioară, capacitatea de analiză și corelare, „intuiție” și „perspicacitate”. Fără răspunsuri gata elaborate și fără procedeu sigur, subiectul recurge la căutare după principiul încercare–eroare."
+          },
+          {
+            "t": "Situațiile nedeterminate",
+            "d": "În viața cotidiană predomină situațiile nedeterminate, al căror volum a crescut istoric odată cu complexitatea vieții sociale. Noutatea și nedeterminarea par factori perturbatori, asociați cu stresul, dar sunt principalii stimulenți ai capacității rezolutive; diversitatea lor cere strategii euristice diversificate."
+          }
+        ]
+      },
+      {
+        "titlu": "Noțiunea",
+        "noduri": [
+          {
+            "t": "Conținuturile gândirii",
+            "d": "Gândirea nu e o desfășurare de operații „pure”: are conținuturi, a căror sursă primară e lumea externă, iar izvorul direct datele senzoriale, filtrate și prelucrate la niveluri crescânde de generalitate. Psihologia nu poate face abstracție de schemele logicii (normative), pe când logica formală poate face abstracție de latura psihologică.",
+            "liste": [
+              {
+                "t": "Nivelurile structurii de conținut",
+                "el": [
+                  {
+                    "t": "noțiunea",
+                    "d": "elementul bazal"
+                  },
+                  {
+                    "t": "judecata",
+                    "d": "nivelul propozițional"
+                  },
+                  {
+                    "t": "raționamentul",
+                    "d": "constructele discursive"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Noțiunea",
+            "d": "Entitatea informațională internă care integrează însușirile semnificative, esențiale, necesare și comune unui număr de obiecte reale sau imaginare. Nu e un dat, ci rezultatul unui proces evolutiv; odată elaborată, oferă blocului operațiilor un material calitativ superior (mediere noțională, nu senzorială)."
+          },
+          {
+            "t": "Etapele formării noțiunilor",
+            "d": "Cercetările lui A. Șvacikin (1937), coordonate de L.S. Vâgotski, arată etape intermediare înaintea noțiunii propriu-zise. Stadialitatea formării noțiunilor e simetrică stadialității formării operațiilor.",
+            "liste": [
+              {
+                "t": "Etapele",
+                "el": [
+                  {
+                    "t": "1. Prenoțională",
+                    "d": "domină absolut imaginile senzoriale"
+                  },
+                  {
+                    "t": "2. A complexelor noționale",
+                    "d": "obiecte calitativ diferite (lucruri și ființe) grupate după o însușire accidentală"
+                  },
+                  {
+                    "t": "3. Pseudonoțională",
+                    "d": "sfera noțiunii îngustată la un singur obiect"
+                  },
+                  "4. A noțiunilor concrete",
+                  "5. A noțiunilor abstracte"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Noțiunea ca model homomorfic",
+            "d": "În teoria semantică a informației, noțiunea e un model homomorfic multimediat, codificat prin semne verbale, construit prin intersecția și incluziunea mulțimilor. Criteriul de esențialitate apreciază adecvarea noțiunii la realitate.",
+            "liste": [
+              {
+                "t": "Exemplul din curs",
+                "el": [
+                  "obiectele A, B, C, D sunt mulțimi de însușiri",
+                  "intersecția lor: E = {a, c, d, m}, însușirile comune",
+                  "criteriul de esențialitate reține doar a și d: nucleul informațional"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Noțiuni empirice vs științifice",
+            "d": "Distincție întemeiată pe criteriul de esențialitate. În multe domenii rămânem la înțelegerea empirică, din cauza volumului de informație. Noțiunile științifice permit relații cauzale și predicții.",
+            "liste": [
+              {
+                "t": "Tipuri",
+                "el": [
+                  {
+                    "t": "empirice",
+                    "d": "din experiența cotidiană, după criterii pragmatice circumstanțiale; diferă de la un individ sau grup la altul"
+                  },
+                  {
+                    "t": "științifice",
+                    "d": "din învățarea organizată, pe criterii riguroase de esențialitate și generalitate, recunoscute la momentul dat"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Volum vs sferă",
+            "d": "Cele două determinații ale noțiunii puse în evidență de logică se află în raport invers: cu cât volumul e mai mare, cu atât sfera e mai restrânsă, și invers.",
+            "liste": [
+              {
+                "t": "Determinațiile",
+                "el": [
+                  {
+                    "t": "volumul",
+                    "d": "conținutul noțiunii: numărul de note"
+                  },
+                  {
+                    "t": "sfera",
+                    "d": "întinderea: numărul obiectelor la care se aplică"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Concrete, abstracte, prototip",
+            "d": "Dintre speciile subordonate unei noțiuni, una se desprinde, prin frecvența în experiența cotidiană, ca prototip (M. Miclea, 1995), la care ne referim când exemplificăm noțiunea.",
+            "liste": [
+              {
+                "t": "După natura conținutului",
+                "el": [
+                  {
+                    "t": "concrete",
+                    "d": "suport imagistic direct, pot fi reprezentate (casă, floare)"
+                  },
+                  {
+                    "t": "abstracte",
+                    "d": "însușiri detașate de suportul sensibil, imposibil de reprezentat (libertate, înțelepciune)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Definiția noțiunii",
+            "d": "Noțiunea e doar o sumă de potențialități cognitive: nu e nici adevărată, nici falsă, dar permite judecăți despre o clasă de obiecte. Prima cale de a-i dezvălui conținutul e definiția; pentru logică, veritabilă e doar definiția prin gen proxim și diferență specifică („Omul este un animal rațional”).",
+            "liste": [
+              {
+                "t": "Definiții folosite frecvent în practică",
+                "el": [
+                  {
+                    "t": "enumerativ-descriptive",
+                    "d": "„casa: temelie, pereți, ferestre, acoperiș”"
+                  },
+                  {
+                    "t": "funcționale",
+                    "d": "„stiloul e obiectul cu care scriem”"
+                  },
+                  {
+                    "t": "genetice",
+                    "d": "„ploaia rezultă prin condensarea vaporilor”"
+                  },
+                  {
+                    "t": "de compoziție",
+                    "d": "„apa: doi atomi de hidrogen și unul de oxigen”"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Piramida noțiunilor, judecata, raționamentul",
+        "noduri": [
+          {
+            "t": "Piramida noțiunilor",
+            "d": "Noțiunile se ordonează sistemic: pe verticală după gradul de generalitate, pe orizontală după coordonarea semantică. La bază, noțiunile individuale (sfera cea mai mică, volumul cel mai mare), apoi particulare și generale, iar la vârf categoriile („existență”, „materie”, „realitate”). O piramidă bine organizată permite mișcarea liberă în ambele sensuri și pe orizontală.",
+            "figuri": [
+              {
+                "titlu": "Piramida noțiunilor",
+                "nota": "Schemă redesenată de noi după descrierea din text (figura 10 lipsește). Volum = numărul de note; sferă = numărul obiectelor cuprinse.",
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"Piramida noțiunilor: de la noțiunile individuale la categorii; sfera crește spre vârf, volumul spre bază\" font-family=\"Georgia, serif\" font-size=\"13\"><line x1=\"120.0\" y1=\"62.0\" x2=\"180.0\" y2=\"62.0\" stroke=\"#6b6760\" stroke-width=\"1\"/><line x1=\"90.0\" y1=\"102.0\" x2=\"210.0\" y2=\"102.0\" stroke=\"#6b6760\" stroke-width=\"1\"/><line x1=\"60.0\" y1=\"142.0\" x2=\"240.0\" y2=\"142.0\" stroke=\"#6b6760\" stroke-width=\"1\"/><line x1=\"30.0\" y1=\"182.0\" x2=\"270.0\" y2=\"182.0\" stroke=\"#6b6760\" stroke-width=\"1\"/><line x1=\"150.0\" y1=\"22.0\" x2=\"30.0\" y2=\"182.0\" stroke=\"#2c2a26\" stroke-width=\"1.4\"/><line x1=\"150.0\" y1=\"22.0\" x2=\"270.0\" y2=\"182.0\" stroke=\"#2c2a26\" stroke-width=\"1.4\"/><text x=\"150.0\" y=\"56.0\" text-anchor=\"middle\" fill=\"#b5453a\" font-size=\"10.2\">categorii</text><text x=\"150.0\" y=\"86.8\" text-anchor=\"middle\" fill=\"#eb6834\" font-size=\"10.8\">noțiuni generale</text><text x=\"150.0\" y=\"126.8\" text-anchor=\"middle\" fill=\"#1baf7a\" font-size=\"10.8\">noțiuni particulare</text><text x=\"150.0\" y=\"166.8\" text-anchor=\"middle\" fill=\"#2a78d6\" font-size=\"10.8\">noțiuni individuale</text><line x1=\"286.0\" y1=\"182.0\" x2=\"286.0\" y2=\"30.0\" stroke=\"#2a78d6\" stroke-width=\"1.4\"/><polygon points=\"282,34 286,24 290,34\" fill=\"#2a78d6\"/><text x=\"298.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#2a78d6\" font-size=\"10.2\" transform=\"rotate(-90 298 102)\">sfera crește</text><line x1=\"14.0\" y1=\"30.0\" x2=\"14.0\" y2=\"182.0\" stroke=\"#eb6834\" stroke-width=\"1.4\"/><polygon points=\"10,172 14,182 18,172\" fill=\"#eb6834\"/><text x=\"26.0\" y=\"102.0\" text-anchor=\"middle\" fill=\"#eb6834\" font-size=\"10.2\" transform=\"rotate(-90 26 102)\">volumul crește</text><text x=\"150.0\" y=\"200.0\" text-anchor=\"middle\" fill=\"#6b6760\" font-size=\"10.2\">pe orizontală: coordonare între noțiuni de același nivel</text></svg>"
+              }
+            ]
+          },
+          {
+            "t": "Diaschisis mental (Goldstein)",
+            "d": "Importanța bunei organizări se vede în patologie: în disocierea mentală (diaschisis), sistemul noțional se fragmentează, conexiunile dintre niveluri se întrerup, iar pacienții nu mai pot pune corect în relație noțiunile echivalente sau pe cele generale cu cele particulare. Gândirea coboară, cum spune K. Goldstein, sub nivelul conceptualizării."
+          },
+          {
+            "t": "Cuvânt-imagine vs cuvânt-noțiune",
+            "d": "Suportul „material” al noțiunii e cuvântul. Fonetic și gramatical cuvântul e același; diferența e semantică. Integrarea noțiunii în cuvânt e treptată: în ontogeneză cuvântul apare înaintea noțiunii, iar semantizarea lui trece prin senzorialitate și reprezentare.",
+            "liste": [
+              {
+                "t": "Diferența de conținut",
+                "el": [
+                  {
+                    "t": "cuvântul-imagine",
+                    "d": "fixează percepția sau reprezentarea: însușiri senzoriale situațional-individuale"
+                  },
+                  {
+                    "t": "cuvântul-noțiune",
+                    "d": "însușiri generale și esențiale ale unui obiect (în orice situație) sau ale unei clase"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Judecata",
+            "d": "Construct informațional mai complex, format prin relații logico-semantice între două sau mai multe noțiuni; se stochează la un nivel superior, propozițional. Reflectă realitatea mai complet, dinamic și relațional, afirmând sau negând ceva despre altceva. Structura: Subiect (S) – copulă (C) – Predicat (P): „Omul (S) este (C) muritor (P)”.",
+            "liste": [
+              {
+                "t": "Tipuri de judecăți",
+                "el": [
+                  "de existență",
+                  "de valoare",
+                  "particulare",
+                  "universale",
+                  "simple",
+                  "complexe"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Adevărul judecății",
+            "d": "Spre deosebire de noțiune, judecata intră obligatoriu sub criteriul adevărului, prin testul realității. Afirmativa e adevărată dacă legătura afirmată se regăsește în realitate; negativa e adevărată dacă legătura negată nu se regăsește."
+          },
+          {
+            "t": "Judecata: proces, produs, stocare",
+            "d": "Judecățile există întâi ca proces viu (căutarea legăturii adecvate între noțiune și note), apoi ca produs (formularea finală), iar în final se stochează pentru uz ulterior. De aceea, în situații familiare, nu mai procedăm prin încercare–eroare, ci reactualizăm dintr-o dată răspunsuri corecte sub formă de judecăți."
+          },
+          {
+            "t": "Raționamentul",
+            "d": "Al treilea nivel al conținutului: construct discursiv, cu o atitudine epistemică superioară. Din cauza complexității câmpului relațional, „compactitatea” lui e mai scăzută decât a judecăților și noțiunilor: se stochează puține raționamente; se rețin mai ales concluziile (ca judecăți) și schemele logice.",
+            "liste": [
+              {
+                "t": "Relații pe care le dezvoltă",
+                "el": [
+                  "contiguități și corespondențe spațio-temporale",
+                  "succesiuni",
+                  "incluziuni și disjuncții",
+                  "probabilități",
+                  "cauzalitate"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Formele modale de procesare",
+        "tabel": {
+          "cap": [
+            "Criteriu",
+            "Inductivă",
+            "Deductivă",
+            "Analogică"
+          ],
+          "randuri": [
+            [
+              "Sens",
+              "ascendent: individual → general",
+              "descendent: general → particular",
+              "convergent: între obiecte sau domenii"
+            ],
+            [
+              "Legătura premise–concluzie",
+              "generalizare a similitudinilor",
+              "necesară (ce se aplică universalului se aplică fiecărui caz)",
+              "ipotetică, probabilistă"
+            ],
+            [
+              "Sarcini tipice",
+              "concepte, reguli și legi, structuri",
+              "inferența imediată, silogismul, inferența liniară",
+              "transferul unei însușiri; explicații comune pentru fenomene eterogene"
+            ]
+          ]
+        },
+        "noduri": [
+          {
+            "t": "Procesarea inductivă",
+            "d": "Genetic, prima formă de procesare: stimulată de percepții și reprezentări, merge ascendent, de la individual și întâmplător spre general și legic. La „intrare” sunt însușiri sau situații date simultan ori succesiv, la „ieșire” un produs generalizat; operatorii estompează deosebirile și accentuează similitudinile.",
+            "liste": [
+              {
+                "t": "Cele trei genuri de sarcini",
+                "el": [
+                  {
+                    "t": "formarea conceptelor",
+                    "d": "o proprietate extinsă de la o parte la toată mulțimea (metalele conduc curentul)"
+                  },
+                  {
+                    "t": "inducția în spirală",
+                    "d": "produsul inducției de rangul I devine material pentru rangul II: măr ionatan → măr → produs vegetal"
+                  },
+                  {
+                    "t": "regula, principiul, legea",
+                    "d": "inducția raporturilor și a legilor"
+                  },
+                  {
+                    "t": "structura",
+                    "d": "inducția structurilor"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Inducția raporturilor",
+            "d": "Operatorii vizează nu obiectele, ci raportul dintre ele, după un criteriu (ordine serială, distanță, formă, culoare, asemănare semantică, opoziție, subordonare). Se caută „invarianți de raport”, care rămân în pofida modificărilor însușirilor obiectelor; raportul e generalizat doar dacă are valoare cognitivă sau reglatorie. Un caz aparte e inducția legilor."
+          },
+          {
+            "t": "Legi dinamice vs statistice",
+            "d": "Legea e tot un raport, dar caracterizează dinamica evenimentelor: A = f(E), unde E e ansamblul de condiții; întinderea domeniului dă gradul ei de generalitate. După tăria dependenței, legile sunt dinamice sau statistice.",
+            "liste": [
+              {
+                "t": "Tipuri de legi",
+                "el": [
+                  {
+                    "t": "dinamică",
+                    "d": "legătură necesară, cauzală: dat E, A se produce sigur (dilatarea corpurilor încălzite)"
+                  },
+                  {
+                    "t": "statistică",
+                    "d": "legătură posibilă; întâmplarea se interpune; la 50% șanse, punctul de maximă incertitudine"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Inducția structurilor",
+            "d": "Desprinderea unei relații specifice între două elemente și generalizarea ei asupra altor elemente; structura e un invariant relațional (forma pătrată rămâne, oricare ar fi mărimea și culoarea). Se evaluează prin itemi A : B :: C : (D1, D2) (Miclea, 1991): „Avocatul este pentru clientul său ceea ce medicul este pentru: bolnav / medicină”.",
+            "liste": [
+              {
+                "t": "Operațiile schemei",
+                "el": [
+                  "codarea",
+                  "inferența",
+                  "punerea în corespondență",
+                  "aplicarea structurii",
+                  "compararea",
+                  "argumentarea",
+                  "formularea răspunsului"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Procesarea deductivă",
+            "d": "Traiectorie descendentă, de la general (principiu, regulă) la particular, după principiul: „ceea ce se aplică universalului se aplică fiecărui caz individual”. Textul anunță trei forme, dar enumeră patru (imediată, silogistică, ipotetico-deductivă, liniară); forma ipotetico-deductivă nu e dezvoltată.",
+            "liste": [
+              {
+                "t": "Formele dezvoltate în text",
+                "el": [
+                  "deducția imediată",
+                  "silogismul",
+                  "deducția liniară"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Deducția imediată",
+            "d": "Legătură directă între o judecată-premisă și o judecată-concluzie, ambele categorice; corectitudinea depinde de distribuirea termenilor (distribuit = luat în toată sfera). Regulă: un termen e distribuit în concluzie doar dacă a fost distribuit și în premisă; abaterea se numește extensie nepermisă (a lui S sau a lui P) și e, psihologic, o eroare de raționament.",
+            "liste": [
+              {
+                "t": "Distribuirea",
+                "el": [
+                  {
+                    "t": "S (subiectul)",
+                    "d": "distribuit în universale, nedistribuit în particulare"
+                  },
+                  {
+                    "t": "P (predicatul)",
+                    "d": "distribuit în negative, nedistribuit în afirmative"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Silogismul și deducția liniară",
+            "d": "Silogismul (denumire dată de Aristotel) e un raționament deductiv mediat, din trei judecăți categorice: două premise și o concluzie („Toți oamenii sunt muritori; Socrate este om; Socrate este muritor”). Deducția liniară e o transformare tranzitivă: din două premise cu câte o relație, se cere relația dintre doi termeni neadiacenți (Petre, Vasile, Ion: cine e cel mai harnic?).",
+            "liste": [
+              {
+                "t": "Termenii silogismului",
+                "el": [
+                  {
+                    "t": "minor",
+                    "d": "subiectul concluziei; apare în premisa minoră"
+                  },
+                  {
+                    "t": "major",
+                    "d": "predicatul concluziei; apare în premisa majoră"
+                  },
+                  {
+                    "t": "mediu (M)",
+                    "d": "apare în ambele premise, nu și în concluzie; mijlocește raportul dintre extremi"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Procesarea analogică",
+            "d": "Caută similitudini acolo unde percepția nu le vede și transferă informație de la un obiect cunoscut la unul necunoscut; extrage „sugestii” de rezolvare dintr-un domeniu pentru altul (M. Golu, 1975). Schema: A și B au în comun (a, b, c, d, e), A are și f, deci și B are f. Cel mai impunător rezultat: cibernetica.",
+            "liste": [
+              {
+                "t": "Trăinicia concluziei (ipotetică, probabilistă) depinde de",
+                "el": [
+                  "esențialitatea însușirilor comune",
+                  "diversitatea lor",
+                  "reprezentativitatea lor",
+                  "natura însușirii transferate"
+                ]
+              },
+              {
+                "t": "Observații ale capitolului",
+                "el": [
+                  "știința actuală folosește analogia mai des decât cea clasică (discipline de graniță, cercetări inter- și multidisciplinare)",
+                  "cele trei forme există la fiecare om, dar diferă mult ca nivel de la o persoană la alta",
+                  "de aceea, schemele logicii pot fi folosite doar parțial în psihologie"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Rezolvarea problemelor",
+        "noduri": [
+          {
+            "t": "Problema, stimul al gândirii",
+            "d": "Rezolvarea problemelor e domeniul în care se activează toate cele patru blocuri ale gândirii; „situația problematică” e stimulul autentic al gândirii, iar funcția ei principală e cea rezolutivă. Rezolvarea problemelor se opune procesărilor bazate pe „programe rutiniere”, automatizate (operațiile de calcul la adult)."
+          },
+          {
+            "t": "Problema la behaviorism vs gestalt",
+            "d": "Școlile au definit diferit problema și rezolvarea ei.",
+            "liste": [
+              {
+                "t": "Concepții",
+                "el": [
+                  {
+                    "t": "behaviorismul (Hull, 1945)",
+                    "d": "situație-stimul fără schemă de răspuns învățată; rezolvare prin încercări și erori, eliminând verigile de prisos (întărire, legea efectului)"
+                  },
+                  {
+                    "t": "gestaltismul (Köhler, 1929)",
+                    "d": "dezechilibru subiect–mediu prin omiterea sau întreruperea unor verigi ale câmpului; rezolvare prin închiderea spontană a circuitelor (insight)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Problema în psihologia cibernetică",
+            "d": "Definiția preferată de autor ia în calcul două aspecte, unul obiectiv și unul relațional-subiectiv.",
+            "liste": [
+              {
+                "t": "Aspectele",
+                "el": [
+                  {
+                    "t": "obiectiv",
+                    "d": "gradul de nedeterminare: cel puțin două alternative cu probabilități apropiate; cu cât nedeterminarea e mai mare, cu atât problema e mai grea"
+                  },
+                  {
+                    "t": "relațional-subiectiv",
+                    "d": "entropia situației întâlnește organizarea informațională a subiectului; asimilată pe loc, fără perturbații, situația nu e problemă pentru el"
+                  }
+                ]
+              },
+              {
+                "t": "Ce generează alternativele",
+                "el": [
+                  "omiterea unor date",
+                  "prezentarea datelor în dezordine (entropică)",
+                  "pragul scăzut de discriminare față de alte probleme"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Clasificarea problemelor",
+            "d": "Corelând aspectul obiectiv cu cel subiectiv rezultă o clasificare care o include pe cea după complexitate (simple–complexe).",
+            "liste": [
+              {
+                "t": "După definire",
+                "el": [
+                  {
+                    "t": "bine definite",
+                    "d": "date și secvențe precis delimitate, soluție verificabilă printr-un test neechivoc"
+                  },
+                  {
+                    "t": "slab definite",
+                    "d": "fără analiză completă a datelor și fără teste univoce de validare"
+                  }
+                ]
+              },
+              {
+                "t": "După prezentare",
+                "el": [
+                  {
+                    "t": "situațional-intuitive",
+                    "d": "obiecte, imagini, scheme"
+                  },
+                  {
+                    "t": "simbolic-abstracte",
+                    "d": "date verbale sau alfanumerice (logică, fizică, matematică)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Etapele rezolvării",
+            "d": "Rezolvarea are un caracter procesual-secvențial.",
+            "liste": [
+              {
+                "t": "Verigile",
+                "el": [
+                  {
+                    "t": "a. Procesul inițial (input translation)",
+                    "d": "reprezentarea internă a spațiului ambiant și a spațiului problematic; poate pune în relief sau elimina soluția"
+                  },
+                  {
+                    "t": "b. Activitatea de răspuns",
+                    "d": "alegerea unei metode particulare"
+                  },
+                  {
+                    "t": "c. Aplicarea și controlul",
+                    "d": "dublu feed-back: extern (rezultatele transformărilor) și intern (respectarea succesiunii din plan)"
+                  },
+                  {
+                    "t": "d. După eșec, trei posibilități",
+                    "d": "altă metodă; altă reprezentare internă (reformularea problemei); abandonul"
+                  },
+                  {
+                    "t": "e. Probleme derivate",
+                    "d": "metoda poate genera scopuri parțiale"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Iterativ, recursiv, disjunctiv",
+            "d": "Trei caractere ale procesului de rezolvare.",
+            "liste": [
+              {
+                "t": "Caracterele",
+                "el": [
+                  {
+                    "t": "iterativ",
+                    "d": "circuit închis: obiectiv, metodă, evaluarea rezultatelor, obiectiv nou"
+                  },
+                  {
+                    "t": "recursiv",
+                    "d": "obiectivul neatins e păstrat și reevocat după atingerea scopurilor noi; leagă comportamente separate în timp (control + stocarea scopurilor)"
+                  },
+                  {
+                    "t": "disjunctiv",
+                    "d": "dacă metoda reușește, procesul se încheie; dacă eșuează, se alege alta"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Reprezentarea internă și metoda",
+            "d": "Ambele sunt esențiale pentru finalizarea rezolvării.",
+            "liste": [
+              {
+                "t": "Rolurile lor",
+                "el": [
+                  {
+                    "t": "reprezentarea internă",
+                    "d": "în problemele figural-perceptive e aproape toată rezolvarea (cele 9 puncte unite fără a ridica creionul)"
+                  },
+                  {
+                    "t": "metoda",
+                    "d": "reduce spațiul problematic, transformând nedeterminarea în determinare"
+                  },
+                  {
+                    "t": "interpretarea",
+                    "d": "mai semnificativă e o metodă pentru mai multe tipuri de probleme; problema e interpretată prin prisma metodei"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Căutarea și planificarea",
+            "d": "Căutarea merge după operatorul „înainte” (de la starea inițială spre obiectul dorit) sau „înapoi” (invers) și se reprezintă printr-un graf-arbore. În criptaritmetică, se alege mereu nodul cu cea mai multă informație (un gradient care împarte spațiul în episoade). Planificarea construiește întâi soluția în termeni generali, ca antidot față de analiza „obiective–mijloace”.",
+            "liste": [
+              {
+                "t": "Direcțiile de alegere în ciclul de bază",
+                "el": [
+                  "aplicarea operatorilor asupra elementului curent",
+                  "înlocuirea lui cu un element nou (înaintarea)",
+                  "abandonarea căii și întoarcerea la problemele neabordate"
+                ]
+              },
+              {
+                "t": "Verigile planificării",
+                "el": [
+                  "1. extragerea obiectivului și a caracteristicilor lui",
+                  "2. legăturile dintre date și obiectiv",
+                  "3. tipul de transformări necesare",
+                  "4. succesiunea secvențelor operaționale",
+                  "5. descrierea soluției prin secvențele nodale",
+                  "6. executarea și verificarea",
+                  "7. corectarea și generarea detaliilor"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

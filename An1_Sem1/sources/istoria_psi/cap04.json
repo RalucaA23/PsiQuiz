@@ -1,0 +1,970 @@
+{
+  "schema": "quiz-capitol-v3",
+  "capitol": 4,
+  "titlu": "Filosofii contemporane cu relevanță psihologică",
+  "sursa": "Manualul, U4, pp. 33–39",
+  "runde": [
+    {
+      "id": "1",
+      "eticheta": "Runda 1 · Bază",
+      "titlu": "Runda 1 — Concepte de bază",
+      "desc": "Teorie: intuiționismul, fenomenologia și existențialismul, în întrebări directe.",
+      "intrebari": [
+        {
+          "q": "Pe ce își întemeiază Bergson metafizica?",
+          "opts": [
+            "Pe analiza fenomenelor din lumea observabilă, prin experiment",
+            "Pe punerea între paranteze a tot ce ține de lumea obiectivă",
+            "Pe o cercetare psihologică a conștiinței, prin introspecție",
+            "Pe trăirea situațiilor-limită: suferința, lupta, moartea"
+          ],
+          "correct": 2,
+          "explain": "Bergson își fundează metafizica pe o cercetare psihologică a conștiinței și cere o metodă introspectivă: existența pe care o cunoaștem cel mai bine e a noastră, cu mobilurile care ne îndeamnă la acțiune. Punerea între paranteze e epoche-ul lui Husserl, iar situațiile-limită țin de existențialism.",
+          "tag": "Metoda introspectivă",
+          "tip": "metoda",
+          "noutate": "nou"
+        },
+        {
+          "q": "Pe ce două căi s-a dezvoltat elanul vital, la început unitar, după Bergson?",
+          "opts": [
+            "Calea interiorizării și calea vieții exterioare",
+            "Calea instinctului și calea inteligenței",
+            "Calea noetică și calea noematică",
+            "Calea senzației și calea reflecției"
+          ],
+          "correct": 1,
+          "explain": "Elanul original al vieții s-a dezvoltat pe două căi, a instinctului și a inteligenței; omul e singura viețuitoare care le are pe amândouă. Interiorizarea și viața exterioară sunt cele două tendințe ale duratei; noetic și noematic sunt direcțiile lui Husserl; senzația și reflecția, sursele ideilor la Locke, din Tema 3 (Evoluția preocupărilor psihologice în Evul Mediu și Epoca Modernă).",
+          "tag": "Elanul vital",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce cunoaștere oferă instinctul, în forma lui elevată de intuiție, după Bergson?",
+          "opts": [
+            "Cunoașterea vieții, a elanului vital în desfășurarea lui",
+            "Cunoașterea lumii exterioare omului, prin concepte clare",
+            "Cunoașterea eului pur, rămas după reducția fenomenologică",
+            "Cunoașterea obiectelor, ordonate de formele spațiului și timpului"
+          ],
+          "correct": 0,
+          "explain": "Ca facultate de cunoaștere, inteligența se referă la lumea exterioară omului, iar instinctul, în forma elevată a intuiției, ne dă cunoașterea vieții, a elanului vital. Eul pur e obținut prin epoche (Husserl), iar ordonarea prin spațiu și timp e kantiană, din Tema 3 (Evoluția preocupărilor psihologice în Evul Mediu și Epoca Modernă).",
+          "tag": "Instinct și inteligență",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Prin ce se deosebește intuiția de intelect, la Bergson?",
+          "opts": [
+            "E un act colectiv, transmis prin limbaj și învățare",
+            "E un act personal, inexprimabil și incomunicabil",
+            "E o etapă a intelectului, care o desăvârșește prin concepte",
+            "E o trăire comunicabilă, care duce la comuniunea cu alții"
+          ],
+          "correct": 1,
+          "explain": "Intuiția, opusă intelectului, e un act personal, inexprimabil și incomunicabil. Comunicarea existenței și comuniunea cu alte existențe apar la Jaspers, după iluminare; intuiția nu e o etapă a intelectului, ci opusul lui.",
+          "tag": "Intuiția vs intelectul",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce se întâmplă când intelectul, deprins cu spațiul, se aplică duratei interioare?",
+          "opts": [
+            "Durata e confundată cu întinderea, succesiunea cu simultaneitatea",
+            "Durata e eliberată de ideea de spațiu și devine pură",
+            "Calitatea trăirilor se adâncește, iar cantitatea dispare",
+            "Succesiunea stărilor se oprește, iar conștiința se odihnește"
+          ],
+          "correct": 0,
+          "explain": "Aplicarea intelectului și a spațialității exterioare la durată duce la identificarea ei cu întinderea, a succesiunii cu simultaneitatea și a calității cu cantitatea. Durata pură, fără „fantoma spațiului”, se atinge tocmai pe cale introspectivă, nu prin intelect.",
+          "tag": "Spațializarea duratei",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce înțelegea Hegel prin fenomenologie?",
+          "opts": [
+            "Cercetarea condițiilor ultime ale constituirii obiectelor cunoașterii",
+            "Descrierea ființei umane ca mod de a fi în lume prin angajare",
+            "Studiul relațiilor cantitative dintre stimuli și senzații",
+            "Expunerea conștiinței în mișcarea ei spre cunoașterea absolută"
+          ],
+          "correct": 3,
+          "explain": "Hegel: „expunerea conștiinței în mișcarea ei progresivă de la primele forme nemijlocite până la știința sau cunoașterea absolută”. Cercetarea condițiilor ultime ale constituirii obiectelor e definiția lui Husserl, iar ființa-în-lume, fenomenologia existențială a lui Heidegger.",
+          "tag": "Fenomenologia la Hegel",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce se obține, la Husserl, prin epoche?",
+          "opts": [
+            "Durata pură, eliberată de fantoma spațiului",
+            "Iluminarea existenței, petrecută în situații-limită",
+            "Intuiția empirică, produsă de efectul obiectului",
+            "Eul pur, conștiința pură, rămase după reducția lumii"
+          ],
+          "correct": 3,
+          "explain": "Epoche e reducția fenomenologică: punerea între paranteze a tot ce ține de existență, de lumea obiectivă, prin care se obțin eul pur, viața pură, cogitația pură, conștiința pură. Durata pură e la Bergson, iluminarea la Jaspers, intuiția empirică la Kant, din Tema 3 (Evoluția preocupărilor psihologice în Evul Mediu și Epoca Modernă).",
+          "tag": "Epoche, reducția fenomenologică",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Prin ce se deosebește fenomenologia transcendentală de psihologia pură, după Husserl?",
+          "opts": [
+            "Nu presupune existența lumii, pe care psihologia pură o presupune",
+            "Studiază comportamentul, pe care psihologia pură îl ignoră",
+            "Se sprijină pe experiment, pe care psihologia pură îl respinge",
+            "Presupune existența lumii, pe care psihologia pură o neagă"
+          ],
+          "correct": 0,
+          "explain": "Fenomenologia transcendentală e un fel de egologie pură, un „solipsism metodologic transcendental”, independent de hotărârea asupra existenței lumii; nu trebuie confundată cu psihologia pură, care presupune existența lumii. A patra variantă inversează relația.",
+          "tag": "Egologie, nu psihologie pură",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "În ce constă caracterul intențional al actelor de conștiință, la Husserl?",
+          "opts": [
+            "Sunt mereu orientate spre un scop practic, ales liber",
+            "Sunt mereu însoțite de conștiința actului însuși",
+            "Sunt mereu trăite ca o curgere în care totul se păstrează",
+            "Sunt mereu conștiință despre ceva, un obiect exterior lor"
+          ],
+          "correct": 3,
+          "explain": "Actele de conștiință vizează ceva, un obiect exterior lor, și „poartă în sine propriul cogitatum”. Nu suntem obișnuit conștienți de actul perceperii: abia reflexia îndreaptă atenția spre el. Curgerea în care totul se conservă e durata lui Bergson.",
+          "tag": "Intenționalitatea",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "La ce se referă direcția „noetică” în descrierea unui obiect intențional?",
+          "opts": [
+            "La modurile de existență: certă, posibilă sau probabilă",
+            "La modurile de conștiință: percepția, reamintirea, reținerea",
+            "La modurile temporale: existență prezentă, trecută, viitoare",
+            "La modurile de cunoaștere: instinctul și inteligența"
+          ],
+          "correct": 1,
+          "explain": "Direcția noetică privește modurile lui cogito însuși: percepția, reamintirea, reținerea, cu diferențele, distincția și claritatea lor. Modurile de existență (certă, posibilă, probabilă) și cele subiectiv-temporale (prezent, trecut, viitor) țin de direcția noematică; instinctul și inteligența sunt căile elanului vital.",
+          "tag": "Direcția noetică",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce este angoasa, la Kierkegaard?",
+          "opts": [
+            "O frică de lume, care trezește grija și culpa omului",
+            "O greață născută din momentul eșecului existențial",
+            "O criză a sinelui în fața finitudinii și libertății sale",
+            "Un sentiment al vieții trăite fără sens, ca Sisif"
+          ],
+          "correct": 2,
+          "explain": "Pentru Kierkegaard angoasa e îngrijorarea sinelui, o criză în fața finitudinii și libertății lui, care îl pune în fața alternativei sau-sau: păcatul sau mântuirea. Frica ce trezește grija e la Heidegger, greața la Sartre, sentimentul absurdului la Camus.",
+          "tag": "Angoasa la Kierkegaard",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce timp are existență autentică, după Kierkegaard?",
+          "opts": [
+            "Doar trecutul, păstrat în conștiință ca durată",
+            "Doar prezentul, adică clipa trăirii autentice",
+            "Doar viitorul, spre care se proiectează alegerea",
+            "Durata în care stările de conștiință curg necurmat"
+          ],
+          "correct": 1,
+          "explain": "Clipa, „acest atom de eternitate”, împarte timpul în trecut și viitor; existență autentică are doar prezentul, care e însă doar o clipă. Curgerea necurmată a stărilor de conștiință e durata pură a lui Bergson.",
+          "tag": "Clipa, atom de eternitate",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Cum se obține existența propriu-zisă, după Karl Jaspers?",
+          "opts": [
+            "Prin iluminare, în situațiile-limită ale vieții",
+            "Prin orientarea rațională în lumea obiectivă",
+            "Prin reducția fenomenologică a lumii",
+            "Prin participare, după modelul lui Gabriel Marcel"
+          ],
+          "correct": 0,
+          "explain": "Jaspers: existența propriu-zisă nu se obține prin orientarea în lume, ci prin iluminare, posibilă în situații-limită (moarte, suferință, luptă, dragoste, culpă), printr-un salt datorat angoasei. Participarea ia locul iluminării în existențialismul creștin al lui Marcel.",
+          "tag": "Jaspers: iluminarea",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce ia locul iluminării în existențialismul creștin?",
+          "opts": [
+            "Revelația, la Marcel, și participarea, la Berdiaev și Șestov",
+            "Angoasa, la Marcel, și greața, la Berdiaev și Șestov",
+            "Participarea, la Marcel, și revelația, la Berdiaev și Șestov",
+            "Grija, la Marcel, și absurdul, la Berdiaev și Șestov"
+          ],
+          "correct": 2,
+          "explain": "În existențialismul creștin, locul iluminării îl iau participarea (Gabriel Marcel) sau revelația (Nicolai Berdiaev, Leon Șestov); Absolutul transcendent e Dumnezeu-Creatorul, iar existența autentică se reduce la trăirea mistică. Prima variantă inversează autorii; grija, greața, absurdul aparțin lui Heidegger, Sartre și Camus.",
+          "tag": "Existențialismul creștin",
+          "tip": "curent",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce transcende existența, în fenomenologia existențială a lui Heidegger?",
+          "opts": [
+            "Dumnezeu-Creatorul",
+            "Eul pur transcendental",
+            "Nimicul",
+            "Elanul vital"
+          ],
+          "correct": 2,
+          "explain": "La Heidegger, omul trăiește în Lume, pierdut, înstrăinat, o simte prin frică și o înțelege prin interpretare; ce transcende existența e Nimicul. Dumnezeu-Creatorul e Absolutul existențialismului creștin, eul pur e al lui Husserl, elanul vital al lui Bergson.",
+          "tag": "Frica, grija, Nimicul",
+          "tip": "concept",
+          "noutate": "nou"
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Ce face, după Kierkegaard, ca o existență umană să fie autentică?",
+          "opts": [
+            "Raportarea sinelui la sine, ca trăire singulară",
+            "Participarea deplină la viața colectivității sale",
+            "Angajarea în lume prin frică și interpretare",
+            "Comunicarea existenței către ceilalți oameni"
+          ],
+          "correct": 0,
+          "explain": "Pentru Kierkegaard existența autentică e strict individuală, separată de viața socială: raportarea sinelui la sine, afirmarea de sine. Aruncat în lume, omul trăiește viața speciei, pentru alții. Comunicarea existenței apare la Jaspers, angajarea în lume la Heidegger.",
+          "tag": "Kierkegaard: existența autentică",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce permite iluminarea la Jaspers, spre deosebire de angoasa lui Kierkegaard?",
+          "opts": [
+            "Comunicarea existenței și comuniunea cu alte existențe",
+            "Trăirea strict singulară, separată de viața socială",
+            "Accesul la eul pur, prin reducția fenomenologică a lumii",
+            "Trăirea clipei ca atom de eternitate, în prezent"
+          ],
+          "correct": 0,
+          "explain": "La Jaspers conștiința existenței, obținută prin iluminare, permite comunicarea și deci comuniunea cu alte existențe. La Kierkegaard angoasa poate fi împărtășită, dar nu trăită de altul, comunicată doar parțial; trăirea singulară și clipa sunt ale lui.",
+          "tag": "Comunicarea existenței",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Cum poate fi sesizată existența, după Heidegger?",
+          "opts": [
+            "Prin punerea între paranteze a lumii, până rămâne doar eul pur",
+            "Prin intuiția duratei pure, independentă de spațiu",
+            "Prin revelația transcendenței, a lui Dumnezeu-Creatorul",
+            "Prin descrierea ființei umane, aflate în lume prin angajare"
+          ],
+          "correct": 3,
+          "explain": "Fenomenologia existențială a lui Heidegger afirmă că existența poate fi sesizată doar prin analiza și descrierea ființei umane, modalitate esențială de a fi în lume prin participare și angajare. Punerea între paranteze e a lui Husserl, durata pură a lui Bergson, revelația a lui Berdiaev și Șestov.",
+          "tag": "Heidegger: ființa în lume",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "În ce două etape se realizează fenomenologia transcendentală a lui Husserl?",
+          "opts": [
+            "Critica experienței transcendentale, apoi parcurgerea ei",
+            "Parcurgerea experienței transcendentale de sine, apoi critica ei",
+            "Descrierea noematică a obiectului, apoi cea noetică",
+            "Orientarea în lume, apoi iluminarea în situații-limită"
+          ],
+          "correct": 1,
+          "explain": "În prima etapă se parcurge domeniul imens al experienței transcendentale de sine; în a doua, critica experienței transcendentale și apoi a cunoașterii transcendentale în general, independent de hotărârea asupra existenței lumii. Prima variantă inversează ordinea; orientarea și iluminarea sunt termeni ai lui Jaspers.",
+          "tag": "Cele două etape",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce schimbare a adus Kant în raportul dintre filosofie și știință, după U4?",
+          "opts": [
+            "Filosofia devine știința fenomenelor măsurabile",
+            "Știința se întoarce la studiul esențelor transcendente",
+            "Știința părăsește lumea esențelor și se îndreaptă spre fenomene",
+            "Filosofia și știința se contopesc într-o singură disciplină nouă"
+          ],
+          "correct": 2,
+          "explain": "Rezumatul U4: după Kant, filosofia nu mai putea emite pretenții de cunoaștere a lumii fenomenale; știința autentică părăsea lumea esențelor și a transcendenței și se îndrepta spre faptele lumii observabile. Secolul al XIX-lea e secolul marii rupturi a științei de filosofie.",
+          "tag": "Schimbarea adusă de Kant",
+          "tip": "istoric",
+          "noutate": "nuanta"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "eticheta": "Runda 2 · Aplicații",
+      "titlu": "Runda 2 — Scenarii și raționament",
+      "desc": "Situații: recunoști conceptul sau gânditorul din trăirea descrisă.",
+      "intrebari": [
+        {
+          "q": "Un compozitor spune că nu știe cum va suna finalul simfoniei sale până nu-l scrie, iar fiecare zi a vieții i se pare la fel: o operă pe care o face el însuși. Cum ar interpreta Bergson?",
+          "opts": [
+            "Creația aplică regulile intelectului, deci finalul e deja determinat",
+            "Creația e o trăire mistică, primită prin revelația Creatorului",
+            "Creația e un act de sublimare a unor dorințe nesatisfăcute",
+            "Creația redă durata, nu se prevede; trăim creându-ne"
+          ],
+          "correct": 3,
+          "explain": "Artistul intuiește trăirea autentică și trece bariera pe care spațiul o ridică între el și durata pură: de aceea nimeni, nici artistul, nu poate prevedea exact creația. La fel, momentele vieții sunt creații ale noastre; trăim în măsura în care ne creăm încontinuu. Revelația ține de existențialismul creștin, iar sublimarea, de psihanaliză.",
+          "tag": "Arta și creația",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Andrei cronometrează două după-amiezi, una plictisitoare, alta cu prietenii: ambele au trei ore, așa că le declară „la fel de lungi”. Ce ar obiecta Bergson?",
+          "opts": [
+            "A trăit prea puțin intens după-amiaza plictisitoare ca să o rețină",
+            "A măsurat durata trăită ca pe o întindere, ca pe o cantitate",
+            "A confundat impresiile vii cu reamintirea lor, mai slabă",
+            "A pus între paranteze existența lumii și a rămas cu eul pur"
+          ],
+          "correct": 1,
+          "explain": "Cronometrul aplică duratei interioare spațialitatea exterioară: durata e identificată cu întinderea, succesiunea cu simultaneitatea, calitatea cu cantitatea. Durata pură e succesiunea stărilor de conștiință, independentă de „fantoma spațiului”. Impresiile și reamintirile sunt termenii lui Hume, din Tema 3 (Evoluția preocupărilor psihologice în Evul Mediu și Epoca Modernă).",
+          "tag": "Spațializarea duratei",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un filosof descrie ceașca de cafea din fața lui fără să se pronunțe dacă ea există cu adevărat: notează doar cum îi apare conștiinței. Ce procedeu folosește?",
+          "opts": [
+            "Epoche, reducția fenomenologică a lui Husserl",
+            "Îndoiala metodologică a lui Descartes",
+            "Introspecția duratei, la Bergson",
+            "Iluminarea trăită în situații-limită, la Jaspers"
+          ],
+          "correct": 0,
+          "explain": "Epoche pune între paranteze tot ce ține de existența lumii obiective, ca să rămână conștiința pură și felul în care obiectele îi apar. Îndoiala metodologică a lui Descartes, din Tema 3 (Evoluția preocupărilor psihologice în Evul Mediu și Epoca Modernă), caută o certitudine (cuget, deci exist), nu suspendă judecata asupra existenței ca metodă de descriere; Bergson urmărește durata, nu obiectele.",
+          "tag": "Epoche, reducția fenomenologică",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Privești o casă și o vezi; abia când cineva te întreabă ce faci, îți dai seama că o percepi. Ce a intervenit, după Husserl?",
+          "opts": [
+            "Epoche, care pune între paranteze existența casei",
+            "Intuiția, care redă durata pură a percepției",
+            "Reflexia, care îndreaptă atenția spre actul perceperii",
+            "Iluminarea, care dezvăluie brusc existența autentică a omului"
+          ],
+          "correct": 2,
+          "explain": "În percepția obișnuită sesizăm casa, dar nu suntem conștienți de actul perceperii; abia prin reflexie „ne îndreptăm atenția către actul în sine al perceperii și către orientarea lui spre un anumit obiect”. Epoche suspendă existența lumii, ceea ce nu se întâmplă aici.",
+          "tag": "Percepție și reflexie",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Ioana își amintește vag că a lăsat fereastra deschisă și crede că e posibil să fie încă deschisă. Cum ar împărți Husserl cele două aspecte?",
+          "opts": [
+            "Amintirea e de ordin noematic, iar existența posibilă, de ordin noetic",
+            "Amintirea e de ordin noetic, iar existența posibilă, de ordin noematic",
+            "Amintirea e o impresie, iar existența posibilă, o idee derivată",
+            "Amintirea ține de instinct, iar existența posibilă, de inteligență"
+          ],
+          "correct": 1,
+          "explain": "Direcția noetică privește modurile de conștiință (percepția, reamintirea, reținerea); direcția noematică, modurile de existență ale obiectului (certă, posibilă, probabilă; prezentă, trecută, viitoare). Cogitatio și cogitatum: actul gândirii și obiectul gândit. A doua variantă inversează termenii.",
+          "tag": "Direcția noematică",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Mihai a ales facultatea, orașul și meseria după așteptările familiei și ale colegilor, trăind „cum trăiește toată lumea”. Ce i-ar spune Kierkegaard?",
+          "opts": [
+            "Trăiește autentic, fiindcă participă la viața comunității lui",
+            "Trăiește pentru alții; autentic ar fi să se raporteze la sine",
+            "Trăiește absurd, ca Sisif, dar poate merge mai departe cu încredere",
+            "Trăiește pierdut în Lume, iar frica îi va trezi grija și decizia"
+          ],
+          "correct": 1,
+          "explain": "Aruncat în lume, omul trăiește viața speciei, a colectivității, pentru alții, nu pentru sine; existența autentică e separată de viața socială, strict individuală: raportarea sinelui la sine. Absurdul e la Camus; omul pierdut în Lume, cu frica și grija, la Heidegger.",
+          "tag": "Kierkegaard: existența autentică",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Elena îi povestește unei prietene teama ei de moarte; prietena o ascultă, dar Elena simte că n-o poate trăi în locul ei. Cum explică Kierkegaard?",
+          "opts": [
+            "Angoasa e o iluminare care face posibilă comuniunea cu prietena",
+            "Angoasa e greața din momentul eșecului, care o izolează",
+            "Angoasa e o reacție învățată, pe care prietena n-a învățat-o",
+            "Angoasa poate fi împărtășită, dar nu trăită de altcineva"
+          ],
+          "correct": 3,
+          "explain": "Fiecare își are sinele său și propria angoasă, îngrijorarea sinelui; ea poate fi împărtășită, dar nu trăită de altul, căci se comunică doar parțial. Comuniunea prin iluminare e la Jaspers, greața la Sartre.",
+          "tag": "Angoasa la Kierkegaard",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un soldat aflat sub foc trăiește o schimbare profundă; după război poate vorbi cu ceilalți supraviețuitori despre ce a înțeles. Ce concepție descrie cazul?",
+          "opts": [
+            "Angoasa lui Kierkegaard, care rămâne strict individuală și singulară",
+            "Iluminarea lui Jaspers, urmată de comunicarea existenței",
+            "Greața lui Sartre, născută din momentul eșecului existențial",
+            "Absurdul lui Camus, învins prin încrederea în clipele vieții"
+          ],
+          "correct": 1,
+          "explain": "Lupta și moartea sunt situații-limită în care, la Jaspers, se petrece iluminarea, un salt datorat angoasei; conștiința existenței obținută astfel permite comunicarea și comuniunea cu alte existențe. La Kierkegaard angoasa se comunică doar parțial.",
+          "tag": "Jaspers: iluminarea",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Ana spune că nu are ce face: „așa m-a făcut mediul în care am crescut”, și refuză să-și asume alegerile. Cum ar citi Sartre atitudinea ei?",
+          "opts": [
+            "Ca fugă de libertatea la care e condamnată, din anxietate",
+            "Ca dovadă că omul e determinat de situația lui socială",
+            "Ca trăire autentică a clipei prezente, singura cu existență reală",
+            "Ca iluminare dobândită într-o situație-limită a vieții"
+          ],
+          "correct": 0,
+          "explain": "Pentru Sartre omul, la naștere, nu e încă nimic; se construiește pas cu pas, condamnat să fie liber și deci responsabil pentru toate acțiunile. Încercând să nege acest statut și să scape de anxietate, se poartă ca și cum viața i-ar fi determinată de situația socială. A doua variantă ia drept adevăr tocmai scuza.",
+          "tag": "Fuga de libertate",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un funcționar face zilnic aceeași muncă fără sens și se întreabă dacă viața mai merită trăită; continuă totuși, prețuind clipele bune. Al cui gând îl ilustrează?",
+          "opts": [
+            "Al lui Camus: absurdul se învinge mergând mai departe cu încredere",
+            "Al lui Sartre: greața din eșec trezește existența autentică",
+            "Al lui Heidegger: frica trezește grija, iar dincolo de existență e Nimicul",
+            "Al lui Kierkegaard: angoasa pune alternativa păcat sau mântuire"
+          ],
+          "correct": 0,
+          "explain": "Camus: omul trăiește sentimentul absurdului, ca Sisif care împlinea zilnic o sarcină inutilă; se întreabă dacă viața mai merită trăită, dar atașamentul față de viață e mai puternic, iar absurdul se învinge prin încrederea în clipele care merită trăite.",
+          "tag": "Camus: absurdul",
+          "tip": "autor",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un teolog ortodox scrie că omul, creat după chipul Creatorului, are libertatea de a greși și de a regreta, dar și de a ajunge la Dumnezeu prin revelație. Cărei orientări îi aparține?",
+          "opts": [
+            "Existențialismului ateu al lui Jean-Paul Sartre, cu greața",
+            "Fenomenologiei transcendentale a lui Edmund Husserl",
+            "Existențialismului creștin al lui Berdiaev și Șestov",
+            "Intuiționismului lui Henri Bergson, cu elanul vital"
+          ],
+          "correct": 2,
+          "explain": "În existențialismul creștin Absolutul transcendent e Dumnezeu-Creatorul, iar omul, existență privilegiată, dotată cu conștiință și libertate, inclusiv de a încălca legile creației, de a suferi și de a regreta, dar și de acces la transcendență; la Berdiaev și Șestov, locul iluminării îl ia revelația.",
+          "tag": "Omul, existență privilegiată",
+          "tip": "curent",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Cineva se simte pierdut și înstrăinat într-o lume pe care o înțelege doar interpretând-o; frica îi trezește grija și culpa. Ce recomandare morală ar urma, după Heidegger?",
+          "opts": [
+            "Eliberarea de pasiuni prin rațiune",
+            "Încrederea în clipele care merită trăite",
+            "Contopirea cu sufletul universal",
+            "Trăirea conștientă a îngrijorării"
+          ],
+          "correct": 3,
+          "explain": "Heidegger: omul trăiește în Lume, pierdut sau înstrăinat, o simte prin frică și o înțelege prin interpretare, cu ajutorul vorbirii; frica trezește grija, culpa (în sensul lui Jaspers) și decizia (în sensul lui Kierkegaard); moral, se recomandă trăirea conștientă a îngrijorării. Eliberarea prin rațiune e la Spinoza, din Tema 3 (Evoluția preocupărilor psihologice în Evul Mediu și Epoca Modernă); încrederea în clipe, la Camus.",
+          "tag": "Frica, grija, Nimicul",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un student scrie: „Inginerul calculează rezistența unui pod; poetul simte cum curge viața în el.” Ce facultăți ar recunoaște Bergson în cele două cazuri?",
+          "opts": [
+            "Intuiția, îndreptată spre lumea exterioară, și inteligența, spre viață",
+            "Senzația, îndreptată spre obiecte, și reflecția, spre propria minte",
+            "Inteligența, îndreptată spre lumea exterioară, și intuiția, spre viață",
+            "Direcția noematică, spre obiect, și cea noetică, spre conștiință"
+          ],
+          "correct": 2,
+          "explain": "Inteligența, ca facultate de cunoaștere, se referă la lumea exterioară; instinctul, în forma elevată a intuiției, oferă cunoașterea vieții, a elanului vital. A doua variantă inversează; senzația și reflecția sunt ale lui Locke, din Tema 3 (Evoluția preocupărilor psihologice în Evul Mediu și Epoca Modernă), iar noetic–noematic, ale lui Husserl.",
+          "tag": "Instinct și inteligență",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un filosof susține că doar cine își trăiește introspectiv durata își poate cunoaște libertatea; altul cere să suspendăm judecata asupra lumii până rămâne conștiința pură. Cine sunt?",
+          "opts": [
+            "Husserl, apoi Bergson",
+            "Bergson, apoi Heidegger",
+            "Bergson, apoi Husserl",
+            "Kierkegaard, apoi Husserl"
+          ],
+          "correct": 2,
+          "explain": "Bergson cere surprinderea introspectivă a duratei și a evoluției elanului vital, până la intuirea propriei trăiri ca libertate; Husserl, prin epoche, pune între paranteze lumea obiectivă ca să obțină eul pur. Heidegger nu suspendă lumea, ci analizează ființa care e în lume.",
+          "tag": "Misiunea filosofiei",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "La un seminar, cineva afirmă că, odată cu secolul al XIX-lea, filosofia a încetat să mai conteze pentru psihologie. Ce ar răspunde concluziile U4?",
+          "opts": [
+            "Filosofia a continuat să propună puncte de vedere psihologice",
+            "Filosofia a devenit ea însăși psihologie experimentală, de laborator",
+            "Filosofia a revenit la studiul esențelor transcendente",
+            "Filosofia s-a limitat la critica rezultatelor obținute de știință"
+          ],
+          "correct": 0,
+          "explain": "Secolul al XIX-lea e al marii rupturi a științei de filosofie, iar psihologia devine știință de sine stătătoare; filosofia nu a părăsit însă preocupările de interes psihologic și a propus puncte de vedere demne de o istorie a psihologiei: intuiționismul, fenomenologia, existențialismul.",
+          "tag": "Filosofia rămâne relevantă",
+          "tip": "istoric",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Un student afirmă că eul pur al lui Husserl e doar o noțiune de psihologie despre un om care trăiește într-o lume reală. Ce ar obiecta Husserl?",
+          "opts": [
+            "Eul pur e chiar eul psihologic, observat prin introspecție",
+            "Eul pur întemeiază filosofia, științele și existența lumii",
+            "Eul pur e o iluzie, fiindcă singura realitate e durata",
+            "Eul pur se dezvăluie doar în situații-limită, prin angoasă"
+          ],
+          "correct": 1,
+          "explain": "Eul pur, obținut prin epoche, trebuie să fie punctul de plecare și fundamentul atât pentru filosofie și științe, cât și pentru „existența însăși a lumii obiective”; nu trebuie confundat cu psihologia pură, care presupune existența lumii. Situațiile-limită țin de existențialism.",
+          "tag": "Eul pur, fundament",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un om stă în fața unei alegeri: păcatul sau mântuirea; îl apasă nu frica de ceva anume, ci propria libertate. Ce trăiește, în termenii lui Kierkegaard?",
+          "opts": [
+            "Greața: luciditatea care urmează momentului eșecului",
+            "Grija: trezită de frica omului pierdut în Lume",
+            "Angoasa: libertatea îl pune în fața lui sau-sau",
+            "Iluminarea: saltul care face existența comunicabilă"
+          ],
+          "correct": 2,
+          "explain": "Angoasa e o criză a sinelui în fața finitudinii și libertății sale, care, prin acțiunea ei teribilă, îl pune în fața alternativei (sau-sau) de a alege păcatul sau mântuirea; presupune conștiința de sine, pe care n-o pot avea îngerii sau animalele. Greața e a lui Sartre, grija a lui Heidegger, iluminarea a lui Jaspers.",
+          "tag": "Angoasa la Kierkegaard",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un filosof vrea să urmărească evoluția vieții de la formele cele mai simple până la om, apoi, la om, de la inconștient la intuirea propriei trăiri ca libertate. Cum ar numi Bergson acest program?",
+          "opts": [
+            "Misiunea filosofiei: să surprindă evoluția elanului vital",
+            "Critica experienței transcendentale, a doua etapă a fenomenologiei",
+            "Descrierea ființei umane ca mod de a fi în lume prin angajare",
+            "Expunerea conștiinței în mișcarea ei spre cunoașterea absolută"
+          ],
+          "correct": 0,
+          "explain": "Pentru Bergson, misiunea filosofiei e să surprindă introspectiv evoluția elanului vital, de la formele cele mai simple ale vieții până la om, și la om, de la inconștient la intuirea propriei trăiri ca manifestare a libertății personale. Mișcarea conștiinței spre cunoașterea absolută e fenomenologia lui Hegel.",
+          "tag": "Misiunea filosofiei",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un educator susține că fiecare copil se naște cu o natură gata fixată, pe care educația doar o scoate la iveală. Ce i-ar răspunde Sartre?",
+          "opts": [
+            "Omul se construiește pas cu pas, prin propriile alegeri",
+            "Omul are la naștere idei înnăscute, care apar cu experiența",
+            "Omul e la naștere o foaie albă, scrisă doar de mediu",
+            "Omul are de la naștere un elan vital, pe două căi"
+          ],
+          "correct": 0,
+          "explain": "Pentru Sartre, când se naște, omul nu este încă nimic: se construiește pas cu pas, condamnat să fie liber și responsabil pentru acțiunile sale. Ideile înnăscute sunt ale lui Descartes, iar foaia albă a lui Locke, din Tema 3 (Evoluția preocupărilor psihologice în Evul Mediu și Epoca Modernă); la Locke însă omul nu e responsabil de ce scrie experiența.",
+          "tag": "Condamnat să fie liber",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un om descoperă brusc, în mijlocul unui eșec, cât de străină îi e viața pe care o duce, și simte o greață care îl trezește. Ce moment descrie Sartre astfel?",
+          "opts": [
+            "Clipa ca atom de eternitate, singurul timp autentic",
+            "Saltul iluminării, care face existența comunicabilă",
+            "Sentimentul absurdului, al unei sarcini repetate inutil",
+            "Clipa de luciditate în care se trezește existența autentică"
+          ],
+          "correct": 3,
+          "explain": "Existențialismul lui Sartre urmărește clipa de luciditate, momentul existențial de trezire a Existenței autentice din lume: momentul eșecului care provoacă greața. Clipa ca atom de eternitate e la Kierkegaard, iluminarea la Jaspers, absurdul la Camus.",
+          "tag": "Sartre: greața",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        }
+      ]
+    }
+  ],
+  "harta": {
+    "centru": "Filosofii contemporane cu relevanță psihologică",
+    "ramuri": [
+      {
+        "titlu": "După Kant: ruptura științei de filosofie",
+        "noduri": [
+          {
+            "t": "Schimbarea adusă de Kant",
+            "d": "După Kant, filosofia nu mai putea emite pretenții de cunoaștere a lumii fenomenale; știința autentică părăsea lumea esențelor și a transcendenței și se îndrepta spre fapte, spre fenomenele lumii observabile."
+          },
+          {
+            "t": "Secolul marii rupturi",
+            "d": "Secolul al XIX-lea e secolul marii rupturi a științei de filosofie; psihologia avea să devină, la rândul ei, știință de sine stătătoare."
+          },
+          {
+            "t": "Filosofia rămâne relevantă",
+            "d": "Filosofia nu a părăsit preocupările de interes psihologic și a propus noi puncte de vedere, demne de o istorie a psihologiei.",
+            "liste": [
+              {
+                "t": "Curentele din U4",
+                "el": [
+                  "intuiționismul (Bergson)",
+                  "fenomenologia (Husserl)",
+                  "existențialismul (Kierkegaard, Jaspers, Heidegger, Sartre, Camus)"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Bergson: intuiționismul",
+        "noduri": [
+          {
+            "t": "Metoda introspectivă",
+            "d": "Henri Bergson (1859–1941) își fundează metafizica pe o cercetare psihologică a conștiinței. Existența pe care o cunoaștem cel mai bine e a noastră: pe celelalte obiecte le cunoaștem doar din exterior, la noi cunoaștem și mobilurile care ne îndeamnă la acțiune."
+          },
+          {
+            "t": "Elanul vital",
+            "d": "Substratul ultim al oricărei forme de viață (viața concepută evolutiv); elanul original, la început unitar, s-a dezvoltat pe două căi: a instinctului și a inteligenței. Omul e singura viețuitoare care le are pe amândouă."
+          },
+          {
+            "t": "Instinct și inteligență",
+            "d": "Ca facultăți de cunoaștere, au obiecte diferite.",
+            "liste": [
+              {
+                "t": "Obiectul fiecăreia",
+                "el": [
+                  {
+                    "t": "Inteligența",
+                    "d": "se referă la lumea exterioară omului"
+                  },
+                  {
+                    "t": "Instinctul",
+                    "d": "în forma elevată a intuiției, dă cunoașterea vieții, a elanului vital în desfășurarea lui"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Intuiția vs intelectul",
+            "d": "Intuiția, opusă intelectului, e un act personal, inexprimabil și incomunicabil."
+          }
+        ]
+      },
+      {
+        "titlu": "Bergson: durata, arta și libertatea",
+        "noduri": [
+          {
+            "t": "Durata pură",
+            "d": "Teoria originală a timpului la Bergson. Pe cale introspectivă se ajunge la durata pură, independentă de orice idee de spațiu, de orice „fantomă a spațiului”: trăirea pură, succesiunea stărilor de conștiință, o curgere necurmată în care totul se conservă; e evolutivă, creativă și liberă.",
+            "liste": [
+              {
+                "t": "Cele două tendințe ale duratei",
+                "el": [
+                  "spre interiorizare",
+                  "spre derularea vieții exterioare"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Spațializarea duratei",
+            "d": "Aplicarea intelectului, a spațialității exterioare, la domeniul interior al duratei duce la trei confuzii.",
+            "liste": [
+              {
+                "t": "Ce se identifică greșit",
+                "el": [
+                  "durata cu întinderea",
+                  "succesiunea cu simultaneitatea",
+                  "calitatea cu cantitatea"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Arta și creația",
+            "d": "Momentul creativ al duratei se realizează cel mai bine în artă: artistul intuiește trăirea autentică și o redă sau o sugerează, trecând bariera ridicată de spațiu între el și durata pură. De aceea nimeni, nici artistul, nu poate prevedea exact creația."
+          },
+          {
+            "t": "Libertatea ca creație",
+            "d": "Momentele vieții sunt creații ale noastre: trăim în măsura în care ne creăm încontinuu. Libertatea autentică stă în actul creației pure și produce entuziasmul, cea mai înaltă formă a bucuriei de a trăi; prin creație, oamenii se aseamănă cu Creatorul."
+          },
+          {
+            "t": "Misiunea filosofiei",
+            "d": "Să surprindă introspectiv evoluția elanului vital: de la formele cele mai simple ale vieții până la om, iar la om, de la inconștient până la intuirea propriei trăiri ca manifestare a libertății personale."
+          }
+        ]
+      },
+      {
+        "titlu": "Fenomenologia: Husserl",
+        "noduri": [
+          {
+            "t": "Fenomenologia la Hegel",
+            "d": "În filosofie, fenomenologia e știința fenomenelor de conștiință. Hegel: „expunerea conștiinței în mișcarea ei progresivă de la primele forme nemijlocite care i se opun până la știința sau cunoașterea absolută”."
+          },
+          {
+            "t": "Husserl: condițiile cunoașterii",
+            "d": "Edmund Husserl (1859–1938), inițiatorul orientării: fenomenologia e o cercetare a conștiinței care dezvăluie condițiile ultime ale constituirii obiectelor cunoașterii; fenomenologia transcendentală abordează structura ego-ului transcendental."
+          },
+          {
+            "t": "Epoche, reducția fenomenologică",
+            "d": "Punerea între paranteze a tot ce ține de existență, de lumea obiectivă: eul uman natural și viața psihică sunt reduse la eul transcendental. Lumea obiectivă apare în eul transcendental, pe care îl dezvăluie doar epoche.",
+            "liste": [
+              {
+                "t": "Ce se obține",
+                "el": [
+                  "eul pur",
+                  "viața pură",
+                  "cogitația pură",
+                  "conștiința pură"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Eul pur, fundament",
+            "d": "Eul pur trebuie să fie punctul de plecare și fundamentul pentru filosofie și științe, ba chiar pentru „existența însăși a lumii obiective”."
+          },
+          {
+            "t": "Cele două etape",
+            "d": "Fenomenologia transcendentală se realizează în două etape, independent de hotărârea asupra existenței sau nonexistenței lumii.",
+            "liste": [
+              {
+                "t": "Etapele",
+                "el": [
+                  {
+                    "t": "1. Parcurgerea",
+                    "d": "domeniul imens al experienței transcendentale de sine"
+                  },
+                  {
+                    "t": "2. Critica",
+                    "d": "a experienței transcendentale, apoi a cunoașterii transcendentale în general"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Egologie, nu psihologie pură",
+            "d": "Rezultă un fel de egologie pură, un „solipsism metodologic transcendental”, care nu trebuie confundat cu psihologia pură: aceasta presupune existența lumii."
+          }
+        ]
+      },
+      {
+        "titlu": "Intenționalitatea: noetic și noematic",
+        "noduri": [
+          {
+            "t": "Intenționalitatea",
+            "d": "Chiar fără a presupune existența lumii, actele de conștiință sunt conștiință despre ceva, despre un obiect exterior lor: vizează un obiect și „poartă în sine propriul cogitatum”."
+          },
+          {
+            "t": "Percepție și reflexie",
+            "d": "În percepția obișnuită sesizăm o casă, dar nu suntem conștienți de actul perceperii; abia prin reflexie ne îndreptăm atenția spre actul perceperii și spre orientarea lui către obiect."
+          },
+          {
+            "t": "Direcția noetică",
+            "d": "Prima direcție de descriere a obiectului intențional: modurile lui cogito însuși, modurile de conștiință, cu diferențele lor modale interne, cu distincția și claritatea lor.",
+            "liste": [
+              {
+                "t": "Moduri de conștiință",
+                "el": [
+                  "percepția",
+                  "reamintirea",
+                  "reținerea"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Direcția noematică",
+            "d": "A doua direcție: modurile proprii de a fi ale obiectului, care se dezvăluie celui care îl percepe.",
+            "liste": [
+              {
+                "t": "Moduri de existență",
+                "el": [
+                  "certă, posibilă sau probabilă",
+                  "subiectiv-temporale: prezentă, trecută sau viitoare"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Cogitatio și cogitatum",
+            "d": "Cele două direcții sunt determinate de cogitatio și cogitatum: de gândire (actul) și de obiectul gândit."
+          }
+        ]
+      },
+      {
+        "titlu": "Existențialismul: Kierkegaard și Jaspers",
+        "noduri": [
+          {
+            "t": "Existența umană, obiect al filosofiei",
+            "d": "Filosofia existențială (secolele XIX–XX) face din existența umană obiectul ei fundamental; autenticitatea existenței se atinge prin conștientizarea situațiilor-limită.",
+            "liste": [
+              {
+                "t": "Situații-limită",
+                "el": [
+                  "suferința",
+                  "angoasa",
+                  "moartea"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Kierkegaard: existența autentică",
+            "d": "Sören Kierkegaard (1813–1855), părintele existențialismului: existența autentică e separată de viața socială, strict individuală, trăire singulară, raportarea sinelui la sine. Aruncat în lume, omul trăiește viața speciei, pentru alții, nu pentru sine; nu există indivizi identici."
+          },
+          {
+            "t": "Angoasa la Kierkegaard",
+            "d": "Îngrijorarea sinelui: o criză a lui în fața finitudinii și libertății, care îl pune în fața alternativei sau-sau, păcatul sau mântuirea. Poate fi împărtășită, dar nu trăită de altul; presupune conștiința de sine, pe care n-o au îngerii sau animalele."
+          },
+          {
+            "t": "Clipa, atom de eternitate",
+            "d": "Angoasa conștientizează durata sau clipa, „atom de eternitate” care împarte timpul în trecut și viitor. Existență autentică are doar prezentul, care e doar o clipă: clipa trăirii autentice."
+          },
+          {
+            "t": "Jaspers: iluminarea",
+            "d": "Karl Jaspers (1883–1969): existența propriu-zisă nu se obține prin orientarea în lume, ci prin iluminare, în situații-limită, printr-un salt datorat angoasei sau îngrijorării.",
+            "liste": [
+              {
+                "t": "Situațiile-limită la Jaspers",
+                "el": [
+                  "moartea",
+                  "suferința",
+                  "lupta",
+                  "dragostea",
+                  "culpa"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Comunicarea existenței",
+            "d": "La Jaspers, conștiința existenței obținută prin iluminare permite comunicarea ei și deci comuniunea cu alte existențe."
+          }
+        ]
+      },
+      {
+        "titlu": "Existențialismul creștin și Heidegger",
+        "noduri": [
+          {
+            "t": "Existențialismul creștin",
+            "d": "Locul iluminării îl iau alte căi; existența autentică se reduce la trăirea mistică.",
+            "liste": [
+              {
+                "t": "Căile",
+                "el": [
+                  {
+                    "t": "Participarea",
+                    "d": "Gabriel Marcel"
+                  },
+                  {
+                    "t": "Revelația",
+                    "d": "Nicolai Berdiaev, Leon Șestov"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Omul, existență privilegiată",
+            "d": "Absolutul transcendent e Dumnezeu-Creatorul; omul, creat după chipul și asemănarea Lui, e o existență privilegiată, cu conștiință și libertate: de a încălca legile creației, de a suferi, de a pedepsi și de a regreta, dar și de a accede la transcendență."
+          },
+          {
+            "t": "Heidegger: ființa în lume",
+            "d": "Fenomenologia existențială a lui Martin Heidegger (1889–1976): existența poate fi sesizată numai prin analiza și descrierea ființei umane, mod esențial de a fi în lume prin participare și angajare."
+          },
+          {
+            "t": "Frica, grija, Nimicul",
+            "d": "Omul trăiește în Lume, pierdut sau înstrăinat; o simte prin frică și o înțelege prin interpretare, cu ajutorul vorbirii. Frica trezește grija, culpa (sensul lui Jaspers) și decizia (sensul lui Kierkegaard). Ce transcende existența e Nimicul; moral, se recomandă trăirea conștientă a îngrijorării."
+          }
+        ]
+      },
+      {
+        "titlu": "Sartre și Camus",
+        "noduri": [
+          {
+            "t": "Sartre: greața",
+            "d": "Jean-Paul Sartre (1905–1980) urmărește clipa de luciditate, momentul existențial de trezire a Existenței autentice din lume: momentul eșecului, care provoacă greața."
+          },
+          {
+            "t": "Condamnat să fie liber",
+            "d": "Când se naște, omul nu e încă nimic; se construiește pas cu pas, condamnat să fie liber în alegerea acțiunilor și, de aceea, responsabil pentru toate."
+          },
+          {
+            "t": "Fuga de libertate",
+            "d": "Încercând să nege acest statut și să scape de anxietatea lui, omul se comportă ca și cum viața i-ar fi determinată de situația lui socială."
+          },
+          {
+            "t": "Camus: absurdul",
+            "d": "Albert Camus (1913–1960): omul trăiește sentimentul absurdului, al vieții trăite absurd, ca Sisif, care îndeplinea zilnic o sarcină inutilă; de aici întrebarea dacă viața mai merită trăită."
+          },
+          {
+            "t": "Depășirea absurdului",
+            "d": "Atașamentul omului față de viață e mai puternic decât orice: absurdul poate fi învins mergând mai departe cu încredere în clipele de viață care merită trăite."
+          }
+        ],
+        "tabel": {
+          "cap": [
+            "Autor",
+            "Concept-cheie",
+            "Calea spre existența autentică"
+          ],
+          "randuri": [
+            [
+              "Kierkegaard",
+              "angoasa; clipa",
+              "raportarea sinelui la sine, trăire singulară"
+            ],
+            [
+              "Jaspers",
+              "iluminarea; situațiile-limită",
+              "saltul iluminării, apoi comunicarea existenței"
+            ],
+            [
+              "Marcel / Berdiaev, Șestov",
+              "participarea / revelația",
+              "trăirea mistică, accederea la transcendență"
+            ],
+            [
+              "Heidegger",
+              "frica, grija, Nimicul",
+              "trăirea conștientă a îngrijorării"
+            ],
+            [
+              "Sartre",
+              "greața; condamnat să fie liber",
+              "luciditatea în fața eșecului, asumarea alegerilor"
+            ],
+            [
+              "Camus",
+              "absurdul (Sisif)",
+              "încrederea în clipele care merită trăite"
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

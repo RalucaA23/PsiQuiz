@@ -1,0 +1,1213 @@
+{
+  "schema": "quiz-capitol-v3",
+  "capitol": 1,
+  "titlu": "Istoria psihologiei și începuturile cunoașterii psihologice",
+  "sursa": "Manualul, U1, pp. 8–16 · Schultz & Schultz, pp. 23–47",
+  "runde": [
+    {
+      "id": "1",
+      "eticheta": "Runda 1 · Bază",
+      "titlu": "Runda 1 — Concepte de bază",
+      "desc": "Teorie: credințe despre suflet, etapele psihologiei și cum se scrie istoria ei, în întrebări directe.",
+      "intrebari": [
+        {
+          "q": "De ce era legat cuvântul psyché, în vechime, de ideea de răcire?",
+          "opts": [
+            "Sufletul era imaginat ca o umbră rece care coboară sub pământ",
+            "Moartea era recunoscută după răcirea trupului părăsit de suflet",
+            "Aerul respirat era socotit răcoritor pentru atmosferă și pentru inimă",
+            "Sufletul era imaginat ca un abur rece care se ridica din zona craniului"
+          ],
+          "correct": 2,
+          "explain": "Psyché e pus în legătură cu psychron (rece): aerul inspirat și expirat răcorea atmosfera și inima, iar verbul psycho însemna a sufla, a respira, a răcori. Umbra din lumea subterană ține de credințele grecilor, iar aburul ridicat din craniu e o reprezentare egipteană a sufletului, fără ideea de răcire.",
+          "tag": "Etimologia: psyché și psychron",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Până în ce secol psihologia ar fi putut fi numită pneumatologie?",
+          "opts": [
+            "Până în secolul al XVII-lea",
+            "Până în secolul al XIX-lea",
+            "Până la sfârșitul Antichității",
+            "Până în Evul Mediu târziu"
+          ],
+          "correct": 1,
+          "explain": "Confuzia dintre suflet și respirație (pneuma = suflare, suflet, duh) a durat nu doar în Antichitate, ci până în secolul al XIX-lea, când psihologia devine știință de sine stătătoare.",
+          "tag": "Pneuma și pneumatologia",
+          "tip": "istoric",
+          "noutate": "nou"
+        },
+        {
+          "q": "Prin ce se deosebește modul în care psihologul studiază sufletul de cel al teologului?",
+          "opts": [
+            "Îl leagă de activitatea organică a omului viu",
+            "Îl privește ca entitate transcendentă, divină",
+            "Îl cercetează prin interpretarea textelor sacre",
+            "Îl reduce la comportamentul observabil al omului"
+          ],
+          "correct": 0,
+          "explain": "Teologul vede sufletul ca entitate transcendentă, de origine divină; psihologul îl studiază legat de activitatea fiziologică a corpului, la omul viu. Reducerea la comportamentul observabil e poziția behavioristă, de mult mai târziu, nu deosebirea de teologie.",
+          "tag": "Psihologul și teologul",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Care dintre teme NU se numără printre aspectele raportului suflet–corp urmărite de istoria psihologiei?",
+          "opts": [
+            "Deficiențele psihice: boli, diagnoză, tratament",
+            "Ierarhia socială a funcțiilor sufletului",
+            "Fenomenele parapsihologice, lângă cele psihologice",
+            "Perfecționarea metodelor: observația, intervenția"
+          ],
+          "correct": 1,
+          "explain": "Aspectele enumerate sunt: tipul raportului (organic, anatomic, fiziologic, psihologic), manifestările psihice, deficiențele psihice, perfecționarea metodelor și fenomenele parapsihologice. Ierarhia socială după funcțiile sufletului e ideea lui Platon, din Tema 2 (Elemente de psihologie în filosofia greacă).",
+          "tag": "Raportul suflet–corp în istorie",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce arăta, la vechii egipteni, felul în care era îmbălsămat trupul?",
+          "opts": [
+            "Grija de a favoriza întoarcerea sufletului în trup",
+            "Credința că sufletul rămâne închis în trupul mort, ca într-o casă",
+            "Ideea că sufletul se naște odată cu trupul",
+            "Credința că sufletul se unește cu sufletul lumii"
+          ],
+          "correct": 0,
+          "explain": "Trupul era păstrat în forma din viață, iar piramida îi semnala sufletului unde îl așteaptă trupul: sufletul pleacă, dar se poate întoarce. Sufletul nu se năștea odată cu trupul (îl preexista), iar unirea cu un suflet universal ține de credințele indiene.",
+          "tag": "Îmbălsămarea și piramidele",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce rol aveau plămânii în raport cu inima, în reprezentarea vechilor egipteni?",
+          "opts": [
+            "Erau sediul gândirii, iar inima rămânea sediul simțirii",
+            "Încălzeau sângele pe care inima îl trimitea spre simțuri",
+            "Păstrau suflul vital și după ce inima înceta să bată",
+            "Răcoreau inima, socotită un motor pus în mișcare de suflet"
+          ],
+          "correct": 3,
+          "explain": "Inima era organul vital pus în mișcare de suflet (un motor), iar plămânii aveau rolul de a răcori motorul. Împărțirea gândire–simțire pe organe apare abia la Platon (cap, piept), în Tema 2 (Elemente de psihologie în filosofia greacă).",
+          "tag": "Inima, motorul vieții",
+          "tip": "model",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce funcție atribuiau vechii chinezi creierului?",
+          "opts": [
+            "Era sediul gândirii, iar inima rămânea sediul senzațiilor",
+            "Era organul principal, pus în mișcare de suflet",
+            "Răcorea inima și sângele încălzit de respirație",
+            "Era sediul senzațiilor, fără rol special în gândire"
+          ],
+          "correct": 3,
+          "explain": "La chinezi inima era sediul sufletului și organul principal; creierului nu i se dădea un rol special în gândire, dar era sediul senzațiilor (gura, nasul, ochii, urechile erau legate de encefal). Inversarea creier–gândire, inimă–senzații e tentantă pentru cine judecă după cunoștințele de azi.",
+          "tag": "Creierul la vechii chinezi",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce raport stabilea gândirea vechii Indii între Atman și Brahman?",
+          "opts": [
+            "Sunt identici în esență; separarea e aparentă",
+            "Atman e creat de Brahman, dar rămâne distinct de el",
+            "Brahman e suma tuturor sufletelor individuale Atman",
+            "Atman e sediul empiric, iar Brahman sediul efectiv"
+          ],
+          "correct": 0,
+          "explain": "Sufletul individual (Atman) și cel universal (Brahman) sunt principial identici: Brahman creează lumea separând-o aparent de el însuși, iar sufletul din fiecare viețuitoare e doar în aparență individualizat. Sediul efectiv și cel empiric sunt creierul și inima, nu Atman și Brahman.",
+          "tag": "Atman și Brahman",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Cum își împărțeau creierul și inima rolul de sediu al sufletului, la vechii indieni?",
+          "opts": [
+            "Inima era sediul efectiv, iar creierul sediul empiric",
+            "Creierul era sediul senzațiilor, inima al gândirii",
+            "Inima era sediul unic, iar creierul doar o anexă a ei",
+            "Creierul era sediul efectiv, iar inima sediul empiric"
+          ],
+          "correct": 3,
+          "explain": "Printre organele sufletului, creierul era sediul efectiv, iar inima, legată de respirație și circulație, sediul empiric; între ele exista o condiționare reciprocă: totul pornește de la inimă și e dirijat de creier. Creierul ca sediu al senzațiilor e varianta chineză.",
+          "tag": "Organele sufletului",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce caracterizează faza metafizică a cunoașterii, în schema lui Auguste Comte?",
+          "opts": [
+            "Explicațiile prin ființe divine care ar conduce lumea",
+            "Explicațiile prin idei abstracte, principii și forțe",
+            "Căutarea legilor, adică a legăturilor constante",
+            "Experimentele cu măsurare și cuantificare atentă"
+          ],
+          "correct": 1,
+          "explain": "Faza teologică pune inexplicabilul pe seama unor ființe divine (primează imaginația); faza metafizică explică prin idei abstracte, principii, forțe, cu tendința spre principii unice și apel la intelect; faza pozitivă subordonează totul observației și caută legile. Măsurarea și cuantificarea caracterizează etapa științifică a psihologiei.",
+          "tag": "Cele trei faze ale lui Comte",
+          "tip": "concept",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "Prin ce se distinge, în primul rând, psihologia modernă de rădăcinile ei filosofice?",
+          "opts": [
+            "Prin tipul de întrebări puse despre natura umană",
+            "Prin trecerea de la studiul sufletului la al corpului",
+            "Prin metodele folosite ca să găsească răspunsurile",
+            "Prin renunțarea la temele vechi, ca memoria"
+          ],
+          "correct": 2,
+          "explain": "Schultz, p. 26: distincția are a face nu atât cu întrebările despre natura umană (Platon și Aristotel tratau deja memoria, învățarea, percepția), cât cu metodele: observația și experimentul controlate au despărțit psihologia de filosofie.",
+          "tag": "Ce separă psihologia de filosofie",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 26
+        },
+        {
+          "q": "Cum numea istoricul Kurt Danziger abordările filosofice timpurii ale naturii umane?",
+          "opts": [
+            "Faza metafizică a psihologiei",
+            "„Preistoria” psihologiei moderne",
+            "Psihologia filosofică propriu-zisă",
+            "Etapa preparadigmatică a psihologiei"
+          ],
+          "correct": 1,
+          "explain": "Schultz, p. 26: pentru Danziger, istoria psihologiei începe abia când psihologia devine un subiect recognoscibil; înainte e doar „preistorie”. Faza metafizică e a lui Comte, psihologia filosofică e etapa din U1, iar stadiul preparadigmatic e termenul lui Kuhn pentru o știință împărțită în școli.",
+          "tag": "Danziger: „preistoria” psihologiei",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 26
+        },
+        {
+          "q": "Ce anume decide, în teoria naturalistă, dacă o idee nouă e primită sau ignorată?",
+          "opts": [
+            "Climatul intelectual și cultural al epocii",
+            "Carisma și voința omului de știință care o propune",
+            "Paradigma unică a unei științe mature",
+            "Prestigiul revistei care o publică"
+          ],
+          "correct": 0,
+          "explain": "Schultz, p. 41: pentru teoria naturalistă vremurile determină persoana sau măcar receptivitatea față de ideile ei; dacă Zeitgeist-ul nu e pregătit, ideea e ignorată. Carisma individului e argumentul teoriei personaliste; revistele contează, dar ca expresie a spiritului dominant din știință, nu ca factor separat.",
+          "tag": "Teoria naturalistă",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 41
+        },
+        {
+          "q": "Ce numea Thomas Kuhn „revoluție științifică”?",
+          "opts": [
+            "Apariția unei școli de gândire rivale",
+            "Desprinderea unei științe de filosofie",
+            "Înlocuirea unei paradigme acceptate cu alta",
+            "Descoperirea simultană a aceleiași idei"
+          ],
+          "correct": 2,
+          "explain": "Schultz, p. 44: paradigma e forma acceptată de gândire într-o știință; când majoritatea cercetătorilor adoptă un model nou (din fizica lui Galileo și Newton la cea a lui Einstein), are loc o revoluție științifică. O școală rivală ține de stadiul preparadigmatic, iar descoperirile simultane sunt argumentul teoriei naturaliste.",
+          "tag": "Paradigma (Kuhn)",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 44
+        },
+        {
+          "q": "Ce schimbare a adus în psihologia americană expansiunea școlii publice dintre 1890 și 1918?",
+          "opts": [
+            "Înmulțirea laboratoarelor experimentale universitare",
+            "Relocarea psihologiei germane în Statele Unite",
+            "Mutarea accentului spre psihologia aplicată în educație",
+            "Apariția primelor reviste de istoria psihologiei"
+          ],
+          "correct": 2,
+          "explain": "Schultz, p. 34: numărul elevilor a crescut cu 700%, iar psihologii, prost finanțați și mai numeroși decât laboratoarele, și-au dovedit utilitatea aplicând psihologia în predare și învățare. Relocarea psihologiei germane e efectul nazismului și al războiului, iar revistele de istoria psihologiei apar abia din 1965.",
+          "tag": "Oportunitățile economice",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 34
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Ce reprezenta karma printre organele sufletului, la vechii indieni?",
+          "opts": [
+            "Substratul moral: faptele care însoțesc sufletul",
+            "Dublura fină, nepercepută, a corpului material",
+            "Rețeaua de nervi aferenți și eferenți ai creierului",
+            "Starea de contopire definitivă cu sufletul universal"
+          ],
+          "correct": 0,
+          "explain": "Karma e alcătuită din totalitatea faptelor care însoțesc sufletul și după moartea trupului. Dublura fină a corpului e corpul subtil, nervii sunt alt organ al sufletului, iar contopirea definitivă cu Brahman e a patra stare a lui Atman.",
+          "tag": "Corpul subtil și karma",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce arăta, în credințele grecilor, rolul lui Cerber la poarta Infernului?",
+          "opts": [
+            "Că sufletul ajuns în Infern nu mai iese de acolo",
+            "Că sufletele bune sunt despărțite de cele rele",
+            "Că sufletul pleacă din trup și se poate întoarce",
+            "Că sufletele trec după moarte în alte trupuri"
+          ],
+          "correct": 0,
+          "explain": "Cerber lăsa sufletele să intre, dar nu permitea nimănui să iasă: o concepție despre un suflet care nu se mai întoarce. Întoarcerea sufletului e o credință egipteană, trecerea în alte trupuri ține de India, iar separarea celor buni de cei răi (Câmpiile Elizee) apare mai târziu.",
+          "tag": "Infernul și călătoria sufletului",
+          "tip": "concept",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "Cum era imaginat sufletul în credințele vechilor greci din epoca homerică?",
+          "opts": [
+            "Ca o pasăre care pleacă și se poate întoarce",
+            "Ca un abur ridicat din zona craniului",
+            "Ca o parte individualizată a sufletului lumii",
+            "Ca o dublură nematerială și invizibilă a corpului"
+          ],
+          "correct": 3,
+          "explain": "Sufletul era nematerial, un al doilea corp cu același contur, dar invizibil, fără a fi socotit nemuritor ca atare. Pasărea și aburul sunt reprezentările egiptene, iar sufletul individual ca parte aparentă a celui universal e ideea indiană.",
+          "tag": "Sufletul ca dublură a corpului",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce urmăresc, deși se opun una alteia, marile orientări din etapa științifică a psihologiei?",
+          "opts": [
+            "Revenirea la explicarea rațională a naturii sufletului",
+            "Criteriile științificității: măsurare, cuantificare",
+            "O definiție unică a psihologiei, acceptată de toți",
+            "Localizarea precisă a sufletului într-un organ anume"
+          ],
+          "correct": 1,
+          "explain": "În etapa științifică procesele psihice se studiază prin cercetări experimentale sistematice, cu măsurare și cuantificare; orientările se opun, dar toate urmăresc criteriile de științificitate. Explicarea rațională a sufletului caracterizează etapa psihologiei filosofice, iar o definiție unică lipsește tocmai din cauza orientărilor rivale.",
+          "tag": "Cele trei etape ale psihologiei",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "În ce stadiu se află o știință, în termenii lui Kuhn, cât timp e împărțită în școli de gândire?",
+          "opts": [
+            "În stadiul paradigmatic",
+            "Într-o revoluție științifică",
+            "În stadiul preparadigmatic",
+            "În faza pozitivă"
+          ],
+          "correct": 2,
+          "explain": "Schultz, pp. 43–44: o știință împărțită în școli rivale e „preparadigmatică”; stadiul matur e atins când o singură paradigmă definește domeniul. Psihologia, după Schultz, nu a atins încă stadiul paradigmatic. Faza pozitivă e termenul lui Comte, nu al lui Kuhn.",
+          "tag": "Psihologia, știință preparadigmatică",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 43
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "eticheta": "Runda 2 · Aplicații",
+      "titlu": "Runda 2 — Scenarii și raționament",
+      "desc": "Situații: recunoști credința, faza sau mecanismul istoric din cazul descris.",
+      "intrebari": [
+        {
+          "q": "Pe un monument egiptean, o pasăre zboară spre pântecele unei femei, iar o alta se îndepărtează de un trup întins, rigid. Ce concepție despre suflet se poate deduce din cele două scene?",
+          "opts": [
+            "Sufletul se formează odată cu trupul și piere odată cu el",
+            "Sufletul e o umbră care coboară în lumea de sub pământ",
+            "Sufletul se reunește definitiv cu sufletul universal",
+            "Sufletul preexistă trupului, îl însuflețește și îl părăsește"
+          ],
+          "correct": 3,
+          "explain": "Nașterea era reprezentată ca o pasăre îndreptată spre pântecele femeii, moartea ca o pasăre care se îndepărtează: sufletul există înaintea trupului, îl însuflețește la naștere și îl părăsește la moarte (trupul rigid, sufletul mobil). Umbra din lumea subterană e credința grecilor, iar reunirea cu sufletul universal, a indienilor.",
+          "tag": "De la abur la persoana în miniatură",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un scrib egiptean descrie moartea unui bolnav: suflul iese din piept, sângele se oprește, ochii și urechile nu mai simt, trupul se înțepenește. Ce lanț explicativ corespunde credințelor egiptene?",
+          "opts": [
+            "Creierul nu mai produce senzații, deci inima se oprește și sufletul pleacă",
+            "Sufletul iese printr-o expirație, inima se oprește, simțurile se sting",
+            "Focul vieții din inimă se stinge, iar sufletul se transformă în aer",
+            "Atomii sferici ai sufletului se risipesc în aerul rece al încăperii"
+          ],
+          "correct": 1,
+          "explain": "La egipteni sufletul intra prin inspirație ca suflu vital, punea inima în mișcare, iar prin inimă erau însuflețite organele de simț; moartea era ieșirea sufletului printr-o expirație, încetarea fluxului sanguin și rigidizarea trupului. Focul din inimă și transformarea în aer sunt idei ale filosofilor greci, iar atomii sferici, ale lui Democrit, din Tema 2 (Elemente de psihologie în filosofia greacă).",
+          "tag": "Inima, motorul vieții",
+          "tip": "model",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Ravi visează noaptea că zboară peste un oraș, apoi trece într-un somn adânc, fără vise, și se trezește dimineața odihnit. În concepția vechilor indieni, ce s-a petrecut cu sufletul său în al doilea moment?",
+          "opts": [
+            "S-a contopit parțial și pentru scurt timp cu Brahman",
+            "A conștientizat prin imagini activitatea organelor sale",
+            "S-a eliberat definitiv de ciclul noilor încarnări",
+            "A părăsit trupul și a trecut într-o altă viețuitoare"
+          ],
+          "correct": 0,
+          "explain": "Somnul fără vise e o contopire parțială și trecătoare a lui Atman cu Brahman, de unde odihna profundă. Conștientizarea prin imagini a activității organelor descrie somnul cu vise (primul moment), iar eliberarea definitivă e a patra stare, nu o stare din care te trezești.",
+          "tag": "Stările lui Atman",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un călugăr tibetan practică ani la rând tehnici prin care urmărește ca sufletul său să se desprindă de trup și să nu mai renască. Din perspectiva vechilor indieni, de ce ar fi o nouă încarnare un eșec pentru el?",
+          "opts": [
+            "Ar însemna pierderea faptelor acumulate în karma",
+            "Ar face sufletul muritor, ca pe un trup obișnuit",
+            "Ar fi o nouă condamnare la viață în lumea aparentă",
+            "Ar despărți definitiv sufletul de corpul său subtil"
+          ],
+          "correct": 2,
+          "explain": "Eliberarea poate veni prin transmigrație sau prin contopirea veșnică cu Brahman; reîncarnarea apare ca o nouă condamnare la o viață în această lume aparentă. Karma nu se pierde, ci însoțește sufletul după moarte, iar ideea unui suflet muritor e străină acestei concepții.",
+          "tag": "Eliberarea și transmigrarea",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un războinic grec visează un tovarăș mort care îi dă un sfat, iar a doua zi rana lui pare vindecată. Cum interpretau grecii vechi o astfel de experiență?",
+          "opts": [
+            "Ca o contopire de scurtă durată cu un suflet universal",
+            "Ca acțiunea reală, venită din afară, a sufletului celui mort",
+            "Ca amintirea unor cunoștințe dintr-o viață anterioară",
+            "Ca imagini produse de creier din activitatea organelor sale interne"
+          ],
+          "correct": 1,
+          "explain": "Sufletul mortului putea reveni în somnul celor apropiați, putea da sfaturi, vindeca sau înspăimânta; fenomenele erau interpretate ca determinate din exterior, deci sufletele existau. Contopirea cu sufletul universal și visul ca imagine a activității organelor țin de India, iar amintirea dintr-o viață anterioară e reminiscența lui Platon.",
+          "tag": "Visele cu cei morți",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Trei explicații ale unei epidemii: (1) zeii pedepsesc cetatea; (2) în aer lucrează o „forță a corupției”; (3) numărul bolnavilor crește constant cu folosirea unei fântâni anume. Cărei faze a lui Comte îi corespunde fiecare?",
+          "opts": [
+            "Metafizică, teologică, pozitivă",
+            "Teologică, metafizică, pozitivă",
+            "Teologică, pozitivă, metafizică",
+            "Pozitivă, metafizică, teologică"
+          ],
+          "correct": 1,
+          "explain": "Ființele divine țin de faza teologică; o „forță” abstractă, de faza metafizică (idei, principii, forțe); legătura constantă dintre fenomene observate (fântâna și bolnavii) e o lege, deci faza pozitivă. Capcana e să iei „forța” drept explicație științifică doar pentru că nu e divină.",
+          "tag": "Cele trei faze ale lui Comte",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un autor din secolul al XVII-lea explică memoria prin raționamente despre natura sufletului și face câteva observații improvizate asupra propriei conduite, fără măsurători sistematice. Cărei etape a psihologiei îi aparține demersul?",
+          "opts": [
+            "Etapei științifice, fiindcă folosește observația",
+            "Etapei mistico-religioase, fiindcă vorbește de suflet",
+            "Fazei pozitive, fiindcă pornește de la fapte",
+            "Psihologiei filosofice, din etapa preștiințifică"
+          ],
+          "correct": 3,
+          "explain": "Psihologia filosofică ține din secolele VI–V î.Hr. până în secolul al XIX-lea: explicații raționale ale vieții psihice și chiar câteva experimente „primitive”. Etapa științifică cere cercetare experimentală sistematică, cu măsurare; simpla observație improvizată nu ajunge. Vorbirea despre suflet nu face un demers mistico-religios dacă explicația e rațională.",
+          "tag": "Cele trei etape ale psihologiei",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Doi profesori pregătesc câte un curs de istoria psihologiei: unul începe cu primele laboratoare din secolul al XIX-lea, celălalt cu credințele egiptenilor despre suflet. Ce deosebește cele două demersuri?",
+          "opts": [
+            "Primul tratează psihologia ca știință, al doilea o tratează ca pe o teologie",
+            "Primul cuprinde doar etapa științifică, al doilea istoria de la începuturi",
+            "Primul e o istorie a psihologiei, al doilea doar a filosofiei",
+            "Primul urmează teoria personalistă, al doilea pe cea naturalistă"
+          ],
+          "correct": 1,
+          "explain": "Istoria psihologiei se poate scrie de la constituirea psihologiei ca știință (doar etapa științifică) sau de la începuturi până azi; U1 alege a doua cale. Al doilea profesor nu face teologie sau doar filosofie: urmărește cunoașterea psihologică din toate etapele. Personalism și naturalism privesc explicația schimbării în știință, nu punctul de plecare.",
+          "tag": "Două moduri de a scrie istoria",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un instructor de yoga își învață cursanții să încetinească ritmul respirației ca să-și liniștească trăirile. Ce temă, socotită preocuparea inițială a psihologiei, se regăsește aici?",
+          "opts": [
+            "Tehnica respirației, prin care se schimbă starea organismului",
+            "Localizarea sufletului în abdomen, în piept sau în gât",
+            "Raportul dintre aspectele obiective și subiective ale sufletului",
+            "Studiul fenomenelor parapsihologice lângă cele psihologice"
+          ],
+          "correct": 0,
+          "explain": "Fiindcă sufletul era confundat cu respirația, preocuparea inițială a psihologiei ar putea fi considerată tehnica respirației: ritmul respirator schimbă organismul, iar controlul lui devine obiect al psihologiei. Celelalte sunt tot teme ale istoriei psihologiei, dar nu ating controlul respirației.",
+          "tag": "Respirația, preocupare inițială",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un text vechi indian descrie fibre legate de minte, de voință și de cele cinci simțuri și alte fibre legate de vorbire, de membre și de organele de evacuare, toate pornind de la un sediu central. Ce distincție apare în text?",
+          "opts": [
+            "Distincția dintre nervii aferenți și cei eferenți",
+            "Distincția dintre sistemul nervos și cel sanguin",
+            "Distincția dintre sediul efectiv și cel empiric",
+            "Distincția dintre corpul material și cel subtil"
+          ],
+          "correct": 0,
+          "explain": "Nervii aferenți sunt legați de minte, voință și simțuri, iar cei eferenți de vorbire, membre, procreere și evacuare; toți leagă organele de sediul central al sufletului. Separarea sistemului nervos de cel sanguin privește creierul și anexele lui, nu cele două feluri de fibre; sediul efectiv și cel empiric sunt creierul și inima.",
+          "tag": "Organele sufletului",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Într-un mormânt grecesc, arheologii găsesc o monedă pusă în gura defunctului. Ce credință explică obiceiul?",
+          "opts": [
+            "Ofranda pentru Hermes, care ducea umbra în Infern",
+            "Răscumpărarea sufletului de la paza lui Cerber",
+            "Plata luntrașului Charon pentru trecerea Acheronului",
+            "Hrana sufletului care urma să se întoarcă în trup"
+          ],
+          "correct": 2,
+          "explain": "Sufletele erau trecute dincolo de Acheron de Charon, căruia i se dădea un obol pus în gura mortului. Hermes ducea umbra în Infern, dar nu primea plată; Cerber nu lăsa pe nimeni să iasă, deci nu exista răscumpărare; întoarcerea sufletului în trup e o credință egipteană.",
+          "tag": "Infernul și călătoria sufletului",
+          "tip": "concept",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O cercetătoare vrea să verifice o afirmație despre felul în care se lucra în laboratorul lui Wundt în 1880. Spre deosebire de un psiholog care testează azi un efect de memorie, ce nu poate face ea?",
+          "opts": [
+            "Să folosească scrisori și jurnale ale martorilor",
+            "Să compare mărturiile mai multor participanți",
+            "Să revizuiască concluzia când apar documente noi",
+            "Să reproducă evenimentul ca să repete observațiile"
+          ],
+          "correct": 3,
+          "explain": "Schultz, pp. 27–28: datele științifice se obțin în condiții controlate și pot fi reproduse și verificate; datele istorice nu pot fi recreate, evenimentul a avut loc o singură dată. Istoricul lucrează însă cu fragmente (scrisori, jurnale, mărturii), le compară și își corectează concluziile când apar documente noi.",
+          "tag": "Datele istorice vs datele științifice",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 27
+        },
+        {
+          "q": "În traducerea engleză a lui Freud, termenul german Einfall a devenit „asociere liberă”. Ce sens urmărit de Freud se pierde astfel?",
+          "opts": [
+            "Lanțul de gânduri în care fiecare îl declanșează pe altul",
+            "Legătura învățată dintre un stimul și un răspuns",
+            "Pătrunderea necontrolată a inconștientului în conștiință",
+            "Amintirea readusă la suprafață prin întrebări bune"
+          ],
+          "correct": 2,
+          "explain": "Schultz, p. 31: Einfall înseamnă literal intruziune, invazie; Freud se referea la intruziunea necontrolată în gândirea conștientă a ceva din mintea inconștientă. „Asociere” sugerează tocmai lanțul de idei care se declanșează una pe alta, sens pe care Freud nu-l urmărea: aici e distorsiunea.",
+          "tag": "Date distorsionate în traduceri",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 31
+        },
+        {
+          "q": "Doi inventatori din țări diferite, care nu știau unul de altul, depun în aceeași zi cereri de brevet pentru același aparat. Ce concepție despre istoria științei sprijină cel mai bine acest fapt?",
+          "opts": [
+            "Teoria personalistă: geniul individual schimbă istoria",
+            "Teoria lui Kuhn: o paradigmă e înlocuită de alta",
+            "Teoria naturalistă: epoca era pregătită pentru idee",
+            "Faza pozitivă a lui Comte: totul se sprijină pe fapte"
+          ],
+          "correct": 2,
+          "explain": "Schultz, p. 41: descoperirile simultane (ca redescoperirea paralelă a lui Mendel, în 1900, de trei cercetători care nu se cunoșteau) sprijină teoria naturalistă: dacă ideea apare independent în mai multe locuri, nu depinde de un singur geniu, ci de climatul epocii.",
+          "tag": "Descoperirile simultane",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 41
+        },
+        {
+          "q": "Un cercetător obține rezultate solide care contrazic teoria dominantă a învățării, dar revistele principale îi resping articolele; le publică în reviste mici, iar ideile lui se răspândesc abia peste ani. Ce mecanism descrie cazul?",
+          "opts": [
+            "Efectul inhibitor al spiritului timpului din știință",
+            "Distorsiunea datelor istorice în traducerile ulterioare",
+            "Finanțarea slabă a psihologiei față de științele exacte",
+            "Trecerea psihologiei în stadiul paradigmatic matur"
+          ],
+          "correct": 0,
+          "explain": "Schultz, pp. 41–42: o teorie larg împărtășită decide ce rezultate se publică, iar editorii revistelor funcționează ca filtre care apără conformitatea; așa au fost întârziate rezultatele lui John Garcia, contrare teoriei stimul–răspuns. Finanțarea slabă e o forță economică, nu o respingere a ideilor; stadiul paradigmatic nu a fost atins de psihologie.",
+          "tag": "Zeitgeist-ul în știință",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 42
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Pe o pictură egipteană mai târzie, sufletul defunctului apare ca un omuleț cu trăsăturile lui, nu ca o pasăre. Ce arată această schimbare?",
+          "opts": [
+            "Că sufletul era localizat clar în zona capului",
+            "Că sufletul era gândit ca asemănător trupului",
+            "Că sufletul nu mai era socotit nemuritor",
+            "Că sufletul era confundat cu respirația"
+          ],
+          "correct": 1,
+          "explain": "Reprezentarea sufletului ca persoană în miniatură arată asemănarea dintre trup și suflet. Reprezentările nu lămuresc dacă sediul era capul sau toracele, iar legătura suflet–respirație apare în reprezentările difuze, mai vechi, nu în omulețul cu trăsăturile defunctului.",
+          "tag": "De la abur la persoana în miniatură",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un vindecător chinez antic clasează trei suferințe ale unui pacient: o durere de stomac, o vedere slăbită și o tristețe persistentă. Ce împărțire a funcțiilor sufletești folosește?",
+          "opts": [
+            "Suflet vegetativ, suflet senzorial și suflet rațional, de la plante până la oameni",
+            "Dorința nevoilor, voința de a înfăptui și gândirea care caută adevărul",
+            "Funcții ale organelor interne, ale simțurilor, ale gândurilor și sentimentelor",
+            "Starea de veghe, somnul cu vise și somnul profund, fără vise"
+          ],
+          "correct": 2,
+          "explain": "Vechii chinezi împărțeau funcțiile sufletești în trei categorii: legate de organele interne, de simț și de gânduri și sentimente. Sufletul vegetativ, senzorial și rațional e modelul lui Aristotel, dorința–voința–gândirea al lui Platon, ambele din Tema 2 (Elemente de psihologie în filosofia greacă), iar stările de veghe și somn sunt ale lui Atman.",
+          "tag": "Funcțiile sufletești la chinezi",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Într-o versiune mai târzie a credințelor grecești, un om drept ajunge după moarte în Câmpiile Elizee, iar unul nedrept e chinuit la nesfârșit. Ce idee nouă apare față de credința homerică de la început?",
+          "opts": [
+            "Soarta sufletului depinde de faptele din viață",
+            "Sufletul se poate întoarce în trupul păstrat",
+            "Sufletul trece succesiv în alte trupuri",
+            "Sufletul se contopește cu un suflet universal"
+          ],
+          "correct": 0,
+          "explain": "La început toate sufletele mergeau în lumea sumbră a umbrelor, fără întoarcere; mai târziu apare ideea că cei buni ajung în Câmpiile Elizee, iar cei răi sunt pedepsiți. Întoarcerea în trup e egipteană, iar transmigrarea și contopirea, indiene.",
+          "tag": "Câmpiile Elizee",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un istoric observă că, la sfârșitul anilor 1930, mulți psihologi germani și austrieci de prim rang predau deja în universități americane. Ce forță contextuală explică mutarea?",
+          "opts": [
+            "Exilul impus de amenințarea nazistă",
+            "Expansiunea școlii publice americane după 1890",
+            "Discriminarea care i-a împins spre clinică",
+            "Carisma liderilor unor școli de gândire"
+          ],
+          "correct": 0,
+          "explain": "Schultz, p. 34: amenințarea nazistă din anii 1930 și al Doilea Război Mondial au dus la exilul multor cercetători, faza finală a relocării psihologiei din Europa în Statele Unite. Expansiunea școlii a mutat accentul spre aplicații, nu a adus psihologi europeni; discriminarea a împins psihologi evrei spre psihologia clinică, dar în interiorul SUA.",
+          "tag": "Războaiele mondiale",
+          "tip": "istoric",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 34
+        },
+        {
+          "q": "O școală nouă câștigă adepți criticând vehement sistemul dominant; după ce își învinge adversarul, devine ea însăși tradiția atacată de o mișcare mai tânără. Ce idee despre școlile de gândire descrie ciclul?",
+          "opts": [
+            "Fiecare școală unifică domeniul sub o singură paradigmă",
+            "Fiecare școală e opera unui singur geniu, nu a epocii",
+            "Fiecare școală apare din descoperiri simultane și independente ale epocii",
+            "Fiecare școală trăiește din opoziție, iar succesul îi stinge elanul"
+          ],
+          "correct": 3,
+          "explain": "Schultz, p. 45: fiecare școală a fost un protest împotriva sistemului anterior și s-a definit prin ce nu era; prin succes devenea tradiția consacrată, atacată la rândul ei. Succesul distruge vigoarea, iar mișcarea e alimentată de opoziție. Nicio școală nu a unificat psihologia sub o paradigmă.",
+          "tag": "Ciclul școlilor de gândire",
+          "tip": "curent",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 45
+        }
+      ]
+    }
+  ],
+  "harta": {
+    "centru": "Istoria psihologiei și începuturile cunoașterii psihologice",
+    "ramuri": [
+      {
+        "titlu": "Termenul „psihologie” și obiectul istoriei ei",
+        "noduri": [
+          {
+            "t": "Etimologia: psyché și psychron",
+            "d": "Psihologie vine din psyché (suflet) și logos (cuvânt). Psyché e pus în legătură cu psychron (rece): aerul inspirat și expirat răcorea atmosfera și inima; verbul psycho însemna a sufla, a respira, a răcori."
+          },
+          {
+            "t": "Pneuma și pneumatologia",
+            "d": "În Antichitate sufletul se confunda cu respirația, legătura directă cu viața și cu moartea. De aceea, până în secolul al XIX-lea, psihologia ar fi putut fi numită pneumatologie: pneuma (greaca veche) = suflare, suflet, duh; pneuma ágion = duh sfânt."
+          },
+          {
+            "t": "Psihologul și teologul",
+            "d": "Teologul studiază sufletul ca entitate transcendentă, de origine divină. Psihologul îl studiază legat de activitatea fiziologică, organică a corpului, la omul viu: sufletul „în etimologia sa originară”."
+          },
+          {
+            "t": "Respirația, preocupare inițială",
+            "d": "Preocuparea inițială a psihologiei ar putea fi considerată tehnica respirației: ritmul respirator schimbă organismul, iar controlul respirației devine obiect al psihologiei. Plămânii erau „răsuflătoarea” organismului și „îmbrăcămintea” inimii."
+          },
+          {
+            "t": "Localizarea sufletului",
+            "d": "Sufletul a fost așezat în inimă, în plămâni, în abdomen, în cap, în gât; istoria acestor localizări e o temă a istoriei psihologiei, ca și aspectele obiective și subiective ale sufletului (sufletul ca Spirit universal, suflu în univers)."
+          },
+          {
+            "t": "Raportul suflet–corp în istorie",
+            "d": "Istoria psihologiei urmărește legătura și despărțirea sufletului de corp.",
+            "liste": [
+              {
+                "t": "Aspectele urmărite",
+                "el": [
+                  "tipul de raport: organic, anatomic, fiziologic, psihologic",
+                  "studiul manifestărilor psihice",
+                  "deficiențele psihice: boli, diagnoză, tratament",
+                  "perfecționarea metodelor: observația, intervenția",
+                  "fenomenele parapsihologice, alături de cele psihologice"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Vechii egipteni și vechii chinezi",
+        "noduri": [
+          {
+            "t": "De la abur la persoana în miniatură",
+            "d": "Egiptenii (sfârșitul mileniului IV î.e.n.) au reprezentat sufletul pe monumente: întâi ca abur ridicat din zona craniului, apoi ca pasăre care pleacă din trup și uneori se întoarce, mai târziu ca persoană în miniatură (asemănarea trup–suflet).",
+            "liste": [
+              {
+                "t": "Ce arată reprezentările",
+                "el": [
+                  "trupul e reprezentat rigid, sufletul mobil",
+                  {
+                    "t": "Nașterea și moartea",
+                    "d": "pasăre îndreptată spre pântecele femeii; pasăre care se îndepărtează"
+                  },
+                  "sufletul preexistă trupului și e, probabil, socotit nemuritor",
+                  "reprezentările difuze leagă sufletul de respirație",
+                  "nu reiese dacă sediul era zona capului sau a toracelui"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Îmbălsămarea și piramidele",
+            "d": "Trupul era îmbălsămat ca să-și păstreze forma din viață și să favorizeze întoarcerea sufletului; piramida, monument funerar, îi semnala sufletului prezența trupului care îl aștepta. În mormânt: substanțe colorate, îmbrăcăminte scumpă, arme, alimente, sarcofag."
+          },
+          {
+            "t": "Inima, motorul vieții",
+            "d": "Sufletul pătrunde în trup ca suflu vital, prin inspirație, și pune în mișcare inima, un motor răcorit de plămâni; prin inimă sunt însuflețite simțurile. Moartea: sufletul iese printr-o expirație, fluxul sanguin încetează, sensibilitatea se pierde, trupul se rigidizează."
+          },
+          {
+            "t": "Inima, sediul sufletului la chinezi",
+            "d": "La vechii chinezi (sec. VIII–IX î.e.n.), inima era sediul sufletului și organul principal; funcționarea ei era legată de respirație, iar prin circuitul sanguin erau însuflețite toate organele, interne și de simț (relatări „fiziologice” primitive)."
+          },
+          {
+            "t": "Funcțiile sufletești la chinezi",
+            "d": "Funcțiile sufletului se împărțeau în trei categorii.",
+            "liste": [
+              {
+                "t": "Cele trei categorii",
+                "el": [
+                  "legate de organele interne",
+                  "legate de simț",
+                  "legate de gânduri și sentimente"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Creierul la vechii chinezi",
+            "d": "Creierului nu i se dădea un rol special în gândire, dar era sediul senzațiilor: gura, nasul, ochii și urechile erau legate de encefal."
+          },
+          {
+            "t": "Fiziognomonia",
+            "d": "Din trăsăturile feței și din dispunerea organelor receptive se trăgeau concluzii despre sensibilitate și personalitate: precizarea caracterului după trăsăturile feței și după cele antropologice."
+          }
+        ]
+      },
+      {
+        "titlu": "Vechii indieni: Atman și Brahman",
+        "noduri": [
+          {
+            "t": "Atman și Brahman",
+            "d": "Sufletul individual (Atman) și sufletul universal (Brahman) sunt principial identici; individualizarea e doar aparentă. Brahman creează lumea, îi dă evoluția și o poate distruge, întorcând-o în sine; zeificarea înseamnă unirea cu el."
+          },
+          {
+            "t": "Lumea ca aparență",
+            "d": "Ce cunoaștem din lume e o iluzie a lui Atman individual, care nu se recunoaște încă drept Brahman. Sufletul e superior trupului; la tibetani apar metode speciale de eliberare a sufletului de trup, eliberarea fiind o finalitate."
+          },
+          {
+            "t": "Elementele lui Atman",
+            "d": "Sufletul individual se desprinde din cel universal și însuflețește trupul viețuitoarelor: îi dă viață și îl face capabil de plăcere și suferință.",
+            "liste": [
+              {
+                "t": "Patru tipuri de elemente",
+                "el": [
+                  "organele sufletului",
+                  "stările sufletului",
+                  "transmigrarea sufletelor",
+                  "eliberarea finală"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Organele sufletului",
+            "d": "Toate organele sunt legate de sediul central al sufletului și formează un întreg: totul pornește de la inimă și e dirijat de creier.",
+            "liste": [
+              {
+                "t": "Cele patru organe",
+                "el": [
+                  {
+                    "t": "Creierul",
+                    "d": "două anexe ca niște rădăcini formează sistemul nervos, diferit de cel sanguin; sediul efectiv al sufletului"
+                  },
+                  {
+                    "t": "Nervii",
+                    "d": "aferenți (minte, voință, cele cinci simțuri) și eferenți (vorbire, membre, procreere, evacuare)"
+                  },
+                  {
+                    "t": "Inima",
+                    "d": "respirație, circulație, hrănire, însuflețire; sediul empiric al sufletului"
+                  },
+                  {
+                    "t": "Karma",
+                    "d": "substratul moral al sufletului"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Corpul subtil și karma",
+            "d": "Corpul subtil (sămânța trupului) e o dublură fină, nepercepută și funcțională, nu anatomică, a corpului material; garantează funcțiile organice și poate funcționa după moartea trupului. Karma e totalitatea faptelor care însoțesc sufletul și după moarte."
+          },
+          {
+            "t": "Stările lui Atman",
+            "d": "Stările sufletului individual merg de la activitatea tuturor organelor la dispariția individualității.",
+            "liste": [
+              {
+                "t": "Cele patru stări",
+                "el": [
+                  {
+                    "t": "1. Veghea",
+                    "d": "activează toate organele sufletului; activitatea organică e de regulă inconștientă"
+                  },
+                  {
+                    "t": "2. Somnul cu vise",
+                    "d": "organele funcționează parțial; visele = conștientizarea prin imagini a activității lor"
+                  },
+                  {
+                    "t": "3. Somnul fără vise",
+                    "d": "contopire parțială și scurtă cu Brahman; odihnă profundă"
+                  },
+                  {
+                    "t": "4. Contopirea cu Brahman",
+                    "d": "reunire definitivă; dispare conștiința individualității: eliberarea"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Eliberarea și transmigrarea",
+            "d": "Eliberarea poate veni prin transmigrație (trecerea sufletului, după moartea corpului, în alte corpuri) sau prin eliberarea totală (contopirea veșnică cu Brahman). Reîncarnarea apare ca o nouă condamnare la viață în lumea aparentă."
+          }
+        ]
+      },
+      {
+        "titlu": "Vechii greci: credințe despre suflet",
+        "noduri": [
+          {
+            "t": "Mitologia și epopeile",
+            "d": "Cultura cetăților grecești a păstrat credințele populare, unele în opere ca Iliada (850 î.e.n.) și Odiseea, care relatau întâmplări din jurul anului 1000 î.e.n."
+          },
+          {
+            "t": "Sufletul ca dublură a corpului",
+            "d": "Sufletul era nematerial, imaginat ca un al doilea corp, cu același contur, dar invizibil, fără a fi socotit nemuritor ca atare. Moartea era un zbor al sufletului spre lumea umbrelor."
+          },
+          {
+            "t": "Visele cu cei morți",
+            "d": "Sufletul mortului putea reveni în somnul celor apropiați sau al dușmanilor: dădea sfaturi, vindeca, înspăimânta, producea leziuni. Fenomenele erau interpretate ca venite din exterior, deci sufletele existau (U1 le apropie azi de hipnoză și autohipnoză)."
+          },
+          {
+            "t": "Infernul și călătoria sufletului",
+            "d": "Sufletele, neobservabile, stăteau într-un sediu subteran sumbru, din care nu se mai întorceau.",
+            "liste": [
+              {
+                "t": "Lumea subterană",
+                "el": [
+                  {
+                    "t": "Tartar / Infern",
+                    "d": "sediul sumbru al sufletelor, la greci / la romani"
+                  },
+                  {
+                    "t": "Hades / Pluto",
+                    "d": "zeitatea subterană care conduce sufletul"
+                  },
+                  {
+                    "t": "Acheron și Charon",
+                    "d": "râul de la marginea Infernului; luntrașul plătit cu un obol pus în gura mortului"
+                  },
+                  {
+                    "t": "Cerber",
+                    "d": "câinele cu trei capete: lasă sufletele să intre, dar nu le lasă să iasă"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Câmpiile Elizee",
+            "d": "Mai târziu apare ideea că sufletele celor buni merg în Câmpiile Elizee (Insulele Fericirii), iar cele rele sunt chinuite la nesfârșit. Concepția greacă se deosebea și de nemurirea sufletului, și de reîncarnare; legende ca Prometeu și Sisif arată pedepse ale zeilor."
+          },
+          {
+            "t": "Moartea personificată",
+            "d": "Moartea era un tânăr cu barbă, mantie și aripi negre și o sabie, care smulgea umbra corpului; Hermes o ducea în Infern. În picturile populare despre iad, sabia devine furcă."
+          }
+        ]
+      },
+      {
+        "titlu": "Fazele cunoașterii și etapele psihologiei",
+        "noduri": [
+          {
+            "t": "Cele trei faze ale lui Comte",
+            "d": "Urmând o sugestie a lui Auguste Comte, cunoașterea omenească a trecut prin trei faze.",
+            "liste": [
+              {
+                "t": "Fazele cunoașterii",
+                "el": [
+                  {
+                    "t": "Teologică",
+                    "d": "primează imaginația și sentimentele; inexplicabilul e pus pe seama unor ființe divine"
+                  },
+                  {
+                    "t": "Metafizică",
+                    "d": "idei abstracte, principii, forțe; tendință reducționistă spre principii unice; apel la intelect"
+                  },
+                  {
+                    "t": "Pozitivă",
+                    "d": "imaginația și argumentarea se subordonează observației; se caută legile, legăturile constante dintre fenomene"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Cele trei etape ale psihologiei",
+            "d": "Și psihologia trece prin trei etape; primele două formează lunga etapă preștiințifică.",
+            "liste": [
+              {
+                "t": "Etapele",
+                "el": [
+                  {
+                    "t": "Mistico-religioasă",
+                    "d": "în Antichitate: interpretări bazate pe credințe, mai ales despre suflet"
+                  },
+                  {
+                    "t": "Psihologia filosofică",
+                    "d": "din secolele VI–V î.Hr. până în secolul al XIX-lea: explicații raționale, câteva experimente „primitive”"
+                  },
+                  {
+                    "t": "Științifică",
+                    "d": "cercetare experimentală sistematică, măsurare, cuantificare; orientări rivale, aceleași criterii de științificitate"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Două moduri de a scrie istoria",
+            "d": "Istoria psihologiei ca disciplină autonomă se poate scrie de la constituirea psihologiei ca știință (doar etapa științifică) sau de la începuturi până azi; U1 alege a doua cale."
+          },
+          {
+            "t": "Psihologia, veche și nouă",
+            "marcaj": "schultz",
+            "d": "Originile psihologiei se pot trasa din două perioade despărțite de circa 2 000 de ani: filosofii greci (Platon, Aristotel), care tratau memoria, învățarea, motivația, percepția, și secolul al XIX-lea, când psihologia se desprinde de filosofie."
+          },
+          {
+            "t": "Ce separă psihologia de filosofie",
+            "marcaj": "schultz",
+            "d": "Diferența ține de metode, nu de întrebări: până în ultimul sfert al secolului al XIX-lea filosofii au speculat, intuit și generalizat din propria experiență; psihologia devine distinctă când adoptă observația și experimentul controlate, după modelul fiziologiei."
+          },
+          {
+            "t": "Danziger: „preistoria” psihologiei",
+            "marcaj": "schultz",
+            "d": "Kurt Danziger numește abordările filosofice timpurii „preistoria” psihologiei moderne: istoria ei începe când psihologia devine un subiect recognoscibil. Schultz pornește din secolul al XIX-lea (convergența filosofiei cu fiziologia); U1 alege istoria de la începuturi."
+          },
+          {
+            "t": "Istoria psihologiei, domeniu formal",
+            "marcaj": "schultz",
+            "d": "Psihologia e singura știință care cere studenților un curs de istoria propriului domeniu (oferit din 1911); istoria e structura care leagă ariile ei fragmentate.",
+            "liste": [
+              {
+                "t": "Instituții și publicații",
+                "el": [
+                  {
+                    "t": "1965",
+                    "d": "Journal of the History of the Behavioral Sciences; Arhivele pentru Istoria Psihologiei Americane (Akron, Ohio)"
+                  },
+                  {
+                    "t": "1966",
+                    "d": "Divizia 26 a APA, de istoria psihologiei"
+                  },
+                  {
+                    "t": "1969",
+                    "d": "Societatea Cheiron"
+                  },
+                  {
+                    "t": "1985",
+                    "d": "proiectul de istorie orală al APA"
+                  },
+                  {
+                    "t": "1998",
+                    "d": "revista History of Psychology"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Istoriografia: datele istorice",
+        "marcaj": "schultz",
+        "noduri": [
+          {
+            "t": "Istoriografia",
+            "d": "Principiile, metodele și aspectele filosofice ale cercetării istorice; Schultz folosește metodele istoriei pentru a descrie și înțelege dezvoltarea psihologiei (p. 27)."
+          },
+          {
+            "t": "Datele istorice vs datele științifice",
+            "d": "Datele științifice se obțin în condiții controlate și pot fi reproduse și verificate de alții. Datele istorice nu pot fi recreate: evenimentul a avut loc o singură dată, iar consemnarea lui poate fi incompletă sau inexactă."
+          },
+          {
+            "t": "Fragmentele de informație",
+            "d": "Istoricul reconstruiește trecutul din fragmente, ca arheologul din cioburi și vârfuri de săgeată; unele fragmente permit reconstrucții sigure, altele se pierd sau sunt distorsionate.",
+            "liste": [
+              {
+                "t": "Surse",
+                "el": [
+                  "mărturii ale participanților și martorilor",
+                  "scrisori și jurnale",
+                  "fotografii și indicațiile aparatelor de laborator",
+                  "interviuri și documente oficiale"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Date pierdute sau trecute sub tăcere",
+            "d": "Unele documente au fost distruse sau rătăcite, altele selectate pentru o imagine favorabilă sau ținute secrete; descoperirile târzii completează tabloul (pp. 29–31).",
+            "liste": [
+              {
+                "t": "Cazuri din istoria psihologiei",
+                "el": [
+                  {
+                    "t": "Watson",
+                    "d": "și-a distrus documentele nepublicate: informații pierdute definitiv"
+                  },
+                  {
+                    "t": "Fechner, Ebbinghaus",
+                    "d": "jurnalele lui Fechner (1828–1879) găsite în 1983; arhiva lui Ebbinghaus, în 1984"
+                  },
+                  {
+                    "t": "Jung, Köhler",
+                    "d": "corespondență și documente selectate pentru o imagine favorabilă"
+                  },
+                  {
+                    "t": "Freud",
+                    "d": "documente de la Biblioteca Congresului, secretizate până în secolul XXI"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Date distorsionate în traduceri",
+            "d": "Es, Ich, Über-Ich (Freud) au devenit în engleză id, ego, superego: termeni tehnici reci, fără caracterul personal al lui „se” și „eu”. Einfall (intruziunea inconștientului în conștiință) a devenit „asociere liberă”, adică un simplu lanț de idei."
+          },
+          {
+            "t": "Informații prezentate tendențios",
+            "d": "Participanții pot relata părtinitor, ca să se protejeze sau să-și facă o imagine mai bună; mărturiile se verifică prin alte surse. Freud se prezenta ca vizionar respins de medici, deși ideile lui erau influente în timpul vieții."
+          },
+          {
+            "t": "Istoria, o poveste fără sfârșit",
+            "d": "Înțelegerea istorică e dinamică: se rafinează și se corectează cu fiecare document sau interpretare nouă, deci nu e niciodată definitivă; narațiunea doar se apropie de adevăr."
+          }
+        ]
+      },
+      {
+        "titlu": "Forțele contextuale și Zeitgeist-ul",
+        "marcaj": "schultz",
+        "noduri": [
+          {
+            "t": "Zeitgeist-ul",
+            "d": "Spiritul timpului: climatul intelectual și cultural al epocii. Psihologia, parte a unei culturi, e modelată de el și de forțele sociale, economice și politice (p. 33). Ca o specie biologică, știința se adaptează la acest mediu intelectual."
+          },
+          {
+            "t": "Oportunitățile economice",
+            "d": "La începutul secolului XX, forțele economice au mutat accentul psihologiei americane de la laboratoarele universitare la aplicații practice, mai ales în predare și învățare.",
+            "liste": [
+              {
+                "t": "Factorii",
+                "el": [
+                  "în 1900, de trei ori mai mulți doctori în psihologie decât laboratoare",
+                  "finanțare slabă față de fizică și chimie",
+                  "nevoia de a-și dovedi utilitatea socială, educațională, industrială",
+                  "1890–1918: elevii din școlile publice cresc cu 700%"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Războaiele mondiale",
+            "d": "Cele două războaie au accelerat psihologia aplicată: selecția personalului, testarea, ergonomia. Amenințarea nazistă din anii 1930 a dus la exilul multor psihologi: faza finală a relocării psihologiei din Europa în SUA. După Primul Război Mondial, Freud vede în agresivitate o forță motivațională."
+          },
+          {
+            "t": "Discriminarea femeilor",
+            "d": "Femeile au avut acces limitat la studii și posturi, dar psihologia a fost mai deschisă decât alte profesii.",
+            "liste": [
+              {
+                "t": "Repere",
+                "el": [
+                  {
+                    "t": "1893",
+                    "d": "Cattell propune două femei ca membre: APA devine prima societate științifică deschisă femeilor"
+                  },
+                  {
+                    "t": "1905",
+                    "d": "Mary Whiton Calkins, prima femeie președinte al APA"
+                  },
+                  {
+                    "t": "1906",
+                    "d": "12% dintre psihologii din American Men of Science erau femei"
+                  },
+                  {
+                    "t": "1938",
+                    "d": "femeile, aproape o treime din membrii APA"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Discriminarea etnică",
+            "d": "Până în anii 1960 evreii au avut cote la admitere, iar multe universități nu-i angajau ca profesori; mulți s-au orientat spre psihologia clinică. Afro-americanii au studiat mai ales la Universitatea Howard, „Harvardul negru”.",
+            "liste": [
+              {
+                "t": "Repere",
+                "el": [
+                  {
+                    "t": "Francis Sumner",
+                    "d": "primul afro-american doctor în psihologie"
+                  },
+                  {
+                    "t": "Kenneth și Mamie Clark",
+                    "d": "studii (1939–1940) despre identitatea rasială a copiilor, citate în decizia Curții Supreme din 1954 contra segregării școlare"
+                  },
+                  {
+                    "t": "1971",
+                    "d": "Kenneth Clark, primul președinte afro-american al APA"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "De ce istoria reține puțini",
+            "d": "Istoria unei discipline reține descoperirile importante și „marile personalități”; munca de rutină a majorității psihologilor (predare, consultații, experimente) rămâne nevăzută, indiferent de sex, rasă sau origine."
+          }
+        ]
+      },
+      {
+        "titlu": "Personalism, naturalism și școli de gândire",
+        "marcaj": "schultz",
+        "noduri": [
+          {
+            "t": "Teoria personalistă",
+            "d": "Progresul științei e atribuit voinței și carismei unor indivizi (Napoleon, Darwin): persoana determină vremurile. Are merite, dar nu explică ideile ignorate în epoca lor și reluate mult mai târziu."
+          },
+          {
+            "t": "Teoria naturalistă",
+            "d": "Vremurile determină persoana sau măcar receptivitatea față de ideile ei: fără un Zeitgeist pregătit, ideea e ignorată. Fără Darwin, teoria evoluției ar fi apărut oricum la mijlocul secolului al XIX-lea. Schultz combină cele două perspective."
+          },
+          {
+            "t": "Descoperirile simultane",
+            "d": "Sprijină teoria naturalistă: în 1900, trei cercetători care nu se cunoșteau au redescoperit independent opera lui Mendel, ignorată 35 de ani."
+          },
+          {
+            "t": "Zeitgeist-ul în știință",
+            "d": "Teoria dominantă decide ce date se publică, iar editorii revistelor funcționează ca filtre (rezultatele lui John Garcia, contrare teoriei stimul–răspuns). Reflexul condiționat, sugerat de Robert Whytt în 1763, a fost dezvoltat de Pavlov peste un secol."
+          },
+          {
+            "t": "Școala de gândire",
+            "d": "Grup de psihologi uniți ideologic, uneori și geografic, în jurul unui lider, cu aceeași orientare și probleme similare. Wundt, „agent al timpului”, a reunit filosofia și fiziologia; pe la 1900 coexistau mai multe școli."
+          },
+          {
+            "t": "Paradigma (Kuhn)",
+            "d": "Paradigma e forma acceptată de gândire într-o știință, care furnizează întrebările și răspunsurile esențiale (Thomas Kuhn, Structura revoluțiilor științifice). Înlocuirea ei cu alta (Galileo–Newton → Einstein) e o revoluție științifică."
+          },
+          {
+            "t": "Psihologia, știință preparadigmatică",
+            "d": "O știință împărțită în școli rivale e preparadigmatică. Psihologia nu a atins stadiul paradigmatic: e descrisă ca „o suită de paradigme eșuate”, fragmentată în subdomenii fără legătură."
+          },
+          {
+            "t": "Ciclul școlilor de gândire",
+            "d": "Fiecare școală a fost un protest împotriva sistemului dominant și s-a definit prin ce nu era; prin succes a devenit tradiție, atacată de o mișcare nouă. Succesul distruge vigoarea; ideile noi triumfă mai ales prin schimbul de generații (Planck)."
+          }
+        ],
+        "tabel": {
+          "cap": [
+            "Școala",
+            "Ce studiază",
+            "Raportul cu predecesorii"
+          ],
+          "randuri": [
+            [
+              "Structuralismul (Titchener)",
+              "experiența conștientă, dependentă de persoana care o trăiește",
+              "din tradiția filosofică și fiziologică, după Wundt"
+            ],
+            [
+              "Funcționalismul",
+              "cum e folosită mintea în adaptarea organismului la mediu",
+              "din structuralism sau împotriva lui"
+            ],
+            [
+              "Behaviorismul (Watson)",
+              "doar comportamentul observabil, descris obiectiv",
+              "din structuralism sau împotriva lui"
+            ],
+            [
+              "Psihologia formei (Gestalt)",
+              "percepția și învățarea: întregul are proprietăți pe care elementele nu le au",
+              "din structuralism sau împotriva lui"
+            ],
+            [
+              "Psihanaliza (Freud)",
+              "teoria personalității și psihoterapia",
+              "pe o cale paralelă: ideile despre inconștient și tratarea bolnavilor"
+            ],
+            [
+              "Psihologia umanistă (anii 1950)",
+              "experiența conștientă și integritatea naturii umane",
+              "reacție la behaviorism și psihanaliză, cu principii gestaltiste"
+            ],
+            [
+              "Psihologia cognitivă (~1960)",
+              "procesele cunoașterii, organizarea activă a experienței",
+              "confruntare cu behaviorismul; întoarcere la procesele conștiente"
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

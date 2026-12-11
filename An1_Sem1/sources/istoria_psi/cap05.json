@@ -1,0 +1,1656 @@
+{
+  "schema": "quiz-capitol-v3",
+  "capitol": 5,
+  "titlu": "Nașterea psihologiei ca știință: asociaționismul, fiziologia și psihofizica",
+  "sursa": "Manualul, U5, pp. 40–46 · Schultz & Schultz, pp. 75–106",
+  "runde": [
+    {
+      "id": "1",
+      "eticheta": "Runda 1 · Bază",
+      "titlu": "Runda 1 — Concepte de bază",
+      "desc": "Teorie: asociaționiștii, fiziologii și psihofizicienii, în întrebări directe.",
+      "intrebari": [
+        {
+          "q": "De ce a fost primită cu reticență psihologia, când s-a desprins de filosofie în secolul al XIX-lea?",
+          "opts": [
+            "Obiectul ei era imaterial, adimensional, greu de măsurat și cuantificat",
+            "Metodele ei erau preluate integral din fiziologie, fără adaptare",
+            "Se ocupa doar de bolile psihice, nu și de viața psihică a omului obișnuit",
+            "Nu avea încă reviste și societăți științifice proprii"
+          ],
+          "correct": 0,
+          "explain": "Celelalte științe aveau un obiect palpabil, material, supus măsurării; psihismul e adimensional, imaterial, greu de evaluat matematic, de aceea i s-a respins statutul de știință sau a fost primită ca o știință „neexactă”. Celelalte variante nu apar în U5 ca motive ale reticenței.",
+          "tag": "Un obiect greu de măsurat",
+          "tip": "istoric",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce susținea Auguste Comte despre trăirea psihică luată ca obiect de studiu?",
+          "opts": [
+            "E de esență divină și se cunoaște doar printr-o trăire specială, mistică",
+            "Se poate măsura indirect, prin intensitatea stimulului fizic",
+            "E inconstantă: când are cine să observe, n-are ce observa, și invers",
+            "Se reduce la asocierea mecanică a unor idei elementare"
+          ],
+          "correct": 2,
+          "explain": "Pozitivistul Comte spunea plastic că, atunci când există cine să observe, nu există ce observa, iar când există ceva observabil, nu are cine să observe. Esența divină ține de vechea opoziție religioasă, măsurarea prin stimul e programul psihofizicii, iar reducerea la asocieri e asociaționismul.",
+          "tag": "Comte: observatorul și observatul",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce două curente permit urmărirea apariției psihologiei ca știință, de vreme ce momentul exact nu se poate stabili?",
+          "opts": [
+            "Introspecționismul și behaviorismul",
+            "Pozitivismul și materialismul",
+            "Asociaționismul și psihofizica",
+            "Frenologia și psihofiziologia"
+          ],
+          "correct": 2,
+          "explain": "U5 spune că momentul exact al apariției psihologiei ca știință nu se poate stabili, dar se pot urmări două curente: asociaționismul și psihofizica. Introspecționismul și behaviorismul sunt curente ulterioare; pozitivismul și materialismul sunt fundamente filosofice, din Tema 3 (Evoluția preocupărilor psihologice în Evul Mediu și Epoca Modernă).",
+          "tag": "Metodele celorlalte științe",
+          "tip": "curent",
+          "noutate": "nou"
+        },
+        {
+          "q": "Prin ce explică asociaționismul viața psihică?",
+          "opts": [
+            "Prin legături mecanice între fenomene psihice elementare",
+            "Prin structuri integrale, ireductibile la părțile care le compun",
+            "Prin funcțiile adaptative ale conștiinței în mediu",
+            "Prin reacțiile observabile la stimulii din mediu"
+          ],
+          "correct": 0,
+          "explain": "Asociaționismul vede psihicul ca un ansamblu de elemente legate între ele după legile mecanice ale asociației. Structurile ireductibile sunt teza gestaltismului (Tema 11 (Gestaltismul)), funcțiile adaptative ale funcționalismului, iar reacțiile la stimuli, ale behaviorismului.",
+          "tag": "Asociaționismul",
+          "tip": "curent",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "Ce tipuri de asociații simple distinge Aristotel?",
+          "opts": [
+            "Asemănarea, contiguitatea și cauza–efectul",
+            "Contiguitatea, repetiția și intensitatea",
+            "Asemănarea, contrastul și cauza–efectul",
+            "Contiguitatea, asemănarea și contrastul"
+          ],
+          "correct": 3,
+          "explain": "Aristotel, cel dintâi filosof european care gândește în termenii asociației, clasifică asociațiile simple după contiguitate, asemănare și contrast. Asemănarea, contiguitatea și cauza–efectul sunt legile lui Hume; repetiția și intensitatea apar la J.S. Mill.",
+          "tag": "Aristotel: cele trei asociații simple",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce rol îi dă John Stuart Mill intensității unei perechi de stimuli prezenți împreună?",
+          "opts": [
+            "Desface asociația dacă depășește un anumit prag",
+            "Hotărăște dacă perechea se leagă prin contrast",
+            "Produce calități noi, absente în stimulii luați separat",
+            "Îndeplinește aceeași funcție ca repetiția perechii"
+          ],
+          "correct": 3,
+          "explain": "A treia teză a lui J.S. Mill: intensitatea unei perechi servește aceeași funcție ca repetiția. Calitățile noi, absente în părți, sunt tot o idee a lui Mill, dar despre rezultatul asociației, nu despre rolul intensității; contrastul e o asociație aristotelică.",
+          "tag": "J.S. Mill: cele trei teze",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce idee despre asociații ilustrează John Stuart Mill prin exemplul apei, alcătuite din hidrogen și oxigen?",
+          "opts": [
+            "O asociație poate avea atribute pe care părțile ei nu le au",
+            "Asociațiile se formează doar prin repetarea stimulilor",
+            "Ideile simple se păstrează neschimbate în cele complexe",
+            "Asociațiile se stochează ca reprezentări în memoria de lungă durată"
+          ],
+          "correct": 0,
+          "explain": "J.S. Mill adaugă că asociațiile pot fi mai mult decât părțile lor: apa are alte atribute decât hidrogenul și oxigenul. Păstrarea neschimbată a ideilor simple e opusul acestei idei, iar stocarea în memoria de lungă durată ține de neoasociaționism.",
+          "tag": "Asociația, mai mult decât părțile",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Asupra cărui curent filosofic al secolului XX a avut John Stuart Mill o influență puternică?",
+          "opts": [
+            "Existențialismul, prin tema existenței autentice",
+            "Fenomenologia, prin punerea lumii între paranteze",
+            "Pozitivismul logic, fundament pentru mulți behavioriști",
+            "Intuiționismul, prin cunoașterea directă a duratei"
+          ],
+          "correct": 2,
+          "explain": "J.S. Mill a influențat pozitivismul logic (Wittgenstein, Ayer, Schlick, Carnap), fundamentul teoretic-filosofic al celor mai mulți behavioriști (Tema 10 (Behaviorismul)). Existențialismul, fenomenologia și intuiționismul sunt filosofiile din Tema 4 (Filosofii contemporane cu relevanță psihologică).",
+          "tag": "Influența asupra pozitivismului logic",
+          "tip": "curent",
+          "noutate": "nou"
+        },
+        {
+          "q": "Cum concepe Herbart viața psihică?",
+          "opts": [
+            "Ca flux neîntrerupt al stărilor de conștiință, în care totul se conservă",
+            "Ca sistem de reprezentări care tinde spre unitate și autoconservare",
+            "Ca sumă a senzațiilor legate doar prin contiguitate",
+            "Ca ansamblu de reacții la stimulii din mediul exterior"
+          ],
+          "correct": 1,
+          "explain": "Pentru Herbart, viața psihică e un sistem complex de reprezentări care tinde spre unitate și autoconservare și poate fi supus observației. Fluxul în care totul se conservă e durata lui Bergson, din Tema 4 (Filosofii contemporane cu relevanță psihologică); suma senzațiilor legate prin contiguitate e mintea la James Mill.",
+          "tag": "Herbart: sistemul de reprezentări",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "De unde provin stările afective, după Herbart?",
+          "opts": [
+            "Mai ales din stările fiziologice ale corpului",
+            "Din dorințele refulate în inconștient",
+            "Mai ales din ideile noastre despre situație",
+            "Din energia specifică a nervilor senzitivi"
+          ],
+          "correct": 2,
+          "explain": "Herbart susține că stările afective nu provin neapărat din stări fiziologice, ci mai ales din ideile noastre despre ele: leul din cușcă nu ne sperie. Varianta cu stările fiziologice inversează teza; refularea e un concept freudian (Tema 13 (Psihanaliza: Freud, Jung, Adler, Horney)), iar energiile specifice ale nervilor sunt teoria lui Johannes Müller.",
+          "tag": "Herbart: stările afective din idei",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce relație are ca obiect psihofizica apărută în secolul al XIX-lea?",
+          "opts": [
+            "Relația dintre zonele creierului și funcțiile psihice",
+            "Relația dintre organism și mediul la care se adaptează",
+            "Relația cantitativă dintre stimulii fizici și senzații",
+            "Relația dintre ideile simple și cele complexe"
+          ],
+          "correct": 2,
+          "explain": "Psihofizica studiază relațiile cantitative dintre stimulii fizici și senzații. Localizarea funcțiilor în creier ține de cercetările fiziologilor (extirpare, metoda clinică), adaptarea la mediu, de funcționalism, iar ideile simple și complexe, de asociaționism.",
+          "tag": "Psihofizica",
+          "tip": "curent",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce a arătat Ernst Weber despre simțul tactil?",
+          "opts": [
+            "E un simț unic, fără legătură cu chinestezia",
+            "E mai fin la stimulii intenși decât la cei slabi",
+            "E singurul simț lipsit de un prag de discriminare",
+            "E un conglomerat: presiune, temperatură și durere"
+          ],
+          "correct": 3,
+          "explain": "Weber, primul care a demonstrat existența chinesteziei, a arătat că simțul tactil e un conglomerat de simțuri: al presiunii, al temperaturii și al durerii. Sensibilitatea e, dimpotrivă, mai fină la stimulii slabi, iar pe piele Weber a măsurat chiar primele praguri.",
+          "tag": "Chinestezia și simțul tactil",
+          "tip": "fenomen",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce raport stabilește legea lui Fechner între senzație și excitație?",
+          "opts": [
+            "Senzația crește proporțional cu excitația",
+            "Senzația corespunde logaritmului excitației",
+            "Excitația corespunde logaritmului senzației",
+            "Senzația corespunde pătratului excitației"
+          ],
+          "correct": 1,
+          "explain": "Legea lui Fechner: senzația corespunde logaritmului excitației (S = K log R, la Schultz). Creșterea proporțională e tocmai ce contrazice legea, iar a doua variantă inversează termenii: excitația crește geometric, senzația aritmetic.",
+          "tag": "Legea lui Fechner",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce au adus Johannes Müller și Claude Bernard în psihofiziologie?",
+          "opts": [
+            "Reguli științifice pentru observație și experiment",
+            "Prima măsurare a vitezei cu care circulă influxul nervos",
+            "Prima lege cantitativă dintre stimul și senzație",
+            "Primul laborator de psihologie experimentală"
+          ],
+          "correct": 0,
+          "explain": "Lucrările lui Müller și Claude Bernard introduc reguli științifice în metodologia observației și experimentului. Viteza influxului nervos e o temă a lui Helmholtz, prima lege cantitativă e a lui Weber, iar primul laborator e al lui Wundt, din Tema 6 (Introspecționismul: Wundt, Titchener și școala de la Würzburg).",
+          "tag": "Psihofiziologia",
+          "tip": "istoric",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce considera Hartley a fi legea fundamentală a asocierii?",
+          "opts": [
+            "Contiguitatea, însoțită de repetiție",
+            "Asemănarea, întărită de contrast",
+            "Cauzalitatea, dedusă din succesiune",
+            "Intensitatea, care ține locul repetiției"
+          ],
+          "correct": 0,
+          "explain": "Schultz, p. 76: pentru Hartley legea fundamentală e contiguitatea (idei sau senzații produse împreună, simultan sau succesiv), iar pentru formarea asocierii e nevoie și de repetiție. Cauzalitatea dedusă din succesiune e la Hume, iar intensitatea ca înlocuitor al repetiției, la J.S. Mill.",
+          "tag": "Contiguitate și repetiție",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 76
+        },
+        {
+          "q": "Ce rol îi dă James Mill minții în formarea ideilor complexe?",
+          "opts": [
+            "Unul activ: din combinarea elementelor se nasc calități noi, distincte",
+            "Unul pasiv: asocierea e automată, ideile complexe sunt însumări",
+            "Unul ordonator: formele a priori așază senzațiile primite",
+            "Unul selectiv: atenția decide care senzații devin idei"
+          ],
+          "correct": 1,
+          "explain": "Schultz, p. 77: pentru James Mill mintea nu are funcție creativă; asocierea e un proces pasiv și automat, iar ideile complexe sunt simple acumulări ale elementelor. Rolul activ, cu calități noi, i-l dă fiul său, J.S. Mill; formele a priori sunt ale lui Kant, din Tema 3 (Evoluția preocupărilor psihologice în Evul Mediu și Epoca Modernă).",
+          "tag": "Mintea pasivă, fără voință liberă",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 77
+        },
+        {
+          "q": "De ce și-a luat John Stuart Mill modelul asocierii din chimie, nu din mecanică?",
+          "opts": [
+            "Chimia măsura exact cantitățile, cum cerea psihofizica",
+            "În chimie, elementele se regăsesc neschimbate în compus",
+            "Chimia explica totul prin forțe fizico-chimice obișnuite",
+            "În chimie, compusul are proprietăți pe care elementele nu le au"
+          ],
+          "correct": 3,
+          "explain": "Schultz, pp. 79–80: chimiștii foloseau conceptul de sinteză, arătând că substanțele au calități absente în componente; la fel, ideile complexe dobândesc proprietăți noi („chimie mentală”). Elementele neschimbate în compus ar fi chiar modelul mecanic al tatălui său; forțele fizico-chimice sunt crezul Societății Fiziologice din Berlin.",
+          "tag": "Chimia mentală",
+          "tip": "model",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 79
+        },
+        {
+          "q": "Ce teorie a propus Johannes Müller despre nervii senzitivi?",
+          "opts": [
+            "Sunt structuri pline, ale căror vibrații transmit impulsurile",
+            "Fiecare are o energie proprie, care dă o senzație specifică",
+            "Sunt tuburi goale prin care circulă spiritele animale",
+            "Transmit impulsuri electrice cu o viteză instantanee"
+          ],
+          "correct": 1,
+          "explain": "Schultz, p. 86: teoria energiilor specifice ale nervilor: stimularea unui nerv generează o senzație specifică, pentru că fiecare nerv senzitiv are o energie distinctă; a încurajat cercetările de localizare. Nervii plini și vibranți sunt ai lui Hartley, tuburile goale ale lui Descartes, iar viteza impulsului s-a dovedit măsurabilă (Helmholtz).",
+          "tag": "Müller: energiile specifice ale nervilor",
+          "tip": "model",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 86
+        },
+        {
+          "q": "Ce concluzie a tras Bessel din diferențele dintre timpii de observație ai astronomilor?",
+          "opts": [
+            "Erorile vin din neatenție și se pot elimina prin disciplină",
+            "Trăsăturile observatorului influențează observația în orice știință",
+            "Instrumentele astronomice ale vremii erau prea imprecise",
+            "Impulsul nervos are o viteză finită, care se poate măsura"
+          ],
+          "correct": 1,
+          "explain": "Schultz, p. 85: diferențele personale în timpii de observație („ecuația personală”) apăreau la toți astronomii; deci astronomia, și orice știință bazată pe observație, trebuie să țină seama de observatorul uman. Neatenția era explicația astronomului care și-a concediat asistentul; viteza impulsului nervos a măsurat-o Helmholtz.",
+          "tag": "Ecuația personală",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 85
+        },
+        {
+          "q": "De ce au respins fiziologi ca Flourens frenologia lui Gall?",
+          "opts": [
+            "Creierul nu are zone specializate pentru funcții diferite",
+            "Mărimea creierului nu are legătură cu comportamentul",
+            "Bosele craniului apar doar în urma unor leziuni ale țesutului cerebral",
+            "Forma craniului nu urmează contururile creierului de dedesubt"
+          ],
+          "correct": 3,
+          "explain": "Schultz, p. 90: prin extirpare, Flourens a constatat că forma craniului nu se potrivește cu țesutul cerebral, prea moale ca să deformeze osul, iar zonele lui Gall erau greșite. Localizarea funcțiilor rămânea însă o idee acceptată, iar Gall găsise chiar o legătură între mărimea creierului și inteligența speciilor.",
+          "tag": "Frenologia lui Gall",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 90
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Ce aveau în comun opoziția religioasă de odinioară și cea academică din secolul al XIX-lea față de psihologie?",
+          "opts": [
+            "Socoteau că ceva imaterial, inefabil nu poate fi studiat științific",
+            "Respingeau introspecția ca metodă nesigură de cunoaștere",
+            "Reduceau psihicul la reacții fiziologice măsurabile",
+            "Cereau ca psihicul să fie studiat doar ca o parte a teologiei creștine"
+          ],
+          "correct": 0,
+          "explain": "În trecut, opoziția religioasă socotea psihicul inefabil, de esență divină, accesibil doar printr-o trăire mistică; opoziția academică susținea „în fond ceva asemănător”: nu se poate studia ceva imaterial. Critica introspecției apare abia în Tema 6 (Introspecționismul: Wundt, Titchener și școala de la Würzburg).",
+          "tag": "Opoziția religioasă și cea academică",
+          "tip": "istoric",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce lege a asociației apare la Hume, dar lipsește la Aristotel?",
+          "opts": [
+            "Contrastul",
+            "Cauza și efectul",
+            "Contiguitatea",
+            "Asemănarea"
+          ],
+          "correct": 1,
+          "explain": "Hume vorbește de trei legi naturale ale asociației: asemănarea, contiguitatea și cauza–efectul. Aristotel avea contiguitatea, asemănarea și contrastul, deci doar cauza–efectul e nouă la Hume, iar contrastul lipsește la el.",
+          "tag": "Hume: trei legi ale asociației",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Cum privește Locke ideile simple și pe cele complexe, în lumina asociaționismului?",
+          "opts": [
+            "Simple: asociații de senzații; complexe: asociații de idei simple",
+            "Simple: idei înnăscute; complexe: asociații de senzații",
+            "Simple: reamintiri ale impresiilor; complexe: combinări prin cauzalitate",
+            "Simple: asociații prin contrast; complexe: prin asemănare"
+          ],
+          "correct": 0,
+          "explain": "U5 îl citează pe Locke: ideile simple sunt asociații de senzații, iar ideile complexe, asociații de idei simple obținute pe calea reflecției (vezi și Tema 3 (Evoluția preocupărilor psihologice în Evul Mediu și Epoca Modernă)). Ideile înnăscute sunt tocmai ce combate Locke; reamintirile impresiilor sunt ideile la Hume.",
+          "tag": "Locke: ideile ca asociații",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce sunt asociațiile pentru neoasociaționismul din psihologia cognitivă?",
+          "opts": [
+            "Circulația informației în rețele de unități conectate",
+            "Legături stimul–răspuns întărite de consecințele lor plăcute sau neplăcute",
+            "Legături între reprezentări stocate în memoria de lungă durată",
+            "Combinări de idei care produc calități cu totul noi"
+          ],
+          "correct": 2,
+          "explain": "În neoasociaționism, asociațiile sunt legături între reprezentări stocate în memoria de lungă durată; circulația informației în rețele de unități legate prin conexiuni e ideea neoconexionismului. Legăturile S–R întărite țin de behaviorism, iar calitățile noi, de J.S. Mill.",
+          "tag": "Neoasociaționism și neoconexionism",
+          "tip": "curent",
+          "noutate": "nou"
+        },
+        {
+          "q": "Pentru ce fel de stimuli e mai fină sensibilitatea senzorială, după cercetările lui Weber?",
+          "opts": [
+            "Pentru stimulii de intensitate ridicată",
+            "Pentru stimulii de intensitate medie",
+            "Pentru stimulii repetați de mai multe ori",
+            "Pentru stimulii de intensitate slabă"
+          ],
+          "correct": 3,
+          "explain": "Aplicând metoda celor mai mici diferențe perceptibile, Weber a constatat că sensibilitatea diferă după intensitatea stimulilor și e mai fină la stimulii slabi decât la cei de intensitate ridicată. Repetiția ține de asociere, nu de discriminarea senzorială.",
+          "tag": "Cele mai mici diferențe perceptibile",
+          "tip": "fenomen",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce a vrut să demonstreze Fechner prin activitatea și opera lui?",
+          "opts": [
+            "Fiecare nerv are o energie proprie, cu o senzație specifică",
+            "Viteza impulsului nervos se poate măsura pe nervul de broască",
+            "Evenimentele psihologice se pot măsura la fel ca cele fizice",
+            "Forma craniului dezvăluie trăsăturile intelectuale"
+          ],
+          "correct": 2,
+          "explain": "Opera lui Fechner, cofondator al psihofizicii împreună cu Weber, demonstrează că evenimentele psihologice sunt măsurabile ca evenimentele fizice. Energiile specifice sunt ale lui Müller, viteza impulsului a măsurat-o Helmholtz, iar forma craniului e frenologia lui Gall.",
+          "tag": "Fechner: cofondator al psihofizicii",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce teme a cercetat Helmholtz, alături de vederea în culori?",
+          "opts": [
+            "Perceperea sunetelor și viteza influxului nervos",
+            "Chinestezia și componentele simțului tactil",
+            "Senzațiile vizuale și estetica experimentală",
+            "Localizarea funcțiilor prin distrugerea creierului"
+          ],
+          "correct": 0,
+          "explain": "Helmholtz, considerat unul dintre întemeietorii psihometriei, a studiat vederea în culori, perceperea sunetelor și viteza influxului nervos. Chinestezia și simțul tactil sunt temele lui Weber, senzațiile vizuale și estetica, ale lui Fechner, iar extirparea, a lui Flourens.",
+          "tag": "Helmholtz: vederea și auzul",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce metodă de cercetare a creierului a introdus Paul Broca în 1861?",
+          "opts": [
+            "Extirparea unor părți ale creierului la animale",
+            "Stimularea electrică a cortexului cu curent slab",
+            "Palparea boselor și adânciturilor craniului",
+            "Metoda clinică: examinarea postumă a zonelor lezate"
+          ],
+          "correct": 3,
+          "explain": "Schultz, p. 87: prin autopsia unui pacient care nu putuse vorbi inteligibil, Broca a găsit o leziune în a treia circumvoluție a emisferei stângi (aria lui Broca); metoda clinică e un fel de „extirpare postumă”. Extirparea e a lui Flourens, stimularea electrică a lui Fritsch și Hitzig (1870), iar palparea craniului, a frenologilor.",
+          "tag": "Metoda clinică și stimularea electrică",
+          "tip": "metoda",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 87
+        },
+        {
+          "q": "Ce a măsurat Helmholtz pentru prima dată pe nervul și mușchiul piciorului de broască?",
+          "opts": [
+            "Pragul diferențial dintre două puncte de pe piele",
+            "Viteza impulsului nervos, de circa 27,5 m/s",
+            "Timpul de reacție la un stimul vizual sau sonor",
+            "Energia specifică a fiecărui nerv motor"
+          ],
+          "correct": 1,
+          "explain": "Schultz, p. 96: stimulând nervul la distanțe diferite de mușchi, Helmholtz a făcut prima măsurare empirică a vitezei impulsului nervos; se credea că e instantaneu. Timpii de reacție la oameni i-a studiat și el, dar a abandonat cercetarea din cauza variațiilor prea mari.",
+          "tag": "Helmholtz: viteza impulsului nervos",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 96
+        },
+        {
+          "q": "Prin ce se deosebește psihofizica externă de cea internă, la Fechner?",
+          "opts": [
+            "Externa leagă senzația de excitațiile nervoase; interna, stimulul de senzație",
+            "Externa leagă stimulul de senzație; interna, senzația de excitațiile nervoase",
+            "Externa se bazează pe observație; interna, pe introspecția subiectului",
+            "Externa studiază simțurile exterioare; interna, senzațiile musculare"
+          ],
+          "correct": 1,
+          "explain": "Schultz, p. 103: psihofizica internă privește relația dintre senzație și excitările nervilor și ale creierului care o însoțesc, nemăsurabile atunci; de aceea Fechner a pornit de la psihofizica externă, relația dintre stimul și intensitatea subiectivă a senzației. Prima variantă inversează termenii.",
+          "tag": "Psihofizica internă și externă",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 103
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "eticheta": "Runda 2 · Aplicații",
+      "titlu": "Runda 2 — Scenarii și raționament",
+      "desc": "Situații: recunoști legea asocierii, metoda sau legea psihofizică din cazul descris.",
+      "intrebari": [
+        {
+          "q": "Un student încearcă să-și analizeze furia chiar în timpul unei certuri; cât e furios nu reușește să se observe, iar când se calmează, furia a trecut. Ce obiecție din U5 ilustrează experiența lui?",
+          "opts": [
+            "A opoziției religioase: psihicul se cunoaște doar mistic",
+            "A lui Herbart: trăirile afective vin din ideile noastre",
+            "A lui Weber: sensibilitatea scade pe măsură ce stimulul devine intens",
+            "A lui Comte: cine observă nu mai are ce observa, și invers"
+          ],
+          "correct": 3,
+          "explain": "Comte socotea trăirea psihică inconstantă ca obiect de studiu: când are cine să observe, n-are ce observa, iar când există ceva observabil, n-are cine să observe. Herbart explică originea emoțiilor, nu dificultatea de a le observa; opoziția religioasă vorbea de o trăire mistică, nu de o observare imposibilă.",
+          "tag": "Comte: observatorul și observatul",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Trecând pe lângă un palat luxos, cineva se gândește imediat la coliba sărăcăcioasă în care a crescut. Ce asociație simplă descrie situația, după Aristotel?",
+          "opts": [
+            "Asociația prin asemănare",
+            "Asociația prin contiguitate",
+            "Asociația prin contrast",
+            "Asociația prin cauză și efect"
+          ],
+          "correct": 2,
+          "explain": "Aristotel: uneori, văzând un lucru, ne gândim la ceva opus lui (contrast). Asemănarea ar cere două lucruri apropiate ca înfățișare, contiguitatea, două evenimente petrecute unul după altul în spațiu sau timp, iar cauza–efectul e o lege a lui Hume, nu a lui Aristotel.",
+          "tag": "Aristotel: cele trei asociații simple",
+          "tip": "concept",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O explozie și mirosul de fum care o însoțește au fost trăite o singură dată, dar au rămas legate în mintea cuiva pentru toată viața. Ce teză a lui J.S. Mill explică legătura?",
+          "opts": [
+            "Contiguitatea e singura lege a asocierii",
+            "Intensitatea perechii ține locul repetiției",
+            "Asociația are atribute noi față de părți",
+            "Contrastul face perechea greu de uitat"
+          ],
+          "correct": 1,
+          "explain": "J.S. Mill: doi stimuli prezenți împreună repetat creează o asociație, iar intensitatea perechii servește aceeași funcție ca repetiția; aici o singură trăire, foarte intensă, ajunge. Contiguitatea ca lege unică e poziția lui James Mill (Schultz); atributele noi privesc rezultatul asociației, nu forța ei.",
+          "tag": "J.S. Mill: cele trei teze",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Mirosul de brad, luminile și colindele se leagă în mintea cuiva într-o trăire de „Crăciun” pe care niciuna dintre ele nu o conține luată separat. Ce idee din U5 ilustrează situația?",
+          "opts": [
+            "Ideea lui J.S. Mill: asociația are alte atribute decât părțile",
+            "Ideea lui Aristotel: asocierea lucrurilor asemănătoare",
+            "Ideea lui Hume: legătura dintre cauză și efect",
+            "Ideea lui Locke: ideea complexă ca simplă sumă de idei simple, din senzații"
+          ],
+          "correct": 0,
+          "explain": "J.S. Mill adaugă că asociațiile pot fi mai mult decât părțile lor și pot avea alte atribute, cum apa are alte atribute decât hidrogenul și oxigenul. A vedea ideea complexă ca simplă sumă ar fi exact poziția pe care Mill o depășește; asemănarea și cauzalitatea nu explică apariția unei calități noi.",
+          "tag": "Asociația, mai mult decât părțile",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un copil privește liniștit leul din cușca grădinii zoologice, deși același leu, întâlnit liber, l-ar îngrozi. Cum ar explica Herbart diferența?",
+          "opts": [
+            "Frica e o reacție fiziologică la vederea animalului",
+            "Frica s-a stins prin asocieri repetate cu gratiile",
+            "Frica rămâne refulată sub pragul conștiinței",
+            "Frica depinde mai ales de ce gândim despre situație"
+          ],
+          "correct": 3,
+          "explain": "Herbart: stările afective nu provin neapărat din stări fiziologice, ci mai ales din ideile noastre despre ele; când leul e în cușcă, nu ne e frică de el. Reacția fiziologică e chiar explicația pe care Herbart o relativizează; stingerea prin asocieri e o idee behavioristă, iar refularea, una psihanalitică.",
+          "tag": "Herbart: stările afective din idei",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un pedagog format la școala lui Pestalozzi cere, la începutul secolului al XIX-lea, ca psihologia să devină știință, cu măsurători și calcule matematice. Despre cine e vorba?",
+          "opts": [
+            "John Stuart Mill",
+            "Ernst Heinrich Weber",
+            "Johann Friedrich Herbart",
+            "Auguste Comte"
+          ],
+          "correct": 2,
+          "explain": "Herbart (1776–1841), cunoscut și ca pedagog format la școala lui Pestalozzi, a pledat de la bun început pentru statutul de știință al psihologiei și pentru măsurători și calcul matematic. Comte, dimpotrivă, se îndoia că trăirea psihică poate fi obiect de studiu; Weber era fiziolog, iar Mill, filosof asociaționist.",
+          "tag": "Herbart: o psihologie măsurabilă",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un cercetător constată că subiecții deosebesc 10 g de 11 g, dar nu și 1000 g de 1001 g, deși diferența e tot de un gram. Ce rezultat al lui Weber regăsește?",
+          "opts": [
+            "Pragul de diferență rămâne același, în grame, la fiecare greutate ridicată",
+            "Sensibilitatea e mai fină la stimulii slabi decât la cei intenși",
+            "Sensibilitatea crește odată cu intensitatea stimulului",
+            "Senzația crește proporțional cu greutatea ridicată"
+          ],
+          "correct": 1,
+          "explain": "Weber a stabilit că sensibilitatea senzorială diferă după intensitatea stimulilor și e mai fină la stimulii slabi decât la cei intenși: același gram e sesizat lângă 10 g, dar nu lângă 1000 g. Un prag fix în grame ar însemna exact contrariul; creșterea proporțională a senzației o contrazice și legea lui Fechner.",
+          "tag": "Cele mai mici diferențe perceptibile",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Într-o cameră, diferența dintre o lumânare și două se vede limpede, dar dintre 20 și 21 de lumânări aproape deloc. Ce lege descrie situația?",
+          "opts": [
+            "Legea energiilor specifice: nervul optic dă aceeași senzație, indiferent de stimul",
+            "Legea contiguității: lumânările aprinse împreună se asociază",
+            "Legea pregnanței: ochiul vede lumânările ca un singur întreg",
+            "Legea lui Weber: diferența sesizată rămâne o proporție constantă din etalon"
+          ],
+          "correct": 3,
+          "explain": "Legea lui Weber: pentru un continuum senzorial dat, raportul dintre diferența sesizabilă și valoarea stimulului etalon rămâne constant; o lumânare în plus e mult față de una, puțin față de 20. Energiile specifice (Müller) explică felul senzației, nu pragul; pregnanța e o lege gestaltistă, din Tema 11 (Gestaltismul).",
+          "tag": "Legea lui Weber",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un tehnician de sunet observă că, pentru ca publicul să perceapă creșteri egale ale volumului, trebuie să dubleze de fiecare dată puterea boxelor. Ce lege confirmă?",
+          "opts": [
+            "Legea lui Weber pentru pragul între două puncte",
+            "Legea energiilor specifice ale nervilor auditivi",
+            "Legea lui Fechner: senzația urmează logaritmul excitației",
+            "Legea creșterii proporționale a senzației cu stimulul"
+          ],
+          "correct": 2,
+          "explain": "Pași egali de senzație cer o înmulțire a stimulului (seria geometrică), nu o adunare: senzația corespunde logaritmului excitației (legea lui Fechner). O creștere proporțională ar cere adăugarea aceleiași puteri la fiecare pas; pragul între două puncte privește pielea, nu intensitatea sunetului.",
+          "tag": "Legea lui Fechner",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "După un accident, un pacient simte apăsarea unui obiect pe mână, dar nu și căldura lui, deși obiectul e fierbinte. Ce idee a lui Weber ajută la înțelegerea cazului?",
+          "opts": [
+            "Sensibilitatea e mai fină la stimulii de intensitate slabă",
+            "Simțul tactil e alcătuit din mai multe simțuri distincte",
+            "Simțul tactil se reduce la chinestezie și mișcarea mâinii",
+            "Pragul dintre două puncte crește după o leziune a pielii"
+          ],
+          "correct": 1,
+          "explain": "Weber a arătat că simțul tactil e un conglomerat de simțuri: al presiunii, al temperaturii și al durerii; de aceea unul poate lipsi fără celelalte. Chinestezia e un simț distinct, al mișcării; pragul dintre două puncte măsoară discriminarea spațială, nu temperatura.",
+          "tag": "Chinestezia și simțul tactil",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Cu ochii închiși, o persoană își atinge vârful nasului cu degetul fără greș. Pe ce simț se bizuie, a cărui existență a demonstrat-o primul Weber?",
+          "opts": [
+            "Simțul presiunii, una dintre componentele tactile",
+            "Chinestezia, simțul mișcării și poziției corpului",
+            "Simțul temperaturii, sensibil la stimulii slabi",
+            "Vederea, prin imaginea memorată a propriului corp"
+          ],
+          "correct": 1,
+          "explain": "Weber s-a preocupat în principal de chinestezie și a fost primul care i-a demonstrat existența; fără văz, mișcarea precisă a mâinii spre nas se sprijină pe ea. Presiunea și temperatura sunt componente ale simțului tactil, care aici nici nu e implicat până la atingere.",
+          "tag": "Chinestezia și simțul tactil",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un fizician din secolul al XIX-lea, care studia lumina, ajunge să cerceteze în laboratorul său cum percepem culorile și e socotit, în cele din urmă, și psiholog. Ce fenomen al epocii ilustrează?",
+          "opts": [
+            "Transdisciplinaritatea: senzația devine temă a laboratoarelor de fizică",
+            "Ruptura științei de filosofie, care lasă psihologia fără metode proprii de lucru",
+            "Opoziția academică, ce împinge psihologia spre fizică",
+            "Asociaționismul, care explică viața psihică prin elemente"
+          ],
+          "correct": 0,
+          "explain": "U5: maturizarea fizicii și fiziologiei a ajutat psihologia; în laboratoarele de fizică s-a studiat senzația, iar printre fizicieni au apărut psihologi: o adevărată transdisciplinaritate, din care se naște psihofizica. Ruptura de filosofie dă psihologiei un rol propriu, nu o lasă fără metode.",
+          "tag": "Psihofizica",
+          "tip": "istoric",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un behaviorist din secolul XX acceptă doar enunțurile verificabile prin observație, sprijinindu-se pe filosofia lui Carnap și Schlick. Ce gânditor din U5 se află la originea acestei filiații?",
+          "opts": [
+            "John Stuart Mill",
+            "Auguste Comte",
+            "Johann Friedrich Herbart",
+            "Gustav Theodor Fechner"
+          ],
+          "correct": 0,
+          "explain": "U5: J.S. Mill a influențat puternic pozitivismul logic din secolul XX (Wittgenstein, Ayer, Schlick, Carnap), fundamentul teoretic-filosofic al celor mai mulți behavioriști (Tema 10 (Behaviorismul)). Comte e tentant, fiind pozitivist, dar U5 îl pomenește doar cu obiecția despre observarea trăirii psihice.",
+          "tag": "Influența asupra pozitivismului logic",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un fiziolog cere ca fiecare observație să fie notată după reguli precise și ca fiecare experiment să poată fi repetat și controlat. În ce domeniu din U5 se încadrează această contribuție?",
+          "opts": [
+            "Psihofizica, cu relațiile cantitative dintre stimul și senzație",
+            "Asociaționismul, cu legile mecanice ale asociației",
+            "Psihofiziologia, care stimulează psihologia experimentală",
+            "Neoconexionismul, cu rețelele de unități conectate"
+          ],
+          "correct": 2,
+          "explain": "U5: în secolul al XIX-lea se dezvoltă psihofiziologia, care va stimula apariția psihologiei experimentale; Johannes P. Müller și Claude Bernard introduc reguli științifice în metodologia observației și experimentului. Psihofizica privește relația cantitativă stimul–senzație, nu regulile metodei.",
+          "tag": "Psihofiziologia",
+          "tip": "curent",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Auzi de mai multe ori tunetul imediat după fulger; în cele din urmă, văzând fulgerul, spui că el produce tunetul. Ce lege a asocierii lucrează aici, la Hume?",
+          "opts": [
+            "Cauza și efectul, întărită de repetarea succesiunii",
+            "Asemănarea, fiindcă cele două par la fel de violente",
+            "Contiguitatea, fără vreo inferență despre cauză",
+            "Contrastul dintre lumina fulgerului și zgomot"
+          ],
+          "correct": 0,
+          "explain": "Schultz, p. 75: cu cât trăim mai des două evenimente în aceeași ordine, ca tunetul după fulger, cu atât suntem mai dispuși să inferăm că unul l-a cauzat pe celălalt și cu atât se asociază mai puternic. Contiguitatea simplă nu ar include inferența cauzală; contrastul e o asociație aristotelică.",
+          "tag": "Hume: trei legi ale asociației",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 75
+        },
+        {
+          "q": "Doi filosofi analizează ideea de „casă”: primul spune că e doar suma ideilor de cărămidă, lemn, ușă și fereastră; al doilea, că din combinarea lor apare o calitate nouă. Cine sunt?",
+          "opts": [
+            "John Stuart Mill, apoi James Mill",
+            "David Hartley, apoi David Hume",
+            "David Hume, apoi David Hartley",
+            "James Mill, apoi John Stuart Mill"
+          ],
+          "correct": 3,
+          "explain": "Schultz, pp. 77–79: pentru James Mill ideile complexe sunt simple însumări ale elementelor, iar mintea e pasivă; fiul său, J.S. Mill, contestă această viziune: ideile complexe dobândesc calități noi (chimia mentală). Hume și Hartley explică asocierea mecanic, fără sinteza creativă.",
+          "tag": "Chimia mentală",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 79
+        },
+        {
+          "q": "Amesteci lumină albastră, roșie și verde în proporții potrivite și obții lumină albă, o calitate pe care nicio componentă nu o are. Ce idee despre minte ilustrează J.S. Mill prin acest exemplu?",
+          "opts": [
+            "Mintea pasivă, care adună mecanic elementele primite din simțuri",
+            "Sinteza creativă: combinarea dă o calitate absentă în elemente",
+            "Energia specifică a nervului optic, care dă senzația albului",
+            "Teoria Young–Helmholtz a celor trei receptori ai culorii"
+          ],
+          "correct": 1,
+          "explain": "Schultz, p. 79: exemplul luminii albe ilustrează sinteza creativă: combinarea potrivită a elementelor mentale produce o calitate distinctă, absentă în fiecare element. Mintea pasivă e viziunea lui James Mill; teoria Young–Helmholtz explică vederea culorilor, nu ideile complexe.",
+          "tag": "Chimia mentală",
+          "tip": "model",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 79
+        },
+        {
+          "q": "Un cercetător distruge la porumbei o mică parte a cerebelului și observă că păsările își pierd coordonarea mișcărilor. Ce metodă folosește?",
+          "opts": [
+            "Metoda clinică, ca Broca",
+            "Stimularea electrică, ca Fritsch",
+            "Extirparea, ca Flourens",
+            "Cranioscopia, ca Gall"
+          ],
+          "correct": 2,
+          "explain": "Schultz, pp. 86–87: extirparea determină funcția unei părți a creierului îndepărtând-o sau distrugând-o și observând schimbările de comportament; Flourens a atribuit astfel coordonarea cerebelului. Metoda clinică examinează postum creierul unui pacient, iar stimularea electrică folosește curent slab pe cortex.",
+          "tag": "Extirparea: Hall și Flourens",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 87
+        },
+        {
+          "q": "În 1870, un tânăr vrea să-și câștige existența din cercetarea experimentală asupra minții. Unde are cele mai mari șanse?",
+          "opts": [
+            "În Anglia, unde Oxford și Cambridge sprijineau cercetarea",
+            "În Franța, unde știința cuprindea și lingvistica, estetica",
+            "În Statele Unite, cu universitățile lor de cercetare",
+            "În Germania, cu multe universități bine dotate și libere"
+          ],
+          "correct": 3,
+          "explain": "Schultz, pp. 93–94: Germania avea multe universități bine finanțate (fiecare stat al confederației avea una), libertate academică și laboratoare; acolo se putea trăi din cercetare. Oxford și Cambridge nu sprijineau cercetarea; definiția largă a științei era germană, nu franceză; prima universitate americană de cercetare, Johns Hopkins, apare abia în 1876.",
+          "tag": "De ce Germania",
+          "tip": "istoric",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 93
+        },
+        {
+          "q": "Atingi spatele cuiva cu vârfurile a două creioane foarte apropiate; persoana spune că simte un singur punct. Depărtezi treptat vârfurile până spune „două”. Ce măsori?",
+          "opts": [
+            "Pragul diferențial între două puncte, studiat de Weber",
+            "Pragul inferior al senzației, studiat de Fechner",
+            "Chinestezia, simțul poziției segmentelor corpului",
+            "Ecuația personală a observatorului, descrisă de Bessel"
+          ],
+          "correct": 0,
+          "explain": "Schultz, p. 97: Weber a determinat cu un dispozitiv ca un compas distanța de la care două puncte de stimulare sunt simțite distinct: pragul diferențial între două puncte, prima demonstrație experimentală sistematică a conceptului de prag. Pragul inferior al senzației privește intensitatea, nu distanța dintre puncte.",
+          "tag": "Pragul între două puncte",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 97
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Un teolog din secolul al XVIII-lea spune că sufletul, de esență divină, se cunoaște doar printr-o trăire specială; un profesor din secolul al XIX-lea spune că psihicul, imaterial, nu poate fi obiect de știință. Ce au în comun pozițiile lor?",
+          "opts": [
+            "Psihicul s-ar cunoaște doar prin introspecție controlată",
+            "Psihicul ar funcționa ca o mașină, după legi mecanice",
+            "Psihicul s-ar reduce la asociații de senzații simple",
+            "Psihicul, imaterial și inefabil, ar scăpa studiului științific"
+          ],
+          "correct": 3,
+          "explain": "U5: în trecut opoziția cea mai dură venea din zona religioasă (psihicul inefabil, de esență divină, surprins doar printr-o trăire mistică); în secolul al XIX-lea opoziția e academică și susține „în fond ceva asemănător”: nu se poate studia ceva imaterial.",
+          "tag": "Opoziția religioasă și cea academică",
+          "tip": "istoric",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Mirosul de cozonac îi aduce cuiva în minte bucătăria bunicii, unde îl simțea de fiecare dată în copilărie. Ce asociație simplă descrie situația, după Aristotel?",
+          "opts": [
+            "Asociația prin contiguitate",
+            "Asociația prin asemănare",
+            "Asociația prin contrast",
+            "Asociația prin repetiție"
+          ],
+          "correct": 0,
+          "explain": "Contiguitatea: când două lucruri se petrec împreună sau unul după altul, în spațiu ori în timp, mintea le așează împreună (mirosul și bucătăria). Asemănarea ar lega două lucruri asemănătoare, contrastul, două opuse; repetiția e o condiție la Hartley, nu un tip aristotelic de asociație.",
+          "tag": "Aristotel: cele trei asociații simple",
+          "tip": "concept",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Privind portretul unui prieten plecat departe, te gândești la prietenul însuși. Ce lege a asociației, dintre cele ale lui Hume, explică trecerea?",
+          "opts": [
+            "Contiguitatea în spațiu a celor doi",
+            "Asemănarea dintre portret și prieten",
+            "Cauza și efectul dintre cei doi",
+            "Contrastul dintre portret și realitate"
+          ],
+          "correct": 1,
+          "explain": "Portretul seamănă cu prietenul, deci îl evocă prin asemănare, prima dintre cele trei legi ale lui Hume (asemănare, contiguitate, cauză–efect). Portretul nu se află lângă prieten și nici nu îl produce; contrastul e o asociație aristotelică, pe care Hume nu o numără.",
+          "tag": "Hume: trei legi ale asociației",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un pasager stă liniștit în timpul turbulențelor, dar se sperie îndată ce vecinul îi spune că avionul ar putea fi în pericol, deși zborul nu s-a schimbat. Cum ar explica Herbart?",
+          "opts": [
+            "Emoția vine mai ales din zguduirea corpului",
+            "Emoția vine mai ales din ideea despre situație",
+            "Emoția crește cu logaritmul zguduiturilor",
+            "Emoția apare prin contrast cu liniștea de dinainte"
+          ],
+          "correct": 1,
+          "explain": "Herbart: stările afective nu provin neapărat din stări fiziologice, ci mai ales din ideile noastre despre ele; senzațiile corporale au rămas aceleași, s-a schimbat doar ideea despre situație. Logaritmul ține de legea lui Fechner, contrastul de asociațiile lui Aristotel.",
+          "tag": "Herbart: stările afective din idei",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "La un etalon de 200 g, un subiect abia sesizează o greutate de 205 g. Ce greutate e de așteptat să sesizeze abia la un etalon de 400 g, după legea lui Weber?",
+          "opts": [
+            "405 g",
+            "410 g",
+            "402 g",
+            "800 g"
+          ],
+          "correct": 1,
+          "explain": "Legea lui Weber: raportul dintre diferența abia sesizabilă și etalon rămâne constant. 5/200 = 1/40, deci la 400 g diferența e de 10 g: 410 g. 405 g ar presupune o diferență fixă în grame, 402 g o sensibilitate mai fină la stimulul mai intens, invers decât arăta Weber.",
+          "tag": "Legea lui Weber",
+          "tip": "calcul",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Senzația de luminozitate crește cu un pas când numărul becurilor aprinse trece de la 1 la 10. Câte becuri ar fi nevoie pentru încă un pas egal, după legea lui Fechner?",
+          "opts": [
+            "20 de becuri",
+            "19 becuri",
+            "100 de becuri",
+            "1000 de becuri"
+          ],
+          "correct": 2,
+          "explain": "Senzația corespunde logaritmului excitației: pași egali de senzație cer înmulțirea stimulului cu același factor (seria geometrică), aici de 10 ori, deci de la 10 la 100. 19 becuri ar presupune o creștere aritmetică a stimulului; 1000 ar însemna doi pași, nu unul.",
+          "tag": "Legea lui Fechner",
+          "tip": "calcul",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "După ce a văzut o singură dată un fluture rar, cineva și-l poate închipui mai târziu, cu ochii închiși, cu culorile lui. Ce teză a lui J.S. Mill se aplică aici?",
+          "opts": [
+            "Doi stimuli repetați împreună creează o asociație",
+            "Intensitatea unei perechi ține locul repetiției",
+            "Asociația are alte atribute decât părțile ei",
+            "O impresie senzorială lasă o reprezentare mentală"
+          ],
+          "correct": 3,
+          "explain": "Prima teză a lui J.S. Mill: o impresie senzorială lasă o reprezentare mentală (idee sau imagine), ca imaginea fluturelui. Celelalte teze privesc legătura dintre doi stimuli, iar aici nu se asociază nimic: e o singură impresie.",
+          "tag": "J.S. Mill: cele trei teze",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un subiect deosebește 40 g de 41 g când ridică singur greutățile, dar doar 30 g de 31 g când greutățile îi sunt așezate în palmă. Ce conchidea Weber din asemenea rezultate?",
+          "opts": [
+            "Senzațiile musculare fac discriminarea mai fină",
+            "Pielea palmei e mai sensibilă decât mușchii",
+            "Pragul depinde de diferența absolută în grame",
+            "Oboseala mușchilor scade precizia discriminării"
+          ],
+          "correct": 0,
+          "explain": "Schultz, p. 98: ridicând greutățile, subiectul are senzații tactile și musculare (raport 1:40); când greutatea e pusă în palmă, doar tactile (1:30). Weber a conchis că senzațiile musculare interne influențează capacitatea de a discerne. Raportul diferit arată tocmai o diferență relativă, nu una absolută.",
+          "tag": "Senzațiile musculare",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 98
+        },
+        {
+          "q": "Un subiect rotește un buton până când un sunet variabil i se pare la fel de tare ca unul standard; după multe încercări, se calculează media diferențelor dintre cele două. Ce metodă psihofizică se folosește?",
+          "opts": [
+            "Metoda limitelor, cu stimulul crescut treptat",
+            "Metoda stimulilor constanți, cu perechi fixe",
+            "Metoda erorii medii, numită și a ajustărilor",
+            "Metoda clinică, cu examinarea zonelor lezate"
+          ],
+          "correct": 2,
+          "explain": "Schultz, p. 102: în metoda erorii medii (a ajustărilor) subiectul ajustează un stimul variabil până îl percepe egal cu standardul, iar media diferențelor e eroarea de observație. În metoda limitelor experimentatorul modifică stimulul până la detectarea diferenței; în cea a stimulilor constanți, perechile sunt fixe.",
+          "tag": "Metodele psihofizicii",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 102
+        },
+        {
+          "q": "Un teoretician susține că mintea e o mașină pusă în mișcare de stimuli externi, că răspundem automat și că trebuie studiată descompunând-o, ca pe un ceas, în cele mai mici părți. Pe linia cărui gânditor se află?",
+          "opts": [
+            "James Mill, filosof scoțian",
+            "John Stuart Mill, filosof englez",
+            "Gustav Fechner, fizician german",
+            "Johann Herbart, pedagog german"
+          ],
+          "correct": 0,
+          "explain": "Schultz, p. 77: James Mill voia să arate că mintea nu e altceva decât o mașină, ca un ceas, pasivă, fără acțiune spontană și fără libertatea voinței, studiată prin analiză, reducând-o la elemente. J.S. Mill i-a contestat viziunea, iar Fechner opunea „perspectiva diurnă” universului ca materie inertă.",
+          "tag": "James Mill: mintea ca mașină",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 77
+        }
+      ]
+    }
+  ],
+  "harta": {
+    "centru": "Nașterea psihologiei ca știință: asociaționismul, fiziologia și psihofizica",
+    "ramuri": [
+      {
+        "titlu": "Psihologia devine știință",
+        "noduri": [
+          {
+            "t": "Ruptura de filosofie",
+            "d": "Secole de-a rândul, psihologia a fost parte integrantă a filosofiei. În secolul al XIX-lea, odată cu marea ruptură a științelor de filosofie (U4: Kant), psihologia își asumă un rol propriu în cunoașterea omenească."
+          },
+          {
+            "t": "Un obiect greu de măsurat",
+            "d": "Celelalte științe aveau un obiect palpabil, material, măsurabil; psihismul e adimensional, imaterial, greu de cuantificat și de evaluat matematic. De aceea i s-a respins statutul de știință sau a fost primită cu reticență, ca o știință „neexactă”."
+          },
+          {
+            "t": "Opoziția religioasă și cea academică",
+            "d": "Ambele susțin, în fond, că ceva imaterial, inefabil nu se poate studia.",
+            "liste": [
+              {
+                "t": "Cele două opoziții",
+                "el": [
+                  {
+                    "t": "Religioasă (în trecut, cea mai dură)",
+                    "d": "psihicul e inefabil, de esență divină, surprins doar printr-o trăire specială, mistică"
+                  },
+                  {
+                    "t": "Academică (secolul al XIX-lea)",
+                    "d": "nu se poate studia științific ceva imaterial"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Comte: observatorul și observatul",
+            "d": "Pozitivistul Auguste Comte: trăirea psihică e inconstantă ca obiect de studiu; „când are cine să observe, n-are ce observa, iar când există ceva observabil, n-are cine să observe”."
+          },
+          {
+            "t": "Metodele celorlalte științe",
+            "d": "Cercetătorii introduc treptat metode de lucru ale celorlalte științe, iar psihologia capătă reputația unei științe autentice. Momentul exact al apariției ei nu se poate stabili, dar se pot urmări două curente: asociaționismul și psihofizica."
+          },
+          {
+            "t": "Kant contrazis de măsurare",
+            "marcaj": "schultz",
+            "d": "Kant susținuse că psihologia nu poate deveni știință, fiindcă procesele psihice nu pot fi supuse experimentului și măsurării. Măsurătorile lui Fechner au făcut afirmația de nesusținut (Schultz, p. 105)."
+          },
+          {
+            "t": "Întemeierea oficială",
+            "marcaj": "schultz",
+            "d": "Pe la 1850, empiriștii și astronomii subliniau rolul simțurilor, iar fiziologii germani arătau cum funcționează; Zeitgeist-ul pozitivist le unește. Lipsea întemeietorul: Wundt, din Tema 6 (Introspecționismul: Wundt, Titchener și școala de la Würzburg) (p. 105)."
+          }
+        ]
+      },
+      {
+        "titlu": "Asociaționismul: de la Aristotel la Hume",
+        "noduri": [
+          {
+            "t": "Asociaționismul",
+            "d": "Concepția care explică viața psihică prin asociații între fenomene psihice elementare: psihicul e un ansamblu de elemente legate între ele pe baza legilor mecanice ale asociației."
+          },
+          {
+            "t": "Aristotel: cele trei asociații simple",
+            "d": "Aristotel e cel dintâi filosof european care gândește în acești termeni.",
+            "liste": [
+              {
+                "t": "Asociațiile simple",
+                "el": [
+                  {
+                    "t": "Contiguitatea",
+                    "d": "două evenimente petrecute unul după altul în spațiu sau timp sunt așezate împreună de minte"
+                  },
+                  {
+                    "t": "Asemănarea",
+                    "d": "gândindu-ne la un lucru, ne gândim și la cel asemănător"
+                  },
+                  {
+                    "t": "Contrastul",
+                    "d": "văzând un lucru, ne gândim la ceva opus lui"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Locke: ideile ca asociații",
+            "d": "În perioada modernă, Locke socotea ideile simple asociații de senzații, iar ideile complexe, asociații de idei simple, obținute pe calea reflecției (vezi Tema 3 (Evoluția preocupărilor psihologice în Evul Mediu și Epoca Modernă))."
+          },
+          {
+            "t": "Hume: trei legi ale asociației",
+            "d": "David Hume vorbea de trei legi naturale ale asociației.",
+            "liste": [
+              {
+                "t": "Legile",
+                "el": [
+                  "asemănarea",
+                  "contiguitatea (în spațiu și timp)",
+                  "cauza și efectul"
+                ]
+              },
+              {
+                "t": "Schultz, p. 75",
+                "marcaj": "schultz",
+                "el": [
+                  "cu cât două idei sunt mai asemănătoare sau mai contigue, cu atât se asociază mai ușor",
+                  "cu cât trăim mai des două evenimente în aceeași ordine (tunetul după fulger), cu atât inferăm mai sigur că unul îl cauzează pe celălalt"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Hume: legile minții, ca gravitația",
+            "marcaj": "schultz",
+            "d": "Hume credea că putem descoperi legile universului mental cum descoperiseră astronomii legile planetelor; principiile asocierii, universale, sunt contrapartea legii gravitației. Mintea își construiește ideile complexe prin combinarea mecanică a celor simple (p. 75)."
+          },
+          {
+            "t": "Principiile empirismului",
+            "marcaj": "schultz",
+            "d": "Metodele filosofilor devin atomiste, mecaniciste și pozitiviste, iar preocupările empiriștilor ajung chiar subiectul noii psihologii; experimentul îl vor aduce fiziologii (p. 80).",
+            "liste": [
+              {
+                "t": "Principiile",
+                "el": [
+                  "primatul proceselor perceptive",
+                  "analiza experienței conștiente în elementele componente",
+                  "combinarea elementelor în experiențe complexe, prin asociere",
+                  "focalizarea pe procesele conștiente"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Neoasociaționism și neoconexionism",
+            "d": "Teorii recente din psihologia cognitivă, care reiau ideea de asociație.",
+            "liste": [
+              {
+                "t": "Cele două teorii",
+                "el": [
+                  {
+                    "t": "Neoasociaționismul",
+                    "d": "asociațiile sunt legături între reprezentări stocate în memoria de lungă durată"
+                  },
+                  {
+                    "t": "Neoconexionismul",
+                    "d": "informația circulă în rețele de unități legate prin conexiuni"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Hartley și James Mill",
+        "marcaj": "schultz",
+        "noduri": [
+          {
+            "t": "Hartley: primul tratat al asocierii",
+            "d": "David Hartley (1705–1757), medic, a studiat singur filosofia. Observații despre om, alcătuirea, datoria și așteptările sale (1749) e socotită primul tratat sistematic despre asociere; Hartley a fost primul care a explicat prin asociere întreaga varietate a activităților mentale (pp. 75–76)."
+          },
+          {
+            "t": "Contiguitate și repetiție",
+            "d": "Legea fundamentală a asocierii e contiguitatea: ideile sau senzațiile produse împreună, simultan sau succesiv, se asociază; pentru formarea asocierii e nevoie și de repetiție. Ca la Locke, nu există asocieri înnăscute (p. 76).",
+            "liste": [
+              {
+                "t": "Ce explică prin contiguitate",
+                "el": [
+                  "memoria",
+                  "raționarea",
+                  "emoția",
+                  "activitatea voluntară și cea involuntară"
+                ]
+              },
+              {
+                "t": "Dezvoltarea",
+                "el": [
+                  "copilul acumulează experiențe senzoriale și conexiuni tot mai complexe",
+                  "gândirea, judecata și raționarea adultului se pot reduce la senzațiile simple din care s-au construit"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Nervii care vibrează",
+            "d": "După Newton (vibrația, trăsătură a impulsurilor fizice): nervii sunt structuri pline, nu tuburi goale ca la Descartes, și transmit impulsurile prin vibrații; în creier, vibrații mai mici sunt omologul fiziologic al ideilor (p. 76)."
+          },
+          {
+            "t": "James Mill: mintea ca mașină",
+            "d": "James Mill (1773–1836), Analiza fenomenelor minții omenești (1829): scopul declarat e să distrugă iluzia activităților subiective; mintea e o mașină, ca un ceas, pusă în mișcare de forțe fizice externe și menținută de forțe interne (p. 77)."
+          },
+          {
+            "t": "Mintea pasivă, fără voință liberă",
+            "d": "Mintea e cu totul pasivă, acționată de stimuli; răspundem automat, fără acțiune spontană. Teoria nu lasă loc libertății voinței, idee care persistă în tradiția mecanicistă, mai ales în behaviorismul lui Skinner, din Tema 10 (Behaviorismul) (p. 77)."
+          },
+          {
+            "t": "Metoda analizei",
+            "d": "Mintea se studiază reducând-o la componentele elementare, ca un ceas desfăcut în cele mai mici părți (p. 77).",
+            "liste": [
+              {
+                "t": "Consecințele",
+                "el": [
+                  "senzațiile și ideile sunt singurele elemente mentale",
+                  "asocierea depinde doar de contiguitate, simultană sau succesivă",
+                  "asocierea e pasivă și automată: mintea nu are funcție creativă",
+                  "ideile complexe sunt simple însumări ale elementelor"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "John Stuart Mill și Herbart",
+        "noduri": [
+          {
+            "t": "J.S. Mill: cele trei teze",
+            "d": "John Stuart Mill (1806–1873), pe urmele lui Hume și ale tatălui său, James Mill.",
+            "liste": [
+              {
+                "t": "Tezele",
+                "el": [
+                  "1. o impresie senzorială lasă o reprezentare mentală (idee sau imagine)",
+                  "2. doi stimuli prezenți împreună repetat creează o asociație în minte",
+                  "3. intensitatea unei asemenea perechi servește aceeași funcție ca repetiția"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Asociația, mai mult decât părțile",
+            "d": "Mill adaugă că asociațiile pot fi ceva mai mult decât părțile lor și pot avea alte atribute, așa cum apa are alte atribute decât hidrogenul și oxigenul care o compun."
+          },
+          {
+            "t": "Chimia mentală",
+            "marcaj": "schultz",
+            "d": "J.S. Mill contestă viziunea tatălui: mintea are rol activ în asociere. Ideile complexe dobândesc calități noi, absente în cele simple (lumina albastră, roșie și verde dau lumină albă): sinteza creativă. Modelul vine din chimie, nu din mecanică și fizică (pp. 79–80)."
+          },
+          {
+            "t": "Studiul științific al minții",
+            "marcaj": "schultz",
+            "d": "Mill a susținut că studiul științific al minții e posibil, când alți filosofi, mai ales Comte, o negau. A propus și „etologia”, domeniul factorilor care influențează dezvoltarea personalității (p. 80)."
+          },
+          {
+            "t": "Influența asupra pozitivismului logic",
+            "d": "J.S. Mill a influențat puternic pozitivismul logic din secolul XX (Wittgenstein, Ayer, Schlick, Carnap), fundamentul teoretic-filosofic al celor mai mulți behavioriști."
+          },
+          {
+            "t": "Herbart: o psihologie măsurabilă",
+            "d": "Johann Friedrich Herbart (1776–1841), cunoscut și ca pedagog format la școala lui Pestalozzi, a pledat de la bun început pentru statutul de știință al psihologiei, cu măsurători și calcul matematic."
+          },
+          {
+            "t": "Herbart: sistemul de reprezentări",
+            "d": "Viața psihică e un sistem complex de reprezentări, care tinde spre unitate și autoconservare și poate fi supus observației."
+          },
+          {
+            "t": "Herbart: stările afective din idei",
+            "d": "Stările afective nu provin neapărat din stări fiziologice, ci mai ales din ideile noastre despre ele: când un leu e în cușcă, nu ne e frică de el."
+          }
+        ],
+        "tabel": {
+          "cap": [
+            "Gânditor",
+            "Legile asocierii",
+            "Mintea și rezultatul asocierii"
+          ],
+          "randuri": [
+            [
+              "Aristotel",
+              "contiguitate, asemănare, contrast",
+              "primul care gândește în termenii asociației"
+            ],
+            [
+              "Locke",
+              "senzație și reflecție",
+              "idei simple = asociații de senzații; complexe = de idei simple"
+            ],
+            [
+              "Hume",
+              "asemănare, contiguitate, cauză–efect",
+              "combinare mecanică, ca gravitația (Schultz)"
+            ],
+            [
+              "Hartley (Schultz)",
+              "contiguitate + repetiție",
+              "vibrații în nervi și creier"
+            ],
+            [
+              "James Mill (Schultz)",
+              "doar contiguitatea",
+              "minte pasivă; ideile complexe = însumări"
+            ],
+            [
+              "J.S. Mill",
+              "repetiție; intensitatea ține locul repetiției",
+              "asociația are atribute noi; minte activă, chimie mentală (Schultz)"
+            ],
+            [
+              "Herbart",
+              "—",
+              "sistem de reprezentări care tinde spre unitate"
+            ]
+          ]
+        }
+      },
+      {
+        "titlu": "Fiziologia: creierul și sistemul nervos",
+        "noduri": [
+          {
+            "t": "Psihofiziologia",
+            "d": "Tot în secolul al XIX-lea se dezvoltă psihofiziologia, care va stimula apariția psihologiei experimentale: germanul Johannes P. Müller și francezul Claude Bernard introduc reguli științifice în metodologia observației și experimentului; Helmholtz îi aparține tot ei.",
+            "liste": [
+              {
+                "t": "Schultz, pp. 85–86",
+                "marcaj": "schultz",
+                "el": [
+                  "fiziologia devine disciplină experimentală în anii 1830, mai ales prin Johannes Müller (catedra de la Berlin)",
+                  "Manualul de fiziologie umană al lui Müller (1833–1840) sistematizează cercetarea vremii"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Ecuația personală",
+            "marcaj": "schultz",
+            "d": "Diferențele dintre timpii de observație ai unui astronom și ai asistentului său (Greenwich, 1795) l-au condus pe astronomul Friedrich Bessel la diferențele individuale de observație, prezente la toți astronomii: „ecuația personală” (pp. 84–85).",
+            "liste": [
+              {
+                "t": "Concluziile lui Bessel",
+                "el": [
+                  "astronomia trebuie să țină seama de natura observatorului uman",
+                  "la fel, orice știință bazată pe observație",
+                  "confirmă empiriștii (Locke, Berkeley): percepția nu corespunde mereu obiectului",
+                  "oamenii de știință încep să studieze organele de simț"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Müller: energiile specifice ale nervilor",
+            "marcaj": "schultz",
+            "d": "Stimularea unui nerv produce o senzație specifică, fiindcă fiecare nerv senzitiv are o energie distinctă. Teoria a încurajat cercetările de localizare a funcțiilor în sistemul nervos și ale receptorilor senzoriali (p. 86)."
+          },
+          {
+            "t": "Extirparea: Hall și Flourens",
+            "marcaj": "schultz",
+            "d": "Extirparea determină funcția unei părți a creierului îndepărtând-o sau distrugând-o și observând schimbările de comportament; metoda contează mai mult decât descoperirile (pp. 86–87).",
+            "liste": [
+              {
+                "t": "Marshall Hall (animale decapitate)",
+                "el": [
+                  "mișcarea voluntară: creierul mare",
+                  "mișcarea reflexă: măduva spinării",
+                  "mișcarea involuntară: stimularea directă a mușchilor",
+                  "respirația: bulbul rahidian"
+                ]
+              },
+              {
+                "t": "Pierre Flourens (porumbei)",
+                "el": [
+                  "procesele mentale superioare: creierul mare",
+                  "reflexele vizuale și auditive: mezencefalul",
+                  "coordonarea: cerebelul",
+                  "bătăile inimii, respirația: bulbul rahidian"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Metoda clinică și stimularea electrică",
+            "marcaj": "schultz",
+            "d": "Două noi abordări de la mijlocul secolului al XIX-lea; metoda clinică e un fel de „extirpare postumă”, pe oameni (p. 87).",
+            "liste": [
+              {
+                "t": "Metodele",
+                "el": [
+                  {
+                    "t": "Metoda clinică (Broca, 1861)",
+                    "d": "autopsia unui pacient fără vorbire inteligibilă: leziune în a treia circumvoluție a emisferei stângi (aria lui Broca)"
+                  },
+                  {
+                    "t": "Stimularea electrică (Fritsch și Hitzig, 1870)",
+                    "d": "curent slab pe cortex: anumite arii dau mișcări ale membrelor la iepuri și câini"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Frenologia lui Gall",
+            "marcaj": "schultz",
+            "d": "Franz Josef Gall a confirmat prin disecție materia albă și cenușie și fibrele încrucișate, apoi a fondat cranioscopia (frenologia): forma craniului ar dezvălui trăsăturile intelectuale și emoționale, cu 35 de facultăți localizate (pp. 87–90).",
+            "liste": [
+              {
+                "t": "Destinul frenologiei",
+                "el": [
+                  "răspândită de Spurzheim, Combe și frații Fowler (American Phrenological Journal, 1838; selecția angajaților)",
+                  "Flourens: forma craniului nu urmează creierul, țesutul e prea moale, zonele sunt greșite",
+                  "a întărit totuși ideea localizării funcțiilor",
+                  "lecția: popularitatea unei idei nu-i dovedește validitatea"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Impulsul nervos și neuronii",
+            "marcaj": "schultz",
+            "d": "Galvani: impulsurile nervoase sunt electrice; pe la 1850, sistemul nervos e văzut ca o centrală telefonică. Tuburile lui Descartes, vibrațiile lui Hartley și teoria electrică mizau toate pe reflex (pp. 90–91).",
+            "liste": [
+              {
+                "t": "Structura sistemului nervos",
+                "el": [
+                  "Ramón y Cajal: direcția impulsurilor prin creier și măduvă (Premiul Nobel, 1906)",
+                  "neuronii și sinapsele: structuri „atomice”, potrivite imaginii mecaniciste"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Societatea Fiziologică din Berlin",
+            "marcaj": "schultz",
+            "d": "În anii 1840, foști studenți ai lui Müller susțin că toate fenomenele se explică prin principiile fizicii: singurele forțe active în organism sunt cele fizico-chimice. Fiziologia secolului reunea materialismul, mecanicismul, empirismul, experimentalismul și măsurarea (p. 91)."
+          }
+        ]
+      },
+      {
+        "titlu": "Începuturile psihologiei experimentale",
+        "noduri": [
+          {
+            "t": "Psihofizica",
+            "d": "Maturizarea fizicii și a fiziologiei a ajutat psihologia: în laboratoarele de fizică se studiază senzația, iar printre fizicieni apar psihologi, o adevărată transdisciplinaritate. În secolul al XIX-lea se ivește psihofizica, disciplina relațiilor cantitative dintre stimulii fizici și senzații."
+          },
+          {
+            "t": "Cei patru pionieri",
+            "marcaj": "schultz",
+            "d": "Primii care au aplicat minții metoda experimentală sunt patru savanți germani specializați în fiziologie (p. 92).",
+            "liste": [
+              {
+                "t": "Pionierii",
+                "el": [
+                  "Hermann von Helmholtz",
+                  "Ernst Weber",
+                  "Gustav Theodor Fechner",
+                  "Wilhelm Wundt"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "De ce Germania",
+            "marcaj": "schultz",
+            "d": "Psihologia experimentală a debutat în Germania, nu în Anglia sau Franța, datorită unor trăsături ale științei și universităților germane (pp. 92–94).",
+            "liste": [
+              {
+                "t": "Motivele",
+                "el": [
+                  {
+                    "t": "Abordarea inductivă",
+                    "d": "descriere și clasificare atentă, potrivite biologiei și fiziologiei; Anglia și Franța preferau deducția matematică"
+                  },
+                  {
+                    "t": "Definiția largă a științei",
+                    "d": "includea fonetica, lingvistica, istoria, estetica, logica"
+                  },
+                  {
+                    "t": "Reforma universităților",
+                    "d": "libertate academică: profesorii predau și cercetează ce aleg, studenții aleg cursurile"
+                  },
+                  {
+                    "t": "Multe universități bine dotate",
+                    "d": "câte una în fiecare stat al confederației (înainte de 1870); Anglia avea doar Oxford și Cambridge"
+                  },
+                  {
+                    "t": "Cariera de cercetător",
+                    "d": "doar în Germania se putea trăi din cercetare; Johns Hopkins (1876) copiază apoi modelul german"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Helmholtz: viteza impulsului nervos",
+            "d": "Hermann von Helmholtz, considerat unul dintre întemeietorii psihometriei, a studiat viteza influxului nervos în funcție de timpul de reacție.",
+            "liste": [
+              {
+                "t": "Schultz, p. 96",
+                "marcaj": "schultz",
+                "el": [
+                  "prima măsurare empirică: nerv motor și mușchi de broască, circa 27,5 m/s (se credea că impulsul e instantaneu)",
+                  "timpii de reacție la oameni variau prea mult, așa că a abandonat cercetarea",
+                  "gândirea și mișcarea se succed, nu sunt simultane",
+                  "îl interesa măsurarea ca atare; alții i-au văzut semnificația psihologică"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Helmholtz: vederea și auzul",
+            "d": "Helmholtz a studiat vederea în culori și perceperea sunetelor.",
+            "liste": [
+              {
+                "t": "Schultz, pp. 95–96",
+                "marcaj": "schultz",
+                "el": [
+                  "a inventat oftalmoscopul, pentru examinarea retinei",
+                  "Manual de optică fiziologică (1856–1866)",
+                  "teoria Young–Helmholtz a vederii cromatice (după Thomas Young, 1802)",
+                  "Despre perceperea tonurilor (1863): armonia, disonanța, rezonanța"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Helmholtz: mecanicism și aplicații",
+            "marcaj": "schultz",
+            "d": "Abordare mecanicistă și deterministă: organele de simț funcționează ca mașini, iar transmiterea impulsului nervos seamănă cu telegraful (pp. 94–96).",
+            "liste": [
+              {
+                "t": "Alte trăsături",
+                "el": [
+                  "a formulat matematic legea conservării energiei",
+                  "psihologia era abia a treia preocupare, după fizică și fiziologie",
+                  "misiunea savantului: aplicarea cunoașterii la probleme practice, idee regăsită la funcționaliștii americani"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Ernst Weber (1795–1878)",
+        "noduri": [
+          {
+            "t": "Chinestezia și simțul tactil",
+            "d": "Fiziolog și anatomist german, Weber s-a preocupat în principal de chinestezie și a fost primul care i-a demonstrat existența. A arătat că simțul tactil e un conglomerat de simțuri.",
+            "liste": [
+              {
+                "t": "Componentele simțului tactil",
+                "el": [
+                  "presiunea",
+                  "temperatura",
+                  "durerea"
+                ]
+              },
+              {
+                "t": "Schultz, p. 97",
+                "marcaj": "schultz",
+                "el": [
+                  "cercetările anterioare priveau aproape doar văzul și auzul",
+                  "Weber explorează analizatorul cutanat și senzațiile musculare, cu metode experimentale"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Cele mai mici diferențe perceptibile",
+            "d": "Pornind de la simțul tactil, Weber evaluează cantitativ relația stimul–răspuns; ia naștere psihofizica, cu primele ei metode, cea mai cunoscută fiind „înregistrarea celor mai mici diferențe perceptibile”.",
+            "liste": [
+              {
+                "t": "Rezultatele",
+                "el": [
+                  "sensibilitatea senzorială diferă după mărimea sau intensitatea stimulilor",
+                  "e mai fină la stimulii slabi decât la cei de intensitate ridicată"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Legea lui Weber",
+            "d": "Pentru un continuum senzorial dat, raportul diferențial (diferența abia sesizabilă) și valoarea stimulului etalon rămân în raport constant.",
+            "liste": [
+              {
+                "t": "Schultz, p. 98",
+                "marcaj": "schultz",
+                "el": [
+                  "prima lege cantitativă a psihologiei",
+                  "la greutăți, diferența minimă sesizabilă e 1:40 din etalon (41 g față de 40 g; 82 g față de 80 g)",
+                  "discriminarea depinde de diferența relativă, nu absolută",
+                  "o proporție constantă pentru fiecare simț; la văz, și mai mică"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Pragul între două puncte",
+            "marcaj": "schultz",
+            "d": "Cu un dispozitiv ca un compas, Weber caută distanța de la care două puncte atinse pe piele sunt simțite distinct, nu ca unul singur. E prima demonstrație experimentală sistematică a conceptului de prag (p. 97)."
+          },
+          {
+            "t": "Senzațiile musculare",
+            "marcaj": "schultz",
+            "d": "Ridicate de subiect, greutățile aduc senzații tactile și musculare (raport 1:40); puse în palmă, doar tactile (1:30). Concluzia: senzațiile musculare interne fac discriminarea mai fină (p. 98)."
+          },
+          {
+            "t": "Semnificația lui Weber",
+            "marcaj": "schultz",
+            "d": "Nu există o corespondență directă între stimulul fizic și percepția lui. Ca Helmholtz, Weber era interesat de fiziologie și nu și-a văzut însemnătatea psihologică, dar a dat o metodă de studiu a relației corp–minte, cu influență până azi (p. 98)."
+          }
+        ]
+      },
+      {
+        "titlu": "Gustav Theodor Fechner (1801–1887)",
+        "noduri": [
+          {
+            "t": "Fechner: cofondator al psihofizicii",
+            "d": "Cofondator al psihofizicii împreună cu Weber, specializat în matematică și fizică, a studiat întâi senzațiile vizuale; opera lui arată că evenimentele psihologice sunt măsurabile ca evenimentele fizice.",
+            "liste": [
+              {
+                "t": "Lucrări",
+                "el": [
+                  "o lucrare în șapte volume, cu un panpsihism filosofic",
+                  "Elemente de psihofizică (1860), relația dintre intensitatea stimulilor și a reacțiilor",
+                  "Introducere în estetică"
+                ]
+              },
+              {
+                "t": "Schultz, p. 99",
+                "marcaj": "schultz",
+                "el": [
+                  "a studiat medicina la Leipzig, unde a urmat cursurile lui Weber, apoi a predat fizica",
+                  "„perspectiva diurnă”: universul privit din punctul de vedere al conștiinței, opusă celei „nocturne” (materie inertă)"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "22 octombrie 1850",
+            "marcaj": "schultz",
+            "d": "Ideea lui Fechner: legătura dintre minte și corp poate fi găsită în relația cantitativă dintre senzația mentală și stimulul material. A susținut că ideea nu i-a fost sugerată de Weber, al cărui principiu l-a regăsit abia mai târziu (pp. 100, 102)."
+          },
+          {
+            "t": "Seria geometrică și seria aritmetică",
+            "marcaj": "schultz",
+            "d": "Creșterea stimulului nu produce o creștere proporțională a senzației: stimulul crește în serie geometrică, senzația în serie aritmetică. Un clopot adăugat la altul schimbă senzația mai mult decât unul adăugat la zece (p. 100)."
+          },
+          {
+            "t": "Legea lui Fechner",
+            "d": "Senzația corespunde logaritmului excitației.",
+            "liste": [
+              {
+                "t": "Schultz, p. 102",
+                "marcaj": "schultz",
+                "el": [
+                  {
+                    "t": "S = K log R",
+                    "d": "S, mărimea senzației; K, o constantă; R, mărimea stimulului"
+                  },
+                  "o serie crește aritmetic, cealaltă geometric"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Pragul absolut și pragul diferențial",
+            "marcaj": "schultz",
+            "d": "Ca să măsoare senzația, Fechner o leagă de stimul (pp. 101–102).",
+            "liste": [
+              {
+                "t": "Pragurile",
+                "el": [
+                  {
+                    "t": "Pragul absolut",
+                    "d": "intensitatea sub care nu e raportată nicio senzație, iar peste care apare"
+                  },
+                  {
+                    "t": "Pragul diferențial",
+                    "d": "cea mai mică modificare a stimulului care schimbă senzația"
+                  },
+                  {
+                    "t": "Măsura senzației",
+                    "d": "numărul diferențelor minime sesizabile, presupuse egale subiectiv"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Metodele psihofizicii",
+            "marcaj": "schultz",
+            "d": "Fechner a dezvoltat și sistematizat metode folosite și azi în cercetarea psihofizică (p. 102).",
+            "liste": [
+              {
+                "t": "Metodele",
+                "el": [
+                  {
+                    "t": "Eroarea medie (a ajustărilor)",
+                    "d": "subiectul ajustează un stimul variabil până îl percepe egal cu standardul; media diferențelor e eroarea de observație"
+                  },
+                  {
+                    "t": "Stimulii constanți",
+                    "d": "perechi fixe (100 g cu 88, 92, 96, 104, 108 g); se judecă mai greu, mai ușor sau egal"
+                  },
+                  {
+                    "t": "Limitele",
+                    "d": "un stimul e crescut sau scăzut până când se sesizează diferența; media dă pragul diferențial"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Psihofizica internă și externă",
+            "marcaj": "schultz",
+            "d": "Interna: relația dintre senzație și excitațiile nervilor și ale creierului care o însoțesc, nemăsurabile atunci. Externa: relația dintre stimul și intensitatea subiectivă a senzației; de la ea pornește Fechner (p. 103)."
+          },
+          {
+            "t": "Însemnătatea lui Fechner",
+            "marcaj": "schultz",
+            "d": "După șapte ani de cercetări, Elemente de psihofizică (1860) a fost comparată, la vremea ei, cu descoperirea legilor gravitației (p. 103).",
+            "liste": [
+              {
+                "t": "Urmări",
+                "el": [
+                  "a dat psihologiei tehnici precise de măsurare (p. 105)",
+                  "Wundt și-a construit psihologia experimentală pe cercetările lui (p. 105)",
+                  "ideea lui de principiu al plăcerii l-a influențat pe Freud (p. 100)"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

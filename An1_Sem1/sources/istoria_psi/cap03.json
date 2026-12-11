@@ -1,0 +1,1274 @@
+{
+  "schema": "quiz-capitol-v3",
+  "capitol": 3,
+  "titlu": "Evoluția preocupărilor psihologice în Evul Mediu și Epoca Modernă",
+  "sursa": "Manualul, U3, pp. 25–32 · Schultz & Schultz, pp. 48–74",
+  "runde": [
+    {
+      "id": "1",
+      "eticheta": "Runda 1 · Bază",
+      "titlu": "Runda 1 — Concepte de bază",
+      "desc": "Teorie: sufletul la medievali, raționaliști și empiriști, mecanicismul și Kant, în întrebări directe.",
+      "intrebari": [
+        {
+          "q": "Cum explică Augustin senzația, dacă trupul, inferior, nu poate acționa asupra sufletului?",
+          "opts": [
+            "Obiectul își imprimă imaginea în suflet, ca pe o foaie albă",
+            "Organele de simț trimit spre obiect emanații care îi aduc imaginea",
+            "Sufletul notează afectarea organelor și scoate din sine imaginea",
+            "Spiritele animale transmit sufletului mișcarea produsă în simțuri"
+          ],
+          "correct": 2,
+          "explain": "Pentru Augustin, ce e inferior nu poate acționa asupra a ceva superior: organele sunt afectate de lucruri, iar sufletul doar „notează” această înregistrare și scoate din propria substanță imaginea (senzația). Foaia albă e imaginea lui Locke, emanațiile țin de Democrit, din Tema 2 (Elemente de psihologie în filosofia greacă), iar spiritele animale, de Descartes.",
+          "tag": "Senzația la Augustin",
+          "tip": "model",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce schimbă Toma d'Aquino față de Augustin în raportul dintre suflet și trup?",
+          "opts": [
+            "Sufletul devine un mod al gândirii divine, fără substanță proprie",
+            "Sufletul devine forma unică a corpului, energia care îi dă viață",
+            "Sufletul își urmează legile sale, iar corpul pe ale lui, separat",
+            "Sufletul devine un lichid subtil răspândit în tot corpul omului"
+          ],
+          "correct": 1,
+          "explain": "La Augustin sufletul, spiritual și nemuritor, e legat doar temporar de corp, aproape un prizonier al lui; Toma, pe linie aristotelică, îl face forma unică a corpului, „energia care dă viață”. Modul gândirii divine e la Spinoza, legile separate la Leibniz, iar lichidul subtil e substanța cugetătoare a lui Descartes.",
+          "tag": "Sufletul, forma unică a corpului",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce direcție urmează, în perioada modernă, preocupările față de fenomenele psihice?",
+          "opts": [
+            "De la ce este obiectul la cum este și cum se manifestă el",
+            "De la cum se manifestă obiectul la esența lui neschimbătoare",
+            "De la acțiunea asupra lumii la contemplarea ei liniștită",
+            "De la exercițiul rațiunii la acceptarea adevărului prin credință"
+          ],
+          "correct": 0,
+          "explain": "Din Renaștere, cercetarea renunță la cunoașterea esenței pentru cunoașterea fenomenului: de la ce este obiectul la cum este și cum se comportă, de la contemplație la acțiune, de la reflectare la modelare. Variantele inversează această mișcare; credința înaintea rațiunii e formula lui Augustin.",
+          "tag": "De la esență la fenomen",
+          "tip": "curent",
+          "noutate": "nou"
+        },
+        {
+          "q": "De ce respinge Descartes definiția omului ca „animal rațional”?",
+          "opts": [
+            "Rațiunea i se părea o sursă nesigură, pe care simțurile o corectează",
+            "Numea esența omului, dar nu spunea cum se comportă ca ființă cugetătoare",
+            "Socotea că și animalele au suflet rațional, deci definiția nu deosebea",
+            "Considera omul alcătuit dintr-o singură substanță, cea corporală, întinsă"
+          ],
+          "correct": 1,
+          "explain": "Definiția aristotelico-scolastică numea esența omului; Descartes, în manieră renascentistă, voia să știe cum se comportă omul ca ființă cugetătoare. Nu punea la îndoială rațiunea (era raționalist), nu dădea animalelor suflet rațional, iar omul are la el două substanțe.",
+          "tag": "Omul nu e „animal rațional”",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Cum descrie U3 substanța cugetătoare a omului, la Descartes?",
+          "opts": [
+            "Ca un lichid subtil care pătrunde în cele mai mici părți ale corpului",
+            "Ca atomi sferici răspândiți difuz, în tot corpul, fără un sediu anume",
+            "Ca un număr care armonizează numerele părților corpului",
+            "Ca energia care dă viață, născută odată cu trupul"
+          ],
+          "correct": 0,
+          "explain": "Substanța cugetătoare (neîntinsă) pătrunde ca un lichid subtil sau ca un gaz în cele mai mici părți ale corpului, fără să fie divizibilă; rețeaua de „spirite”, cu sedii ca creierul și glanda pineală, alcătuiește sufletul individual. Atomii sferici sunt ai lui Democrit, numărul al lui Pitagora (Tema 2 (Elemente de psihologie în filosofia greacă)), iar energia care dă viață e sufletul la Toma.",
+          "tag": "Cele două substanțe",
+          "tip": "model",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce afirmă Spinoza prin formula „Deus sive natura”?",
+          "opts": [
+            "Există două substanțe, puse de acord de o ordine stabilită de Dumnezeu",
+            "Natura e un mecanism creat de Dumnezeu și lăsat apoi să meargă singur, ca un ceas",
+            "Lucrurile există pentru că Dumnezeu le percepe neîntrerupt",
+            "Există o singură substanță, iar sufletele sunt moduri ale gândirii divine"
+          ],
+          "correct": 3,
+          "explain": "Spinoza are o concepție imanentistă: o singură substanță, Dumnezeu sau Natura, iar sufletele omenești sunt moduri ale gândirii divine. Ordinea prestabilită e a lui Leibniz, universul-ceasornic e metafora mecanicistă, iar perceperea permanentă de către Dumnezeu e soluția lui Berkeley.",
+          "tag": "Deus sive natura",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Cum se întâlnesc sufletul și corpul, în soluția lui Leibniz?",
+          "opts": [
+            "Sufletul acționează neîntrerupt asupra corpului ca să-i dea viață",
+            "Sufletul și corpul se influențează reciproc printr-o glandă din creier",
+            "Sufletul e forma unică a corpului și se naște odată cu el",
+            "Fiecare își urmează legile, puse de acord de ordinea prestabilită"
+          ],
+          "correct": 3,
+          "explain": "Leibniz păstrează dualitatea carteziană, dar găsește o soluție de compromis: sufletul își urmează legile ca și cum n-ar exista corpuri, corpul pe ale sale ca și cum n-ar exista suflete, iar acordul vine din ordinea prestabilită de Dumnezeu. Acțiunea neîntreruptă e la Augustin, glanda pineală la Descartes, forma unică la Toma.",
+          "tag": "Leibniz: ordinea prestabilită",
+          "tip": "model",
+          "noutate": "nou"
+        },
+        {
+          "q": "Care sunt, pentru Locke, cele două surse ale ideilor noastre?",
+          "opts": [
+            "Senzația și reflecția",
+            "Senzația și ideile înnăscute",
+            "Impresiile și reamintirea lor",
+            "Ideile simțurilor și ale imaginației"
+          ],
+          "correct": 0,
+          "explain": "Locke recunoaște senzația (legătura simțurilor cu obiectele sensibile) și reflecția (legătura cu procesele propriei minți). Ideile înnăscute sunt chiar ce combate el; impresiile și reamintirile sunt termenii lui Hume, iar ideile simțurilor și ale imaginației, ai lui Berkeley.",
+          "tag": "Senzația și reflecția",
+          "tip": "autor",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "Ce socotește Locke a fi nota specifică a omului, față de animale?",
+          "opts": [
+            "Percepția, care la animale lipsește cu totul",
+            "Memoria, prin care omul reține ideile-percepții",
+            "Sensibilitatea, pe care omul o are în grad mai înalt",
+            "Discernământul, capacitatea de a distinge între idei"
+          ],
+          "correct": 3,
+          "explain": "Percepția e comună omului și animalelor (nu și plantelor), iar animalele au și memorie, cu aceleași defecte: uitarea și încetineala reamintirii. Specific omului e discernământul, alături de compararea și combinarea ideilor.",
+          "tag": "Discernământul și ideile complexe",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce sunt ideile, la Hume, față de impresii?",
+          "opts": [
+            "Combinări ale impresiilor, obținute pe calea reflecției",
+            "Reamintiri ale impresiilor, mai puțin vii decât acestea",
+            "Forme a priori care ordonează impresiile primite",
+            "Himere care depind doar de voința noastră"
+          ],
+          "correct": 1,
+          "explain": "Hume reia distincția lui Berkeley: impresiile (percepții, senzații) sunt mai vii și mai puternice; ideile (gândurile) nu sunt altceva decât reamintiri ale impresiilor. Reflecția care combină e la Locke, formele a priori la Kant, iar „himerele” dependente de voință sunt ideile imaginației la Berkeley.",
+          "tag": "Hume: impresii și idei",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce rol au spațiul și timpul în teoria cunoașterii lui Kant?",
+          "opts": [
+            "Sunt conceptele a priori ale intelectului",
+            "Sunt materia fenomenului, dată a posteriori",
+            "Sunt formele pure a priori ale sensibilității",
+            "Sunt calitățile primare ale obiectelor percepute"
+          ],
+          "correct": 2,
+          "explain": "Ca să înregistrăm senzațiile unui obiect, trebuie să avem capacitatea de a le ordona: formele pure a priori ale sensibilității, spațiul și timpul. Intelectul ordonează apoi datele prin conceptele lui a priori; materia fenomenului corespunde senzației (a posteriori); calitățile primare sunt o distincție a lui Locke.",
+          "tag": "Spațiul și timpul",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce susținea mecanicismul despre procesele naturale?",
+          "opts": [
+            "Sunt moduri ale unei singure substanțe, divine și naturale în același timp",
+            "Sunt determinate mecanic și se explică prin legile fizicii și chimiei",
+            "Sunt percepții ale minții, fără existență sigură în afara ei",
+            "Sunt expresii ale unui elan vital care se dezvoltă pe două căi"
+          ],
+          "correct": 1,
+          "explain": "Schultz, p. 50: spiritul mecanicist vedea universul ca pe o mașină uriașă; procesele naturale sunt determinate mecanic și explicabile prin fizică și chimie. Substanța unică e a lui Spinoza, percepția ca singură realitate e mentalismul lui Berkeley, iar elanul vital e al lui Bergson, din Tema 4 (Filosofii contemporane cu relevanță psihologică).",
+          "tag": "Mecanicismul: Galileo și Newton",
+          "tip": "curent",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 50
+        },
+        {
+          "q": "Ce schimbare a adus Descartes în concepția despre relația minte–corp?",
+          "opts": [
+            "Relația devine o interacțiune mutuală, nu o influență unidirecțională",
+            "Mintea devine păpușarul care mânuiește corpul, fără să fie atinsă de el",
+            "Mintea și corpul devin două aspecte ale unei singure substanțe",
+            "Mintea și corpul își urmează legile separat, puse de acord din afară"
+          ],
+          "correct": 0,
+          "explain": "Schultz, p. 61: înainte, mintea era socotită păpușarul care mânuiește corpul (influență aproape unidirecțională); Descartes păstrează esențele distincte, dar face relația una de interacțiune mutuală: corpul influențează mintea mai mult decât se credea. Substanța unică e la Spinoza, legile paralele la Leibniz.",
+          "tag": "Problema corp–minte",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 61
+        },
+        {
+          "q": "De ce a ales Descartes glanda pineală drept loc al interacțiunii dintre minte și corp?",
+          "opts": [
+            "E locul în care fluxul sanguin pornit de la inimă se răcește",
+            "E cea mai mare structură a creierului, legată de toți nervii corpului",
+            "E singura structură a creierului nedublată în cele două emisfere",
+            "E singura structură a corpului lipsită de întindere în spațiu"
+          ],
+          "correct": 2,
+          "explain": "Schultz, p. 64: mintea, fiind o unitate, trebuia să interacționeze cu corpul într-un singur punct, în creier (spre el merg senzațiile, de acolo pornește mișcarea); glanda pineală (conarium) e singura structură unică, nedivizată și nedublată. Lipsa întinderii ține de minte, nu de vreo parte a corpului, oricât de mică.",
+          "tag": "Interacțiunea prin glanda pineală",
+          "tip": "model",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 64
+        },
+        {
+          "q": "Ce respinge Berkeley din teoria lui Locke despre calitățile obiectelor?",
+          "opts": [
+            "Ideea că cunoașterea lumii externe provine din experiență",
+            "Ideea că ideile complexe se formează prin asocierea celor simple",
+            "Existența calităților primare, independente de cel care percepe",
+            "Existența calităților secundare, dependente de cel care percepe"
+          ],
+          "correct": 2,
+          "explain": "Schultz, p. 72: Berkeley acceptă empirismul lui Locke și asocierea, dar spune că nu există calități primare, ci doar ceea ce Locke numea secundare: orice cunoaștere depinde de cel care percepe (mentalismul). Calitățile secundare sunt tocmai cele pe care le păstrează.",
+          "tag": "Mentalismul",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 72
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Ce raport stabilește formula „Nisi credideritis, non intelligetis” între credință și rațiune?",
+          "opts": [
+            "Credința primează, iar înțelegerea prin rațiune vine după ea",
+            "Rațiunea verifică întâi ce urmează să fie primit prin credință",
+            "Credința și rațiunea au domenii separate, care nu se ating",
+            "Rațiunea, folosită corect, ajunge singură la adevărurile superioare"
+          ],
+          "correct": 0,
+          "explain": "Dacă nu veți crede, nu veți înțelege: sufletul urmează calea credinței, însoțită de un exercițiu al rațiunii, dar credința primează; adevărul lui Dumnezeu se acceptă întâi prin credință. La Toma, rațiunea corectă nu înșală, dar adevărurile superioare cer revelație.",
+          "tag": "Nisi credideritis, non intelligetis",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Prin ce facultate se apropie omul cel mai mult de îngeri, după Toma d'Aquino?",
+          "opts": [
+            "Prin intelectul agent, prezent în orice suflet",
+            "Prin sufletul senzitiv, care primește datele simțurilor",
+            "Prin reminiscența formelor contemplate înainte de naștere",
+            "Prin voința care alege între păcat și mântuire"
+          ],
+          "correct": 0,
+          "explain": "Omul nu e inteligență pură, ca îngerii, ci simplu intelect, asociat unui trup, pe ultima treaptă a creaturilor inteligente; intelectul agent e facultatea prin care se apropie cel mai mult de îngeri. Reminiscența ține de Platon, din Tema 2 (Elemente de psihologie în filosofia greacă), iar alegerea sau-sau, de Kierkegaard, din Tema 4 (Filosofii contemporane cu relevanță psihologică).",
+          "tag": "Sufletul, forma unică a corpului",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "La Kant, ce corespunde materiei fenomenului și ce corespunde formei lui?",
+          "opts": [
+            "Materia, ordonării a priori; forma, senzației date a posteriori",
+            "Materia, calităților primare; forma, calităților secundare",
+            "Materia, ideilor înnăscute; forma, ideilor derivate din simțuri",
+            "Materia, senzației date a posteriori; forma, ordonării a priori"
+          ],
+          "correct": 3,
+          "explain": "Fenomenul e compus, în manieră aristotelică, din materie și formă: materia corespunde senzației și e dată a posteriori, forma, modului de organizare a diversității senzoriale, a priori. Prima variantă inversează termenii; calitățile primare și secundare sunt ale lui Locke, ideile înnăscute și derivate, ale lui Descartes.",
+          "tag": "Fenomenul: materie și formă",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Care au fost, după Schultz, cele trei fundamente filosofice ale noii psihologii?",
+          "opts": [
+            "Mecanicismul, mentalismul și raționalismul",
+            "Pozitivismul, materialismul și empirismul",
+            "Pozitivismul, mentalismul și nativismul",
+            "Materialismul, raționalismul și asociaționismul"
+          ],
+          "correct": 1,
+          "explain": "Schultz, p. 67: pozitivismul (doar fapte observabile), materialismul (totul explicabil prin materie și energie) și empirismul (cunoașterea din experiența senzorială) au devenit fundamentele noii psihologii, cu rolul principal pentru empirism. Mentalismul e poziția lui Berkeley, iar nativismul pornește din ideile înnăscute ale lui Descartes.",
+          "tag": "Fundamentele noii psihologii",
+          "tip": "curent",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 67
+        },
+        {
+          "q": "Ce concluzie trage Hume dacă din soluția lui Berkeley se scoate ideea de Dumnezeu?",
+          "opts": [
+            "Lumea externă există doar cât timp o percepe cineva",
+            "Calitățile primare redevin singura realitate sigură",
+            "Nu putem ști dacă există o lume în afara minții",
+            "Ideile se leagă între ele doar prin cauză și efect"
+          ],
+          "correct": 2,
+          "explain": "Schultz, p. 74: la Berkeley, Dumnezeu percepe permanent și garantează stabilitatea obiectelor; fără el, spune Hume, cunoașterea lumii externe e mediată de idei, deci indirectă, și nu avem cum afla dacă există sau nu o lume reală. Calitățile primare fuseseră respinse de Berkeley; cauza și efectul e doar una dintre cele trei legi ale asocierii.",
+          "tag": "Lumea externă, de necunoscut",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 74
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "eticheta": "Runda 2 · Aplicații",
+      "titlu": "Runda 2 — Scenarii și raționament",
+      "desc": "Situații: recunoști gânditorul, operația minții sau doctrina din cazul descris.",
+      "intrebari": [
+        {
+          "q": "La un seminar se citește: „omul este un suflet care se folosește de un corp”, legat de trup doar prin acțiunea prin care îi dă neîntrerupt viață. Cui îi aparține concepția?",
+          "opts": [
+            "Lui Toma d'Aquino, pe linia tradiției aristotelice",
+            "Lui Descartes, pe linia raționalismului modern",
+            "Lui Leibniz, pe linia ordinii prestabilite",
+            "Lui Augustin, pe linia misticismului neoplatonic"
+          ],
+          "correct": 3,
+          "explain": "Augustin socotește sufletul spiritual și nemuritor, legat temporar de corp, căruia îi dă viață printr-o acțiune neîntreruptă. Toma face din suflet forma unică a corpului, nu un utilizator al lui; Descartes vorbește de două substanțe care alcătuiesc res cogitans; Leibniz lasă sufletul și corpul să-și urmeze legile separat.",
+          "tag": "Augustin: omul, un suflet cu un corp",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un teolog medieval spune studenților că geometria se poate stăpâni prin rațiune bine folosită, dar că anumite adevăruri despre Dumnezeu nu sunt accesibile decât prin revelație. Ce poziție aplică?",
+          "opts": [
+            "Pe a lui Augustin: fără credință dinainte, rațiunea nu înțelege nici geometria",
+            "Pe a lui Toma: rațiunea corectă nu înșală, dar unele adevăruri cer revelație",
+            "Pe a raționaliștilor moderni: rațiunea e singura sursă a adevărului",
+            "Pe a empiriștilor: simțurile dau adevărul, rațiunea doar îl ordonează"
+          ],
+          "correct": 1,
+          "explain": "Toma: pentru adevăr sufletul are nevoie de credință, doar prin revelație avem acces la adevărurile superioare, dar nici rațiunea, utilizată corect, nu ne înșală. Augustin pune credința înaintea înțelegerii în privința adevărului lui Dumnezeu, nu a geometriei; raționalismul modern renunță la revelație ca sursă.",
+          "tag": "Revelația și rațiunea la Toma",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un autor descrie ura și bucuria prin schimbările feței, ale respirației și ale gesturilor, fără nicio imagine poetică. Ce lucrare din U3 are același stil?",
+          "opts": [
+            "Pasiunile sufletului, a lui Descartes, cu exteriorizarea pasiunilor",
+            "Etica lui Spinoza, cu eliberarea omului de afecte prin rațiune",
+            "Eseul lui Locke, cu cele două surse ale ideilor noastre despre lucruri",
+            "De anima, a lui Aristotel, cu regiunile sufletului omenesc"
+          ],
+          "correct": 0,
+          "explain": "În Pasiunile sufletului, Descartes descrie ura, bucuria, tristețea, dorința și iubirea (plus mirarea) și modul lor de exteriorizare, în termeni nepoetici, într-un stil „comportamentist”. Spinoza tratează afectele ca să arate că rațiunea ne eliberează de ele; De anima ține de Tema 2 (Elemente de psihologie în filosofia greacă).",
+          "tag": "Pasiunile sufletului",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un om, furios, vrea să se răzbune; un prieten îl sfătuiește să-și înțeleagă limpede cauzele mâniei, ca să nu mai fie stăpânit de ea. Al cui program îl urmează prietenul?",
+          "opts": [
+            "Al lui Descartes, care descria exteriorizarea pasiunilor fără poezie",
+            "Al lui Augustin, pentru care credința trebuie să primeze",
+            "Al lui Spinoza, pentru care rațiunea îl eliberează pe om de pasiuni",
+            "Al lui Hume, pentru care ideile sunt reamintiri ale impresiilor"
+          ],
+          "correct": 2,
+          "explain": "În Etica (părțile a treia și a patra), Spinoza tratează mânia, răzbunarea și cruzimea, dar și iubirea, speranța, mila, și arată că prin rațiune omul se eliberează de afecte; vrea să-l facă pe om conștient de pericolul pasiunilor care încearcă să-l robească. Descartes descrie pasiunile, nu propune această eliberare.",
+          "tag": "Afectele în Etica",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Două ceasuri, reglate perfect de același meșter, arată mereu aceeași oră, deși nu se ating și niciunul nu-l mișcă pe celălalt. Ce concepție despre suflet și corp ilustrează imaginea?",
+          "opts": [
+            "Soluția lui Descartes: mintea și corpul se influențează reciproc",
+            "Soluția lui Leibniz: acordul vine dintr-o ordine prestabilită",
+            "Soluția lui Spinoza: sufletele sunt moduri ale unei singure substanțe",
+            "Soluția lui Toma: sufletul e forma unică ce dă viață corpului"
+          ],
+          "correct": 1,
+          "explain": "La Leibniz sufletul își urmează legile ca și cum n-ar exista corpuri, iar corpul pe ale lui ca și cum n-ar exista suflete; se întâlnesc datorită ordinii prestabilite. Ceasurile nu se influențează, deci nu e interacțiunea carteziană; nu sunt nici aspecte ale unei singure substanțe, cum ar cere Spinoza.",
+          "tag": "Leibniz: ordinea prestabilită",
+          "tip": "model",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un filosof susține că nou-născutul poartă deja în minte ideea de infinit, care doar așteaptă ocazia să apară. Ce i-ar răspunde Locke?",
+          "opts": [
+            "Că ideea apare doar când o trezesc experiențele potrivite",
+            "Că mintea e la naștere o foaie albă, scrisă de experiență",
+            "Că ideea e amintirea unei cunoașteri dintr-o viață anterioară",
+            "Că infinitul e o formă a priori a sensibilității, nu o idee"
+          ],
+          "correct": 1,
+          "explain": "Locke combate teoria ideilor înnăscute: mintea e tabula rasa, o foaie albă pe care experiența scrie prin simțuri. Ideea înnăscută care apare în prezența experiențelor potrivite e chiar poziția lui Descartes, pe care Locke o respinge; reminiscența e platoniciană, iar formele a priori, kantiene.",
+          "tag": "Tabula rasa",
+          "tip": "autor",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un copil care a văzut un cal și, separat, cornul unui animal își imaginează pentru prima dată un cal cu un corn în frunte. Ce operație a minții descrie Locke aici?",
+          "opts": [
+            "Alăturarea a două idei și perceperea lor simultană, fără unire",
+            "Separarea unei idei de celelalte care o însoțesc, adică abstractizarea",
+            "Reflecția asupra proceselor propriei minți, sursă a ideilor simple",
+            "Combinarea mai multor idei simple într-o singură idee complexă"
+          ],
+          "correct": 3,
+          "explain": "Locke numește trei operații care produc ideile complexe din cele simple: combinarea mai multor idei într-una singură, alăturarea a două idei percepute simultan și separarea ideilor de cele care le însoțesc. Calul cu corn e o idee nouă, unită: combinare. Reflecția e o sursă a ideilor, nu o operație de compunere.",
+          "tag": "Discernământul și ideile complexe",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Privind marea, cineva își închipuie în larg o insulă de aur pe care și-o construiește în minte după plac. Cum ar clasifica Berkeley cele două trăiri?",
+          "opts": [
+            "Marea e calitate primară, iar insula, calitate secundară",
+            "Marea e idee a simțurilor, iar insula, idee a imaginației",
+            "Marea e impresie, iar insula, reamintirea unei impresii trecute",
+            "Marea e idee derivată, iar insula, idee înnăscută a minții"
+          ],
+          "correct": 1,
+          "explain": "Berkeley deosebește ideile simțurilor, mai intense și mai clare, atât de vii încât par provocate din afară, de ideile imaginației, care depind de voința noastră și se numesc „himere”. Impresia și reamintirea sunt termenii lui Hume (iar insula nu e o amintire); ideile derivate și înnăscute sunt ale lui Descartes.",
+          "tag": "Ideile simțurilor și ale imaginației",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Cineva își arde mâna pe o sobă; o săptămână mai târziu, își aduce aminte de arsură, dar trăirea e mult mai slabă. Cum ar numi Hume cele două trăiri?",
+          "opts": [
+            "Prima e o impresie, a doua o idee, adică reamintirea ei",
+            "Prima e o idee a simțurilor, a doua o idee a imaginației",
+            "Prima e o idee simplă, a doua o idee complexă din reflecție",
+            "Prima e o calitate secundară, a doua o calitate primară"
+          ],
+          "correct": 0,
+          "explain": "Hume numește impresii percepțiile și senzațiile, iar idei (gânduri) reamintirile lor, mai puțin vii. Ideile simțurilor și ale imaginației sunt termenii lui Berkeley, iar imaginația nu înseamnă amintire; ideile simple și complexe sunt ale lui Locke, iar amintirea nu e o combinare de idei.",
+          "tag": "Hume: impresii și idei",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un raționalist spune că doar rațiunea dă adevărul; un empirist, că doar simțurile. Cum ar încheia Kant disputa?",
+          "opts": [
+            "Cunoașterea cere și date ale simțurilor, și forme a priori care le ordonă",
+            "Raționalistul are dreptate, fiindcă formele a priori preced senzațiile primite",
+            "Empiristul are dreptate, fiindcă ideile vin toate din impresiile simțurilor",
+            "Disputa nu se poate tranșa, fiindcă nu știm dacă lumea externă există"
+          ],
+          "correct": 0,
+          "explain": "Kant pune capăt disputei moderne printr-o „împăcare” între gândire și experiență, între a priori și a posteriori: materia fenomenului vine din senzație, iar forma (spațiul și timpul) și conceptele intelectului sunt a priori. Îndoiala asupra existenței lumii externe e concluzia lui Hume, nu a lui Kant.",
+          "tag": "Sfârșitul disputei moderne",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Pune mâna stângă în apă rece, dreapta în apă fierbinte, apoi pe amândouă într-un vas cu apă călduță: una o simte caldă, cealaltă rece. Ce susține Locke cu acest experiment?",
+          "opts": [
+            "Temperatura apei e o calitate primară, măsurabilă independent",
+            "Simțurile ne înșală, deci adevărul vine doar din rațiune",
+            "Căldura și răceala există în percepție, nu în apa însăși",
+            "Ideea de cald și ideea de rece sunt înnăscute, nu învățate"
+          ],
+          "correct": 2,
+          "explain": "Schultz, p. 71: apa călduță nu poate fi deopotrivă caldă și rece; experiența căldurii sau a răcelii e o calitate secundară, care există în percepție, nu în obiect. Mărimea și forma ar fi calități primare. Locke nu trage de aici concluzia raționalistă și nici pe cea a ideilor înnăscute.",
+          "tag": "Calitățile primare și secundare",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 71
+        },
+        {
+          "q": "Un copil vede, miroase și gustă de mai multe ori o portocală; după o vreme, doar mirosul îi aduce în minte culoarea și forma ei. Cum ar explica Berkeley ideea de „portocală”?",
+          "opts": [
+            "Ca idee înnăscută a minții, trezită de prima întâlnire cu fructul",
+            "Ca formă a priori a sensibilității, care precedă senzațiile primite",
+            "Ca percepție a calităților primare, aflate în fructul însuși",
+            "Ca idei simple din simțuri diferite, legate prin asociere"
+          ],
+          "correct": 3,
+          "explain": "Schultz, pp. 73: pentru Berkeley, un obiect e o acumulare de senzații resimțite împreună, care ajung, din obișnuință, să se asocieze în minte; ideea complexă se construiește din „cărămizi” simple (exemplul lui e trăsura auzită, văzută și atinsă). Berkeley nu admite calități primare, iar ideile înnăscute sunt ale lui Descartes.",
+          "tag": "Asocierea senzațiilor",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 73
+        },
+        {
+          "q": "Un om care a văzut doar lucruri foarte apropiate apreciază greșit, la început, distanțele unui peisaj larg și le învață treptat, apropiindu-se de obiecte. Ce explicație ar da Berkeley?",
+          "opts": [
+            "Profunzimea e o capacitate înnăscută, pe care experiența doar o trezește",
+            "Profunzimea e dată direct de retină, care înregistrează trei dimensiuni",
+            "Profunzimea se învață, legând imaginile de senzațiile din ochi",
+            "Profunzimea e o formă a priori, care ordonează imaginile primite"
+          ],
+          "correct": 2,
+          "explain": "Schultz, p. 74: retina are doar două dimensiuni; percepem profunzimea asociind impresiile vizuale cu senzațiile din ochi (acomodarea, convergența pupilelor) și cu mișcările spre obiecte: o asociere de idei care se învață. Varianta înnăscută e teoria nativistă, pornită de la Descartes.",
+          "tag": "Percepția profunzimii",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 74
+        },
+        {
+          "q": "Atingi din greșeală o oală fierbinte și îți retragi mâna înainte să-ți dai seama ce s-a întâmplat. Cum ar fi explicat Descartes mișcarea?",
+          "opts": [
+            "Ca decizie a minții, transmisă mușchilor prin glanda pineală",
+            "Ca idee derivată, produsă de stimul și apoi urmată de voință",
+            "Ca act reflex: stimulul pornește mecanic o mișcare nevoită",
+            "Ca asociere învățată între durere și mișcarea mâinii"
+          ],
+          "correct": 2,
+          "explain": "Schultz, p. 63: Descartes descrie undulatio reflexa, o mișcare neghidată de vreo voință conștientă: obiectul extern (stimulul) provoacă un răspuns involuntar, fără gândire, ca la figurinele hidraulice. E precursorul psihologiei stimul–răspuns. Calea prin glanda pineală privește mișcarea voluntară, decisă de minte.",
+          "tag": "Corpul-mașină și actul reflex",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 63
+        },
+        {
+          "q": "Un cercetător din secolul al XIX-lea acceptă doar enunțurile despre fapte observabile obiectiv și numește „nonsens” orice explicație prin forțe neobservabile. Ce doctrină urmează?",
+          "opts": [
+            "Pozitivismul lui Auguste Comte",
+            "Materialismul, care explică totul prin materie",
+            "Mentalismul lui George Berkeley",
+            "Mecanicismul lui Galileo și Newton"
+          ],
+          "correct": 0,
+          "explain": "Schultz, pp. 65–66: pozitivismul lui Comte recunoaște doar faptele observabile obiectiv și respinge elementele inferențiale, metafizice; cunoașterea metafizică și teologică devenea „nonsens”. Materialismul explică fenomenele prin proprietățile materiei și energiei, ceea ce nu e același lucru cu a refuza ce nu se observă.",
+          "tag": "Fundamentele noii psihologii",
+          "tip": "curent",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 66
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Un student hotărăște să se îndoiască de tot ce a învățat; constată însă că nu se poate îndoi de faptul că se îndoiește. La ce cunoștință ajunge, în termenii lui Descartes?",
+          "opts": [
+            "La o impresie vie, din care ideile sunt doar reamintiri",
+            "La ideea clară și distinctă a propriei existențe",
+            "La o idee complexă, formată din combinarea ideilor simple",
+            "La un adevăr primit prin credință, înaintea înțelegerii"
+          ],
+          "correct": 1,
+          "explain": "Îndoiala metodologică duce la „Mă îndoiesc, deci cuget; cuget, deci exist”: ideea propriei existențe apare clar și distinct rațiunii, deci e adevărată. Impresiile sunt ale lui Hume, ideile complexe ale lui Locke, iar credința înaintea înțelegerii, a lui Augustin.",
+          "tag": "Îndoiala metodologică",
+          "tip": "principiu",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un filosof spune că un câine oglindește viu lumea creaturilor, pe când omul poate cunoaște universul și îl poate imita, fiind imagine a autorului naturii. Cui îi aparține ierarhia?",
+          "opts": [
+            "Lui Toma, cu sufletele vegetativ, senzitiv și rațional",
+            "Lui Locke, cu discernământul ca notă specifică a omului",
+            "Lui Leibniz, de la sufletele senzitive la spirite",
+            "Lui Descartes, cu animalele socotite simple mecanisme"
+          ],
+          "correct": 2,
+          "explain": "Leibniz ierarhizează sufletele de la cele senzitive la cele raționale (spirite): sufletele animale sunt oglinzi vii ale universului creaturilor, cele raționale, imagini ale divinității, capabile să cunoască universul și să-l imite. Toma și Locke disting tot omul de animal, dar prin alte criterii.",
+          "tag": "Ierarhia sufletelor",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un câine își recunoaște stăpânul, dar își amintește cu întârziere comanda învățată și uită unele dintre ele. Ce ar spune Locke despre memoria animalelor?",
+          "opts": [
+            "Că o au și ele, cu uitarea și încetineala reamintirii",
+            "Că memoria lor e doar o percepție impusă, fără reținerea ideilor",
+            "Că lipsa discernământului le face incapabile să rețină idei",
+            "Că reamintirea lor e o idee a imaginației, dependentă de voință"
+          ],
+          "correct": 0,
+          "explain": "La Locke percepția e comună omului și animalelor, cu grade diferite date de modul de reținere a ideilor-percepții, mai ales de memorie; animalele au memorie, iar defectele ei sunt uitarea și încetineala reamintirii. Discernământul e specific omului, dar nu condiționează memoria.",
+          "tag": "Percepția și memoria",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Doi filosofi discută: primul spune că omul e alcătuit dintr-o substanță cugetătoare și una întinsă; al doilea, că există o singură substanță, iar sufletele sunt moduri ale ei. Cine sunt?",
+          "opts": [
+            "Descartes, apoi Spinoza",
+            "Spinoza, apoi Descartes",
+            "Descartes, apoi Leibniz",
+            "Leibniz, apoi Spinoza"
+          ],
+          "correct": 0,
+          "explain": "Descartes vede omul compus din substanța cugetătoare (neîntinsă) și cea corporală; Spinoza admite o singură substanță, Dumnezeu sau Natura, iar sufletele sunt moduri ale gândirii divine. Leibniz păstrează dualitatea corp–suflet, rezolvată prin ordinea prestabilită.",
+          "tag": "Deus sive natura",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O mașină primește mii de versuri și le recombină după reguli date, scoțând poezii; cineva spune că a devenit poet. Ce ar obiecta Ada Lovelace?",
+          "opts": [
+            "Mașina gândește, dar mai încet decât mintea omenească",
+            "Mașina imită doar mișcările fizice, nu și operațiile minții",
+            "Mașina devine poet doar dacă are o memorie separată",
+            "Mașina face doar ce e programată să facă; nu creează nimic nou"
+          ],
+          "correct": 3,
+          "explain": "Schultz, p. 57: Ada Lovelace a explicat funcționarea mașinii lui Babbage și a fost prima care i-a văzut limita fundamentală: de una singură, mașina nu poate fi la originea a ceva nou; face doar ce e instruită (programată). Spre deosebire de automate, care imitau mișcări, calculatorul lui Babbage imita operațiile minții.",
+          "tag": "Babbage și Ada Lovelace",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 57
+        }
+      ]
+    }
+  ],
+  "harta": {
+    "centru": "Evoluția preocupărilor psihologice în Evul Mediu și Epoca Modernă",
+    "ramuri": [
+      {
+        "titlu": "Evul Mediu: Augustin și Toma d'Aquino",
+        "noduri": [
+          {
+            "t": "Teologia în Evul Mediu",
+            "d": "În Evul Mediu teologia influențează hotărâtor concepțiile despre suflet și viața psihică."
+          },
+          {
+            "t": "Augustin: omul, un suflet cu un corp",
+            "d": "Augustin (354–430), pe linia misticismului neoplatonic: sufletul e spiritual, deci nemuritor, legat temporar de corp (omul e un suflet care se folosește de un corp), doar prin acțiunea neîntreruptă prin care îi dă viață."
+          },
+          {
+            "t": "Senzația la Augustin",
+            "d": "Ce e inferior nu poate acționa asupra a ceva superior: lucrurile afectează organele de simț, iar sufletul, neatins, „notează” această înregistrare și scoate din propria substanță o imagine a obiectului (senzația)."
+          },
+          {
+            "t": "Nisi credideritis, non intelligetis",
+            "d": "„Dacă nu veți crede, nu veți înțelege”: sufletul urmează calea credinței, însoțită de un exercițiu al rațiunii, dar credința primează; adevărul lui Dumnezeu se acceptă prin credință, ca apoi să fie înțeles."
+          },
+          {
+            "t": "Toma: cele trei dimensiuni ale sufletului",
+            "d": "Toma d'Aquino (1225–1274), cel mai de seamă filosof scolastic, unește tradiția aristotelică (De anima) cu teologia creștină.",
+            "liste": [
+              {
+                "t": "Dimensiunile sufletului omenesc",
+                "el": [
+                  {
+                    "t": "Vegetativ",
+                    "d": "legat de hrană"
+                  },
+                  {
+                    "t": "Senzitiv",
+                    "d": "legat de simțuri"
+                  },
+                  {
+                    "t": "Rațional",
+                    "d": "dependent de datele oferite de simțuri"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Sufletul, forma unică a corpului",
+            "d": "Sufletul nu mai e prizonierul trupului (ca la Platon și Augustin), ci „energia care dă viață”; se naște odată cu trupul, dar îi supraviețuiește. Omul e simplu intelect, pe ultima treaptă a creaturilor inteligente; prin intelectul agent se apropie cel mai mult de îngeri."
+          },
+          {
+            "t": "Revelația și rațiunea la Toma",
+            "d": "Pentru aflarea adevărului sufletul are nevoie de credință: doar prin revelație avem acces la adevărurile superioare, dar nici rațiunea, utilizată corect, nu ne înșală."
+          }
+        ]
+      },
+      {
+        "titlu": "Renașterea și spiritul modern",
+        "noduri": [
+          {
+            "t": "Noul profil al omului în Renaștere",
+            "d": "Influența religioasă scade și se conturează un nou profil al personalității umane.",
+            "liste": [
+              {
+                "t": "Accentul cade pe",
+                "el": [
+                  "potențele creative ale omului",
+                  "încrederea sporită în natura umană",
+                  "optimism",
+                  "libertate și demnitate umană"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "De la esență la fenomen",
+            "d": "În perioada modernă, cercetarea renunță la cunoașterea esenței pentru cea a fenomenului: nu mai contează esența imuabilă a omului (ființă rațională), ci manifestările și acțiunile lui.",
+            "liste": [
+              {
+                "t": "Trecerile",
+                "el": [
+                  "de la ce este obiectul la cum este, cum se comportă, cum se manifestă",
+                  "de la contemplație la acțiune",
+                  "de la reflectare la modelare (în artă, știință, filosofie)"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Sufletul vs spiritul",
+            "d": "Se conturează treptat conceptul de suflet, cu aspectele lui subiective, fluctuante, față de rigiditatea obiectivă a spiritului."
+          },
+          {
+            "t": "Raționalismul modern",
+            "d": "Păstrează încrederea în rațiune și în capacitatea ei de a cunoaște: rațiunea e sursa adevărului (Descartes, Spinoza, Leibniz). Empirismul îi va opune simțurile."
+          },
+          {
+            "t": "Începuturile științei moderne",
+            "marcaj": "schultz",
+            "d": "Până în secolul al XVII-lea, cercetarea căuta răspunsuri la Aristotel și în Biblie, sub dogmă și autoritate; acum câștigă teren empirismul: cunoașterea prin observație și experiment. Descartes simbolizează tranziția (Schultz, pp. 58–59).",
+            "liste": [
+              {
+                "t": "Contribuțiile lui Descartes (Schultz, p. 65)",
+                "el": [
+                  "concepția mecanicistă despre corp",
+                  "teoria actului reflex",
+                  "interacțiunea corp–minte",
+                  "localizarea funcțiilor mentale în creier",
+                  "doctrina ideilor înnăscute"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Spiritul mecanicist (secolele XVII–XIX)",
+        "marcaj": "schultz",
+        "noduri": [
+          {
+            "t": "Mecanicismul: Galileo și Newton",
+            "d": "Doctrina că procesele naturale sunt determinate mecanic și se explică prin legile fizicii și chimiei: universul ca o mașină uriașă, forța contextuală a secolului al XVII-lea (pp. 49–50).",
+            "liste": [
+              {
+                "t": "Cum se transmite mișcarea",
+                "el": [
+                  {
+                    "t": "Galileo Galilei",
+                    "d": "materia e făcută din corpuscule (atomi) care se influențează prin contact direct"
+                  },
+                  {
+                    "t": "Isaac Newton",
+                    "d": "prin forțe de atracție și respingere între atomi, nu prin contact efectiv"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Măsurarea și instrumentele",
+            "d": "Observația și experimentul devin semnele științei, însoțite de determinări cantitative: fiecărui fenomen i se atribuie o valoare numerică. Termometrele, barometrele, micrometrele, ceasurile cu pendul fac posibilă măsurarea, inclusiv a intervalelor mici de timp."
+          },
+          {
+            "t": "Universul ca ceasornic",
+            "d": "Ceasul mecanic, „mama tuturor mașinilor”, devine metafora universului: regulat, predictibil, precis, creat și pus în mișcare de Dumnezeu (Boyle, Kepler, Descartes; Wolff: „universul nu se comportă diferit de un ceasornic”), p. 51."
+          },
+          {
+            "t": "Determinism și reducționism",
+            "d": "Metafora ceasului aduce două doctrine care vor caracteriza toate științele, inclusiv noua psihologie (pp. 51–52).",
+            "liste": [
+              {
+                "t": "Doctrinele",
+                "el": [
+                  {
+                    "t": "Determinismul",
+                    "d": "orice act e cauzat de evenimente trecute, deci schimbările pot fi prezise"
+                  },
+                  {
+                    "t": "Reducționismul",
+                    "d": "fenomenele unui nivel se explică prin cele ale altui nivel (ideile complexe prin cele simple)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Automatele",
+            "d": "Figurine mecanice care imitau mișcările omenești și animale (rața mecanică din 1739, flautistul automat). Existaseră și la greci, arabi și chinezi, dar fuseseră uitate. Automatele au întărit ideea că ființele vii sunt un soi de mașini (pp. 52–54)."
+          },
+          {
+            "t": "Oamenii ca mașini",
+            "d": "Ceasurile și automatele au netezit drumul ideii că funcționarea omului ascultă de legi mecanice și poate fi cercetată cu metodele experimentale și cantitative ale fizicii (pp. 54–55).",
+            "liste": [
+              {
+                "t": "Autori",
+                "el": [
+                  {
+                    "t": "Thomas Hobbes",
+                    "d": "inima e un arc, nervii sunt fire, membrele roți"
+                  },
+                  {
+                    "t": "Giovanni Borelli",
+                    "d": "Despre mișcarea animalelor (1680–1681): corpul ca sistem de pârghii acționate de mușchi"
+                  },
+                  {
+                    "t": "Julien de La Mettrie (1748)",
+                    "d": "oamenii sunt mașini dotate cu rațiune, ceasuri care își întorc singure resorturile"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Babbage și Ada Lovelace",
+            "d": "Charles Babbage (1791–1871) a construit „mașina diferențială”, care imita operațiile minții (calcul, memorie pentru rezultate intermediare), și a proiectat „mașina analitică”, cu cartele perforate. Ada Lovelace: mașina face doar ce e programată, nu creează nimic nou (pp. 55–58)."
+          }
+        ]
+      },
+      {
+        "titlu": "René Descartes (1596–1650)",
+        "noduri": [
+          {
+            "t": "Îndoiala metodologică",
+            "d": "Sunt adevărate doar cunoștințele care apar clar și distinct rațiunii, ca ideea propriei existențe, obținută prin îndoiala metodologică: „Mă îndoiesc, deci cuget; cuget, deci exist”."
+          },
+          {
+            "t": "Omul nu e „animal rațional”",
+            "d": "Definiția aristotelico-scolastică numea esența omului, dar nu spunea nimic despre modul în care se comportă omul ca ființă cugetătoare; Descartes o respinge în manieră renascentistă."
+          },
+          {
+            "t": "Cele două substanțe",
+            "d": "Substanța cugetătoare pătrunde ca un lichid subtil sau un gaz în cele mai mici părți ale corpului, fără să fie divizibilă; rețeaua de „spirite”, cu sedii ca creierul și glanda pineală, e sufletul individual.",
+            "liste": [
+              {
+                "t": "Omul e alcătuit din",
+                "el": [
+                  {
+                    "t": "Substanța cugetătoare",
+                    "d": "neîntinsă, indivizibilă; la moarte se retrage din corpul perisabil"
+                  },
+                  {
+                    "t": "Substanța corporală",
+                    "d": "întinsă, perisabilă"
+                  }
+                ]
+              },
+              {
+                "t": "Unitatea lor",
+                "el": [
+                  "res cogitans, „lucrul cugetător”",
+                  "omul definit prin felul în care se comportă: ființă cugetătoare"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Pasiunile sufletului",
+            "d": "Lucrarea descrie exteriorizarea pasiunilor în termeni nepoetici, într-un stil clar comportamentist.",
+            "liste": [
+              {
+                "t": "Cele cinci pasiuni",
+                "el": [
+                  "ura",
+                  "bucuria",
+                  "tristețea",
+                  "dorința",
+                  "iubirea"
+                ]
+              },
+              {
+                "t": "Alături",
+                "el": [
+                  "mirarea, de regulă nesocotită pasiune",
+                  "stilul: termeni nepoetici, „comportamentiști”"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Problema corp–minte",
+            "marcaj": "schultz",
+            "d": "Înainte, mintea era păpușarul care mânuiește corpul (influență aproape unidirecțională). Descartes păstrează esențele distincte, dar face relația una de interacțiune mutuală; mintea are o singură funcție, gândirea, iar celelalte procese țin de corp (pp. 61–62)."
+          },
+          {
+            "t": "Interacțiunea prin glanda pineală",
+            "marcaj": "schultz",
+            "d": "Mintea, o unitate, interacționează cu corpul într-un singur punct din creier: glanda pineală (conarium), singura structură nedivizată și nedublată în emisfere. U3 o numește, alături de creier, printre sediile importante ale sufletului (p. 64).",
+            "liste": [
+              {
+                "t": "Interacțiunea în ambele sensuri",
+                "el": [
+                  {
+                    "t": "Corp → minte",
+                    "d": "spiritele animale impresionează conarium-ul, iar mintea produce senzația (cantitate de mișcare → calitate mentală)"
+                  },
+                  {
+                    "t": "Minte → corp",
+                    "d": "mintea impresionează conarium-ul și schimbă curgerea spiritelor spre mușchi: mișcarea"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Corpul-mașină și actul reflex",
+            "marcaj": "schultz",
+            "d": "Corpul e materie, deci o mașină supusă legilor mecanice. Undulatio reflexa: un stimul extern provoacă o mișcare involuntară, fără gândire; precursor al psihologiei S–R (pp. 62–64).",
+            "liste": [
+              {
+                "t": "Analogiile, după figurinele din grădinile regale",
+                "el": [
+                  "nervii, ca țevile prin care curge apa",
+                  "mușchii și tendoanele, ca pompele și arcurile",
+                  "controlul mușchilor, ca orga: obiectele externe apasă „clapele”"
+                ]
+              },
+              {
+                "t": "Consecințe",
+                "el": [
+                  "comportamentul omului devine predictibil",
+                  "animalele, socotite fără suflet, sunt automate"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Ideile derivate și înnăscute",
+            "marcaj": "schultz",
+            "d": "Ideile derivate provin din aplicarea directă a unui stimul extern (clopotul, copacul); ideile înnăscute își au originea în minte, independent de experiență, deși apar în prezența experiențelor potrivite (pp. 64–65).",
+            "liste": [
+              {
+                "t": "Idei înnăscute",
+                "el": [
+                  "Dumnezeu",
+                  "sinele",
+                  "perfecțiunea",
+                  "infinitatea"
+                ]
+              },
+              {
+                "t": "Ce a pornit de aici",
+                "el": [
+                  "teoria nativistă a percepției și influența asupra gestaltismului",
+                  "opoziția empiriștilor: Locke, apoi Helmholtz și Wundt"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Spinoza și Leibniz",
+        "noduri": [
+          {
+            "t": "Deus sive natura",
+            "d": "Baruch Spinoza (1632–1677): o singură substanță, Dumnezeu sau Natura (concepție imanentistă); sufletele omenești sunt doar moduri ale gândirii divine."
+          },
+          {
+            "t": "Afectele în Etica",
+            "d": "În Etica (părțile a treia și a patra) Spinoza tratează afectele (pasiunile), căutând să arate că prin rațiune omul se eliberează de ele și să-l facă conștient de pericolul pasiunilor care încearcă să-l robească; îl interesează dependența lor de corp și de suflet.",
+            "liste": [
+              {
+                "t": "Afecte discutate",
+                "el": [
+                  "mânia, răzbunarea, cruzimea",
+                  "iubirea, speranța, mila"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Leibniz: ordinea prestabilită",
+            "d": "G.W. Leibniz (1646–1716), cunoscut pentru ordinea prestabilită, din care decurge că lumea noastră e cea mai bună dintre lumile posibile. Dualitatea carteziană corp–suflet primește o soluție de compromis.",
+            "liste": [
+              {
+                "t": "Soluția de compromis",
+                "el": [
+                  {
+                    "t": "Sufletul",
+                    "d": "își urmează legile ca și cum n-ar exista corpuri"
+                  },
+                  {
+                    "t": "Corpul",
+                    "d": "își urmează legile ca și cum n-ar exista suflete"
+                  },
+                  {
+                    "t": "Întâlnirea",
+                    "d": "prin ordinea prestabilită de Dumnezeu"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Sufletul, corpul și nemurirea",
+            "d": "Leibniz nu admite suflete separate de corp (doar Dumnezeu e cu totul independent de corp) și nici metempsihoza; susține nemurirea sufletului și, „în mod straniu”, a corpului, prin resturile lui organice."
+          },
+          {
+            "t": "Ierarhia sufletelor",
+            "d": "De la sufletele senzitive la cele raționale (spirite), de la animale la oameni.",
+            "liste": [
+              {
+                "t": "Treptele",
+                "el": [
+                  {
+                    "t": "Sufletele animale",
+                    "d": "oglinzi vii sau imagini ale universului creaturilor"
+                  },
+                  {
+                    "t": "Sufletele raționale",
+                    "d": "imagini ale divinității; pot cunoaște universul și îl pot imita"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Empirismul: John Locke (1632–1704)",
+        "noduri": [
+          {
+            "t": "Empirismul vs raționalismul",
+            "d": "Pentru empirism, spre deosebire de raționalism, sursa adevărului sunt simțurile. Schultz (p. 67): mintea se dezvoltă prin acumularea progresivă de experiențe senzoriale, opusul nativismului lui Descartes."
+          },
+          {
+            "t": "Fundamentele noii psihologii",
+            "marcaj": "schultz",
+            "d": "Pe la mijlocul secolului al XIX-lea, trei poziții antimetafizice devin fundamentele noii științe; rolul principal îl are empirismul (pp. 65–67).",
+            "liste": [
+              {
+                "t": "Cele trei fundamente",
+                "el": [
+                  {
+                    "t": "Pozitivismul (Comte)",
+                    "d": "doar fapte observabile obiectiv; metafizica și teologia sunt „nonsens”"
+                  },
+                  {
+                    "t": "Materialismul",
+                    "d": "totul, inclusiv conștiința, se explică prin proprietățile materiei și energiei"
+                  },
+                  {
+                    "t": "Empirismul",
+                    "d": "orice cunoaștere provine din experiența senzorială"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Tabula rasa",
+            "d": "Combătând ideile înnăscute, Locke vede mintea la naștere ca o tabula rasa, o foaie albă pe care se aștern datele experienței, prin simțuri.",
+            "liste": [
+              {
+                "t": "Schultz, pp. 67–68",
+                "marcaj": "schultz",
+                "el": [
+                  "ideea apăruse la Aristotel",
+                  "ideile care par înnăscute (Dumnezeu) au fost învățate în copilărie și nu ne mai amintim când",
+                  "Eseu despre intelectul omenesc (1690): începutul formal al empirismului britanic"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Senzația și reflecția",
+            "d": "Două surse ale ideilor: senzația, legătura simțurilor cu obiectele sensibile, și reflecția, legătura cu procesele propriei minți. Schultz (p. 68): impresiile senzoriale preced reflecția, deci sursa ultimă rămâne experiența sensibilă."
+          },
+          {
+            "t": "Percepția și memoria",
+            "d": "Percepția nu cere o activitate specială a gândirii, ne e impusă, dar cere un grad de atenție: altfel un sunet rămâne imperceptibil. E comună omului și animalelor, nu și plantelor; gradele ei depind de reținerea ideilor-percepții, mai ales de memorie, pe care o au și animalele.",
+            "liste": [
+              {
+                "t": "Defectele memoriei",
+                "el": [
+                  "uitarea",
+                  "încetineala reamintirii"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Discernământul și ideile complexe",
+            "d": "Nota specifică a omului e discernământul, capacitatea de a distinge între idei; alături de comparare și combinare, e o operație a minții. Prin cuvinte, ideile simple pot fi numite și comunicate, iar abstractizarea le desprinde de împrejurările de loc și timp.",
+            "liste": [
+              {
+                "t": "Cum se obțin ideile complexe din cele simple (cald, rece…)",
+                "el": [
+                  "combinarea mai multor idei într-una singură",
+                  "alăturarea a două idei și perceperea lor simultană",
+                  "separarea ideilor de celelalte care le însoțesc"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Asocierea, o chimie mentală",
+            "marcaj": "schultz",
+            "d": "Ideile simple, receptate pasiv, sunt elementare; ideile complexe se pot analiza în idei simple. Ideile simple sunt „atomii mentali”, analogi atomilor lui Galileo și Newton; legarea lor în idei complexe (asocierea, azi „învățare”) face din minte o mașină, ca și corpul (p. 70)."
+          },
+          {
+            "t": "Calitățile primare și secundare",
+            "marcaj": "schultz",
+            "d": "Calitățile primare (mărimea, forma) există în obiect, perceput sau nu; cele secundare (culoarea, mirosul, gustul, căldura) există în percepția noastră. Experimentul cu trei vase: apa călduță pare caldă unei mâini, rece celeilalte. Distincția apăruse la Galilei și Descartes (pp. 70–72)."
+          }
+        ]
+      },
+      {
+        "titlu": "Berkeley și Hume",
+        "noduri": [
+          {
+            "t": "Esse est percipi",
+            "d": "George Berkeley (1685–1735 în U3), continuator al lui Locke fără a-i fi adept: ideile sunt reprezentări întipărite în simțuri prin senzații și percepții (lumină și culori prin văz; tare, moale, cald, rece prin pipăit). Tot ce este constă în a fi perceput: a fi înseamnă a fi perceput."
+          },
+          {
+            "t": "Ideile simțurilor și ale imaginației",
+            "d": "Ideile simțurilor sunt mai intense și mai clare, atât de vii încât par provocate de ceva exterior; nepercepute de nimeni, sunt ca inexistente. Ideile imaginației depind de voința noastră și se numesc „himere”, nu „lucruri reale”."
+          },
+          {
+            "t": "Mentalismul",
+            "marcaj": "schultz",
+            "d": "Nu există calități primare, doar secundare: orice cunoaștere depinde de cel care percepe. Percepția e singura realitate sigură; nu putem cunoaște natura fizică a obiectelor. Stabilitatea lor e garantată de Dumnezeu, care le percepe permanent (pp. 72–73)."
+          },
+          {
+            "t": "Asocierea senzațiilor",
+            "marcaj": "schultz",
+            "d": "Un obiect e o acumulare de senzații resimțite împreună, asociate din obișnuință: trăsura auzită, văzută și atinsă e o idee complexă construită din „cărămizi” simple (Teoria vederii, 1709), p. 73."
+          },
+          {
+            "t": "Percepția profunzimii",
+            "marcaj": "schultz",
+            "d": "Retina are două dimensiuni; profunzimea se învață, asociind impresiile vizuale cu senzațiile din ochi (acomodare, convergența pupilelor) și cu mișcările spre obiecte. Anticipează explicația modernă (p. 74)."
+          },
+          {
+            "t": "Hume: impresii și idei",
+            "d": "David Hume (1711–1776) reia distincția lui Berkeley: ideile simțurilor devin impresii (percepții, senzații), cele ale imaginației, gânduri sau idei, adică reamintiri ale impresiilor, mai puțin vii. Nicio idee nu ajunge în minte decât prin senzații, ca la Locke."
+          },
+          {
+            "t": "Legile asocierii la Hume",
+            "d": "Conexiunile dintre idei se realizează după trei principii.",
+            "liste": [
+              {
+                "t": "Principiile",
+                "el": [
+                  "asemănarea",
+                  "contiguitatea în spațiu și timp",
+                  "cauza și efectul"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Lumea externă, de necunoscut",
+            "marcaj": "schultz",
+            "d": "Hume preia compunerea ideilor de la Locke și duce mai departe ideea lui Berkeley, fără Dumnezeu: dacă toată cunoașterea lumii externe e mediată de idei, nu putem ști dacă există o lume reală în afara minții (p. 74)."
+          }
+        ]
+      },
+      {
+        "titlu": "Kant: împăcarea gândirii cu experiența",
+        "noduri": [
+          {
+            "t": "Sfârșitul disputei moderne",
+            "d": "Disputa asupra surselor cunoașterii se încheie cu Immanuel Kant (1724–1804), care concepe o „împăcare” între gândire și experiență, între a priori și a posteriori; legătura directă dintre cunoaștere și obiectele ei e intuiția."
+          },
+          {
+            "t": "Intuiția și sensibilitatea",
+            "d": "Pentru o intuiție trebuie să ne fie dat un obiect care să ne afecteze simțirea; prin sensibilitate ne sunt date obiectele și ea ne produce intuiții.",
+            "liste": [
+              {
+                "t": "Termenii",
+                "el": [
+                  {
+                    "t": "Sensibilitatea",
+                    "d": "capacitatea de a primi reprezentări prin felul în care obiectele ne afectează"
+                  },
+                  {
+                    "t": "Senzația",
+                    "d": "efectul unui obiect asupra sensibilității"
+                  },
+                  {
+                    "t": "Intuiția empirică",
+                    "d": "intuiția referitoare la o senzație"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Fenomenul: materie și formă",
+            "d": "Obiectul nedeterminat al intuiției empirice e fenomenul, compus, în manieră aristotelică, din materie și formă.",
+            "liste": [
+              {
+                "t": "Componentele fenomenului",
+                "el": [
+                  {
+                    "t": "Materia",
+                    "d": "corespunde senzației; dată a posteriori"
+                  },
+                  {
+                    "t": "Forma",
+                    "d": "modul de organizare a diversității senzoriale; dată a priori"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Spațiul și timpul",
+            "d": "Ordonarea senzațiilor trebuie să le preceadă: ca să înregistrăm senzațiile unui obiect, avem nevoie de formele pure a priori ale sensibilității, spațiul și timpul."
+          },
+          {
+            "t": "Intelectul și conceptele a priori",
+            "d": "Intelectul ordonează datele primite prin sensibilitate după conceptele sale a priori. Kant marchează, în U4, și trecerea științei spre fenomenele lumii observabile."
+          }
+        ],
+        "tabel": {
+          "cap": [
+            "Gânditor",
+            "Sursa cunoașterii",
+            "Ideea-cheie"
+          ],
+          "randuri": [
+            [
+              "Descartes",
+              "rațiunea (clar și distinct)",
+              "două substanțe; idei înnăscute"
+            ],
+            [
+              "Spinoza",
+              "rațiunea",
+              "o singură substanță, Deus sive natura"
+            ],
+            [
+              "Leibniz",
+              "rațiunea",
+              "ordinea prestabilită; ierarhia sufletelor"
+            ],
+            [
+              "Locke",
+              "experiența: senzație și reflecție",
+              "tabula rasa; idei simple și complexe"
+            ],
+            [
+              "Berkeley",
+              "percepția",
+              "esse est percipi; idei ale simțurilor vs ale imaginației"
+            ],
+            [
+              "Hume",
+              "impresiile",
+              "ideile = reamintiri; asemănare, contiguitate, cauzalitate"
+            ],
+            [
+              "Kant",
+              "experiența ordonată a priori",
+              "spațiul și timpul; concepte a priori ale intelectului"
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

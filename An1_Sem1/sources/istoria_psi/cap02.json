@@ -1,0 +1,1041 @@
+{
+  "schema": "quiz-capitol-v3",
+  "capitol": 2,
+  "titlu": "Elemente de psihologie în filosofia greacă",
+  "sursa": "Manualul, U2, pp. 17–24",
+  "runde": [
+    {
+      "id": "1",
+      "eticheta": "Runda 1 · Bază",
+      "titlu": "Runda 1 — Concepte de bază",
+      "desc": "Teorie: ce era sufletul pentru fiecare filosof grec, în întrebări directe.",
+      "intrebari": [
+        {
+          "q": "De ce era sufletul nemuritor pentru Thales?",
+          "opts": [
+            "Pentru că e făcut din apă, substanța din care provin toate",
+            "Pentru că e o parte din sufletul universal al lumii",
+            "Pentru că mișcarea, al cărei principiu este, e eternă",
+            "Pentru că e de felul formelor eterne, surse ale adevărului"
+          ],
+          "correct": 2,
+          "explain": "La Thales sufletul e principiul oricărei mișcări (ce e însuflețit se mișcă); mișcarea e eternă, deci și sufletul care o determină e nemuritor. Apa e substanța lumii, dar nu temeiul nemuririi; sufletul ca parte a celui universal e ideea lui Pitagora, iar înrudirea cu formele eterne, a lui Platon.",
+          "tag": "Thales: sufletul, principiu al mișcării",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce înseamnă moartea omului pentru Anaximenes?",
+          "opts": [
+            "Stingerea focului din inimă",
+            "Transformarea sufletului în aer",
+            "Ieșirea atomilor prin ultima suflare",
+            "Întoarcerea sufletului în apeiron"
+          ],
+          "correct": 1,
+          "explain": "Pentru Anaximenes aerul e substanța lumii, iar sufletul e suflare; moartea înseamnă transformarea sufletului în aer. Focul din inimă e al lui Heraclit, ultima suflare cu atomi sferici e a lui Democrit, iar apeironul, al lui Anaximandru.",
+          "tag": "Anaximenes: sufletul ca aer",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce era sufletul pentru Anaximandru?",
+          "opts": [
+            "Transformarea elementelor unele în altele",
+            "Un număr care determină mișcarea corpului",
+            "Un foc mai mult sau mai puțin puternic",
+            "O substanță alcătuită din atomi sferici"
+          ],
+          "correct": 0,
+          "explain": "Principiul lumii e apeironul (infinitul), care separă caldul de rece și diferențiază aerul, apa, pământul; sufletul e chiar această transformare a elementelor unele în altele, iar omul e un amestec de pământ, aer și apă. Numărul e al lui Pitagora, focul al lui Heraclit, atomii sferici ai lui Democrit.",
+          "tag": "Anaximandru: apeironul",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce idee despre suflet ar fi preluat Pitagora din concepțiile orientale?",
+          "opts": [
+            "Localizarea sufletului în inimă și în plămâni",
+            "Trecerea sufletului dintr-un regn în altul",
+            "Corespondența numerică dintre corpurile cerești",
+            "Împărțirea omului în rațiune și sensibilitate"
+          ],
+          "correct": 1,
+          "explain": "Metempsihoza, trecerea sufletului individualizat de la un regn la altul, l-ar lega pe Pitagora de concepțiile orientale despre transmigrație (ca la vechii indieni, din Tema 1 (Istoria psihologiei și începuturile cunoașterii psihologice)). Corespondența numerică dintre astre e ideea lui proprie, iar rațiunea și sensibilitatea țin de omul ca zoon logicon.",
+          "tag": "Metempsihoza",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce înseamnă, la Pitagora, un corp mai însuflețit?",
+          "opts": [
+            "Un corp în care numărul sufletului domină",
+            "Un corp în care arde un foc mai puternic",
+            "Un corp cu mai mulți atomi sferici în mișcare",
+            "Un corp străbătut mai intens de nous"
+          ],
+          "correct": 0,
+          "explain": "Sufletul e un număr, iar proporția dintre numerele trupului și ale sufletului variază după stare: un corp mai însuflețit e unul în care domină sufletul. Focul mai puternic e ideea lui Heraclit, atomii sferici ai lui Democrit, iar nous-ul al lui Anaxagoras.",
+          "tag": "Pitagora: sufletul ca număr",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce face posibilă, la Heraclit, comunicarea sufletului individual cu cel universal?",
+          "opts": [
+            "Respirația, prin care aerul intră și iese din univers",
+            "Armonia numerelor sufletului cu cele ale universului",
+            "Pneuma care pune în mișcare cunoașterea adevărată",
+            "Bivalența logosului, prin focul care răzbate prin toate"
+          ],
+          "correct": 3,
+          "explain": "Heraclit vorbește de un logos universal și unul uman; această bivalență permite comunicarea sufletului individual cu cel universal prin focul care răzbate prin orice. Respirația universului e ideea lui Anaximenes, armonia numerelor a lui Pitagora, iar sufletul ca pneuma a eleaților.",
+          "tag": "Heraclit: focul și logosul",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce problemă au pus eleații pentru prima dată?",
+          "opts": [
+            "Cum se transformă elementele unele în altele",
+            "Unde se află sediul sufletului în corp",
+            "Cum trece sufletul dintr-un regn în altul",
+            "Ce e gândirea, față de sensibilitate"
+          ],
+          "correct": 3,
+          "explain": "Eleații pun pentru prima dată problema gândirii ca atare, deosebită de sensibilitate, pe care o socotesc neautentică. Transformarea elementelor e tema lui Anaximandru, iar trecerea dintr-un regn în altul, metempsihoza pitagoreică.",
+          "tag": "Eleații: gândirea și sensibilitatea",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "De ce sunt senzațiile forme imperfecte de cunoaștere, pentru Anaxagoras?",
+          "opts": [
+            "Nu pot distinge particulele care compun corpurile",
+            "Ne arată în mișcare un univers care e de fapt încremenit",
+            "Ne arată doar umbrele unor idei eterne",
+            "Provin din emanații slabe ale corpurilor"
+          ],
+          "correct": 0,
+          "explain": "Pentru Anaxagoras, corpurile sunt alcătuite din părți asemănătoare (homeomerii), pe care simțurile nu le pot distinge; rațiunea dă adevărata structură a corpurilor. Universul încremenit e teza eleaților, umbrele ideilor sunt ale lui Platon, iar emanațiile, mecanismul percepției la Democrit.",
+          "tag": "Anaxagoras: nous și senzațiile",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce era sufletul pentru Empedocle?",
+          "opts": [
+            "Principiul mișcării întregului univers, de natură numerică",
+            "Substanța din care provin toate prin evaporare și îngheț",
+            "Forma inerentă fiecărui individ, legată de trupul său",
+            "Principiul mișcării substanțelor din interiorul corpurilor"
+          ],
+          "correct": 3,
+          "explain": "La Empedocle totul e însuflețit, chiar dacă viața nu se vede; sufletul e doar principiul mișcării substanțelor corporale din interiorul corpurilor. Mișcarea numerică a universului ține de Pitagora, apa care se evaporă sau îngheață de Thales, forma inerentă trupului de Aristotel.",
+          "tag": "Empedocle: viața ascunsă",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "De ce sufletul nu mai poate fi socotit nemuritor, la Democrit?",
+          "opts": [
+            "Se stinge odată cu focul vieții din inimă",
+            "E alcătuit din atomi, material ca orice substanță",
+            "E o umbră care coboară în lumea de dedesubt",
+            "Se întoarce în apeironul fără margini"
+          ],
+          "correct": 1,
+          "explain": "Democrit socotea sufletul alcătuit din atomi sferici, mobili, de aceeași factură ca orice substanță; având o alcătuire materială ca și corpul, nu mai poate fi nemuritor. Focul din inimă e al lui Heraclit, umbra din lumea subterană ține de credințele grecilor, iar apeironul de Anaximandru.",
+          "tag": "Democrit: sufletul din atomi sferici",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Prin ce se deosebea interesul lui Socrate pentru gândire de cel al filosofilor dinaintea lui?",
+          "opts": [
+            "Îl interesa natura exterioară mai mult decât sufletul omului",
+            "Îl interesa sediul fizic al gândirii în organele corpului",
+            "Îl interesa gândirea însăși și elementele ei, nu doar conținutul",
+            "Îl interesa armonia numerică dintre gânduri și univers"
+          ],
+          "correct": 2,
+          "explain": "Filosofii dinainte erau interesați de ceea ce gândeau (conținutul), nu de gândire; Socrate studiază gândirea și elementele ei: gânduri, noțiuni, concepte. Tot el susține că sufletul e mai important decât natura, opusul primului distractor.",
+          "tag": "Socrate: gândirea și noțiunile",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Prin ce procese psihice se obțin noțiunile în maieutica lui Socrate?",
+          "opts": [
+            "Prin percepție și imaginație",
+            "Prin generalizare și abstractizare",
+            "Prin intuiția directă a esențelor",
+            "Prin asociere și memorare"
+          ],
+          "correct": 1,
+          "explain": "Socrate căuta multe exemple ca să arate că o noțiune nu e valabilă doar într-un caz (generalizare), apoi o desprindea de cazurile particulare (abstractizare). Intuiția directă a esențelor e ultima operație a gândirii la Aristotel.",
+          "tag": "Noțiunile: generalizare și abstractizare",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce corespondență stabilea Platon între funcțiile sufletului și sediile lor?",
+          "opts": [
+            "Gândirea în cap, simțirea în piept, nevoile în abdomen",
+            "Gândirea în inimă, simțirea în cap, nevoile în abdomen",
+            "Gândirea în cap, simțirea în abdomen, nevoile în piept",
+            "Gândirea în piept, simțirea în cap, nevoile în abdomen"
+          ],
+          "correct": 0,
+          "explain": "Platon reia localizări cu veche tradiție: capul e sediul gândirii, pieptul al simțirii, partea de sus a abdomenului al nevoilor.",
+          "tag": "Platon: sediile funcțiilor",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Care regiune a sufletului e proprie doar animalelor, la Aristotel?",
+          "opts": [
+            "Regiunea vegetativă",
+            "Regiunea rațională",
+            "Regiunea senzorială",
+            "Regiunea apetitivă"
+          ],
+          "correct": 2,
+          "explain": "Regiunea vegetativă e comună plantelor și animalelor, cea senzorială e proprie animalelor, iar cea rațională, omului. „Apetitul” e una dintre funcțiile sufletului la Platon, nu o regiune aristotelică.",
+          "tag": "Regiunile sufletului",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Care e ultima operație a gândirii în drumul de la senzație la formele pure, la Aristotel?",
+          "opts": [
+            "Extragerea ideilor inteligibile din imagini",
+            "Prelucrarea materialului sensibil de imaginație",
+            "Intuiția directă a esențelor inteligibile",
+            "Reamintirea ideilor contemplate înainte de naștere"
+          ],
+          "correct": 2,
+          "explain": "Ordinea e: imaginația prelucrează materialul sensibil și degajă calitățile generale; din aceste imagini se extrag ideile inteligibile; ultima operație e intuiția directă a esențelor, a formelor inteligibile. Reamintirea ideilor e reminiscența platoniciană.",
+          "tag": "De la senzație la formele pure",
+          "tip": "concept",
+          "noutate": "nou"
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Care dintre teze aparține eleaților?",
+          "opts": [
+            "A gândi înseamnă același lucru cu a fi",
+            "Totul curge, iar stabilitatea e o părere",
+            "Totul e alcătuit din numere în armonie",
+            "Totul e alcătuit din părți asemănătoare"
+          ],
+          "correct": 0,
+          "explain": "Eleații rețin trei teze: a gândi înseamnă a fi; a simți înseamnă doar a părea că ești; a fi e deosebit de a exista. „Totul curge” e panta rei al lui Heraclit, numerele țin de Pitagora, iar părțile asemănătoare (homeomeriile), de Anaxagoras.",
+          "tag": "Eleații: gândirea și sensibilitatea",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce rol are nous-ul în filosofia lui Anaxagoras?",
+          "opts": [
+            "Cauza primă a mișcării, principiu al cunoașterii senzoriale și raționale",
+            "Substanța de bază din care se formează toate corpurile lumii",
+            "Partea rațională a sufletului, pe care o are doar omul",
+            "Numărul care asigură armonia corpurilor cerești"
+          ],
+          "correct": 0,
+          "explain": "Nous-ul (gândire, spirit) e sufletul universal, cauza primă a mișcării și transformării; pătrunde totul și e atât principiul cunoașterii senzoriale, cât și al celei raționale. Substanța corpurilor sunt părțile asemănătoare, nu nous-ul; partea rațională proprie omului e tema lui Socrate și Aristotel.",
+          "tag": "Anaxagoras: nous și senzațiile",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Cum explica Democrit perceperea lucrurilor?",
+          "opts": [
+            "Prin reamintirea ideilor pe care sufletul le-a contemplat cândva",
+            "Prin nous-ul care pătrunde corpurile și le cunoaște structura",
+            "Prin focul care răzbate prin toate și leagă sufletele",
+            "Prin confruntarea emanațiilor dinspre simțuri și dinspre corpuri"
+          ],
+          "correct": 3,
+          "explain": "Activitatea sufletului determină emanațiile organelor de simț; perceperea apare din confruntarea a două tipuri de emanații: de la simțuri spre corpurile exterioare și invers. Reamintirea e ideea lui Platon, nous-ul a lui Anaxagoras, focul a lui Heraclit.",
+          "tag": "Democrit: percepția prin emanații",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce loc i se dă lucrării De anima a lui Aristotel în istoria psihologiei?",
+          "opts": [
+            "E prima culegere de dialoguri despre suflet",
+            "Poate fi socotită primul tratat de psihologie",
+            "Reunește nouă mici tratate despre natură",
+            "E prima expunere a teoriei despre reminiscență"
+          ],
+          "correct": 1,
+          "explain": "De anima e considerată primul tratat de psihologie din istorie: leagă cercetarea psihologică de cea fiziologică și biologică. Cele nouă mici tratate formează Parva naturalia, tot a lui Aristotel; dialogurile și teoria reminiscenței sunt ale lui Platon.",
+          "tag": "Liceul, De anima, Parva naturalia",
+          "tip": "istoric",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "Ce funcții au cele două intelecte, la Aristotel?",
+          "opts": [
+            "Activul are funcția materiei, pasivul funcția formei",
+            "Activul gândește ideile, pasivul primește senzațiile",
+            "Activul are funcția formei, pasivul funcția materiei",
+            "Activul ține de rațiune, iar pasivul de voință"
+          ],
+          "correct": 2,
+          "explain": "Aristotel vorbește de un intelect dedublat: intelectul activ are funcția formei, cel pasiv funcția materiei. Varianta cu ideile și senzațiile pare firească, dar amestecă intelectul cu sensibilitatea; voința e o funcție a sufletului la Platon.",
+          "tag": "Intelectul activ și pasiv",
+          "tip": "concept",
+          "noutate": "nou"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "eticheta": "Runda 2 · Aplicații",
+      "titlu": "Runda 2 — Scenarii și raționament",
+      "desc": "Situații: recunoști filosoful sau ideea din cazul descris și deosebești poziții vecine.",
+      "intrebari": [
+        {
+          "q": "Un filosof din Milet observă că apa se evaporă în aer, iar înghețată și amestecată cu alte substanțe devine pământ; deduce că tot ce se transformă e însuflețit. Al cui raționament îl reface?",
+          "opts": [
+            "Al lui Anaximenes",
+            "Al lui Anaximandru",
+            "Al lui Empedocle",
+            "Al lui Thales"
+          ],
+          "correct": 3,
+          "explain": "Thales socotea apa substanța din care provin toate, prin evaporare (aer) și prin îngheț și amestec (pământ), transformări datorate unei însuflețiri. Anaximenes punea aerul la bază, Anaximandru apeironul, iar Empedocle vorbea de mișcarea substanțelor din interiorul corpurilor.",
+          "tag": "Thales: sufletul, principiu al mișcării",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un elev scrie la seminar: „Pentru Anaximenes, Universul nu poate respira, fiindcă e infinit și în afara lui nu există altceva.” Ce greșește elevul?",
+          "opts": [
+            "Confundă aerul lui Anaximenes cu apa lui Thales",
+            "Îi atribuie lui Anaximenes obiecția adversarilor săi",
+            "Îi atribuie lui Anaximenes teza eleaților despre mișcare",
+            "Confundă respirația universului cu focul lui Heraclit"
+          ],
+          "correct": 1,
+          "explain": "Tocmai adversarii lui Anaximenes, care socoteau Universul infinit, spuneau că nu respiră, nefiind nimic în afara lui. Pentru Anaximenes, Universul e înconjurat de aer, care intră și iese din el permanent: Universul respiră.",
+          "tag": "Anaximenes: sufletul ca aer",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un muzician antic crede că sănătatea omului vine din proporția potrivită dintre numerele sufletului și ale trupului, la fel cum acordajul corect face o liră să sune armonios. Ce concepție aplică?",
+          "opts": [
+            "Sufletul ca număr și proporție, după modelul armoniei universale",
+            "Sufletul ca foc care se aprinde și se stinge după măsură",
+            "Sufletul ca formă inerentă fiecărui individ, inseparabilă de trupul său",
+            "Sufletul ca transformare a elementelor unele în altele"
+          ],
+          "correct": 0,
+          "explain": "Pentru Pitagora sufletul e un număr care, împreună cu numerele părților corpului, realizează o armonie analogă celei universale (sunetele corpurilor cerești, scara muzicală). Focul după măsură e al lui Heraclit, forma inerentă trupului a lui Aristotel, transformarea elementelor a lui Anaximandru.",
+          "tag": "Pitagora: sufletul ca număr",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Doi filosofi privesc același râu. Primul spune că apa e mereu alta și că stabilitatea lucrurilor e doar o părere; al doilea, că simțurile ne arată mișcare acolo unde totul e încremenit. Ce poziții exprimă cei doi?",
+          "opts": [
+            "Eleații, respectiv Heraclit",
+            "Thales, respectiv Anaxagoras",
+            "Heraclit, respectiv eleații",
+            "Heraclit, respectiv Democrit"
+          ],
+          "correct": 2,
+          "explain": "Heraclit: totul curge (panta rei), nimic nu e stabil, ce vedem e o iluzie. Eleații: simțurile ne înfățișează lucrurile în mișcare, când de fapt totul e încremenit, iar mișcarea e iluzorie. Ambele poziții neagă încrederea în simțuri, dar în sensuri opuse, de unde tentația inversării.",
+          "tag": "Eleații: gândirea și sensibilitatea",
+          "tip": "autor",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Într-o cameră întunecată, cineva vede deodată firele de praf din aer, când o rază de soare trece prin geam. Cum ar privi Anaxagoras faptul că, de obicei, nu le vedem?",
+          "opts": [
+            "Ca pe o dovadă că lumea simțurilor e doar o umbră a lumii ideilor",
+            "Ca pe o limită firească, chiar utilă, a simțurilor, compensată de rațiune",
+            "Ca pe un efect al emanațiilor prea slabe venite dinspre corpurile mici",
+            "Ca pe o dovadă că mișcarea particulelor e iluzorie, ca mișcarea în general"
+          ],
+          "correct": 1,
+          "explain": "Anaxagoras: senzațiile sunt imperfecte, pentru că nu disting particulele care compun corpurile, dar e un avantaj că nu vedem și nu auzim totul; percepția are limite calitative și cantitative, iar rațiunea dă adevărata structură a corpurilor. Umbrele ideilor țin de Platon, emanațiile de Democrit, mișcarea iluzorie de eleați.",
+          "tag": "Anaxagoras: nous și senzațiile",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un medic din Abdera observă că, atunci când un bolnav moare într-o încăpere răcoroasă, ultima lui suflare caldă se destramă în aer. Ce concluzie trăgea Democrit despre suflet?",
+          "opts": [
+            "Sufletul se transformă în aer și se unește cu sufletul lumii",
+            "Sufletul e material, deci piere odată cu trupul",
+            "Sufletul pleacă spre lumea umbrelor, de unde nu se întoarce",
+            "Sufletul trece în alt trup, după faptele din viața de acum"
+          ],
+          "correct": 1,
+          "explain": "Pentru Democrit sufletul, alcătuit din atomi, are o alcătuire materială ca și corpul, deci nu e nemuritor; la moarte e eliminat prin exitus, ultima suflare, care se destramă în aerul rece. Transformarea în aer e ideea lui Anaximenes; lumea umbrelor și transmigrarea țin de credințele din Tema 1 (Istoria psihologiei și începuturile cunoașterii psihologice).",
+          "tag": "Democrit: sufletul din atomi sferici",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un student îl întreabă pe Democrit în ce organ își are sufletul sediul, de vreme ce își poate mișca și degetele, și pleoapele, și limba. Ce i-ar răspunde Democrit?",
+          "opts": [
+            "În inimă, de unde focul vieții pornește prin trup",
+            "În creier, de unde pornesc nervii spre organe",
+            "În cap, piept și abdomen, după fiecare funcție",
+            "Nu are un sediu anume; e răspândit în tot trupul"
+          ],
+          "correct": 3,
+          "explain": "Democrit socotea sufletul difuz, fără localizare precisă, pentru că pune în mișcare orice parte a corpului. Inima ca sediu al focului e ideea lui Heraclit, creierul cu nervi ține de vechii indieni (Tema 1 (Istoria psihologiei și începuturile cunoașterii psihologice)), iar localizarea pe cap, piept și abdomen e a lui Platon.",
+          "tag": "Democrit: sufletul difuz",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Socrate îi pune unui sclav fără școală întrebări bine alese, până când acesta ajunge singur la un adevăr de geometrie. Cum explică Socrate și Platon reușita sclavului?",
+          "opts": [
+            "Sclavul generalizează din exemplele pe care le-a întâlnit în viața de acum",
+            "Sclavul își amintește ce sufletul învățase într-o viață anterioară",
+            "Sclavul primește noțiunile gata formate de la filosof",
+            "Sclavul compară emanațiile simțurilor cu cele ale figurilor"
+          ],
+          "correct": 1,
+          "explain": "Prin maieutică, filosoful nu produce noțiunile, ci îl ajută pe celălalt să le scoată la iveală; explicația e că sufletele ar mai fi trăit și învățat cândva (teorie dezvoltată de Platon), iar persoana își amintește. Generalizarea e procesul prin care se obțin noțiunile, dar nu explică de ce sclavul știe fără să fi învățat.",
+          "tag": "Maieutica",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un profesor vrea ca elevii să ajungă la noțiunea de prietenie: le cere zece cazuri din viața lor, caută ce au toate în comun și lasă deoparte detaliile fiecăruia. Ce procedee socratice aplică?",
+          "opts": [
+            "Generalizarea prin exemple, apoi abstractizarea",
+            "Reamintirea ideilor contemplate înainte de naștere",
+            "Intuiția directă a esenței, fără vreun exemplu",
+            "Prelucrarea imaginilor de către intelectul pasiv"
+          ],
+          "correct": 0,
+          "explain": "Socrate căuta multe exemple (Ahile, Ulise, Agamemnon pentru „curajos”) ca să arate că noțiunea nu e valabilă doar într-un caz, apoi o abstractiza. Reamintirea e explicația platoniciană a descoperirii, iar intuiția esențelor și intelectul pasiv țin de Aristotel.",
+          "tag": "Noțiunile: generalizare și abstractizare",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Într-o cetate imaginară, conducătorii sunt filosofi, apărarea e încredințată militarilor, iar agricultorii, meșteșugarii și negustorii asigură nevoile trupului. Ce idee a lui Platon ilustrează această organizare?",
+          "opts": [
+            "Transpunerea funcțiilor sufletului în funcții sociale",
+            "Împărțirea sufletului în regiuni vegetativă, senzorială, rațională",
+            "Aplicarea ordinii numerice a universului la viața cetății",
+            "Îndemnul „Cunoaște-te pe tine însuți”, aplicat conducătorilor"
+          ],
+          "correct": 0,
+          "explain": "Platon voia cetatea condusă după exemplul funcțiilor sufletului: gândirea (filosofii), voința care înfăptuiește (militarii), dorința care vine din nevoile corpului (producătorii). Regiunile sufletului sunt ale lui Aristotel, ordinea numerică a lui Pitagora, iar inscripția de la Delphi era invocată de Socrate.",
+          "tag": "Platon: cetatea după modelul sufletului",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Niște prizonieri legați într-o peșteră, cu spatele la lumina de afară, văd pe perete doar umbrele celor care trec și le iau drept lucrurile însele. Ce susține Platon prin această imagine?",
+          "opts": [
+            "Simțurile ne arată mișcare acolo unde de fapt totul e încremenit",
+            "Senzațiile nu pot distinge particulele corpurilor",
+            "Lumea autentică e a ideilor și se cunoaște prin gândire",
+            "Percepția apare din ciocnirea a două emanații"
+          ],
+          "correct": 2,
+          "explain": "Mitul cavernei ilustrează raportul dintre lucruri și idei: lucrurile sunt umbre, copii ale ideilor, iar lumea autentică poate fi doar gândită rațional. Celelalte variante sunt tot critici ale simțurilor, dar ale eleaților, ale lui Anaxagoras și ale lui Democrit.",
+          "tag": "Mitul cavernei",
+          "tip": "concept",
+          "noutate": "nuanta",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un pictor își reprezintă în minte un centaur pe care nu l-a văzut în realitate și, noaptea, îl visează. Cum ar numi Platon capacitatea folosită de pictor?",
+          "opts": [
+            "Memorie obișnuită",
+            "Reminiscență",
+            "Intuiția esențelor",
+            "Imaginație (phantastia)"
+          ],
+          "correct": 3,
+          "explain": "La Platon imaginația (phantastia) e reprezentarea mentală a unui obiect sau a unei viețuitoare care nu sunt de față și e legată de vis, halucinație, delir. Memoria obișnuită păstrează și reactualizează senzații, percepții, idei trăite; reminiscența vine din experiențele anterioare ale sufletului.",
+          "tag": "Platon: memorie, reminiscență, imaginație",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un naturalist compară o plantă, un câine și un om: toate trei se hrănesc și cresc, câinele și omul simt și se mișcă, iar doar omul raționează. Al cui model al sufletului aplică?",
+          "opts": [
+            "Al lui Platon, cu dorința, voința și gândirea în cetate",
+            "Al lui Democrit, cu mai mulți sau mai puțini atomi sferici",
+            "Al lui Aristotel, cu regiuni vegetativă, senzorială, rațională",
+            "Al vechilor chinezi, cu funcții interne, de simț și de gând"
+          ],
+          "correct": 2,
+          "explain": "Aristotel distinge regiunea vegetativă (plante și animale), senzorială (animale) și rațională (om): un suflet vegetal, unul animal și unul rațional. Funcțiile lui Platon privesc doar omul și cetatea, iar împărțirea chinezilor privește funcțiile unui singur om, nu treptele viețuitoarelor.",
+          "tag": "Regiunile sufletului",
+          "tip": "model",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un elev al lui Platon trece la Liceu și ajunge să creadă că sufletul omului nu-i supraviețuiește trupului. Ce teză aristotelică explică schimbarea de opinie?",
+          "opts": [
+            "Sufletul e alcătuit din atomi, ca restul materiei",
+            "Sufletul se transformă în aer în momentul morții",
+            "Sufletul e o formă inerentă individului, legată de trup",
+            "Sufletul e de felul formelor eterne, surse ale adevărului"
+          ],
+          "correct": 2,
+          "explain": "La Aristotel sufletul omului nu mai e nemuritor ca la Platon: e o formă inerentă individului, indisolubil legată de trup. Și Democrit nega nemurirea, dar prin atomi, nu prin raportul formă–trup; formele eterne sunt argumentul lui Platon pentru nemurire.",
+          "tag": "Aristotel: sufletul, formă a trupului",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un copil vede multe pisici, își formează în minte o imagine generală a pisicii, apoi înțelege ce face ca un animal să fie pisică. Ce operații ale gândirii descrie Aristotel în acest drum?",
+          "opts": [
+            "Imaginația prelucrează sensibilul, apoi gândirea extrage ideea",
+            "Maieutica scoate la iveală o noțiune deja prezentă în suflet",
+            "Reminiscența readuce o idee contemplată înaintea nașterii",
+            "Emanațiile pisicii se confruntă cu emanațiile ochilor"
+          ],
+          "correct": 0,
+          "explain": "Pentru Aristotel imaginația prelucrează întâi materialul sensibil, degajând calitățile generale; din aceste imagini gândirea extrage ideile inteligibile, iar ultima operație e intuiția esențelor. Maieutica și reminiscența presupun o noțiune deja existentă în suflet, iar emanațiile țin de Democrit.",
+          "tag": "De la senzație la formele pure",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Un discipol al lui Thales explică de ce un copac și un câine sunt însuflețiți altfel decât un om. Ce gradare a sufletului folosește?",
+          "opts": [
+            "Sufletul e vegetativ la plante, senzorial la animale, rațional la om",
+            "Sufletul e simțitor la plante și animale, gânditor la oameni",
+            "Sufletul e un număr mai mic la plante și mai mare la oameni",
+            "Sufletul e un foc mai slab la plante și mai puternic la oameni"
+          ],
+          "correct": 1,
+          "explain": "Thales deosebea sufletul de materia obișnuită: e nepieritor, mișcător, simțitor la plante și animale, gânditor la oameni. Gradarea vegetativ–senzorial–rațional e a lui Aristotel, focul mai mult sau mai puțin puternic al lui Heraclit, numărul al lui Pitagora.",
+          "tag": "Thales: sufletul, principiu al mișcării",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un medic antic ascultă zgomotele din abdomenul unui pacient și ia seama la mirosurile corpului, convins că ele trădează mișcările ascunse ale substanțelor dinăuntru. A cui concepție o aplică?",
+          "opts": [
+            "A lui Democrit",
+            "A lui Anaxagoras",
+            "A lui Empedocle",
+            "A lui Anaximenes"
+          ],
+          "correct": 2,
+          "explain": "Empedocle: totul e însuflețit, iar viața are și manifestări ascunse; sufletul e principiul mișcării substanțelor din interiorul corpurilor, mișcări care izbucnesc și în afară, perceptibile sonor sau olfactiv. Democrit vorbea de atomi și emanații, Anaxagoras de homeomerii și nous, Anaximenes de aer.",
+          "tag": "Empedocle: viața ascunsă",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un naturalist antic susține că primele viețuitoare au trăit în apă, acoperite cu solzi, iar oamenii au apărut după ce viețuitoarele de pe uscat și-au pierdut părul. Al cui gând îl reia?",
+          "opts": [
+            "Al lui Anaximandru",
+            "Al lui Thales",
+            "Al lui Empedocle",
+            "Al lui Anaxagoras"
+          ],
+          "correct": 0,
+          "explain": "Anaximandru descrie o evoluție a speciilor: primele viețuitoare au provenit din apă (aveau solzi), pe pământ le-a apărut părul, iar căzându-le părul au apărut oamenii. Apa îl face tentant pe Thales, dar la el apa e substanța lumii, nu începutul viețuitoarelor.",
+          "tag": "Anaximandru: apeironul",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un tânăr atenian renunță să mai studieze cum s-au format astrele și își petrece zilele cercetând ce înțeleg concetățenii lui prin curaj și prietenie. Al cui îndemn îl urmează?",
+          "opts": [
+            "Al lui Socrate, pentru care sufletul contează mai mult decât natura",
+            "Al lui Pitagora, pentru care fiecărui lucru îi corespunde un număr",
+            "Al lui Anaxagoras, pentru care nous-ul pătrunde și ordonează totul",
+            "Al lui Heraclit, pentru care logosul uman comunică cu cel universal"
+          ],
+          "correct": 0,
+          "explain": "Spre deosebire de filosofii naturaliști, Socrate susținea că sufletul e mai important decât natura („Cunoaște-te pe tine însuți”) și s-a ocupat mai ales de noțiuni etice: curajul, prietenia, bunătatea. Ceilalți trei rămân filosofi ai naturii și ai universului.",
+          "tag": "Socrate: gândirea și noțiunile",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un medic care urmează învățătura lui Heraclit vede un bolnav cu mâinile reci și respirația slabă și îl socotește aproape de moarte. Cum explică el starea bolnavului?",
+          "opts": [
+            "Sufletul, fiind aer, nu se mai încălzește destul prin expirația slăbită",
+            "Atomii sferici ai sufletului au început să părăsească trupul",
+            "Numărul sufletului a scăzut sub cel al părților trupului",
+            "Focul vieții din inimă nu mai e răspândit în corp prin respirație"
+          ],
+          "correct": 3,
+          "explain": "Heraclit: focul și căldura înseamnă viață, recele înseamnă moarte; inima, sediul sufletului, conține focul vieții și îl împrăștie în corp prin respirație. Încălzirea aerului prin expirație e mecanismul lui Anaximenes, atomii sferici ai lui Democrit, numerele ale lui Pitagora.",
+          "tag": "Heraclit: focul și logosul",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        }
+      ]
+    }
+  ],
+  "harta": {
+    "centru": "Elemente de psihologie în filosofia greacă",
+    "ramuri": [
+      {
+        "titlu": "Filosofii din Milet: Thales, Anaximenes, Anaximandru",
+        "noduri": [
+          {
+            "t": "Trecerea la planul filosofic",
+            "d": "În Grecia apar concepții filosofice despre suflet, care trec dincolo de credințele mitologice, spre un plan superior de cunoaștere; primii gânditori caută substanța de bază a lumii și leagă sufletul de ea."
+          },
+          {
+            "t": "Thales: sufletul, principiu al mișcării",
+            "d": "Thales (624–527 î.Hr.): totul provine din apă, care devine aer prin evaporare și pământ prin îngheț și amestec, transformări datorate unei însuflețiri. Sufletul e principiul oricărei mișcări; mișcarea e eternă, deci sufletul e nemuritor.",
+            "liste": [
+              {
+                "t": "Sufletul față de materia obișnuită",
+                "el": [
+                  {
+                    "t": "Materia",
+                    "d": "perisabilă, inertă"
+                  },
+                  {
+                    "t": "Sufletul",
+                    "d": "nepieritor, mișcător, diversificat; simțitor la plante și animale, gânditor la oameni"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Anaximenes: sufletul ca aer",
+            "d": "Anaximenes (585–525 î.e.n.): aerul e substanța de bază, iar sufletul e suflare; viața e răcirea și încălzirea aerului prin respirație, inima e principiul de încălzire, sediul focului. Moartea transformă sufletul în aer.",
+            "liste": [
+              {
+                "t": "Universul respiră?",
+                "el": [
+                  {
+                    "t": "Adversarii",
+                    "d": "Universul e infinit, nu are nimic în afara lui, deci nu respiră"
+                  },
+                  {
+                    "t": "Anaximenes",
+                    "d": "Universul e înconjurat de aer, care intră și iese permanent: e însuflețit"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Anaximandru: apeironul",
+            "d": "Anaximandru: principiul Universului e infinitul, nemărginitul (apeiron), care separă caldul de rece și diferențiază aerul, apa, pământul. Sufletul e transformarea elementelor unele în altele; omul e amestec de pământ, aer, apă.",
+            "liste": [
+              {
+                "t": "Originea viețuitoarelor",
+                "el": [
+                  "primele au provenit din apă și aveau solzi",
+                  "trăind pe uscat, le-a apărut părul",
+                  "căzându-le părul, au apărut oamenii"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Pitagora și pitagoreicii",
+        "noduri": [
+          {
+            "t": "Universul ca număr și armonie",
+            "d": "Astronom, muzicolog și matematician, Pitagora credea că întregul Univers e alcătuit din numere: fiecărui lucru și fiecărei planete îi corespunde un număr. Corpurile cerești emit sunete legate de locul lor în scara muzicală, iar combinația lor dă armonia universală."
+          },
+          {
+            "t": "Pitagora: sufletul ca număr",
+            "d": "Sufletul e un număr care determină mișcarea corpului și, cu numerele părților corpului, o armonie analogă celei universale, din care face parte. Proporția trup–suflet variază după stare: un corp mai însuflețit e dominat de suflet; echilibrul poate scădea până la valori negative."
+          },
+          {
+            "t": "Omul, zoon logicon",
+            "d": "Omul e un animal rațional, dotat cu gândire; rațiunea se deosebește de sensibilitate.",
+            "liste": [
+              {
+                "t": "Asemănările omului",
+                "el": [
+                  {
+                    "t": "Cu animalele",
+                    "d": "prin sensibilitate"
+                  },
+                  {
+                    "t": "Cu plantele",
+                    "d": "prin mișcare și dezvoltare"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Metempsihoza",
+            "d": "Sufletul individualizat își poate schimba locul, trecând dintr-un regn în altul. Ideea l-ar lega pe Pitagora de concepțiile orientale despre transmigrație."
+          }
+        ]
+      },
+      {
+        "titlu": "Heraclit și eleații",
+        "noduri": [
+          {
+            "t": "Heraclit: focul și logosul",
+            "d": "Concepție dinamică, opusă rigidității calculelor numerice: focul e esența universului, care arde și se stinge după măsură. Sufletul, al omului, al animalelor, al plantelor și al lumii, e foc; logosul e universal și uman, iar bivalența lui leagă sufletul de lume prin foc."
+          },
+          {
+            "t": "Panta rei",
+            "d": "Focul pune universul în mișcare permanentă și îl transformă: totul curge, nimic nu e stabil, iar ce vedem e o iluzie, o părere."
+          },
+          {
+            "t": "Inima, sediul focului",
+            "d": "Focul și căldura înseamnă viață, recele înseamnă moarte. Inima, sediul sufletului, conține focul vieții și îl împrăștie în corp prin respirație, după măsură."
+          },
+          {
+            "t": "Eleații: gândirea și sensibilitatea",
+            "d": "Simțurile ne înșală: ne arată mișcare, când totul e încremenit; mișcarea însăși e iluzorie. Eleații pun pentru prima dată problema gândirii, deosebită de sensibilitate.",
+            "liste": [
+              {
+                "t": "Trei teze",
+                "el": [
+                  "a gândi înseamnă același lucru cu a fi",
+                  "a simți înseamnă doar a părea că ești",
+                  "a fi e deosebit de a exista"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Eleații: sufletul ca pneuma",
+            "d": "Sufletul e o pneuma care pune în mișcare cunoașterea, și pe cea iluzorie (prin simțuri), și pe cea adevărată (prin rațiune); sensibilitatea nu e autentică."
+          }
+        ]
+      },
+      {
+        "titlu": "Anaxagoras, Empedocle, Democrit",
+        "noduri": [
+          {
+            "t": "Anaxagoras: homeomeriile",
+            "d": "Toate corpurile sunt alcătuite din părți asemănătoare, omogene (homeomerii)."
+          },
+          {
+            "t": "Anaxagoras: nous și senzațiile",
+            "d": "Nous-ul (gândire, spirit), sufletul universal, e cauza primă a mișcării, pătrunde totul și e principiul cunoașterii senzoriale și raționale. Senzațiile sunt imperfecte, nu disting particulele, dar e un avantaj că nu vedem totul; rațiunea dă structura corpurilor."
+          },
+          {
+            "t": "Empedocle: viața ascunsă",
+            "d": "Empedocle (490–430 î.e.n.): totul e însuflețit, iar viața are și manifestări ascunse; mișcarea exterioară nu ajunge pentru a o recunoaște. Sufletul e doar principiul mișcării substanțelor din interiorul corpurilor, mișcări perceptibile sonor sau olfactiv."
+          },
+          {
+            "t": "Democrit: sufletul din atomi sferici",
+            "d": "Democrit din Abdera (460 î.e.n.): materia e alcătuită din atomi indivizibili (atomismul). Sufletul e o substanță subtilă din atomi sferici, care se mișcă prin rotație; fiind material ca și corpul, nu e nemuritor: iese din corp prin exitus, ultima suflare."
+          },
+          {
+            "t": "Democrit: sufletul difuz",
+            "d": "Sufletul nu are o localizare precisă, ci e difuz în tot corpul, fiindcă pune în mișcare orice parte a lui; nu se identifică însă cu corpul, fiind format din atomi cu forme și temperaturi diferite."
+          },
+          {
+            "t": "Democrit: percepția prin emanații",
+            "d": "Activitatea sufletului determină emanațiile organelor de simț. Perceperea lucrurilor apare din confruntarea a două emanații: de la simțuri spre corpurile exterioare și de la corpuri spre simțuri."
+          }
+        ]
+      },
+      {
+        "titlu": "Socrate",
+        "noduri": [
+          {
+            "t": "Socrate: gândirea și noțiunile",
+            "d": "Socrate (469–399 î.e.n.), spre deosebire de naturaliști, socotea sufletul mai important decât natura. Gândirea e partea rațională a sufletului, superioară sensibilității; îl interesează gândirea însăși (gânduri, noțiuni, concepte), nu doar conținutul ei, mai ales noțiunile etice."
+          },
+          {
+            "t": "„Cunoaște-te pe tine însuți”",
+            "d": "Inscripția din templul lui Apolo de la Delphi, invocată de Socrate: doar omul gândește, deci trebuie să se cunoască pe sine și propria gândire. Noțiunile (binele, frumosul, curajul, prietenia) sunt gândite corect dacă le putem defini."
+          },
+          {
+            "t": "Maieutica",
+            "d": "„Arta de a naște idei”, după modelul moșitului: filosoful nu produce noțiunile, ci îl ajută pe celălalt să le scoată la iveală, prin întrebări bine puse și ironie. Explicația: sufletele au mai trăit și învățat, iar persoana își amintește (teorie dezvoltată de Platon; exemplul sclavului)."
+          },
+          {
+            "t": "Noțiunile: generalizare și abstractizare",
+            "d": "Noțiunile se obțin în maieutică prin generalizare și abstractizare: multe exemple arată că o noțiune nu e valabilă doar într-un caz (Ahile, Ulise, Agamemnon pentru „curajos”). Socrate e primul care pune problema gândirii noțiunilor și a proceselor psihice."
+          }
+        ]
+      },
+      {
+        "titlu": "Platon",
+        "noduri": [
+          {
+            "t": "Academia și dialogurile",
+            "d": "Platon (427–347 î.e.n.) își ținea cursurile în grădina lui Academos, de unde numele școlii, Academia; și-a expus lucrările sub formă de dialoguri."
+          },
+          {
+            "t": "Platon: cetatea după modelul sufletului",
+            "d": "Concepție aproape psihologistă: cetatea ar trebui condusă după funcțiile sufletului; Platon transpune funcțiile psihice în funcții sociale (sclavii nu erau luați în seamă).",
+            "liste": [
+              {
+                "t": "Funcții ale sufletului și roluri sociale",
+                "el": [
+                  {
+                    "t": "Gândirea",
+                    "d": "tinde spre adevăr → guvernanții filosofi"
+                  },
+                  {
+                    "t": "Voința",
+                    "d": "puterea de a înfăptui dorințele sau adevărul → militarii"
+                  },
+                  {
+                    "t": "Apetitul (dorința)",
+                    "d": "vine din nevoile corpului → agricultorii, meseriașii, negustorii"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Platon: sediile funcțiilor",
+            "d": "Localizări cu veche tradiție.",
+            "liste": [
+              {
+                "t": "Sediile",
+                "el": [
+                  {
+                    "t": "Capul",
+                    "d": "gândirea"
+                  },
+                  {
+                    "t": "Pieptul",
+                    "d": "simțirea"
+                  },
+                  {
+                    "t": "Partea de sus a abdomenului",
+                    "d": "nevoile"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Lumea ideilor",
+            "d": "Simțurile ne dau lumea așa cum ne apare, nu lumea autentică, ce poate fi doar gândită rațional. Ideile (eidos = idee, formă) nu se nasc și nu pier; lucrurile sunt umbre, copii alterabile ale lor. Sufletul e nemuritor, fiind de felul formelor eterne."
+          },
+          {
+            "t": "Mitul cavernei",
+            "d": "Oameni legați într-o peșteră, cu spatele la lumină, văd pe perete umbrele celor care trec și le iau drept lucrurile însele; doar prin gândire își dau seama că lumea adevărată e afară. Mitul ilustrează raportul lucruri–idei."
+          },
+          {
+            "t": "Platon: memorie, reminiscență, imaginație",
+            "d": "În cunoaștere memoria are un rol important, dar nu se confundă cu reminiscența.",
+            "liste": [
+              {
+                "t": "Trei capacități",
+                "el": [
+                  {
+                    "t": "Reminiscența",
+                    "d": "urme în suflet ale unor experiențe anterioare"
+                  },
+                  {
+                    "t": "Memoria obișnuită",
+                    "d": "păstrarea și reactualizarea unor senzații, percepții, idei"
+                  },
+                  {
+                    "t": "Imaginația (phantastia)",
+                    "d": "reprezentarea a ceva care nu e de față; legată de vis, halucinație, delir"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Aristotel",
+        "noduri": [
+          {
+            "t": "Liceul, De anima, Parva naturalia",
+            "d": "Aristotel (383–322 î.Hr.), discipol al lui Platon, întemeiază Liceul. De anima poate fi considerată primul tratat de psihologie din istorie; Parva naturalia reunește nouă mici tratate. De anima leagă cercetarea psihologică de cea fiziologică și biologică."
+          },
+          {
+            "t": "Aristotel: sufletul, formă a trupului",
+            "d": "Psyche există în toate viețuitoarele: suflet vegetal, animal și rațional. La om sufletul nu mai e nemuritor, ca la Platon, ci o formă inerentă individului, indisolubil legată de trup."
+          },
+          {
+            "t": "Regiunile sufletului",
+            "d": "Sufletul are regiuni diferite, de la cele comune tuturor viețuitoarelor la cea proprie omului.",
+            "liste": [
+              {
+                "t": "Cele trei regiuni",
+                "el": [
+                  {
+                    "t": "Vegetativă",
+                    "d": "inferioară, comună plantelor și animalelor"
+                  },
+                  {
+                    "t": "Senzorială",
+                    "d": "proprie animalelor"
+                  },
+                  {
+                    "t": "Rațională",
+                    "d": "proprie omului"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "De la senzație la formele pure",
+            "d": "Ca să ajungă de la senzație la formele pure, gândirea trece prin mai multe operații.",
+            "liste": [
+              {
+                "t": "Operațiile, în ordine",
+                "el": [
+                  {
+                    "t": "1. Imaginația",
+                    "d": "prelucrează materialul sensibil și degajă calitățile generale"
+                  },
+                  {
+                    "t": "2. Ideile inteligibile",
+                    "d": "sunt extrase din aceste imagini"
+                  },
+                  {
+                    "t": "3. Intuiția directă",
+                    "d": "a esențelor, a formelor inteligibile"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Intelectul activ și pasiv",
+            "d": "Intelectul e dedublat: intelectul activ are funcția formei, iar cel pasiv funcția materiei."
+          }
+        ]
+      },
+      {
+        "titlu": "Privire de ansamblu și legături",
+        "noduri": [
+          {
+            "t": "Suflet, aer și respirație",
+            "d": "Legătura suflet–respirație din credințele vechi (psyché, pneuma; Tema 1 (Istoria psihologiei și începuturile cunoașterii psihologice)) revine la Anaximenes (sufletul ca suflare) și la eleați (sufletul ca pneuma)."
+          },
+          {
+            "t": "Inima, sediu al sufletului",
+            "d": "Inima ca sediu al sufletului, prezentă la egipteni și la chinezi (Tema 1 (Istoria psihologiei și începuturile cunoașterii psihologice)), revine la Heraclit (sediul focului) și la Anaximenes (principiu de încălzire)."
+          },
+          {
+            "t": "Transmigrarea, de la indieni la Pitagora",
+            "d": "Transmigrarea sufletelor din credințele vechii Indii (Tema 1 (Istoria psihologiei și începuturile cunoașterii psihologice)) reapare la Pitagora ca metempsihoză."
+          },
+          {
+            "t": "Începutul psihologiei filosofice",
+            "d": "Cu primele sisteme filosofice (secolele VI–V î.Hr.) începe etapa psihologiei filosofice, care durează până în secolul al XIX-lea (Tema 1 (Istoria psihologiei și începuturile cunoașterii psihologice))."
+          }
+        ],
+        "tabel": {
+          "cap": [
+            "Gânditor",
+            "Principiul lumii",
+            "Sufletul",
+            "Nemuritor?"
+          ],
+          "randuri": [
+            [
+              "Thales",
+              "apa",
+              "principiu al mișcării",
+              "da (mișcarea e eternă)"
+            ],
+            [
+              "Anaximenes",
+              "aerul",
+              "suflare",
+              "devine aer la moarte"
+            ],
+            [
+              "Anaximandru",
+              "apeironul",
+              "transformarea elementelor",
+              "—"
+            ],
+            [
+              "Pitagora",
+              "numerele",
+              "număr, armonie",
+              "trece în alte regnuri"
+            ],
+            [
+              "Heraclit",
+              "focul",
+              "foc",
+              "—"
+            ],
+            [
+              "Eleații",
+              "ființa încremenită",
+              "pneuma care mișcă cunoașterea",
+              "—"
+            ],
+            [
+              "Anaxagoras",
+              "homeomeriile; nous-ul",
+              "nous-ul, sufletul universal",
+              "—"
+            ],
+            [
+              "Empedocle",
+              "totul e însuflețit",
+              "mișcarea substanțelor din corp",
+              "—"
+            ],
+            [
+              "Democrit",
+              "atomii",
+              "atomi sferici",
+              "nu (e material)"
+            ],
+            [
+              "Platon",
+              "ideile",
+              "gândire, voință, dorință",
+              "da"
+            ],
+            [
+              "Aristotel",
+              "—",
+              "formă a trupului; vegetativ, senzorial, rațional",
+              "nu, la om"
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

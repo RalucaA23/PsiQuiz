@@ -48,6 +48,17 @@
         "text": "← Toate materiile",
         "href": "../index.html"
       }
+    },
+    {
+      "cheie": "istoria_psi",
+      "titlu": "Istoria psihologiei",
+      "sursa": "An1_Sem1/sources/istoria_psi",
+      "pagina": "An1_Sem1/IstoriaPsihologiei.html",
+      "materiale": "An1_Sem1/Istoria Psihologiei",
+      "inapoi": {
+        "text": "← Toate materiile",
+        "href": "../index.html"
+      }
     }
   ]
 }

@@ -1,0 +1,1345 @@
+{
+  "schema": "quiz-capitol-v3",
+  "capitol": 7,
+  "titlu": "Funcționalismul: influențele (Darwin, Galton, psihologia animală)",
+  "sursa": "Schultz & Schultz, „O istorie a psihologiei moderne”, pp. 158–190 (nu e în curs)",
+  "runde": [
+    {
+      "id": "1",
+      "eticheta": "Runda 1 · Bază",
+      "titlu": "Runda 1 — Concepte de bază",
+      "desc": "Teorie: autori, idei, metode și repere, în întrebări directe.",
+      "intrebari": [
+        {
+          "q": "Ce întrebare pune psihologia funcțională unui proces mental, spre deosebire de structuralism?",
+          "opts": [
+            "Din ce elemente senzoriale simple este alcătuit",
+            "Ce stimul observabil din mediu îl declanșează și îl întreține",
+            "La ce îi folosește organismului în adaptarea la mediu",
+            "Ce dorință refulată se ascunde în spatele lui"
+          ],
+          "correct": 2,
+          "explain": "Funcționalismul întreabă ce face mintea și la ce slujește un proces mental în adaptare (Schultz, p. 159). Elementele senzoriale sunt întrebarea structuralismului lui Titchener, stimulul observabil ține de behaviorism, iar dorința refulată de psihanaliză.",
+          "tag": "Funcționalismul: mintea în adaptare",
+          "tip": "curent",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 159
+        },
+        {
+          "q": "Ce consideră Schultz cea mai importantă moștenire a mișcării funcționaliste?",
+          "opts": [
+            "Introducerea introspecției controlate în laboratoarele americane",
+            "Dezvoltarea rapidă a psihologiei aplicate în Statele Unite",
+            "Întemeierea primului laborator de psihologie experimentală",
+            "Respingerea definitivă a conștiinței ca obiect de studiu"
+          ],
+          "correct": 1,
+          "explain": "Interesul pentru funcțiile minții i-a dus pe funcționaliști spre problemele de adaptare din viața de zi cu zi, de unde dezvoltarea rapidă a psihologiei aplicate în SUA (p. 160). Introspecția controlată ține de Titchener, primul laborator de Wundt (1879), iar respingerea conștiinței de behaviorism.",
+          "tag": "Primul sistem american",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 160
+        },
+        {
+          "q": "Ce susținea teoria evoluției formulată de Lamarck în 1809?",
+          "opts": [
+            "Schimbările corporale câștigate prin efortul de adaptare se moștenesc",
+            "Animalele cu sânge cald provin dintr-un singur filament viu",
+            "Pământul a trecut prin mai multe faze de dezvoltare până la structura de azi",
+            "Resursele de hrană cresc mai încet decât populația care le consumă"
+          ],
+          "correct": 0,
+          "explain": "Lamarck propune o teorie „comportamentală”: efortul de adaptare modifică forma corpului, iar schimbarea trece la urmași (girafa, p. 161). Filamentul viu este ideea lui Erasmus Darwin, fazele Pământului ale lui Lyell, iar hrana și populația ale lui Malthus.",
+          "tag": "Lamarck: moștenirea caracterelor dobândite",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 161
+        },
+        {
+          "q": "Ce idee a preluat Darwin din eseul lui Malthus despre populație?",
+          "opts": [
+            "Moștenirea schimbărilor produse de experiențele animalului",
+            "Lupta pentru supraviețuire impusă de resursele insuficiente",
+            "Variația spontană și ereditară dintre indivizii aceleiași specii",
+            "Continuitatea funcțiilor mentale între om și animal"
+          ],
+          "correct": 1,
+          "explain": "Malthus scria că hrana crește aritmetic, iar populația geometric, deci supraviețuiesc doar cei mai adaptabili; Darwin a extins principiul la toate viețuitoarele (pp. 166–167). Moștenirea experiențelor e ideea lui Lamarck (pe care Darwin a acceptat-o separat), variația a dedus-o din observații, iar continuitatea om–animal e o consecință a teoriei.",
+          "tag": "Malthus și lupta pentru supraviețuire",
+          "tip": "autor",
+          "noutate": "nuanta",
+          "marcaj": "schultz",
+          "pagina": 166
+        },
+        {
+          "q": "Cum explica Darwin, în lucrarea din 1872, expresiile emoționale ale omului?",
+          "opts": [
+            "Ca rudimente ale unor mișcări care cândva aveau o funcție practică",
+            "Ca deprinderi învățate prin imitarea adulților în copilărie",
+            "Ca semne convenționale, învățate diferit de la o cultură la alta",
+            "Ca descărcări ale unei energii sexuale refulate în inconștient"
+          ],
+          "correct": 0,
+          "explain": "În Manifestarea emoțiilor la oameni și animale (1872), mimica e înnăscută și provine din comportamente utile cândva animalelor (pp. 169, 183). Imitația și convenția culturală sunt explicații prin mediu, pe care Darwin nu le dă, iar energia refulată ține de Freud.",
+          "tag": "Expresia emoțiilor",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 169
+        },
+        {
+          "q": "Ce le-a arătat psihologilor felul în care și-a construit Darwin teoria?",
+          "opts": [
+            "Că doar metodele psihofizice dau rezultate valabile la animale",
+            "Că legile generale ale minții se găsesc prin analiza elementelor",
+            "Că experimentul de laborator trebuie să înlocuiască fiecare observație de teren",
+            "Că natura umană se poate studia și cu alte tehnici decât introspecția"
+          ],
+          "correct": 3,
+          "explain": "Datele lui Darwin veneau din geologie, arheologie, demografie, observarea animalelor și zootehnie, nu din tehnicile fiziologice ale lui Wundt; psihologii influențați de el au devenit eclectici în metode (p. 171). Legile generale ale minții prin analiza elementelor erau programul structuraliștilor.",
+          "tag": "Lărgirea metodelor",
+          "tip": "metoda",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 171
+        },
+        {
+          "q": "De ce sunt diferențele individuale un factor important în teoria evoluției?",
+          "opts": [
+            "Arată că mediul modelează la fel toți membrii unei specii",
+            "Dovedesc că trăsăturile dobândite nu trec la generația următoare",
+            "Permit găsirea unor legi valabile pentru toate mințile",
+            "Fără variație între membrii speciei, evoluția nu ar avea loc"
+          ],
+          "correct": 3,
+          "explain": "Dacă fiecare generație ar fi identică celei dinainte, nu ar exista evoluție; de aceea variațiile sunt esențiale (p. 171). Legile valabile pentru toate mințile erau ținta structuraliștilor, iar teoria lui Darwin nu respingea moștenirea dobânditelor.",
+          "tag": "Diferențele individuale",
+          "tip": "principiu",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 171
+        },
+        {
+          "q": "Ce propunea medicul spaniol Juan Huarte, cu trei secole înaintea lui Galton?",
+          "opts": [
+            "Observarea timpurie a copiilor, ca educația să urmeze aptitudinile lor",
+            "Măsurarea inteligenței prin acuitatea simțurilor fiecărui elev",
+            "Selectarea părinților talentați, pentru a ameliora generațiile următoare",
+            "Gruparea elevilor după vârstă, cu aceeași programă pentru toți"
+          ],
+          "correct": 0,
+          "explain": "În Examinarea indivizilor talentați, Huarte susținea că oamenii diferă în capacități și că educația trebuie planificată individual, după o evaluare timpurie (p. 173). Măsurarea prin simțuri și selecția părinților sunt idei ale lui Galton, venite mult mai târziu.",
+          "tag": "Huarte, precursorul",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 173
+        },
+        {
+          "q": "Ce concluzie a susținut Galton în Geniul ereditar (1869)?",
+          "opts": [
+            "Eminența apare acolo unde educația începe cât mai devreme",
+            "Talentul se moștenește, dar forma lui depinde de mediu",
+            "Geniul apare la întâmplare și nu se repetă în familii",
+            "Eminența depinde de ereditate, nu de oportunitățile familiei"
+          ],
+          "correct": 3,
+          "explain": "Galton a găsit mult mai multe rude eminente decât se aștepta și a pus totul pe seama eredității, fără să ia în serios mediul elevat sau educația (p. 175). Mai mult, credea că se moștenește chiar forma de geniu, deci varianta cu forma dependentă de mediu îl contrazice.",
+          "tag": "Geniul ereditar",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 175
+        },
+        {
+          "q": "Ce rol aveau testele de inteligență în programul eugenic propus de Galton?",
+          "opts": [
+            "Orientarea școlară a copiilor după aptitudinile lor individuale",
+            "Alegerea persoanelor excepționale pentru o reproducere selectivă",
+            "Depistarea timpurie a elevilor care au nevoie de instruire suplimentară",
+            "Compararea inteligenței dintre specii pe aceeași scară mentală"
+          ],
+          "correct": 1,
+          "explain": "Eugenia (termen creat de Galton) urmărea ameliorarea calităților moștenite prin selecție artificială: testele i-ar fi ales pe cei excepționali, iar cei cu punctaje mari ar fi primit stimulente să se căsătorească și să aibă copii (p. 176). Orientarea după aptitudini e ideea lui Huarte, iar scara mentală a lui Romanes.",
+          "tag": "Eugenia",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 176
+        },
+        {
+          "q": "Ce a arătat matematicianul belgian Adolphe Quetelet înaintea lui Galton?",
+          "opts": [
+            "Că trăsăturile moștenite regresează spre medie în generația următoare",
+            "Că două măsurători ale aceleiași persoane trebuie să se coreleze",
+            "Că variabilitatea umană urmează curba normală a distribuției",
+            "Că imaginile mentale diferă între oamenii de știință și copii"
+          ],
+          "correct": 2,
+          "explain": "Quetelet a aplicat primul statistica și curba normală datelor biologice și sociale (înălțimea a 10 000 de subiecți); l'homme moyen exprimă gruparea măsurilor în jurul mediei (p. 178). Regresia spre medie și imaginile mentale sunt descoperirile lui Galton.",
+          "tag": "Quetelet și curba normală",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 178
+        },
+        {
+          "q": "De la ce observație a lui Galton provine simbolul r al coeficientului de corelație?",
+          "opts": [
+            "Notele de la examene se plasează pe o curbă normală",
+            "Trăsăturile moștenite tind să regreseze spre medie",
+            "Rudele oamenilor eminenți sunt mai des eminente",
+            "Asocierile verbale vin adesea din copilărie"
+          ],
+          "correct": 1,
+          "explain": "Simbolul r vine de la „regresie”: fiii taților foarte înalți sunt, în medie, mai puțin înalți decât ei (p. 178). Celelalte trei sunt tot observații ale lui Galton, dar nu au dat numele coeficientului; formula de azi este a lui Karl Pearson.",
+          "tag": "Corelația și regresia",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 178
+        },
+        {
+          "q": "Pe ce presupoziție se sprijinea Galton când măsura inteligența prin probe senzoriale?",
+          "opts": [
+            "Dacă toată cunoașterea vine din simțuri, cei inteligenți au simțuri mai fine",
+            "Dacă mintea e o sumă de elemente, inteligența e numărul lor",
+            "Dacă procesele mentale sunt înnăscute, ele nu pot fi măsurate",
+            "Dacă stimulul crește geometric, senzația crește aritmetic"
+          ],
+          "correct": 0,
+          "explain": "Ideea vine din empirismul lui Locke, din Tema 3 (Evoluția preocupărilor psihologice în Evul Mediu și Epoca Modernă): dacă totul vine prin simțuri, funcționarea senzorială superioară arată inteligență superioară (p. 179). Varianta cu stimulul și senzația amintește de legea lui Fechner, din Tema 5 (Nașterea psihologiei ca știință: asociaționismul, fiziologia și psihofizica).",
+          "tag": "Testele senzoriale",
+          "tip": "principiu",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 179
+        },
+        {
+          "q": "Ce noutate metodologică aduc cercetările lui Galton despre imaginile mentale?",
+          "opts": [
+            "Prima măsurare a timpului de reacție în laborator",
+            "Primul experiment cu un grup de control",
+            "Prima folosire pe scară largă a chestionarului psihologic",
+            "Prima analiză factorială a unor scoruri"
+          ],
+          "correct": 2,
+          "explain": "Subiecții își imaginau micul dejun și răspundeau la întrebări despre claritatea, luminozitatea și culoarea imaginii: prima utilizare amplă a chestionarelor (p. 181). Analiza factorială s-a dezvoltat mai târziu din corelațiile lui Galton, iar timpii de reacție fuseseră măsurați înaintea lui.",
+          "tag": "Imaginile mentale",
+          "tip": "metoda",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 181
+        },
+        {
+          "q": "Ce cere legea parcimoniei formulată de Lloyd Morgan în 1894?",
+          "opts": [
+            "Să deducem mintea animalului din propriile noastre procese mentale",
+            "Să adunăm cât mai multe relatări despre animalele domestice",
+            "Să nu atribuim unui proces superior ce se explică printr-unul inferior",
+            "Să așezăm speciile pe o scară după nivelul lor intelectual"
+          ],
+          "correct": 2,
+          "explain": "Canonul lui Lloyd Morgan contracara tendința de a atribui animalelor o inteligență excesivă (p. 186). Deducerea din propria minte este introspecția prin analogie, colectarea relatărilor e metoda anecdotică, iar scara speciilor este scara mentală, toate trei ale lui Romanes.",
+          "tag": "Canonul lui Lloyd Morgan",
+          "tip": "principiu",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 186
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Ce lucrare e considerată de obicei prima carte de psihologie comparată?",
+          "opts": [
+            "Inteligența animală a lui Romanes (1883)",
+            "Originea omului a lui Darwin (1871)",
+            "Geniul ereditar a lui Galton (1869)",
+            "Manifestarea emoțiilor a lui Darwin (1872)"
+          ],
+          "correct": 0,
+          "explain": "Romanes a strâns în Animal Intelligence date despre protozoare, furnici, pești, păsări, elefanți și maimuțe, ca să arate continuitatea dezvoltării mentale (p. 184). Cărțile lui Darwin au pregătit terenul, iar Geniul ereditar ține de ereditatea mentală.",
+          "tag": "Romanes și inteligența animală",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 184
+        },
+        {
+          "q": "Cine a creat expresia „test psihologic”?",
+          "opts": [
+            "James McKeen Cattell, discipol al lui Galton și student al lui Wundt",
+            "Francis Galton, autorul probelor senzoriale din laboratorul de la Londra",
+            "Karl Pearson, autorul formulei coeficientului de corelație",
+            "Adolphe Quetelet, autorul conceptului de om mediu"
+          ],
+          "correct": 0,
+          "explain": "Expresia îi aparține lui Cattell, deși conceptul de test psihologic vine de la Galton (p. 179). Pearson a dat formula corelației, iar Quetelet a aplicat curba normală datelor umane.",
+          "tag": "Testele senzoriale",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 179
+        },
+        {
+          "q": "Ce a conchis Galton despre inconștient din studiile sale asupra asocierilor?",
+          "opts": [
+            "Asocierile inconștiente apar doar la persoanele cu tulburări",
+            "Conștiința alege ordinea asocierilor și le poate controla pe fiecare dintre ele",
+            "Inconștientul scapă metodelor empirice ale vremii",
+            "Cea mai importantă activitate a creierului e independentă de conștiință"
+          ],
+          "correct": 3,
+          "explain": "Asocierile aduceau la suprafață incidente pe care le credea uitate, de unde concluzia publicată în revista Brain (1879); Freud era abonat la revistă și a fost influențat de aceste cercetări (p. 181).",
+          "tag": "Asocierea ideilor",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 181
+        },
+        {
+          "q": "Pe ce presupoziție se bazează introspecția prin analogie folosită de Romanes?",
+          "opts": [
+            "Comportamentul animal se explică prin cel mai simplu proces posibil",
+            "Procesele din mintea observatorului se regăsesc și în mintea animalului",
+            "Datele despre animale valorează doar dacă vin din laborator",
+            "Mintea animalului se cunoaște doar din structura și mărimea creierului său"
+          ],
+          "correct": 1,
+          "explain": "Romanes deducea procesele mentale ale animalelor prin analogie cu ale sale (p. 185). Explicația prin procesul cel mai simplu este canonul lui Morgan, care corecta tocmai această metodă.",
+          "tag": "Metoda anecdotică și analogia",
+          "tip": "metoda",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 185
+        },
+        {
+          "q": "Ce teză a lui Darwin ilustra jurnalul despre dezvoltarea fiului său, publicat în 1877?",
+          "opts": [
+            "Copilul învață emoțiile imitându-și părinții în primele luni",
+            "Inteligența copilului e fixată de ereditate încă din primele zile de viață",
+            "Copilul trece prin stadii asemănătoare stadiilor evoluției omenești",
+            "Copilul își formează ideile pornind de la o minte goală"
+          ],
+          "correct": 2,
+          "explain": "„O schiță biografică a unui copil”, apărută în revista Mind, anticipa psihologia dezvoltării și lega dezvoltarea copilului de stadiile evoluției (p. 169). Mintea goală este tabula rasa a lui Locke, iar fixarea ereditară ține mai degrabă de Galton.",
+          "tag": "Schița biografică a unui copil",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 169
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "eticheta": "Runda 2 · Aplicații",
+      "titlu": "Runda 2 — Scenarii și raționament",
+      "desc": "Situații: recunoști autorul, metoda sau ideea și ce rezultă din ele.",
+      "intrebari": [
+        {
+          "q": "În 1900, un psiholog nu vrea să afle din ce senzații se compune atenția unui muncitor, ci cum îl ajută ea să evite accidentele la mașină. Cu care orientare se potrivește cercetarea lui?",
+          "opts": [
+            "Structuralismul, interesat de elementele conținutului conștient",
+            "Psihologia fiziologică de la Leipzig, interesată de timpii de reacție",
+            "Psihofizica, interesată de raportul dintre stimul și senzație",
+            "Funcționalismul, interesat de rostul adaptativ al proceselor mentale"
+          ],
+          "correct": 3,
+          "explain": "Întrebarea „la ce folosește procesul în adaptare” și orientarea practică țin de funcționalism (pp. 159–160). Structuralismul ar fi cerut tocmai analiza în senzații, pe care psihologul o refuză.",
+          "tag": "Funcționalismul: mintea în adaptare",
+          "tip": "curent",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 159
+        },
+        {
+          "q": "Pe o insulă, o secetă lasă doar semințe tari: supraviețuiesc mai ales cintezele cu cioc gros, iar puii lor au ciocuri cu 4–5% mai mari. După ploi abundente, care lasă doar semințe mici, câștigă păsările cu cioc subțire. Ce arată cercetătorii din aceste observații?",
+          "opts": [
+            "Păsările își îngroașă ciocul prin efort și le transmit puilor schimbarea",
+            "Selecția acționează repede și își schimbă direcția odată cu mediul",
+            "Schimbările apar doar după multe mii de generații",
+            "Variația ciocului nu se transmite de la părinți la pui"
+          ],
+          "correct": 1,
+          "explain": "Peter și Rosemary Grant au văzut evoluția „în acțiune”: într-o singură generație ciocul s-a îngroșat, apoi selecția s-a inversat; au conchis că Darwin subestimase puterea selecției naturale (pp. 169–170). Efortul transmis e explicația lui Lamarck, iar netransmiterea variației contrazice chiar datele.",
+          "tag": "Cintezele: evoluția în acțiune",
+          "tip": "fenomen",
+          "noutate": "nuanta",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 169
+        },
+        {
+          "q": "Un coleg afirmă la seminar că Darwin a respins orice moștenire a schimbărilor produse în viața unui animal, opunându-se astfel complet lui Lamarck. Ce corectură îi poți face?",
+          "opts": [
+            "Darwin a acceptat și acest mecanism, pe lângă selecția naturală",
+            "Darwin a acceptat mecanismul, dar doar pentru plante",
+            "Darwin l-a respins, iar Wallace a fost cel care l-a acceptat primul",
+            "Darwin l-a respins, dar Galton i-a dovedit apoi existența"
+          ],
+          "correct": 0,
+          "explain": "Schultz notează că selecția naturală nu a fost singurul mecanism recunoscut de Darwin: era de acord cu Lamarck că schimbările din viața unui animal pot fi moștenite (p. 167). Galton a încercat apoi să verifice ideea prin transfuzii între iepuri (p. 175).",
+          "tag": "Selecția naturală",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 167
+        },
+        {
+          "q": "Un cercetător alege 977 de oameni renumiți, fiecare atât de rar încât apare o dată la 4 000 de persoane. După probabilități, grupul ar trebui să aibă cam o singură rudă la fel de renumită, dar găsește 322. Ce conchide Galton și ce lasă deoparte?",
+          "opts": [
+            "Eminența vine din mediu; nu ia în serios zestrea ereditară",
+            "Eminența e întâmplătoare; nu ia în serios mărimea eșantionului",
+            "Eminența e moștenită; nu ia în serios avantajele educației și ale mediului",
+            "Eminența e moștenită; nu ia în serios diferența de șanse dintre bărbați și femei"
+          ],
+          "correct": 2,
+          "explain": "Acestea sunt datele din Geniul ereditar: Galton pune frecvența rudelor eminente doar pe seama eredității, fără să ia în calcul mediul elevat, educația și avantajele sociale ale acelor familii (p. 176).",
+          "tag": "Geniul ereditar",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 176
+        },
+        {
+          "q": "Un psiholog măsoară timpul de reacție la 2 000 de studenți: cele mai multe valori se strâng în jurul mijlocului, iar spre extreme sunt tot mai puține. Prin ce două numere ar descrie Galton corect acest set de date?",
+          "opts": [
+            "Valoarea minimă și valoarea maximă",
+            "Media aritmetică și deviația standard",
+            "Coeficientul de corelație și cel de regresie",
+            "Pragul inferior și pragul diferențial"
+          ],
+          "correct": 1,
+          "explain": "Pentru o distribuție normală, Galton a propus două numere: valoarea medie și dispersia în jurul ei, adică deviația standard (p. 178). Corelația leagă două variabile, nu descrie una singură, iar pragurile țin de psihofizica din Tema 5 (Nașterea psihologiei ca știință: asociaționismul, fiziologia și psihofizica).",
+          "tag": "Media și deviația standard",
+          "tip": "calcul",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 178
+        },
+        {
+          "q": "Un părinte cu scoruri foarte mari la toate testele se miră că fiul său, deși peste medie, are scoruri vizibil mai apropiate de ale majorității. Ce fenomen descris de Galton explică situația?",
+          "opts": [
+            "Moștenirea geniului din Geniul ereditar",
+            "Regresia trăsăturilor moștenite spre medie",
+            "Variația spontană, premisa lui Darwin",
+            "Omul mediu al lui Quetelet"
+          ],
+          "correct": 1,
+          "explain": "Galton a observat că urmașii celor aflați la extreme tind să se apropie de medie, ca fiii taților foarte înalți (p. 178). Moștenirea geniului ar fi prezis un fiu la fel de remarcabil, iar omul mediu descrie doar gruparea unei populații în jurul mediei.",
+          "tag": "Corelația și regresia",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 178
+        },
+        {
+          "q": "Un laborator evaluează „inteligența” candidaților măsurând cel mai înalt sunet pe care îl aud, cât de exact potrivesc două pete de culoare și cât de bine ordonează niște greutăți. În ce tradiție se înscrie, și pe ce idee se sprijină?",
+          "opts": [
+            "A lui Fechner: pragurile arată legătura stimulului cu senzația",
+            "A lui Wundt: introspecția descrie elementele conștiinței",
+            "A lui Romanes: comportamentul arată procesele mentale",
+            "A lui Galton: inteligența înseamnă funcționare senzorială superioară"
+          ],
+          "correct": 3,
+          "explain": "Fluierul, fotometrul și greutățile sunt chiar instrumentele lui Galton, care socotea că inteligența se vede în acuitatea simțurilor (p. 179). Fechner măsura praguri pentru a lega stimulul de senzație, nu pentru a compara inteligența oamenilor.",
+          "tag": "Testele senzoriale",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 179
+        },
+        {
+          "q": "În Londra anilor 1880, oricine plătea o mică taxă trecea de-a lungul unei mese lungi, unde un asistent îi măsura înălțimea, forța, auzul, vederea și viteza reacțiilor, în 17 probe. Ce urmărea organizatorul acestui program?",
+          "opts": [
+            "Să selecteze ofițeri pentru armata britanică",
+            "Să afle paleta capacităților populației britanice",
+            "Să găsească elevii cu nevoie de educație specială",
+            "Să verifice legea lui Fechner pe un eșantion mare"
+          ],
+          "correct": 1,
+          "explain": "Este Laboratorul antropometric al lui Galton (1884): peste 9 000 de persoane în șase ani, pentru a determina „resursele mentale colective” ale Marii Britanii (p. 180). O reanaliză din 1985 a găsit corelații test–retest substanțiale.",
+          "tag": "Laboratorul antropometric",
+          "tip": "istoric",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 180
+        },
+        {
+          "q": "Un cercetător își citește o listă de 75 de cuvinte, cronometrează timpul în care îi vin două asocieri la fiecare și constată că multe dintre ele provin din copilărie și adolescență. Ce a preluat Wundt din această procedură și cum a schimbat-o?",
+          "opts": [
+            "A adaptat-o în laborator, limitând răspunsul la un singur cuvânt",
+            "A respins-o, socotind asocierile un subiect al filosofiei",
+            "A preluat-o întocmai, ca test al inteligenței generale",
+            "A transformat-o într-un chestionar despre imagini mentale"
+          ],
+          "correct": 0,
+          "explain": "Procedura lui Galton a devenit testul de asociere verbală; Wundt a adaptat-o la Leipzig cu răspunsuri de un singur cuvânt, iar Jung a făcut din ea o tehnică a cercetării personalității (p. 181). Chestionarul despre imagini e o altă cercetare a lui Galton.",
+          "tag": "Asocierea ideilor",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 181
+        },
+        {
+          "q": "Un cercetător constată că imaginile mentale descrise de frați seamănă mai mult între ele decât cele ale unor persoane fără legătură de rudenie. Ce încerca să demonstreze Galton prin acest tip de comparație?",
+          "opts": [
+            "Asemănarea ereditară a caracteristicilor mentale",
+            "Influența educației comune asupra memoriei",
+            "Superioritatea imagisticii la oamenii de știință",
+            "Originea imaginilor în experiențele din copilărie"
+          ],
+          "correct": 0,
+          "explain": "Cercetările despre imagini porneau din încercările lui Galton de a dovedi asemănările ereditare (p. 182). Galton nu a luat în serios mediul comun al fraților, iar oamenii de știință din primul lui grup tocmai nu raportau imagini clare.",
+          "tag": "Imaginile mentale",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 182
+        },
+        {
+          "q": "Un blogger strânge de la cititori povești despre animalele lor: pisica ce deschide frigiderul „pentru că a înțeles mecanismul”, câinele ce „se simte vinovat”. Fiecare poveste e explicată prin ce ar gândi un om în aceeași situație. Ce metodă reproduce și ce slăbiciune are?",
+          "opts": [
+            "Metoda lui Morgan: refuză să interpreteze comportamentul",
+            "Metoda lui Galton: adună prea multe date ca să mai poată fi analizate statistic",
+            "Metoda lui Romanes: amestecă faptele cu interpretarea observatorului",
+            "Metoda lui Darwin: pornește de la date din prea multe domenii"
+          ],
+          "correct": 2,
+          "explain": "Relatările observatorilor fără pregătire sunt metoda anecdotică, iar explicarea prin propria minte este introspecția prin analogie; la Romanes linia dintre fapt și interpretare era adesea neclară (pp. 185–186). Morgan nu refuza interpretarea, ci o limita prin legea parcimoniei.",
+          "tag": "Metoda anecdotică și analogia",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 185
+        },
+        {
+          "q": "Un câine se așază la ușă în fiecare zi puțin înainte ca stăpânul să vină acasă. Vecinul spune că animalul „știe cât e ceasul și calculează”. Cum ar explica un adept al lui Lloyd Morgan comportamentul?",
+          "opts": [
+            "Prin raționamente asemănătoare celor ale omului",
+            "Prin rudimentul unei mișcări utile cândva speciei",
+            "Prin capacitatea de a comunica idei semenilor",
+            "Prin asocieri învățate din experiența senzorială repetată"
+          ],
+          "correct": 3,
+          "explain": "Canonul lui Morgan cere explicația prin procesul inferior; el socotea că majoritatea comportamentelor animale sunt rezultatul învățării și al asocierilor din experiența senzorială (p. 187). Rudimentul unei mișcări utile e explicația lui Darwin pentru expresiile emoționale.",
+          "tag": "Studiile lui Morgan",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 187
+        },
+        {
+          "q": "Pe scara mentală a unui cercetător, meduzele au conștiință, plăcere și durere, melcii fac asocieri prin contiguitate, crabii și homarii au rațiune, iar albinele comunică idei. Ce voia să arate autorul acestei scări?",
+          "opts": [
+            "Prăpastia dintre mintea animalelor și cea a omului",
+            "Ereditatea capacităților mentale în aceeași familie",
+            "Continuitatea dezvoltării mentale de la animale la om",
+            "Limitele explicațiilor prin procese mentale superioare"
+          ],
+          "correct": 2,
+          "explain": "Scara lui Romanes așeza speciile după gradul de funcționare mentală, pentru a dovedi că între judecata crabului și actul logic al omului nu e o diferență de natură (pp. 184–185). Prăpastia om–animal este poziția lui Descartes, pe care Darwin a răsturnat-o.",
+          "tag": "Scara mentală",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 184
+        },
+        {
+          "q": "Un filosof din 1850 susține, după Descartes, că animalele sunt automate fără minte, deci studiul lor nu spune nimic despre om. Ce schimbă teoria lui Darwin în această privință pentru psihologi?",
+          "opts": [
+            "Animalele trebuie studiate doar cu metodele psihofizicii",
+            "Mintea omului se explică prin structura creierului animal",
+            "Studiul animalelor devine vital pentru înțelegerea omului",
+            "Comportamentul animal se reduce la reflexe fără conștiință"
+          ],
+          "correct": 2,
+          "explain": "Dacă mintea omenească a evoluat din minți mai simple, funcționarea mentală a animalelor seamănă cu a omului; psihologii au adus animalul în laborator, iar de aici s-a născut psihologia comparată (pp. 170–171, 183).",
+          "tag": "Continuitatea om–animal",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 171
+        },
+        {
+          "q": "Un istoric pune în ordine câteva date: Originea speciilor (1859), Elemente de psihofizică (1860), Geniul ereditar (1869), laboratorul de la Leipzig (1879) și studiile de psihologie animală din anii 1880. Ce concluzie trage Schultz din această cronologie?",
+          "opts": [
+            "Aceste teme se studiau chiar când Wundt le excludea",
+            "Funcționalismul a apărut abia după declinul școlii lui Wundt",
+            "Darwin s-a inspirat din laboratorul de la Leipzig pentru teoria sa",
+            "Galton și-a construit testele pornind de la psihofizica lui Wundt"
+          ],
+          "correct": 0,
+          "explain": "Schultz subliniază că precursorii funcționalismului lucrau chiar înainte și în primii ani ai noii psihologii; ideile lor au devenit importante abia când psihologia a ajuns în SUA (p. 160). Darwin publicase cu 20 de ani înaintea laboratorului de la Leipzig.",
+          "tag": "Cronologia precursorilor",
+          "tip": "istoric",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 160
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Un director vrea să testeze elevii la șase ani și să-i orienteze spre muzică, matematică sau meserii, după aptitudinile fiecăruia. Ce autor a propus o idee asemănătoare cu trei secole înaintea lui Galton?",
+          "opts": [
+            "Adolphe Quetelet, cu ideea omului mediu",
+            "Juan Huarte, medicul spaniol din secolul XVI",
+            "Erasmus Darwin, cu adaptarea la mediu",
+            "George Romanes, cu scara funcțiilor mentale"
+          ],
+          "correct": 1,
+          "explain": "Huarte (1530–1592) propunea observarea timpurie a copiilor pentru a le planifica educația după abilități (p. 173). Quetelet a lucrat cu media populației, nu cu orientarea individuală.",
+          "tag": "Huarte, precursorul",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 173
+        },
+        {
+          "q": "În 1858, un naturalist îi trimite lui Darwin un manuscris cu o teorie a selecției naturale foarte asemănătoare celei la care Darwin lucra de ani buni. Ambele texte sunt prezentate la Linnaean Society în aceeași zi. Ce ilustrează episodul pentru istoria științei?",
+          "opts": [
+            "Un plagiat, dovedit ulterior de corespondența dintre cei doi naturaliști",
+            "Preluarea teoriei lui Lamarck sub un nume nou",
+            "O descoperire simultană independentă, cerută de spiritul vremii",
+            "O teorie construită fără date, respinsă de comunitate"
+          ],
+          "correct": 2,
+          "explain": "Wallace ajunsese independent la aceeași teorie, ca un exemplu de descoperire simultană, temă din Tema 1 (Istoria psihologiei și începuturile cunoașterii psihologice); Zeitgeist-ul cerea o teorie a evoluției, iar Darwin a devenit agentul ei (pp. 162, 165).",
+          "tag": "Wallace, codescoperitorul",
+          "tip": "istoric",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 165
+        },
+        {
+          "q": "Un etolog observă atent cimpanzei în mediul lor, apoi schimbă artificial câteva condiții, de pildă ascunde hrana, și notează reacțiile, fără grupuri de control și fără laborator. Față de cine ar reprezenta acest stil un progres metodologic?",
+          "opts": [
+            "Față de colecția de anecdote a lui Romanes",
+            "Față de experimentele controlate ale lui Galton",
+            "Față de canonul parcimoniei al lui Morgan",
+            "Față de psihofizica lui Weber și Fechner"
+          ],
+          "correct": 0,
+          "explain": "Acesta e stilul lui Morgan: primele studii la scară mare de psihologie animală, cu observare atentă în mediu natural și modificări artificiale, fără controlul strict de azi; un progres față de metoda anecdotică (p. 187).",
+          "tag": "Studiile lui Morgan",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 187
+        },
+        {
+          "q": "Un sportiv își vede forța crescând de la o zi la alta, până când progresul se oprește la o limită pe care niciun antrenament nu o mai depășește. Ce idee sprijinea Galton prin această comparație cu viața intelectuală?",
+          "opts": [
+            "Ereditatea fixează limite pe care exercițiul nu le poate depăși",
+            "Exercițiul susținut poate compensa diferențele de la naștere",
+            "Forța fizică și inteligența se dezvoltă după legi cu totul opuse",
+            "Educația devine inutilă după vârsta de douăzeci și doi de ani"
+          ],
+          "correct": 0,
+          "explain": "În Geniul ereditar, Galton recunoaște puterea educației, dar compară mintea cu mușchii fierarului: exercițiul le dezvoltă până la o limită ereditară; de aici respingerea „egalității naturale” (pp. 176–177).",
+          "tag": "Limitele fixate de ereditate",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 177
+        },
+        {
+          "q": "În 1863, un psiholog scrie că și animalele slab evoluate au judecată și fac deducții conștiente, iar față de om diferă mai ales prin lipsa educației; după 30 de ani devine mult mai rezervat. Cine e autorul și în ce curent al epocii se înscria prima lui poziție?",
+          "opts": [
+            "Morgan, în reacția critică față de anecdotele lui Romanes",
+            "Galton, în programul său de măsurare a diferențelor individuale",
+            "Titchener, în psihologia structurală de la Cornell",
+            "Wundt, în entuziasmul de după Darwin pentru inteligența animală"
+          ],
+          "correct": 3,
+          "explain": "În anii 1860–1870 relatările despre animale inteligente erau la modă, iar nici Wundt n-a fost imun: în 1863 atribuia animalelor judecată, apoi a fost mai puțin generos (p. 184). Morgan a reacționat tocmai împotriva acestei tendințe.",
+          "tag": "Entuziasmul pentru inteligența animală",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 184
+        }
+      ]
+    }
+  ],
+  "harta": {
+    "centru": "Funcționalismul: influențele (Darwin, Galton, psihologia animală)",
+    "ramuri": [
+      {
+        "titlu": "Protestul funcționalist",
+        "noduri": [
+          {
+            "t": "Funcționalismul: mintea în adaptare",
+            "d": "Funcționalismul studiază cum funcționează mintea și cum o folosește organismul ca să se adapteze la mediu; întrebarea lui e practică: la ce slujește un proces mental. Mintea apare ca un ansamblu de funcții cu urmări practice, nu ca structură de elemente (pp. 159–160).",
+            "liste": [
+              {
+                "t": "Întrebările funcționaliștilor",
+                "el": [
+                  "Ce face mintea?",
+                  "Cum procedează?",
+                  "La ce slujește un proces mental?"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Primul sistem american",
+            "d": "Primul sistem original de psihologie american, un protest deliberat față de psihologia experimentală a lui Wundt și structuralismul lui Titchener, socotite prea restrictive. Lor nu le păsa de rezultatele practice ale activității mentale. Cea mai importantă moștenire: dezvoltarea rapidă a psihologiei aplicate în SUA (p. 160)."
+          },
+          {
+            "t": "Cronologia precursorilor",
+            "d": "Precursorii lucrau chiar înainte și în primii ani ai noii psihologii, când Wundt și Titchener excludeau aceste teme; funcțiile, diferențele individuale și animalele au devenit importante abia odată cu mutarea psihologiei în SUA (p. 160).",
+            "liste": [
+              {
+                "t": "Repere",
+                "el": [
+                  {
+                    "t": "1859",
+                    "d": "Originea speciilor: cu un an înainte de Elemente de psihofizică (1860) și cu 20 de ani înainte de laboratorul de la Leipzig"
+                  },
+                  {
+                    "t": "1869",
+                    "d": "Galton începe studiul diferențelor individuale, înainte de Principiile de psihologie fiziologică ale lui Wundt (1873–1874)"
+                  },
+                  {
+                    "t": "Anii 1880",
+                    "d": "experimente de psihologie animală, înainte ca Titchener să plece la Wundt"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Cele trei surse",
+            "d": "Schultz găsește originile psihologiei funcționale în trei direcții de lucru (p. 160).",
+            "liste": [
+              {
+                "t": "Sursele",
+                "el": [
+                  {
+                    "t": "Darwin",
+                    "d": "teoria evoluției și accentul pe funcție"
+                  },
+                  {
+                    "t": "Galton",
+                    "d": "diferențele individuale, statistica și testele"
+                  },
+                  {
+                    "t": "Romanes și Morgan",
+                    "d": "primii cercetători ai comportamentului animal"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Ideea evoluției înainte de Darwin",
+        "noduri": [
+          {
+            "t": "Erasmus Darwin",
+            "d": "Medic englez, bunicul lui Charles Darwin și al lui Francis Galton: toate animalele cu sânge cald au evoluat dintr-un singur filament viu. Dumnezeu a pus viața în mișcare, apoi schimbările s-au produs după legi naturale, prin adaptarea continuă a speciilor la mediu (pp. 160–161)."
+          },
+          {
+            "t": "Lamarck: moștenirea caracterelor dobândite",
+            "d": "În 1809, naturalistul francez Jean-Baptiste Lamarck formulează o teorie comportamentală a evoluției: forma corpului se modifică prin eforturile animalului de a se adapta, iar schimbările trec la generațiile următoare (girafa care se întinde, generație după generație, după ramuri tot mai înalte) (p. 161)."
+          },
+          {
+            "t": "Lyell și geologia",
+            "d": "Pe la mijlocul secolului al XIX-lea, geologul britanic Charles Lyell introduce evoluția în geologie: Pământul a trecut prin mai multe faze de dezvoltare până la structura de azi (p. 161). Ideea evoluției îl va influența și pe Freud."
+          },
+          {
+            "t": "Zeitgeist-ul evoluției",
+            "d": "Climatul intelectual făcea ideea evoluției respectabilă și chiar necesară, dar lipseau dovezile; Originea speciilor a adus atâtea date bine organizate, încât teoria nu mai putea fi ignorată, iar Darwin a devenit agentul spiritului vremii (pp. 161–162).",
+            "liste": [
+              {
+                "t": "Ce a pregătit terenul",
+                "el": [
+                  {
+                    "t": "Speciile noi",
+                    "d": "exploratorii descopereau prea multe animale ca să mai încapă în povestea arcei lui Noe (Vespucci, 1501)"
+                  },
+                  {
+                    "t": "Primatele",
+                    "d": "cimpanzei și urangutani expuși la Londra din anii 1830; scheletul de gorilă alături de cel uman (British Museum, 1853)"
+                  },
+                  {
+                    "t": "Fosilele",
+                    "d": "oasele speciilor dispărute arătau că formele de viață se schimbă"
+                  },
+                  {
+                    "t": "Revoluția industrială",
+                    "d": "migrația spre orașe bulversa valorile și normele de generații"
+                  },
+                  {
+                    "t": "Încrederea în știință",
+                    "d": "oamenii își mutau credința de la Biblie și autorități spre știință"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Darwin: originea speciilor",
+        "noduri": [
+          {
+            "t": "Călătoria pe Beagle",
+            "d": "Între 1831 și 1836, Darwin a fost naturalist pe HMS Beagle, post obținut prin profesorul său, botanistul John Stevens Henslow; a observat și colectat o mulțime de plante, animale și date. În Galápagos a văzut animale din aceeași specie evoluate divergent, după medii diferite (pp. 163, 169)."
+          },
+          {
+            "t": "Elaborarea lentă a teoriei",
+            "d": "Darwin a așteptat 22 de ani până să-și facă publice ideile, vrând dovezi certe, într-un context în care autoritățile conservatoare ale Bisericii și unele cercuri academice condamnau evoluționismul (p. 164).",
+            "liste": [
+              {
+                "t": "Etape",
+                "el": [
+                  {
+                    "t": "1842",
+                    "d": "schiță de 35 de pagini"
+                  },
+                  {
+                    "t": "1844",
+                    "d": "eseu de 200 de pagini, arătat doar lui Lyell și Hooker"
+                  },
+                  {
+                    "t": "Încă 15 ani",
+                    "d": "verificări și revizuiri ale datelor"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Wallace, codescoperitorul",
+            "d": "În iunie 1858, Alfred Russel Wallace i-a trimis lui Darwin o teorie a evoluției foarte asemănătoare, dar fără abundența lui de date; la sugestia lui Lyell și Hooker, ambele texte au fost citite la Linnaean Society (1 iulie 1858). Și Wallace se inspirase din Malthus (pp. 165–166).",
+            "liste": [
+              {
+                "t": "Repere",
+                "el": [
+                  {
+                    "t": "1 iulie 1858",
+                    "d": "textele lui Wallace și Darwin, citite la Linnaean Society"
+                  },
+                  {
+                    "t": "1859",
+                    "d": "Originea speciilor; prima ediție, vândută în ziua apariției"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Selecția naturală",
+            "d": "Din variațiile evidente dintre indivizii unei specii, Darwin a dedus că variabilitatea spontană e ereditară; selecția naturală păstrează organismele cel mai bine adaptate și le elimină pe cele slabe (pp. 166–167). Darwin a acceptat și ideea lui Lamarck că schimbările din viața unui animal se pot moșteni.",
+            "liste": [
+              {
+                "t": "Pașii teoriei",
+                "el": [
+                  "1. Indivizii unei specii variază",
+                  "2. Variația se moștenește",
+                  "3. Există o luptă continuă pentru supraviețuire",
+                  "4. Supraviețuiesc cei mai bine adaptați și își transmit avantajele",
+                  "5. Schimbările se acumulează și duc la diferențele dintre specii"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Malthus și lupta pentru supraviețuire",
+            "d": "Economistul Thomas Malthus, în Eseu asupra principiului populației: hrana crește în proporție aritmetică, populația în proporție geometrică, deci supraviețuiesc doar cei mai puternici, mai inteligenți și mai adaptabili. Darwin a extins principiul la toate organismele vii (pp. 166–167)."
+          },
+          {
+            "t": "Huxley și controversa",
+            "d": "Thomas Henry Huxley (1825–1895), biolog și orator, a apărat public teoria, prezentând știința ca pe o nouă cale de salvare; la dezbaterea de la Oxford (1860), organizată de Asociația Britanică pentru Progresul Științei, i s-a opus episcopul Samuel Wilberforce (pp. 167–168)."
+          },
+          {
+            "t": "Cintezele: evoluția în acțiune",
+            "d": "Peter și Rosemary Grant (Princeton) au urmărit din 1973, peste 30 de ani, cintezele din Galápagos: într-o secetă, doar păsările cu ciocuri groase (cam 15%) spărgeau semințele dure, iar puii lor au avut ciocuri cu 4–5% mai mari; după ploi, selecția și-a inversat direcția. Concluzia: Darwin subestimase puterea selecției naturale (pp. 169–170)."
+          }
+        ]
+      },
+      {
+        "titlu": "Darwin și psihologia",
+        "noduri": [
+          {
+            "t": "Originea omului (1871)",
+            "d": "A doua mare carte despre evoluție: omul a evoluat din forme de viață inferioare, iar procesele mentale ale animalelor și ale omului sunt asemănătoare (p. 168)."
+          },
+          {
+            "t": "Expresia emoțiilor",
+            "d": "În Manifestarea emoțiilor la oameni și animale (1872), mimica și limbajul corporal sunt manifestări înnăscute ale stărilor interne, rudimente ale unor mișcări care cândva aveau o funcție practică (rânjetul ca urmă a arătării caninilor la animalele furioase) (pp. 168–169, 183)."
+          },
+          {
+            "t": "Schița biografică a unui copil",
+            "d": "Jurnalul dezvoltării fiului său, publicat în revista Mind (1877): o contribuție timpurie la psihologia copilului, care ilustrează teza că orice copil trece prin stadii asemănătoare stadiilor evoluției omenești (p. 169)."
+          },
+          {
+            "t": "Cele patru influențe",
+            "d": "Activitatea lui Darwin a influențat psihologia pe patru căi (p. 170).",
+            "liste": [
+              {
+                "t": "Influențele",
+                "el": [
+                  "interesul pentru psihologia animală, baza psihologiei comparate",
+                  "accentul pe funcțiile conștiinței în locul structurii ei",
+                  "acceptarea metodelor și datelor din mai multe domenii",
+                  "descrierea și măsurarea diferențelor individuale"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Continuitatea om–animal",
+            "d": "Dacă mintea omului a evoluat din minți mai primitive, există asemănări în funcționarea mentală a animalelor și a omului; prăpastia susținută de Descartes trebuia revizuită, iar animalul a intrat ca subiect nou în laboratorul de psihologie (pp. 170–171)."
+          },
+          {
+            "t": "Lărgirea metodelor",
+            "d": "Metodele de la Leipzig veneau din fiziologie și din psihofizica lui Fechner; datele lui Darwin veneau din geologie, arheologie, demografie, observarea animalelor sălbatice și domestice și zootehnie. Concluzia psihologilor: natura umană se poate studia și altfel decât prin introspecție experimentală, deci metodele pot fi eclectice (p. 171)."
+          },
+          {
+            "t": "Diferențele individuale",
+            "d": "Dacă fiecare generație ar fi identică celei dinainte, n-ar exista evoluție; variațiile sunt esențiale. Structuraliștii căutau legi generale ale tuturor minților, pe când psihologii influențați de Darwin au studiat cum se deosebesc mințile și au propus tehnici de măsurare (p. 171)."
+          }
+        ]
+      },
+      {
+        "titlu": "Galton: ereditatea mentală",
+        "noduri": [
+          {
+            "t": "Huarte, precursorul",
+            "d": "Medicul spaniol Juan Huarte (1530–1592), în Examinarea indivizilor talentați, descria diferențe individuale în capacități și propunea observarea timpurie a copiilor, ca educația să fie planificată după aptitudini (elevul cu talent muzical, spre muzică) (p. 173).",
+            "liste": [
+              {
+                "t": "Înainte de Galton",
+                "el": [
+                  {
+                    "t": "Weber, Fechner, Helmholtz",
+                    "d": "au remarcat diferențe între rezultatele experimentelor, fără să le studieze sistematic"
+                  },
+                  {
+                    "t": "Wundt și Titchener",
+                    "d": "nu socoteau diferențele individuale o parte legitimă a psihologiei"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Galton și Originea speciilor",
+            "d": "Galton, vărul lui Darwin, scria că teoria evoluției a despărțit două epoci în dezvoltarea lui mentală; după experimente cu transfuzii între iepuri (dacă se transmit caracterele dobândite), l-au atras mai ales implicațiile sociale ale evoluției. Prin ereditatea mentală și diferențele individuale, a adus spiritul evoluției în noua psihologie (pp. 173, 175)."
+          },
+          {
+            "t": "Geniul ereditar",
+            "d": "În Geniul ereditar (1869), valoarea intelectuală apare în familii prea des pentru a fi pusă pe seama mediului: oamenii eminenți au fii eminenți și moștenesc chiar forma de geniu. Galton n-a luat în serios mediul, educația și avantajele sociale (pp. 175–176).",
+            "liste": [
+              {
+                "t": "Datele",
+                "el": [
+                  {
+                    "t": "Eșantionul",
+                    "d": "977 de oameni renumiți, fiecare cam 1 la 4 000 în populație"
+                  },
+                  {
+                    "t": "Așteptarea",
+                    "d": "probabilistic, cam o singură rudă eminentă"
+                  },
+                  {
+                    "t": "Rezultatul",
+                    "d": "322 de rude eminente"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Limitele fixate de ereditate",
+            "d": "Galton respinge „egalitatea naturală”: educația dezvoltă capacitățile minții cum dezvoltă exercițiul mușchii fierarului, dar numai până la o limită ereditară pe care niciun antrenament nu o depășește (pp. 176–177)."
+          },
+          {
+            "t": "Eugenia",
+            "d": "Termen creat de Galton (gr. eugenes, „de familie bună”): ameliorarea calităților moștenite ale speciei umane prin selecție artificială, ca la animalele de fermă. Propunea teste de inteligență pentru a-i alege pe cei excepționali și stimulente financiare pentru căsătoria și copiii celor cu punctaje mari (p. 176).",
+            "liste": [
+              {
+                "t": "Lucrări și instituții",
+                "el": [
+                  "Oamenii de știință englezi (1874)",
+                  "Ereditatea naturală (1889)",
+                  "revista Biometrika",
+                  "Laboratorul de Eugenie, University College, Londra"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Galton: statistică, teste, asociere",
+        "noduri": [
+          {
+            "t": "Quetelet și curba normală",
+            "d": "Matematicianul belgian Adolphe Quetelet (1796–1874) a folosit primul statistica și curba normală pentru date biologice și sociale (înălțimea a 10 000 de subiecți). L'homme moyen, „omul mediu”: majoritatea măsurilor se grupează în jurul mediei, puține spre extreme (p. 178)."
+          },
+          {
+            "t": "Media și deviația standard",
+            "d": "Galton a presupus că și caracteristicile mentale se distribuie normal (notele de la examenele universitare); orice set mare de măsurători umane se descrie prin două numere: media aritmetică și deviația standard (p. 178)."
+          },
+          {
+            "t": "Corelația și regresia",
+            "d": "Primul material despre corelații: 1888. Pornea de la regresia spre medie a trăsăturilor moștenite (fiii taților înalți sunt, în medie, mai puțin înalți decât ei; ai celor scunzi, mai înalți). Karl Pearson a dat formula de azi, iar simbolul r vine de la „regresie” (p. 178).",
+            "liste": [
+              {
+                "t": "Ce derivă din corelațiile lui Galton",
+                "el": [
+                  "validitatea testelor",
+                  "fidelitatea testelor",
+                  "analiza factorială"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Testele senzoriale",
+            "d": "Expresia „test psihologic” e a lui Cattell (discipol al lui Galton și student al lui Wundt), dar conceptul vine de la Galton: inteligența se măsoară prin capacitățile senzoriale, după empirismul lui Locke (totul vine prin simțuri, deci cei inteligenți au simțuri mai ascuțite). Instrumentele lui au devenit prototipuri de laborator (pp. 179–180).",
+            "liste": [
+              {
+                "t": "Instrumentele",
+                "el": [
+                  {
+                    "t": "Fluierul",
+                    "d": "frecvența sonoră cea mai înaltă detectată (folosit până în anii 1930)"
+                  },
+                  {
+                    "t": "Fotometrul",
+                    "d": "precizia potrivirii a două pete de culoare"
+                  },
+                  {
+                    "t": "Pendulul calibrat",
+                    "d": "viteza reacției la lumină și sunet"
+                  },
+                  {
+                    "t": "Seria de greutăți",
+                    "d": "sensibilitatea kinestezică (musculară)"
+                  },
+                  {
+                    "t": "Bara cu scală variabilă",
+                    "d": "estimarea extensiei vizuale"
+                  },
+                  {
+                    "t": "Recipientele cu substanțe",
+                    "d": "discriminarea olfactivă"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Laboratorul antropometric",
+            "d": "Deschis în 1884 la Expoziția Internațională de Sănătate Publică, apoi mutat la Muzeul South Kensington (Londra); scopul: paleta capacităților populației britanice, „resursele mentale colective” (p. 180).",
+            "liste": [
+              {
+                "t": "Cifre",
+                "el": [
+                  "6 ani de funcționare",
+                  "peste 9 000 de persoane",
+                  "17 teste pe persoană, contra unei mici taxe",
+                  "reanaliza din 1985: corelații test–retest substanțiale"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Asocierea ideilor",
+            "d": "Galton a studiat diversitatea asocierilor (plimbarea pe Pall Mall, cu ~300 de obiecte; la repetare, asocierile se reluau) și timpul de reacție (75 de cuvinte, cronometru, câte două asocieri). Cam 40% din asocieri veneau din copilărie și adolescență (pp. 180–181).",
+            "liste": [
+              {
+                "t": "Urmări",
+                "el": [
+                  {
+                    "t": "Inconștientul",
+                    "d": "„cea mai importantă activitate a creierului” e independentă de conștiință (Brain, 1879); Freud era abonat la revistă"
+                  },
+                  {
+                    "t": "Testul de asociere verbală",
+                    "d": "adaptat de Wundt (răspuns de un cuvânt) și de Jung (cercetarea personalității)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Imaginile mentale",
+            "d": "Prima folosire pe scară largă a chestionarelor: subiecții rememorau micul dejun și descriau claritatea, luminozitatea și culoarea imaginii (pp. 181–182).",
+            "liste": [
+              {
+                "t": "Rezultate",
+                "el": [
+                  {
+                    "t": "Primul grup",
+                    "d": "cunoștințele lui din mediul științific n-au raportat imagini clare"
+                  },
+                  {
+                    "t": "Alt grup",
+                    "d": "femeile și copiii au descris imagini concrete și amănunțite"
+                  },
+                  {
+                    "t": "Distribuția",
+                    "d": "imaginile mentale se distribuie după curba normală"
+                  },
+                  {
+                    "t": "Rudele",
+                    "d": "imaginile seamănă mai mult între frați: argument pentru ereditate"
+                  },
+                  {
+                    "t": "Replicarea din 2006",
+                    "d": "n-a găsit diferențe între oamenii de știință și studenți"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Moștenirea lui Galton",
+            "d": "Galton a făcut cercetări psihologice 15 ani, fără să fie psiholog în sens strict, și a influențat psihologia americană mai mult decât Wundt (p. 183).",
+            "liste": [
+              {
+                "t": "Temele lui",
+                "el": [
+                  "adaptarea",
+                  "ereditatea și mediul",
+                  "compararea speciilor",
+                  "dezvoltarea copilului",
+                  "chestionarul",
+                  "statistica",
+                  "diferențele individuale",
+                  "testele psihologice"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Psihologia animală: Romanes și Morgan",
+        "noduri": [
+          {
+            "t": "Animale fără minte?",
+            "d": "Înainte de Originea speciilor, animalele erau socotite automate fără minte și suflet, după Descartes. Darwin: nu există o diferență fundamentală între om și mamiferele superioare în facultățile mentale; chiar animalele inferioare simt plăcere și durere (p. 183)."
+          },
+          {
+            "t": "Entuziasmul pentru inteligența animală",
+            "d": "În anii 1860–1870, revistele publicau relatări despre performanțele animalelor de companie. Nici Wundt n-a fost imun: în 1863 atribuia judecată și deducții conștiente chiar animalelor slab evoluate, diferența față de om venind din lipsa educației; 30 de ani mai târziu a fost mai rezervat (pp. 183–184)."
+          },
+          {
+            "t": "Romanes și inteligența animală",
+            "d": "Fiziologul britanic George John Romanes (1848–1894), ales de Darwin să-i continue munca (i-a dat însemnările despre comportamentul animal), publică Animal Intelligence (1883), socotită prima carte de psihologie comparată. Voia să arate continuitatea dezvoltării mentale: între judecata crabului și actul logic al omului nu e o diferență de natură (p. 184)."
+          },
+          {
+            "t": "Scara mentală",
+            "d": "Romanes a așezat speciile după gradul de funcționare mentală, creditând chiar organisme simple cu niveluri înalte (pp. 184–185).",
+            "liste": [
+              {
+                "t": "De sus în jos",
+                "el": [
+                  {
+                    "t": "Primate, câini",
+                    "d": "moralitate nedefinită"
+                  },
+                  {
+                    "t": "Maimuțe, elefanți",
+                    "d": "utilizarea uneltelor"
+                  },
+                  {
+                    "t": "Păsări",
+                    "d": "recunoașterea imaginilor, înțelegerea cuvintelor"
+                  },
+                  {
+                    "t": "Albine, viespi",
+                    "d": "comunicarea ideilor"
+                  },
+                  {
+                    "t": "Reptile",
+                    "d": "recunoașterea persoanelor"
+                  },
+                  {
+                    "t": "Homari, crabi",
+                    "d": "rațiune"
+                  },
+                  {
+                    "t": "Pești",
+                    "d": "asociere prin asemănare"
+                  },
+                  {
+                    "t": "Melci, sepii",
+                    "d": "asociere prin contiguitate"
+                  },
+                  {
+                    "t": "Stele de mare, arici de mare",
+                    "d": "memorie"
+                  },
+                  {
+                    "t": "Meduze, anemone de mare",
+                    "d": "conștiință, plăcere, durere"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Metoda anecdotică și analogia",
+            "d": "Romanes și-a tras concluziile din observații anecdotice, prin introspecție prin analogie (pisica vizitiului care deschidea ușa grajdului, cu „raționare adaptativă”) (pp. 185–186).",
+            "liste": [
+              {
+                "t": "Cele două procedee",
+                "el": [
+                  {
+                    "t": "Metoda anecdotică",
+                    "d": "relatări, adesea întâmplătoare, ale unor observatori fără pregătire"
+                  },
+                  {
+                    "t": "Introspecția prin analogie",
+                    "d": "procesele din mintea observatorului se presupun și în mintea animalului"
+                  }
+                ]
+              },
+              {
+                "t": "Bilanț",
+                "el": [
+                  {
+                    "t": "Slăbiciunea",
+                    "d": "linia dintre fapt și interpretare e adesea neclară"
+                  },
+                  {
+                    "t": "Meritul",
+                    "d": "a deschis stadiul observațional al psihologiei comparate și calea studiului experimental"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Canonul lui Lloyd Morgan",
+            "d": "Conwy Lloyd Morgan (1852–1936), succesorul desemnat de Romanes și elev al lui Huxley, propune legea parcimoniei (1894): niciun comportament animal nu se interpretează printr-un proces mental superior dacă se poate explica prin unul inferior. Probabil derivată dintr-o regulă a lui Wundt (1892); reduce, fără să elimine, antropomorfismul (pp. 186–187)."
+          },
+          {
+            "t": "Studiile lui Morgan",
+            "d": "Majoritatea comportamentelor animale sunt învățare, asocieri bazate pe experiența senzorială, proces inferior raționamentului. Morgan a făcut primele studii la scară mare: observare atentă, mai ales în mediu natural, și cu modificări artificiale, fără controlul laboratorului de azi; un progres față de anecdote (p. 187)."
+          },
+          {
+            "t": "Spre psihologia funcțională",
+            "d": "Conducerea psihologiei comparate a trecut repede din Anglia în SUA. Pentru Darwin, orice structură e utilă supraviețuirii; când psihologii au privit la fel procesele mentale, a început psihologia funcțională (pp. 187–188)."
+          }
+        ]
+      },
+      {
+        "titlu": "Privire de ansamblu și legături",
+        "tabel": {
+          "cap": [
+            "Precursor",
+            "Contribuția",
+            "Ce a schimbat în psihologie"
+          ],
+          "randuri": [
+            [
+              "Darwin",
+              "evoluția prin selecție naturală; emoțiile; jurnalul copilului",
+              "funcția în locul structurii; animalul în laborator; metode eclectice"
+            ],
+            [
+              "Galton",
+              "ereditatea mentală, statistica, testele, asocierea, chestionarul",
+              "diferențele individuale ca temă centrală; măsurarea"
+            ],
+            [
+              "Romanes",
+              "Animal Intelligence; scara mentală; metoda anecdotică",
+              "începutul psihologiei comparate (stadiul observațional)"
+            ],
+            [
+              "Morgan",
+              "legea parcimoniei; observarea atentă",
+              "o bază mai științifică pentru psihologia animală"
+            ]
+          ]
+        },
+        "noduri": [
+          {
+            "t": "Legături cu temele anterioare",
+            "d": "Tema reia câteva idei mai vechi din alt unghi.",
+            "liste": [
+              {
+                "t": "Înapoi",
+                "el": [
+                  {
+                    "t": "Tema 3 (Evoluția preocupărilor psihologice în Evul Mediu și Epoca Modernă)",
+                    "d": "Descartes și prăpastia om–animal; empirismul lui Locke, baza testelor lui Galton"
+                  },
+                  {
+                    "t": "Tema 5 (Nașterea psihologiei ca știință: asociaționismul, fiziologia și psihofizica)",
+                    "d": "Weber, Fechner, Helmholtz vedeau diferențe individuale, fără să le studieze"
+                  },
+                  {
+                    "t": "Tema 6 (Introspecționismul: Wundt, Titchener și școala de la Würzburg)",
+                    "d": "structura conștiinței ca țintă a protestului; asocierea verbală preluată de Wundt"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Ce urmează",
+            "d": "Influențele din această temă se văd în temele următoare.",
+            "liste": [
+              {
+                "t": "Înainte",
+                "el": [
+                  {
+                    "t": "Tema 8 (Funcționalismul: William James, Hall și școlile de la Chicago și Columbia)",
+                    "d": "funcționalismul propriu-zis"
+                  },
+                  {
+                    "t": "Tema 9 (Psihologia aplicată: testarea, psihologia clinică și cea industrială)",
+                    "d": "Cattell și testele mentale"
+                  },
+                  {
+                    "t": "Tema 10 (Behaviorismul)",
+                    "d": "psihologia animală devenită experimentală"
+                  },
+                  {
+                    "t": "Tema 13 (Psihanaliza: Freud, Jung, Adler, Horney)",
+                    "d": "Galton și inconștientul; asocierea verbală la Jung"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1948 @@
+{
+  "schema": "quiz-capitol-v3",
+  "capitol": 9,
+  "titlu": "Psihologia aplicată: testarea, psihologia clinică și cea industrială",
+  "sursa": "Schultz & Schultz, „O istorie a psihologiei moderne”, pp. 235–279 (nu e în curs)",
+  "runde": [
+    {
+      "id": "1",
+      "eticheta": "Runda 1 · Bază",
+      "titlu": "Runda 1 — Concepte de bază",
+      "desc": "Teorie: autori, teste, instituții și idei ale psihologiei aplicate, în întrebări directe.",
+      "intrebari": [
+        {
+          "q": "De ce, după Hall, ideile lui Wundt nu aveau să fie primite cu căldură în Statele Unite?",
+          "opts": [
+            "Erau opuse spiritului practic al americanilor",
+            "Erau scrise în germană și rămăseseră netraduse",
+            "Contraziceau teoria evoluției a lui Darwin",
+            "Respingeau experimentul de laborator ca metodă"
+          ],
+          "correct": 0,
+          "explain": "Hall cerea „o psihologie ce poate fi utilizată”: psihologia lui Wundt nu avea vocație practică, iar cultura americană prețuia ce e de folos. Wundt nu respingea experimentul (l-a întemeiat), iar limba nu era motivul: americanii studiaseră chiar la Leipzig.",
+          "tag": "Wundt remodelat în SUA",
+          "tip": "curent",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 237
+        },
+        {
+          "q": "Ce test de inteligență nonverbal pentru copii a creat Florence Goodenough?",
+          "opts": [
+            "Scala pentru copiii de la trei luni",
+            "Testul Terman-Merrill, revizuit",
+            "Testul „Desenează un om”",
+            "Bateria factorilor mentali primari"
+          ],
+          "correct": 2,
+          "explain": "Goodenough (doctorat la Stanford, 1924) a creat testul „Desenează un om” (azi Goodenough-Harris). Scala pentru sugari e a lui Psyche Cattell, revizuirea Terman-Merrill e a lui Maude Merrill James, bateria factorilor primari a lui Thelma Gwinn Thurstone.",
+          "tag": "Femeile în testarea psihologică",
+          "tip": "test",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 254
+        },
+        {
+          "q": "Unde și-a făcut psihologia debutul în fața publicului american larg?",
+          "opts": [
+            "La expoziția de la St. Louis (1904)",
+            "La Clark University, la vizita lui Freud (1909)",
+            "La târgul internațional de la Chicago (1893)",
+            "La întâlnirea experimentaliștilor (1917)"
+          ],
+          "correct": 2,
+          "explain": "La Chicago, în 1893, vizitatorii își puteau măsura capacitățile senzoriale într-un laborator după modelul lui Galton. Expoziția de la St. Louis (1904) a venit după, cu conferințe ale lui Titchener, Morgan, Janet, Hall și Watson.",
+          "tag": "Psihologia în fața publicului",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 239
+        },
+        {
+          "q": "Ce a arătat ancheta lui Ruckmick (1912) despre psihologia din universitățile americane?",
+          "opts": [
+            "Era populară la studenți, dar fără prestigiu la administratori",
+            "Avea prestigiu la administratori, dar atrăgea prea puțini studenți",
+            "Avea laboratoare mai slabe decât cele din Germania",
+            "Pierdea studenți în favoarea pedagogiei aplicate"
+          ],
+          "correct": 0,
+          "explain": "Psihologia atrăgea studenții, dar cursurile erau subfinanțate și laboratoarele slab echipate: de aici presiunea de a-și dovedi utilitatea practică. Varianta inversă răstoarnă constatarea; laboratoarele americane erau, de fapt, mai bine echipate decât cele germane.",
+          "tag": "Influențele economice",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 240
+        },
+        {
+          "q": "Ce domeniu a numit Hall terenul-cheie și nemijlocit al aplicării psihologiei?",
+          "opts": [
+            "Industria",
+            "Justiția",
+            "Psihiatria",
+            "Educația"
+          ],
+          "correct": 3,
+          "explain": "Pentru Hall, educația era domeniul-cheie; numărul elevilor crescuse de la 7 la 20 de milioane (1870–1915). În 1910, trei sferturi dintre psihologii aplicativi lucrau în educație. Industria și justiția au venit mai târziu, cu Scott și Münsterberg.",
+          "tag": "Educația, primul teren",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 241
+        },
+        {
+          "q": "Ce i-a oferit Galton lui Cattell, după întâlnirea lor de la Cambridge?",
+          "opts": [
+            "Ideea timpului de reacție ca măsură a proceselor mintale simple",
+            "Interesul pentru studiul experimental al memoriei",
+            "Conceptul de vârstă mentală, folosit apoi la teste",
+            "Obiectivul măsurării diferențelor psihologice dintre oameni"
+          ],
+          "correct": 3,
+          "explain": "Galton i-a dat lui Cattell un obiectiv științific: măsurarea diferențelor dintre oameni, cu accent pe cuantificare și statistică. Timpii de reacție îi studiase deja la Hopkins și Leipzig; memoria e tema lui Ebbinghaus, vârsta mentală a lui Binet.",
+          "tag": "Galton, statistica și grupurile mari",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 243
+        },
+        {
+          "q": "Ce tehnici statistice a propus Karl Pearson, folosite apoi mai mult de americani decât de englezi?",
+          "opts": [
+            "Coeficientul de corelație și testul chi-pătrat",
+            "Media și abaterea standard a unui eșantion",
+            "Regresia și metoda erorii medii",
+            "Rangul mediu și metoda ordinii meritelor"
+          ],
+          "correct": 0,
+          "explain": "Pearson a dat formula coeficientului de corelație și, în 1900, testul chi-pătrat. Media și abaterea standard țin de Quetelet și Galton, din Tema 7 (Funcționalismul: influențele (Darwin, Galton, psihologia animală)); metoda erorii medii vine din psihofizică, ordinea meritelor de la Cattell.",
+          "tag": "Galton, statistica și grupurile mari",
+          "tip": "metoda",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 243
+        },
+        {
+          "q": "Ce aveau în comun testele lui Cattell cu cele ale lui Galton?",
+          "opts": [
+            "Măsurau procesele mentale superioare ale copiilor",
+            "Se aplicau în grup, cu variante multiple de răspuns",
+            "Măsurau mai ales procese senzoriomotorii elementare",
+            "Se bazau pe autoevaluarea scrisă a subiectului"
+          ],
+          "correct": 2,
+          "explain": "Forța pe dinamometru, viteza mâinii, pragul în două puncte, timpul de reacție la sunet: măsuri senzoriomotorii, ca la Galton. Procesele superioare le-a vizat Binet; variantele multiple au venit cu Otis, autoevaluarea scrisă cu Woodworth.",
+          "tag": "Testele psihologice (1890)",
+          "tip": "test",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 245
+        },
+        {
+          "q": "Cum se obține clasamentul final în metoda ordinii meritelor a lui Cattell?",
+          "opts": [
+            "Din scorul obținut la o baterie de probe senzoriomotorii",
+            "Din media notelor date de mai mulți evaluatori competenți",
+            "Din numărul de publicații al fiecărei persoane evaluate",
+            "Din comparația cu angajații de succes din același post"
+          ],
+          "correct": 1,
+          "explain": "Mai mulți cunoscători ordonează stimulii (de pildă colegii de breaslă), iar media notelor dă ordinea finală; așa a ieșit American Men of Science. Comparația cu angajații de succes e procedeul lui Scott, la selecție.",
+          "tag": "Metoda ordinii meritelor",
+          "tip": "metoda",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 246
+        },
+        {
+          "q": "Prin ce se deosebea abordarea lui Binet de cea a lui Galton și Cattell?",
+          "opts": [
+            "Măsura inteligența prin timpi de reacție și praguri senzoriale",
+            "Măsura inteligența prin asocieri la cuvinte-stimul",
+            "Măsura inteligența prin memorie, atenție și înțelegere",
+            "Măsura inteligența prin evaluări făcute de colegi"
+          ],
+          "correct": 2,
+          "explain": "Binet credea că funcțiile cognitive (memoria, atenția, imaginația, înțelegerea) dau o măsură mai bună a inteligenței decât procesele senzoriomotorii ale lui Galton și Cattell. Asocierea de cuvinte ține de testele de personalitate (Kraepelin, Jung).",
+          "tag": "Binet contra testelor senzoriomotorii",
+          "tip": "test",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 247
+        },
+        {
+          "q": "Pe ce trei funcții cognitive se concentra testul Binet–Simon?",
+          "opts": [
+            "Atenția, memoria și imaginația",
+            "Percepția, memoria și asocierea",
+            "Judecata, înțelegerea și raționarea",
+            "Intuiția, voința și afectivitatea"
+          ],
+          "correct": 2,
+          "explain": "Testul din 30 de probleme, în ordinea crescătoare a dificultății, viza judecata, înțelegerea și raționarea. Memoria, atenția și imaginația apar în convingerea generală a lui Binet despre ce trebuie măsurat, nu ca cele trei funcții ale testului.",
+          "tag": "Testul Binet–Simon",
+          "tip": "test",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 247
+        },
+        {
+          "q": "Cine a propus inițial raportul dintre vârsta mentală și cea biologică, adoptat ca IQ?",
+          "opts": [
+            "Lewis Terman",
+            "Alfred Binet",
+            "Henry Goddard",
+            "Wilhelm Stern"
+          ],
+          "correct": 3,
+          "explain": "Coeficientul de inteligență a fost dezvoltat de psihologul german Wilhelm Stern; Terman l-a adoptat în testul Stanford-Binet (1916). Binet a introdus vârsta mentală, iar Goddard a tradus testul în engleză.",
+          "tag": "Terman: Stanford-Binet și IQ (1916)",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 249
+        },
+        {
+          "q": "Ce contribuție i se datorează lui Henry Goddard în testarea inteligenței?",
+          "opts": [
+            "Versiunea Stanford-Binet și adoptarea IQ-ului (1916)",
+            "Traducerea testului Binet și aducerea lui în SUA (1908)",
+            "Introducerea întrebărilor cu variante multiple de răspuns",
+            "Extinderea testului la copiii de la trei luni"
+          ],
+          "correct": 1,
+          "explain": "Goddard, discipol al lui Hall, a tradus testul în 1908 pentru școala din Vineland. Stanford-Binet e al lui Terman, variantele multiple ale lui Otis, scala pentru sugari a lui Psyche Cattell.",
+          "tag": "Goddard și traducerea (1908)",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 248
+        },
+        {
+          "q": "Ce a introdus Arthur Otis în testare, preluat apoi de grupul lui Yerkes?",
+          "opts": [
+            "Întrebările cu variante multiple de răspuns",
+            "Instrucțiunile prin pantomimă pentru analfabeți",
+            "Calculul IQ-ului ca raport între vârste",
+            "Bifarea simptomelor nervoase de către subiect"
+          ],
+          "correct": 0,
+          "explain": "Otis, student al lui Terman, a introdus întrebările cu variante multiple; testul lui a stat la baza Army Alpha și Army Beta. Pantomima ține de Army Beta, IQ-ul de Stern, bifarea simptomelor de fișa lui Woodworth.",
+          "tag": "Army Alpha și Army Beta",
+          "tip": "test",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 249
+        },
+        {
+          "q": "Care era motivul probabil al refuzului lui Titchener de a ajuta efortul de război în 1917?",
+          "opts": [
+            "Nu-i plăcea aplicarea psihologiei la probleme practice",
+            "Considera testele de grup lipsite de valoare statistică",
+            "Se opunea pe față trimiterii recruților la luptă",
+            "Nu avea un laborator echipat pentru testarea în grup"
+          ],
+          "correct": 0,
+          "explain": "Titchener a invocat cetățenia britanică, dar cauza probabilă era teama că psihologia devine o tehnologie. Opoziția față de trimiterea recruților la luptă a fost a lui Cattell, care a pierdut din această cauză postul de la Columbia.",
+          "tag": "Războiul din 1917 și Titchener",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 249
+        },
+        {
+          "q": "Ce prototip de test de personalitate a creat Woodworth pentru armată?",
+          "opts": [
+            "Un test de asociere liberă a cuvintelor",
+            "O fișă de autoevaluare a simptomelor nervoase",
+            "O scală de evaluare a ofițerilor de superiori",
+            "Un test de inteligență nonverbal pentru recruți"
+          ],
+          "correct": 1,
+          "explain": "Fișa de date personale cerea recrutului să bifeze simptomele nervoase pe care le avea: prototipul testelor de personalitate de grup. Asocierea liberă e la Kraepelin, scala de evaluare a ofițerilor la Scott, testul nonverbal e Army Beta.",
+          "tag": "Primele teste de personalitate",
+          "tip": "test",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 250
+        },
+        {
+          "q": "La ce instrument medical comparau psihologii testele, ca să le dea autoritate?",
+          "opts": [
+            "La stetoscop, folosit și de infirmieri",
+            "La microscop, din laboratoarele de analize",
+            "La cântar, din cabinetele de pediatrie",
+            "La termometru, rezervat atunci medicilor"
+          ],
+          "correct": 3,
+          "explain": "Testele erau prezentate ca termometrele, pe care doar medicii le foloseau, și ca razele X, care permit privirea în minte; cei testați erau numiți pacienți. Stetoscopul, la îndemâna și a infirmierilor, contrazice chiar ideea de instrument rezervat specialistului.",
+          "tag": "Metafore din medicină și inginerie",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 251
+        },
+        {
+          "q": "Cu ce domeniu de azi se aseamănă cel mai mult activitatea clinicii lui Witmer?",
+          "opts": [
+            "Psihoterapia adulților",
+            "Psihologia școlară",
+            "Psihiatria spitalicească",
+            "Psihologia judiciară"
+          ],
+          "correct": 1,
+          "explain": "Witmer nu practica psihoterapia (o „detesta”); clinica lui evalua și trata dificultățile de învățare și de comportament ale școlarilor. Psihologia clinică de azi acoperă tulburări de la ușoare la grave, la toate vârstele.",
+          "tag": "Witmer: psihologie școlară, nu psihoterapie",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 256
+        },
+        {
+          "q": "Cum i-a limitat Wundt cercetarea lui Witmer, la Leipzig?",
+          "opts": [
+            "La timpii de reacție ai fiecăruia, nu la introspecția elementelor",
+            "La introspecția elementelor conștiinței, nu la timpi de reacție",
+            "La psihofizică, fără studiul diferențelor individuale",
+            "La psihologia popoarelor, fără experiment de laborator"
+          ],
+          "correct": 1,
+          "explain": "Witmer începuse cu Cattell cercetări asupra diferențelor individuale în timpii de reacție; Wundt nu l-a lăsat să le continue și i-a cerut investigații introspective ale elementelor conștiinței. Varianta inversă răstoarnă relația.",
+          "tag": "Witmer: formarea și Leipzig",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 257
+        },
+        {
+          "q": "Ce factori sporesc sugestibilitatea consumatorului, în concepția lui Scott?",
+          "opts": [
+            "Repetiția, contiguitatea și contrastul",
+            "Atenția, interesul și dorința",
+            "Oboseala, monotonia și zgomotul",
+            "Emoția, empatia și sentimentalismul"
+          ],
+          "correct": 3,
+          "explain": "Scott pornea de la ideea că, adesea, consumatorii nu acționează rațional; emoția, empatia și sentimentalismul îi fac ușor de influențat. Repetiția și contiguitatea sunt legi ale asocierii, iar oboseala și monotonia apar la Münsterberg, în psihologia industrială.",
+          "tag": "Publicitatea și sugestibilitatea",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 264
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Ce a deschis Witmer în 1896, la University of Pennsylvania?",
+          "opts": [
+            "Prima clinică psihologică din lume",
+            "Primul laborator de psihologie din SUA",
+            "Prima clinică de orientare infantilă",
+            "Prima clinică de orientare profesională"
+          ],
+          "correct": 0,
+          "explain": "În martie 1896, Witmer a deschis la University of Pennsylvania prima clinică psihologică din lume. Prima clinică de orientare infantilă a înființat-o psihiatrul William Healy (Chicago, 1909), iar prima de orientare profesională, studentul lui Witmer, Morris Viteles.",
+          "tag": "Prima clinică psihologică (1896)",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 256
+        },
+        {
+          "q": "Ce a adus volumul lui Clifford Beers, A Mind That Found Itself (1908)?",
+          "opts": [
+            "Primele tehnici de terapie preluate de psihologii clinicieni americani",
+            "Atenția publicului pentru tratarea umană a bolnavilor psihici",
+            "Primul program universitar de psihologie clinică",
+            "Modelul de echipă al clinicilor de orientare infantilă"
+          ],
+          "correct": 1,
+          "explain": "Beers, fost pacient al clinicilor de psihiatrie, a atras atenția publicului asupra nevoii de a-i trata uman pe bolnavii psihici. Primele tehnici de terapie au venit, pentru clinicieni, de la Freud; modelul de echipă l-a preluat Healy de la Witmer.",
+          "tag": "Beers, Münsterberg și Healy",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 259
+        },
+        {
+          "q": "Ce schimbare de pacienți a adus programul Administrației pentru Veterani după 1945?",
+          "opts": [
+            "De la copii cu probleme de adaptare la adulți cu tulburări severe",
+            "De la adulți internați la copii cu dificultăți școlare",
+            "De la bolnavi psihici internați la angajați evaluați pentru selecție",
+            "De la pacienți civili la piloți și echipaje militare"
+          ],
+          "correct": 0,
+          "explain": "Înainte de război, clinicienii lucrau mai ales cu copii delincvenți sau cu probleme de adaptare; veteranii au adus adulți cu probleme emoționale mai severe. Varianta inversă răstoarnă direcția schimbării.",
+          "tag": "Al Doilea Război Mondial și VA",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 260
+        },
+        {
+          "q": "Ce urmăreau testele de inteligență ale lui Scott, pe lângă inteligența generală?",
+          "opts": [
+            "Cât de repede reacționează omul la stimuli simpli",
+            "Ce elemente ale conștiinței apar în rezolvare",
+            "Cum își folosește omul inteligența în lumea reală",
+            "Ce vârstă mentală atinge adultul testat"
+          ],
+          "correct": 2,
+          "explain": "Scott voia să afle cum prelucrează oamenii informația și cum operează inteligența la locul de muncă: judecata, agerimea, precizia. Timpii de reacție țin de testele lui Cattell, elementele conștiinței de structuralism, vârsta mentală de Binet.",
+          "tag": "Inteligența practică și testele de grup",
+          "tip": "test",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 264
+        },
+        {
+          "q": "Ce au arătat studiile de la Hawthorne despre eficiența muncitorilor?",
+          "opts": [
+            "Iluminatul și temperatura contau mai mult decât relațiile din grup",
+            "Testele de selecție preziceau randamentul mai bine ca interviul",
+            "Monotonia scădea randamentul mai mult decât oboseala",
+            "Factorii sociali și psihologici contau mai mult decât cei fizici"
+          ],
+          "correct": 3,
+          "explain": "Cercetarea a pornit de la efectele mediului fizic (iluminat, temperatură), dar a arătat că aspectele sociale și psihologice contau mai mult: chiar simplul fapt de a fi intervievați i-a schimbat pe muncitori. Prima variantă e ipoteza de pornire, infirmată.",
+          "tag": "Studiile de la Hawthorne",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 267
+        },
+        {
+          "q": "Cum explica Münsterberg boala mintală, în Psihoterapia (1909)?",
+          "opts": [
+            "Ca un conflict inconștient, refulat încă din primii ani de viață",
+            "Ca o leziune cerebrală, localizată prin extirpare",
+            "Ca inadaptare comportamentală, fără conflicte inconștiente",
+            "Ca o deficiență ereditară, măsurabilă prin IQ"
+          ],
+          "correct": 2,
+          "explain": "Pentru Münsterberg, boala mintală era o inadaptare comportamentală: „Nu există subconștient”. Conflictul inconștient e explicația lui Freud, pe care o respingea; extirparea ține de cercetarea creierului (Flourens), deficiența ereditară de eugeniști.",
+          "tag": "Psihoterapia (1909)",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 273
+        },
+        {
+          "q": "Cum a evoluat numărul membrilor APA între 1917 și 1930?",
+          "opts": [
+            "A crescut de trei ori, de la 316 la circa 1 100",
+            "S-a dublat, de la circa 1 100 la circa 2 200",
+            "A scăzut, din cauza crizei economice mondiale",
+            "A crescut de zece ori, de la 100 la circa 1 000"
+          ],
+          "correct": 0,
+          "explain": "Succesul psihologiei aplicate în război a adus și psihologiei academice locuri de muncă, departamente și fonduri: APA a trecut de la 316 membri (1917) la circa 1 100 (1930). Criza din anii 1930 a lovit imaginea psihologiei aplicate, nu această creștere.",
+          "tag": "Primul Război Mondial și profesia",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 275
+        },
+        {
+          "q": "Ce îi reproșa Grace Adams psihologiei, în „Declinul psihologiei în America”?",
+          "opts": [
+            "Că a rămas închisă în laborator, fără aplicații",
+            "Că a preluat prea mult din psihanaliza lui Freud",
+            "Că a neglijat studiul comparat al animalelor și al copiilor",
+            "Că și-a uitat rădăcinile științifice pentru popularitate"
+          ],
+          "correct": 3,
+          "explain": "Adams, studentă a lui Titchener, scria în anii 1930 că psihologii și-au uitat rădăcinile științifice ca să obțină popularitate și prosperitate. Reproșul invers, al lipsei de aplicații, nu se potrivește epocii „maniei naționale”.",
+          "tag": "Criza anilor 1930",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 276
+        },
+        {
+          "q": "Ce tehnică au promovat Lillian și Frank Gilbreth pentru eficiența muncii?",
+          "opts": [
+            "Scala de evaluare a ofițerilor",
+            "Analiza raportului timp–mișcare",
+            "Simularea postului înainte de angajare",
+            "Interviul cu muncitorii, ca la Hawthorne"
+          ],
+          "correct": 1,
+          "explain": "Lillian Moller Gilbreth, primul doctor în psihologie industrial-organizațională (Brown, 1915), a promovat cu soțul ei analiza timp–mișcare. Scala de evaluare e a lui Scott, simularea postului a lui Münsterberg, interviurile a studiilor de la Western Electric.",
+          "tag": "Femeile în psihologia I/O",
+          "tip": "metoda",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 268
+        },
+        {
+          "q": "Ce propunea Münsterberg în On the Witness Stand pentru stările emoționale ale suspecților?",
+          "opts": [
+            "Testul de asociere de cuvinte, pentru complexe",
+            "Măsurători fiziologice: puls, tensiune, rezistența pielii",
+            "Interogarea repetată a martorilor, la câteva luni distanță",
+            "Scala de evaluare a conduitei, completată de jurați"
+          ],
+          "correct": 1,
+          "explain": "Cartea din 1908 discuta mărturiile false, sugestia în contrainterogatoriu și măsurătorile fiziologice pentru detectarea emoțiilor intense la suspecți. Asocierea de cuvinte pentru complexe e testul lui Jung (1910).",
+          "tag": "On the Witness Stand (1908)",
+          "tip": "metoda",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 273
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "eticheta": "Runda 2 · Aplicații",
+      "titlu": "Runda 2 — Scenarii și raționament",
+      "desc": "Situații: recunoști testul, metoda sau pionierul și judeci consecințele.",
+      "intrebari": [
+        {
+          "q": "În 1910, o psiholoagă proaspăt doctor predă la o universitate de stat săracă din Midwest. Administrația îi cere să arate că psihologia merită banii investiți. Ce cale le recomandau Hall și Cattell colegilor aflați în această situație?",
+          "opts": [
+            "Să revină la introspecția structuralistă, mai riguroasă",
+            "Să plece la Leipzig pentru un al doilea doctorat",
+            "Să publice mai ales în reviste germane de prestigiu",
+            "Să aplice psihologia la probleme practice, mai ales în școli"
+          ],
+          "correct": 3,
+          "explain": "Hall îi sfătuia pe colegii din Midwest să facă simțită influența psihologiei în afara universității, iar Cattell cerea aplicații practice; educația, în plină expansiune, era terenul firesc. Revenirea la introspecție ar fi accentuat tocmai lipsa de utilitate reproșată.",
+          "tag": "Influențele economice",
+          "tip": "istoric",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 240
+        },
+        {
+          "q": "Un cercetător aplică unor studenți probe de forță la dinamometru, de viteză a mâinii și de timp de reacție la sunet, apoi corelează scorurile cu notele lor. Ce rezultat ar anticipa experiența lui Cattell din 1901?",
+          "opts": [
+            "Corelații puternice, deci probele măsoară inteligența",
+            "Corelații slabe cu notele, dar strânse între probe",
+            "Corelații foarte slabe, deci probele nu prezic reușita",
+            "Corelații puternice la studenții de la științe exacte"
+          ],
+          "correct": 2,
+          "explain": "Cattell a găsit corelații foarte reduse cu performanța universitară și între teste; cu rezultate similare în laboratorul lui Titchener, a conchis că astfel de probe nu prezic reușita academică. Varianta „strânse între probe” ignoră a doua constatare.",
+          "tag": "Corelațiile din 1901",
+          "tip": "test",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 246
+        },
+        {
+          "q": "O asociație vrea lista celor mai importanți chimiști din țară. Cere fiecăruia dintre zece chimiști reputați să-și ordoneze colegii, apoi calculează media notelor primite de fiecare. Ce procedeu folosește?",
+          "opts": [
+            "Selecția prin simularea postului, a lui Münsterberg",
+            "Metoda ordinii meritelor a lui Cattell",
+            "Metoda erorii medii, din psihofizica lui Fechner",
+            "Fișa de date personale a lui Woodworth"
+          ],
+          "correct": 1,
+          "explain": "Evaluatori competenți ordonează colegii, iar media notelor dă ordinea finală: metoda lui Cattell, din care a ieșit American Men of Science. Eroarea medie, din Tema 5 (Nașterea psihologiei ca știință: asociaționismul, fiziologia și psihofizica), măsoară pragurile senzoriale.",
+          "tag": "Metoda ordinii meritelor",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 246
+        },
+        {
+          "q": "Un copil de 8 ani rezolvă toate sarcinile pe care le rezolvă copiii medii de 10 ani, dar nu și pe cele ale grupei de 11 ani. Ce IQ îi dă formula adoptată de Terman?",
+          "opts": [
+            "125",
+            "80",
+            "100",
+            "200"
+          ],
+          "correct": 0,
+          "explain": "Vârsta mentală e 10 ani; IQ = 10 / 8 × 100 = 125. Rezultatul 80 inversează raportul (8 / 10), iar 200 înmulțește cu 100 diferența dintre vârste în loc să le împartă.",
+          "tag": "Terman: Stanford-Binet și IQ (1916)",
+          "tip": "calcul",
+          "noutate": "nuanta",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 249
+        },
+        {
+          "q": "Un psiholog își testează cele două fiice cu probe de viteză și discriminare senzorială: se descurcă la fel de bine ca adulții. La probe de memorie și înțelegere, diferențele față de adulți devin mari. Ce concluzie a tras Binet din astfel de observații?",
+          "opts": [
+            "Inteligența copiilor egalează la acea vârstă pe a adulților",
+            "Probele senzoriale trebuie aplicate în grup, nu individual",
+            "Probele senzoriale trebuie doar recalibrate pe vârste",
+            "Inteligența se măsoară mai bine prin funcții cognitive"
+          ],
+          "correct": 3,
+          "explain": "Dacă probele senzoriomotorii nu deosebesc copiii de adulți, iar cele cognitive da, atunci acestea din urmă măsoară mai bine inteligența: de aici ruptura lui Binet de Galton și Cattell. „Recalibrarea” păstrează tocmai probele pe care Binet le-a abandonat.",
+          "tag": "Binet contra testelor senzoriomotorii",
+          "tip": "test",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 247
+        },
+        {
+          "q": "În 1918, un recrut imigrant care nu știe să citească și vorbește puțin engleza trebuie evaluat împreună cu alți două sute. Ce instrument i se potrivea, în sistemul pus la punct de grupul lui Yerkes?",
+          "opts": [
+            "Army Alpha, cu instrucțiuni scrise date întregului grup",
+            "Stanford-Binet, aplicat individual de un examinator",
+            "Army Beta, cu instrucțiuni prin demonstrație și pantomimă",
+            "Fișa de date personale, completată de el însuși"
+          ],
+          "correct": 2,
+          "explain": "Army Beta era versiunea pentru analfabeți și pentru cei care nu vorbeau engleza. Alpha cerea citirea instrucțiunilor, Stanford-Binet era individual și lent, iar fișa lui Woodworth cerea tot citit și scris, și viza simptomele nervoase, nu inteligența.",
+          "tag": "Army Alpha și Army Beta",
+          "tip": "test",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 249
+        },
+        {
+          "q": "În 1921, un inventator celebru publică un „test de inteligență” cu întrebări ca „Care e cel mai mare telescop din lume?”, îl dă unor absolvenți de facultate și declară că sunt ignoranți. Presa preia intens povestea. Ce efect a avut episodul asupra psihologiei?",
+          "opts": [
+            "A grăbit adoptarea IQ-ului ca criteriu în școlile publice",
+            "A scăzut încrederea publicului în teste și prestigiul psihologiei",
+            "A dus la primele teste nonverbale pentru adulți",
+            "A determinat APA să ceară lucrări experimentale publicate"
+          ],
+          "correct": 1,
+          "explain": "Testul lui Edison, nefundamentat, a contribuit la scăderea încrederii publice și a prestigiului științific al psihologiei; multe organizații au renunțat la teste. Regula APA privind lucrările experimentale e din 1919, deci anterioară episodului.",
+          "tag": "Testul lui Edison (1921)",
+          "tip": "istoric",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 251
+        },
+        {
+          "q": "La un punct de imigrare, un psiholog aplică printr-un interpret un test de inteligență unui tânăr abia sosit și îl declară deficient. Interpretul obiectează că nici el n-ar fi putut răspunde la sosire. Ce problemă semnalează?",
+          "opts": [
+            "Testul era aplicat individual, deci prea lent la punctul de intrare",
+            "Vârsta mentală nu se poate calcula corect la adulți",
+            "Testul măsura procese senzoriale, nu procese cognitive",
+            "Testul îi dezavantaja pe cei străini de limba și cultura locului"
+          ],
+          "correct": 3,
+          "explain": "Obiecția interpretului (la Ellis Island, 1912) era că testul discrimina pe cei nefamiliarizați cu engleza și cu cultura americană; Goddard n-a acceptat-o. Celelalte variante sunt probleme reale ale testării, dar nu cele invocate de interpret.",
+          "tag": "Testele și diferențele rasiale",
+          "tip": "eroare",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 252
+        },
+        {
+          "q": "Un cercetător constată că un grup din Nord, declarat de unii inferior genetic, obține IQ-uri mai mari decât un grup din Sud presupus superior. Ce argument susține constatarea, ca la Horace Mann Bond?",
+          "opts": [
+            "Diferențele de IQ țin mai degrabă de ereditate decât de mediu",
+            "Testele de grup sunt mai puțin precise decât cele individuale",
+            "Diferențele de IQ țin mai degrabă de mediu decât de ereditate",
+            "IQ-ul crește odată cu vârsta biologică a celor testați"
+          ],
+          "correct": 2,
+          "explain": "Bond a arătat că negrii din statele nordice aveau un IQ mai mare decât albii din Sud, ceea ce pune sub semnul întrebării ideea inferiorității genetice: mediul explică diferențele. Varianta ereditară inversează concluzia.",
+          "tag": "Testele și diferențele rasiale",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 253
+        },
+        {
+          "q": "O profesoară aduce la universitate un elev de 14 ani care progresează la alte materii, dar greșește constant ortografia. Psihologul constată că băiatul reține figuri geometrice, dar nu și cuvinte. Ce diagnostic a pus Witmer într-un caz ca acesta?",
+          "opts": [
+            "Hiperactivitate",
+            "Amnezie verbală vizuală",
+            "Întârziere a dezvoltării motorii",
+            "Retard mental general"
+          ],
+          "correct": 1,
+          "explain": "Primul caz al clinicii (1896): după evaluarea inteligenței, a raționării și a cititului, Witmer a diagnosticat amnezie verbală vizuală. Hiperactivitatea și întârzierile motorii au apărut la alți copii din clinică; retardul general nu se potrivește progresului la alte materii.",
+          "tag": "Primul caz: amnezia verbală vizuală",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 258
+        },
+        {
+          "q": "La o clinică pentru copii, un elev cu rezultate slabe e examinat întâi de un medic (văz, auz, nutriție), apoi testat și intervievat de un psiholog, iar un asistent social îi alcătuiește istoricul familial. Ce model urmează clinica?",
+          "opts": [
+            "Testarea în grup introdusă de Yerkes",
+            "Metoda de echipă introdusă de Witmer",
+            "Psihoterapia prin sugestie a lui Münsterberg",
+            "Analiza timp–mișcare a soților Gilbreth"
+          ],
+          "correct": 1,
+          "explain": "Clinica lui Witmer avea medici, psihologi și asistenți sociali, fiindcă problemele fiziologice pot afecta funcționarea cognitivă; Healy a preluat apoi strategia de echipă. Testarea în grup viza mulți recruți, nu cazul individual.",
+          "tag": "Metoda de echipă și mediul",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 259
+        },
+        {
+          "q": "Un consilier școlar propune, pentru copiii cu dificultăți de învățare, experiențe senzoriale variate de la vârste mici și implicarea părinților și a profesorilor în tratament. Ce idee a lui Witmer reia?",
+          "opts": [
+            "Mediul contează mai mult decât factorii genetici",
+            "Ereditatea fixează nivelul la care poate ajunge copilul",
+            "Tulburările provin din conflicte inconștiente timpurii",
+            "Sugestia directă poate șterge neajunsurile emoționale"
+          ],
+          "correct": 0,
+          "explain": "Witmer a trecut de la cauzele genetice la cele de mediu, a anticipat programe de tip Head Start și a cerut implicarea familiei și a școlii. Prima variantă e poziția lui inițială, abandonată; sugestia directă ține de Münsterberg.",
+          "tag": "Metoda de echipă și mediul",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 259
+        },
+        {
+          "q": "O firmă de piane publică o reclamă cu poza instrumentului și prețul, fără nimic care să evoce sunetul lui. Ce i-ar fi reproșat Scott?",
+          "opts": [
+            "Nu trezește senzațiile pe care le-ar da obiectul însuși",
+            "Nu e testată pe un eșantion reprezentativ de clienți",
+            "Nu folosește asocierea prin contrast cu concurența",
+            "Nu are destul text care să explice avantajele"
+          ],
+          "correct": 0,
+          "explain": "Pentru Scott, reclama e „sistemul nervos” al afacerilor: trebuie să trezească toate tipurile de senzație pe care le-ar produce obiectul; reclama la instrumente muzicale fără nicio sugestie de sunet e, în exemplul lui, defectuoasă.",
+          "tag": "Publicitatea și sugestibilitatea",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 263
+        },
+        {
+          "q": "O firmă de cafea publică în ziar un cupon pe care cititorul îl decupează, îl completează cu numele și adresa și îl trimite pentru o mostră gratuită. Ce urmărea Scott recomandând astfel de cupoane?",
+          "opts": [
+            "Să măsoare memoria vizuală a cititorilor",
+            "Să-l lase pe consumator să compare prețurile",
+            "Să-l facă pe consumator să acționeze efectiv",
+            "Să selecteze clienții după nivelul de educație"
+          ],
+          "correct": 2,
+          "explain": "Cupoanele returnabile cereau o acțiune efectivă (decupare, completare, trimitere), ca și comenzile directe („Folosește săpunul Pears”): aplicarea legii sugestibilității. Comparația rațională a prețurilor contrazice premisa lui Scott că, adesea, consumatorii nu acționează rațional.",
+          "tag": "Publicitatea și sugestibilitatea",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 264
+        },
+        {
+          "q": "Un psiholog îi roagă pe manageri să-și ordoneze subalternii după aspect, conduită, sinceritate, productivitate și valoare pentru firmă; apoi candidații noi sunt ierarhizați după calitățile găsite la cei mai buni. Al cui procedeu e acesta?",
+          "opts": [
+            "Walter Dill Scott",
+            "James McKeen Cattell",
+            "Hugo Münsterberg",
+            "Lightner Witmer"
+          ],
+          "correct": 0,
+          "explain": "Fără lucrări anterioare de la care să pornească, Scott a cerut ofițerilor și managerilor să-și ordoneze subordonații, apoi i-a ierarhizat pe candidați după calitățile necesare postului. Seamănă cu ordinea meritelor a lui Cattell, dar scopul e selecția pentru un post.",
+          "tag": "Selecția angajaților",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 264
+        },
+        {
+          "q": "O fabrică mărește iluminatul într-o secție aflată sub studiu, iar productivitatea crește; apoi îl reduce, iar productivitatea crește din nou. Cercetătorii stau de vorbă cu muncitorii. Ce explicație ar da linia deschisă de studiile de la Hawthorne?",
+          "opts": [
+            "Muncitorii se adaptează senzorial la noul nivel de lumină",
+            "Variația luminii reduce monotonia, deci oboseala",
+            "În secție fuseseră aduși muncitori selectați mai bine",
+            "Atenția primită ca participanți îi motivează, nu lumina"
+          ],
+          "correct": 3,
+          "explain": "Studiile au pornit de la condițiile fizice și au ajuns la factorii sociali și psihologici: simplul fapt că erau studiați, ascultați și remarcați i-a convins pe muncitori că managementului îi pasă de ei. Adaptarea senzorială ar explica o creștere, nu ambele.",
+          "tag": "Studiile de la Hawthorne",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 268
+        },
+        {
+          "q": "Într-un amfiteatru se înscenează o ceartă; imediat după, martorii scriu ce au văzut și nu se pun de acord asupra detaliilor. Ce concluzie a tras Münsterberg din experimente ca acesta?",
+          "opts": [
+            "Martorii sunt preciși dacă relatează imediat după faptă",
+            "O mărturie dată după luni de zile e și mai puțin sigură",
+            "Dezacordul arată că martorii mint de cele mai multe ori",
+            "Precizia crește dacă martorii relatează în grup"
+          ],
+          "correct": 1,
+          "explain": "Dacă martorii nu se pun de acord nici cu scena proaspătă în minte, mărturia din tribunal, la luni distanță, e și mai puțin precisă: percepția umană e failibilă. Dezacordul nu arată minciuna, ci limitele percepției și ale memoriei.",
+          "tag": "Mărturia martorilor oculari",
+          "tip": "fenomen",
+          "noutate": "nuanta",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 272
+        },
+        {
+          "q": "O centrală telefonică observă că operatoarele așezate aproape una de alta vorbesc între ele și greșesc mai des. Ce soluție ar fi propus Münsterberg?",
+          "opts": [
+            "Interzicerea discuțiilor, cu sancțiuni la abatere",
+            "Angajarea operatoarelor mai puțin sociabile",
+            "Reamenajarea posturilor, cu distanțe și paravane",
+            "Pauze mai dese, ca să scadă oboseala"
+          ],
+          "correct": 2,
+          "explain": "Münsterberg a constatat că vorbitul scade eficiența, dar a respins interdicția, care ar fi creat animozitate: a propus distanțe mai mari între mașini și paravane între mesele de lucru, o prefigurare a cubiculelor de azi.",
+          "tag": "Psihologia industrială",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 274
+        },
+        {
+          "q": "Un profesor de la o universitate de prestigiu anunță în presă că a tratat în laboratorul lui sute de cazuri de tulburări nervoase. Un coleg care conduce o clinică universitară îl acuză că scade prestigiul profesiei. Cine sunt cei doi, în această ordine?",
+          "opts": [
+            "Witmer și Münsterberg",
+            "Münsterberg și Cattell",
+            "Scott și Witmer",
+            "Münsterberg și Witmer"
+          ],
+          "correct": 3,
+          "explain": "Münsterberg își trata pacienții în laboratorul de la Harvard și a scris Psihoterapia (1909); Witmer, care deschisese clinica de la Penn, l-a acuzat în Psychological Clinic că a „redus” prestigiul profesiei. Prima variantă greșită inversează rolurile.",
+          "tag": "Psihoterapia (1909)",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 273
+        },
+        {
+          "q": "În 1925, o psiholoagă lucrează într-o clinică pentru copii și testează zilnic elevi, dar n-a publicat lucrări experimentale. Vrea să devină membră APA. Ce obstacol întâlnește?",
+          "opts": [
+            "Regula din 1919, care cerea lucrări experimentale publicate",
+            "Regula care cerea un doctorat obținut în Germania",
+            "Statutul care rezerva conducerea bărbaților",
+            "Lipsa unei secții APA pentru psihologia clinică"
+          ],
+          "correct": 0,
+          "explain": "În 1919, APA, controlată de aripa academică, a cerut candidaților lucrări experimentale publicate: o barieră pentru mulți psihologi aplicativi și pentru majoritatea femeilor, care lucrau mai ales în domenii aplicate.",
+          "tag": "Academicii contra aplicativilor",
+          "tip": "istoric",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 275
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Un istoric compară două ediții ale unui repertoriu al oamenilor de știință americani: în 1910, jumătate dintre psihologi declarau că fac psihologie aplicată; în 1921, peste trei sferturi. Ce fenomen ilustrează creșterea?",
+          "opts": [
+            "Criza de încredere a psihologiei aplicate din anii Marii Crize",
+            "Revolta cercetătorilor care au format APS",
+            "Efectul studiilor de la Western Electric",
+            "Psihologia aplicată devenită „manie națională” după război"
+          ],
+          "correct": 3,
+          "explain": "După Primul Război Mondial, psihologia aplicată a devenit o „manie națională”; ediția din 1921 a American Men of Science arăta peste 75% de psihologi aplicativi, față de 50% în 1910. Criza și APS (1988) vin mai târziu.",
+          "tag": "„Manie națională” (anii 1920)",
+          "tip": "istoric",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 276
+        },
+        {
+          "q": "Armata vrea să depisteze rapid, în grupuri mari, recruții cu tendințe nevrotice, fără un examinator pentru fiecare om. Ce soluție s-a folosit în Primul Război Mondial?",
+          "opts": [
+            "Un chestionar în care recrutul își bifează simptomele",
+            "Un test de asociere de cuvinte, aplicat fiecăruia în parte",
+            "Testul Army Beta, cu instrucțiuni prin pantomimă",
+            "Interviul fiecăruia de către un psihiatru militar"
+          ],
+          "correct": 0,
+          "explain": "Fișa de date personale a lui Woodworth era o autoevaluare scrisă, aplicabilă în grup: prototipul testelor de personalitate de grup. Testele de asociere (Kraepelin, Jung) erau individuale, iar Army Beta măsura inteligența.",
+          "tag": "Primele teste de personalitate",
+          "tip": "test",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 250
+        },
+        {
+          "q": "În 1921, un psiholog înființează o companie cu acțiuni cumpărate de membrii APA, care vinde servicii psihologice industriei și publicului. Cine a fost și ce a urmat?",
+          "opts": [
+            "Scott; un succes imediat, prin serviciile de selecție de personal",
+            "Cattell; un eșec la început, profitabilă mult mai târziu",
+            "Münsterberg; închisă după acuzațiile din război",
+            "Witmer; transformată într-o clinică universitară"
+          ],
+          "correct": 1,
+          "explain": "Psychological Corporation a lui Cattell a făcut un profit de 51 de dolari în primii doi ani; în 1969 vindea de 5 milioane de dolari. Compania de consultanță a lui Scott era alta (The Scott Company), iar Münsterberg murise în 1916.",
+          "tag": "Ambasadorul psihologiei",
+          "tip": "istoric",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 245
+        },
+        {
+          "q": "Un psiholog lucrează cu inginerii care proiectează bordul unui avion de vânătoare, ca instrumentele să se potrivească posibilităților pilotului. Din ce specialitate face parte?",
+          "opts": [
+            "Psihologia organizațională, apărută după studiile de la Hawthorne",
+            "Psihologia tehnologică (ingineria factorilor umani)",
+            "Psihologia judiciară, inițiată de Münsterberg",
+            "Psihofizica externă, din tradiția lui Fechner"
+          ],
+          "correct": 1,
+          "explain": "Armamentul complex din Al Doilea Război Mondial a dat naștere psihologiei tehnologice (inginerie umană, ergonomie): psihologii le dau inginerilor date despre capacitățile și limitele omului. Psihologia organizațională studiază relațiile, conducerea și motivația.",
+          "tag": "Războaiele și psihologia I/O",
+          "tip": "curent",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 266
+        },
+        {
+          "q": "Rezultatele testării unor imigranți cu engleză sumară arătau că majoritatea rușilor, evreilor, ungurilor și italienilor ar avea vârsta mentală sub 12 ani. La ce au fost folosite astfel de date?",
+          "opts": [
+            "La reorganizarea școlii publice americane în jurul IQ-ului",
+            "La susținerea legilor de restrângere a imigrației",
+            "La crearea testului nonverbal pentru recruți",
+            "La renunțarea la testul Binet în Franța"
+          ],
+          "correct": 1,
+          "explain": "Datele lui Goddard au fost folosite pentru legislația federală care restrângea imigrația grupurilor considerate inferioare. Reorganizarea școlii în jurul IQ-ului a venit după război, din testarea elevilor, nu a imigranților.",
+          "tag": "Testele și diferențele rasiale",
+          "tip": "istoric",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 252
+        },
+        {
+          "q": "Un evaluator primește o fișă cu cinci rubrici (calități fizice, inteligență, capacitate de conducere, calități personale, valoarea generală) și trebuie să noteze ofițerii de grad inferior. Ce instrument folosește?",
+          "opts": [
+            "Testul Army Alpha al lui Yerkes",
+            "Fișa de date personale a lui Woodworth",
+            "Scala de evaluare a lui Scott",
+            "Bateria de factori mentali a lui Thurstone"
+          ],
+          "correct": 2,
+          "explain": "Scott a conceput pentru armată o scală de evaluare a ofițerilor, după cea folosită pentru manageri; până la sfârșitul războiului, peste trei milioane de militari fuseseră evaluați. Army Alpha și fișa lui Woodworth erau completate de cei testați, nu de evaluatori.",
+          "tag": "Războaiele și psihologia I/O",
+          "tip": "instrument",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 266
+        },
+        {
+          "q": "O companie de tramvaie vrea mai puține accidente. Un psiholog propune ca vatmanii să fie aleși prin teste și prin simularea condusului, ca omul să se potrivească postului. A cui idee urmează?",
+          "opts": [
+            "Scott, din Teoria și practica publicității",
+            "Witmer, din revista Psychological Clinic",
+            "Cattell, din articolul despre testele psihologice (1890)",
+            "Münsterberg, din Psihologie și eficiență industrială"
+          ],
+          "correct": 3,
+          "explain": "Münsterberg (1913) susținea potrivirea omului cu postul prin teste și simulări ale muncii și a studiat chiar meseria de vatman. Cartea lui Scott din 1903 privea reclamele, iar testele lui Cattell nu aveau legătură cu un post anume.",
+          "tag": "Psihologia industrială",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 274
+        },
+        {
+          "q": "Un tânăr format de Titchener se plânge, în 1910, că revistele publică tot mai multe articole despre școli și fabrici și tot mai puține despre introspecție. Ce recunoștea chiar Titchener în acel an?",
+          "opts": [
+            "Că psihologia se orientase clar spre aplicațiile ei",
+            "Că introspecția rămânea metoda dominantă în laboratoarele din SUA",
+            "Că psihologia aplicată era o modă trecătoare",
+            "Că testele trebuiau scoase din școlile publice"
+          ],
+          "correct": 0,
+          "explain": "În 1910, Titchener rezuma deceniul spunând că psihologia s-a orientat foarte clar către aplicații; pe la 1900, 25% din articole erau aplicate și doar 3% despre introspecție. Nu împărtășea orientarea, dar o constata.",
+          "tag": "Aplicațiile în reviste (1900–1910)",
+          "tip": "istoric",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 238
+        },
+        {
+          "q": "O psiholoagă din anii 1930 construiește teste într-o clinică, fără timp, bani sau doctoranzi pentru cercetare, iar munca ei e cunoscută doar în instituție. Ce consecință istorică ilustrează cazul ei?",
+          "opts": [
+            "Femeile erau excluse din asociațiile de psihologie aplicată",
+            "Clinicile le cereau femeilor doctorate din Germania",
+            "Femeile rămâneau în afara circuitului academic al teoriilor",
+            "Femeile renunțau la teste în favoarea psihoterapiei"
+          ],
+          "correct": 2,
+          "explain": "Posturile aplicate le dădeau femeilor de lucru, dar le țineau departe de cercetarea și publicațiile care aduc vizibilitate, deci de locul unde se nășteau teoriile și școlile. Nu erau excluse din AAAP: în 1941 erau o treime din membri, deși nicio președintă.",
+          "tag": "Dezavantajul femeilor în psihologia aplicată",
+          "tip": "istoric",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 255
+        },
+        {
+          "q": "Pe la 1910, un psiholog american testează 500 de elevi și raportează medii și corelații, în loc să descrie în detaliu experiența a trei observatori antrenați. Ce influență reflectă stilul lui?",
+          "opts": [
+            "Statistica lui Galton, adusă de Cattell",
+            "Introspecția controlată a lui Titchener",
+            "Psihologia popoarelor, a lui Wundt, la Leipzig",
+            "Gândirea cu voce tare a școlii de la Würzburg"
+          ],
+          "correct": 0,
+          "explain": "Wundt nu agrea statistica și lucra cu puțini observatori; accentul pe statistică, venit de la Galton prin Cattell, i-a îndreptat pe americani spre grupuri mari de subiecți și comparații statistice. Celelalte variante țin de Tema 6 (Introspecționismul: Wundt, Titchener și școala de la Würzburg).",
+          "tag": "Galton, statistica și grupurile mari",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 243
+        }
+      ]
+    }
+  ],
+  "harta": {
+    "centru": "Psihologia aplicată: testarea, psihologia clinică și cea industrială",
+    "ramuri": [
+      {
+        "titlu": "Către o psihologie practică",
+        "noduri": [
+          {
+            "t": "Wundt remodelat în SUA",
+            "d": "Discipolii americani ai lui Wundt au construit acasă o psihologie puțin asemănătoare cu cea de la Leipzig: psihologia lui Wundt și structuralismul lui Titchener nu se potriveau Zeitgeist-ului american, practic, și au evoluat spre funcționalism (Schultz, p. 237).",
+            "liste": [
+              {
+                "t": "Ce s-a schimbat",
+                "el": [
+                  "de la ce este mintea la ce face ea",
+                  "din laborator în școli, fabrici, agenții de publicitate, tribunale, clinici",
+                  "Hall: „Avem nevoie de o psihologie ce poate fi utilizată”",
+                  "aplicațiile au schimbat psihologia americană mai radical decât fondatorii universitari ai funcționalismului"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Aplicațiile în reviste (1900–1910)",
+            "d": "Pe la 1900, 25% din articolele revistelor americane tratau probleme aplicate și doar 3% introspecția; în 1910, chiar Titchener constata că psihologia s-a orientat foarte clar spre aplicații (Schultz, pp. 237–238)."
+          },
+          {
+            "t": "Creșterea psihologiei americane (1880–1900)",
+            "d": "În mai puțin de 20 de ani de la începuturile europene, psihologii americani au devenit liderii domeniului; Cattell, ca președinte al APA (1895), vorbea de o dezvoltare aproape fără precedent (Schultz, pp. 238–239).",
+            "liste": [
+              {
+                "t": "Repere",
+                "el": [
+                  {
+                    "t": "Laboratoare",
+                    "d": "niciunul în 1880; 41 în 1900, majoritatea celor din lume (Europa: cel mult zece)"
+                  },
+                  {
+                    "t": "Reviste",
+                    "d": "niciuna în 1880; trei în 1895"
+                  },
+                  {
+                    "t": "Doctorate",
+                    "d": "40 de programe în 1900; peste 100 de doctorate între 1892 și 1904"
+                  },
+                  {
+                    "t": "Limba articolelor",
+                    "d": "1910: peste 50% în germană, 30% în engleză; 1933: 52% în engleză, 14% în germană"
+                  },
+                  {
+                    "t": "Who's Who in Science (1913)",
+                    "d": "84 de psihologi de frunte în SUA, mai mulți decât în Germania, Anglia și Franța la un loc"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Psihologia în fața publicului",
+            "d": "Debutul public: Târgul Internațional de la Chicago (1893), cu un laborator unde vizitatorii își măsurau capacitățile senzoriale, după modelul lui Galton. La St. Louis (1904) au conferențiat Titchener, Morgan, Janet, Hall și Watson (Schultz, p. 239)."
+          },
+          {
+            "t": "Influențele economice",
+            "d": "Pe lângă Zeitgeist, au contat motive practice: doctorii în psihologie, mai numeroși decât posturile, își căutau venituri în afara universității, iar facultățile trebuiau să-și justifice bugetele (Schultz, p. 240).",
+            "liste": [
+              {
+                "t": "Repere",
+                "el": [
+                  "universitățile de stat sărace din Midwest și Vest: o treime din psihologi în 1910",
+                  "ancheta lui Ruckmick (1912): psihologie populară la studenți, dar fără prestigiu la administratori",
+                  "Hall și Cattell: psihologia să-și arate utilitatea în afara universității"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Educația, primul teren",
+            "d": "Între 1870 și 1915, elevii școlilor publice au crescut de la 7 la 20 de milioane, iar cheltuielile publice de la 63 la 605 milioane de dolari. Hall a numit educația domeniul-cheie al aplicării; James a scris Prelegeri către profesori (1899) (Schultz, pp. 240–241).",
+            "liste": [
+              {
+                "t": "În 1910",
+                "el": [
+                  "peste o treime dintre psihologii americani erau interesați de educație",
+                  "trei sferturi dintre psihologii aplicativi lucrau în educație"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Hollingworth și cafeina (1911)",
+            "d": "Cercetarea lui Harry Hollingworth asupra cafeinei, plătită de Coca-Cola cu dreptul de a publica orice rezultat (circa 64 000 de măsurători, fără efecte nocive), a arătat că o firmă poate finanța cercetări solide fără să le dicteze rezultatele (Schultz, pp. 236–237).",
+            "liste": [
+              {
+                "t": "Urmări",
+                "el": [
+                  "psihologii pot face cariere în psihologia aplicată fără să-și compromită integritatea",
+                  "nevoia de venituri a împins mulți tineri doctori spre aplicații"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Patru pionieri formați de Wundt",
+            "d": "Cattell, Witmer, Scott și Münsterberg au fost formați la Leipzig pentru psihologia universitară, dar s-au îndepărtat de Wundt în SUA: exemple ale influenței lui Darwin și Galton asupra psihologiei americane (Schultz, p. 241)."
+          }
+        ]
+      },
+      {
+        "titlu": "Cattell: măsurarea diferențelor individuale",
+        "noduri": [
+          {
+            "t": "Formarea lui Cattell",
+            "d": "James McKeen Cattell (1860–1944): Lafayette College (1880), Göttingen, apoi Leipzig, cu Wundt; la Johns Hopkins a urmat cursul de laborator al lui Hall și a studiat timpii de reacție, care l-au hotărât să devină psiholog (Schultz, pp. 241–242)."
+          },
+          {
+            "t": "Leipzig: legendă și arhivă",
+            "d": "Poveștile spuse târziu de Cattell despre anii de la Leipzig sunt contrazise de scrisorile și jurnalele lui (Sokal): un alt exemplu de date istorice distorsionate (Schultz, pp. 242–243).",
+            "liste": [
+              {
+                "t": "Legendă vs documente",
+                "el": [
+                  {
+                    "t": "Asistentul",
+                    "d": "nu s-a impus singur; Wundt l-a numit asistent în 1886, anul doctoratului"
+                  },
+                  {
+                    "t": "Diferențele individuale",
+                    "d": "nicio dovadă că le-ar fi plănuit atunci; Wundt le-ar fi numit „ganz Amerikanisch”"
+                  },
+                  {
+                    "t": "Mașina de scris",
+                    "d": "i-a arătat lui Wundt cum se folosește, dar nu i-a dăruit-o"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Galton, statistica și grupurile mari",
+            "d": "La Cambridge, Galton i-a dat un obiectiv științific: măsurarea diferențelor psihologice dintre oameni. Cattell a insistat pe cuantificare și clasament și a fost primul care a predat analiza statistică a rezultatelor experimentale (Schultz, p. 243).",
+            "liste": [
+              {
+                "t": "De la Wundt la Galton",
+                "el": [
+                  "Wundt nu agrea statistica și lucra cu indivizi",
+                  "accentul pe statistică → grupuri mari de subiecți și comparații statistice",
+                  "Pearson: coeficientul de corelație și testul chi-pătrat (1900), folosite mai mult de americani",
+                  "Coover (Stanford, 1907): primul care a propus grupuri experimentale și de control",
+                  "Cattell a susținut și măsurile eugenice propuse de Galton"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Testele psihologice (1890)",
+            "d": "Articolul din 1890 folosește termenul mental tests: psihologia atinge precizia științelor naturii doar prin experiment și măsurare aplicate multor indivizi. Testele lui Cattell, ca ale lui Galton, erau senzoriomotorii (Schultz, p. 245).",
+            "liste": [
+              {
+                "t": "Ce măsurau",
+                "el": [
+                  "forța pe dinamometru",
+                  "viteza mâinii pe 50 de centimetri",
+                  "pragul de sensibilitate în două puncte",
+                  "presiunea pe frunte care produce durere",
+                  "pragul diferențial la greutăți",
+                  "timpul de reacție la sunet",
+                  "timpul de numire a culorilor"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Corelațiile din 1901",
+            "d": "Scorurile la teste corelau foarte slab cu rezultatele universitare ale studenților și între ele; cu rezultate similare în laboratorul lui Titchener, Cattell a conchis că astfel de teste nu prezic reușita academică și, probabil, nici capacitatea intelectuală (Schultz, pp. 245–246)."
+          },
+          {
+            "t": "Metoda ordinii meritelor",
+            "d": "Mai mulți evaluatori competenți ordonează stimulii (de pildă colegii de breaslă), iar media notelor dă ordinea finală. Aplicată oamenilor de știință, a dat American Men of Science; ediția din 1910 cuprindea 19 femei psiholog, circa 10% (Schultz, p. 246)."
+          },
+          {
+            "t": "Columbia, revistele și asociațiile",
+            "d": "26 de ani la Columbia, unde s-au dat mai multe doctorate în psihologie decât oriunde în SUA; înainte, din 1888, la Pennsylvania (pe un post de filosofie, nu „primul post de profesor de psihologie”, cum a susținut) (Schultz, pp. 244–245).",
+            "liste": [
+              {
+                "t": "Publicații",
+                "el": [
+                  {
+                    "t": "Psychological Review (1894)",
+                    "d": "cu J. Mark Baldwin, ca alternativă la American Journal of Psychology al lui Hall"
+                  },
+                  {
+                    "t": "Science",
+                    "d": "cumpărată de la Alexander Graham Bell; revista oficială a AAAS"
+                  },
+                  {
+                    "t": "American Men of Science (1906)",
+                    "d": "și Leaders in Education, lucrări de referință"
+                  },
+                  {
+                    "t": "Popular Science Monthly (1900)",
+                    "d": "continuată din 1915 ca Scientific Monthly"
+                  },
+                  {
+                    "t": "School and Society (1915)",
+                    "d": "săptămânal"
+                  }
+                ]
+              },
+              {
+                "t": "Asociații",
+                "el": [
+                  "a contribuit la înființarea American Association of University Professors (AAUP)",
+                  "AAAS și alte societăți savante, cărora s-a dedicat după ce a părăsit Columbia (1917)"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Ambasadorul psihologiei",
+            "d": "Influența cea mai mare a avut-o ca organizator, editor și legătură între psihologie și restul științei. Boring: Cattell a făcut mai mult decât James ca psihologia americană să se deosebească de cea germană (Schultz, pp. 246–247).",
+            "liste": [
+              {
+                "t": "Moștenirea",
+                "el": [
+                  "studenți: Robert Woodworth și E. L. Thorndike",
+                  "Psychological Corporation (1921): servicii psihologice pentru industrie și public; la început un eșec, profitabilă mult mai târziu",
+                  "sprijin pentru funcționalism prin teste, diferențe individuale și aplicații"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Binet, Terman și testul de inteligență",
+        "noduri": [
+          {
+            "t": "Binet contra testelor senzoriomotorii",
+            "d": "Alfred Binet (1857–1911), psiholog francez autodidact, credea că inteligența se măsoară mai bine prin funcții cognitive (memoria, atenția, imaginația, înțelegerea) decât prin procesele senzoriomotorii ale lui Galton și Cattell (Schultz, p. 247).",
+            "liste": [
+              {
+                "t": "Observațiile pe cele două fiice",
+                "el": [
+                  {
+                    "t": "Probe senzoriomotorii",
+                    "d": "fetele erau la fel de bune și de rapide ca adulții"
+                  },
+                  {
+                    "t": "Probe cognitive",
+                    "d": "diferențe semnificative față de adulți"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Testul Binet–Simon",
+            "d": "În 1904, o comisie a ministerului francez al instrucțiunii publice a studiat copiii cu dificultăți școlare; Binet și psihiatrul Théodore Simon au construit un test din 30 de probleme, în ordinea crescătoare a dificultății (Schultz, p. 247).",
+            "liste": [
+              {
+                "t": "Funcțiile vizate",
+                "el": [
+                  "judecata",
+                  "înțelegerea",
+                  "raționarea"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Vârsta mentală",
+            "d": "Revizuirea de trei ani mai târziu a introdus vârsta mentală: vârsta la care copiii cu aptitudini medii rezolvă anumite sarcini (un copil de 4 ani care rezolvă testele grupei de 5 ani are vârsta mentală de 5 ani). A treia revizuire: 1911 (Schultz, p. 248)."
+          },
+          {
+            "t": "Binet în Franța și în America",
+            "d": "După moartea lui Binet, progresele testării s-au mutat în SUA, unde opera lui a devenit mai populară decât în Franța; acolo, testarea pe scară largă a fost acceptată abia prin anii 1940 (Schultz, p. 248)."
+          },
+          {
+            "t": "Goddard și traducerea (1908)",
+            "d": "Henry Goddard, discipol al lui Hall, care lucra cu copii cu retard mental la școala din Vineland (New Jersey), a tradus testul ca Binet-Simon Measuring Scale for Intelligence și a introdus termenul moron (Schultz, p. 248)."
+          },
+          {
+            "t": "Terman: Stanford-Binet și IQ (1916)",
+            "d": "Lewis Terman, tot student al lui Hall, a creat versiunea devenită standard, testul Stanford-Binet, și a adoptat coeficientul de inteligență (IQ), propus de Wilhelm Stern: vârsta mentală împărțită la vârsta biologică, înmulțit cu 100 (Schultz, pp. 248–249)."
+          },
+          {
+            "t": "Femeile în testarea psihologică",
+            "d": "Împiedicate să ocupe posturi universitare, multe psiholoage au lucrat în domenii aplicate și au perfecționat testele (Schultz, p. 254).",
+            "liste": [
+              {
+                "t": "Contribuții",
+                "el": [
+                  {
+                    "t": "Florence Goodenough",
+                    "d": "doctorat la Stanford (1924); testul „Desenează un om”, nonverbal, pentru copii"
+                  },
+                  {
+                    "t": "Maude Merrill James",
+                    "d": "revizuirea Stanford-Binet cu Terman (1937): testul Terman-Merrill"
+                  },
+                  {
+                    "t": "Thelma Gwinn Thurstone",
+                    "d": "bateria de teste pentru factorii mentali primari, aplicabilă grupurilor"
+                  },
+                  {
+                    "t": "Psyche Cattell",
+                    "d": "scala de inteligență pentru copii foarte mici, aplicabilă de la trei luni"
+                  },
+                  {
+                    "t": "Anne Anastasi (1908–2001)",
+                    "d": "Fordham; manualul de testare; președintă APA (1971), National Medal of Science; spre psihologie a îndrumat-o Hollingworth"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Dezavantajul femeilor în psihologia aplicată",
+            "d": "Posturile din afara universității ofereau puțin timp, bani și doctoranzi pentru cercetare, deci puțină vizibilitate: femeile rămâneau în afara circuitului academic, unde se nășteau teoriile și școlile de gândire (Schultz, p. 255).",
+            "liste": [
+              {
+                "t": "Repere",
+                "el": [
+                  "consilierea era desconsiderată ca „muncă pentru femei”",
+                  "1941: o treime din membrii AAAP erau femei, dar nicio președintă",
+                  "circa jumătate din posturile de psiholog din educație și clinici erau ocupate de femei"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Războiul și expansiunea testării",
+        "noduri": [
+          {
+            "t": "Războiul din 1917 și Titchener",
+            "d": "În ziua intrării SUA în război (1917), Robert Yerkes, președintele APA, a cerut Societății Experimentaliștilor, reunite la Harvard, contribuții la efortul de război. Titchener a refuzat, invocând cetățenia britanică; motivul probabil era aversiunea față de aplicarea psihologiei (Schultz, p. 249)."
+          },
+          {
+            "t": "Army Alpha și Army Beta",
+            "d": "Stanford-Binet era individual și cerea examinatori calificați; grupul de 40 de psihologi condus de Yerkes a pornit de la testul lui Arthur Otis (student al lui Terman), care introdusese întrebările cu variante multiple de răspuns (Schultz, p. 249).",
+            "liste": [
+              {
+                "t": "Cele două teste",
+                "el": [
+                  {
+                    "t": "Army Alpha",
+                    "d": "testul de grup de bază, cu instrucțiuni orale sau scrise"
+                  },
+                  {
+                    "t": "Army Beta",
+                    "d": "pentru analfabeți și pentru cei care nu vorbeau engleza; instrucțiuni prin demonstrație sau pantomimă"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Bilanțul testării din război",
+            "d": "Ordinele de testare au venit cu trei luni înainte de sfârșitul războiului: peste un milion de recruți testați, cu efect minim asupra războiului, dar cu impact mare asupra psihologiei, prin publicitate și prin modelele pentru testele ulterioare (Schultz, p. 249)."
+          },
+          {
+            "t": "Primele teste de personalitate",
+            "d": "Înainte de război existau doar teste individuale de personalitate; din nevoia armatei de a-i separa pe recruții nevrotici a apărut prototipul testelor de personalitate de grup (Schultz, p. 250).",
+            "liste": [
+              {
+                "t": "Testele",
+                "el": [
+                  {
+                    "t": "Kraepelin",
+                    "d": "testul de asociere liberă: răspuns cu primul cuvânt la un cuvânt-stimul (rădăcini la Galton)"
+                  },
+                  {
+                    "t": "Jung (1910)",
+                    "d": "testul de asociere de cuvinte, pentru complexele pacienților"
+                  },
+                  {
+                    "t": "Woodworth",
+                    "d": "Fișa de date personale: autoevaluare scrisă, cu bifarea simptomelor nervoase"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Epidemia de testare (anii 1920)",
+            "d": "După război, testarea a câștigat acceptarea publică; școala publică americană a fost reorganizată în jurul IQ-ului, criteriul principal de plasare și promovare a elevilor (Schultz, p. 250).",
+            "liste": [
+              {
+                "t": "Cifre",
+                "el": [
+                  "până la patru milioane de teste de inteligență cumpărate anual, mai ales pentru școli",
+                  "Stanford-Binet: peste o jumătate de milion de exemplare în 1923",
+                  "Luella Cole și Sidney Pressey: 47 de teste, peste 12 milioane aplicate școlarilor"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Testul lui Edison (1921)",
+            "d": "Un pretins test de inteligență, publicat de inventatorul Thomas Edison, era o listă de întrebări de cultură generală; mediatizarea lui a scăzut încrederea publică în testare și prestigiul psihologiei, iar multe organizații au renunțat la teste (Schultz, pp. 250–251)."
+          },
+          {
+            "t": "Metafore din medicină și inginerie",
+            "d": "Pentru autoritate științifică, psihologii au împrumutat limbajul unor științe recunoscute (Schultz, p. 251).",
+            "liste": [
+              {
+                "t": "Analogiile",
+                "el": [
+                  {
+                    "t": "Medicina",
+                    "d": "cei testați numiți pacienți; testele comparate cu termometrul (rezervat medicilor) și cu razele X"
+                  },
+                  {
+                    "t": "Ingineria",
+                    "d": "școala ca fabrică, testul ca verificare a produselor; societatea ca un pod ale cărui elemente slabe trebuie depistate"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Testele și diferențele rasiale",
+            "d": "La Ellis Island (1912), Goddard a testat imigranți cu engleză sumară; rezultatele au susținut legislația de restrângere a imigrației. Datele armatei (1921: vârsta mentală medie a recruților, 13 ani) au alimentat ideea diferențelor rasiale (Schultz, pp. 252–253).",
+            "liste": [
+              {
+                "t": "Controversa",
+                "el": [
+                  {
+                    "t": "Obiecția interpretului",
+                    "d": "testul îi discrimina pe cei nefamiliarizați cu engleza și cultura americană; Goddard n-a acceptat-o"
+                  },
+                  {
+                    "t": "Horace Mann Bond",
+                    "d": "diferențele țin mai ales de mediu: negrii din Nord aveau IQ mai mare decât albii din Sud"
+                  },
+                  {
+                    "t": "The Bell Curve (1994)",
+                    "d": "Herrnstein și Murray reiau controversa"
+                  },
+                  {
+                    "t": "Raportul APA (Neisser, 1996)",
+                    "d": "testele actuale nu par să discrimineze minoritățile, dar reflectă discriminările create de societate"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Witmer și psihologia clinică",
+        "noduri": [
+          {
+            "t": "Witmer: formarea și Leipzig",
+            "d": "Lightner Witmer (1867–1956) a devenit asistentul lui Cattell la Pennsylvania din nevoia unui post plătit; ca succesor, trebuia să-și ia doctoratul la Leipzig. Acolo a găsit metodele lui Wundt neglijente, iar Wundt i-a limitat cercetarea la introspecția elementelor conștiinței (Schultz, pp. 256–257).",
+            "liste": [
+              {
+                "t": "Repere",
+                "el": [
+                  "a studiat cu Wundt și Külpe, coleg cu Titchener",
+                  "1892: întors la Pennsylvania; membru fondator al APA",
+                  "primii ani: diferențele individuale și psihologia durerii"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Prima clinică psihologică (1896)",
+            "d": "În martie 1896, o profesoară, Margaret Maguire, i-a cerut ajutorul pentru un elev de 14 ani cu dificultăți la ortografie; Witmer a organizat o clinică improvizată, prima clinică psihologică din lume. Ocazia: fondurile sporite pentru educația publică (Schultz, pp. 256–258).",
+            "liste": [
+              {
+                "t": "Primele lui Witmer",
+                "el": [
+                  {
+                    "t": "1896",
+                    "d": "termenul „psihologie clinică”, folosit la reuniunea APA"
+                  },
+                  {
+                    "t": "Primul curs",
+                    "d": "primul curs universitar de psihologie clinică"
+                  },
+                  {
+                    "t": "1907",
+                    "d": "revista Psychological Clinic, prima din domeniu (editor 29 de ani); propune profesiunea de psiholog clinician"
+                  },
+                  {
+                    "t": "1908",
+                    "d": "școală-internat pentru copii cu retard și tulburări"
+                  },
+                  {
+                    "t": "1909",
+                    "d": "clinica devine unitate administrativă de sine stătătoare"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Primul caz: amnezia verbală vizuală",
+            "d": "Witmer a evaluat inteligența, raționarea și cititul; băiatul reținea figuri geometrice, dar nu cuvinte: diagnosticul a fost amnezie verbală vizuală. Tratamentul intensiv l-a ameliorat, fără să-l facă un cititor bun (Schultz, p. 258).",
+            "liste": [
+              {
+                "t": "Alte diagnostice din clinică",
+                "el": [
+                  "hiperactivitate",
+                  "dizabilități de învățare",
+                  "dezvoltare verbală și motorie insuficientă"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Witmer: psihologie școlară, nu psihoterapie",
+            "d": "Witmer nu practica psihoterapia; se ocupa de dificultățile de învățare și de comportament ale școlarilor, domeniu numit azi psihologie școlară. Psihologia clinică de azi tratează tulburări de la ușoare la grave, la toate vârstele (Schultz, p. 256)."
+          },
+          {
+            "t": "Metoda de echipă și mediul",
+            "d": "Fără precedente, Witmer și-a creat singur metodele de diagnostic și tratament, apoi proceduri standard; clinica a ajuns să aibă medici, psihologi și asistenți sociali (Schultz, pp. 258–259).",
+            "liste": [
+              {
+                "t": "Principii",
+                "el": [
+                  {
+                    "t": "Echipa",
+                    "d": "medicul caută cauze fiziologice (malnutriție, deficiențe de văz și auz); psihologul testează și intervievează; asistentul social face istoricul familial"
+                  },
+                  {
+                    "t": "Mediul",
+                    "d": "inițial credea în cauze genetice, apoi a considerat mediul mai important"
+                  },
+                  {
+                    "t": "Experiențe senzoriale timpurii",
+                    "d": "a anticipat programele de tip Head Start"
+                  },
+                  {
+                    "t": "Familia și școala",
+                    "d": "implicate în tratament: dacă situația lor se ameliorează, și copilul evoluează"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Urmașii lui Witmer",
+            "d": "În 1914 funcționau în SUA aproape 20 de clinici psihologice, majoritatea după modelul lui; studenții lui i-au răspândit metodele, inclusiv la adulți. Morris Viteles a înființat prima clinică de orientare profesională din SUA (Schultz, p. 259)."
+          },
+          {
+            "t": "Beers, Münsterberg și Healy",
+            "d": "Profesia a fost impulsionată și de două cărți, apoi de clinicile de orientare infantilă și de ideile lui Freud, care le-au dat clinicienilor primele tehnici de terapie (Schultz, pp. 259–260).",
+            "liste": [
+              {
+                "t": "Repere",
+                "el": [
+                  {
+                    "t": "Clifford Beers",
+                    "d": "A Mind That Found Itself (1908): atenția publicului pentru tratarea umană a bolnavilor psihici"
+                  },
+                  {
+                    "t": "Hugo Münsterberg",
+                    "d": "Psihoterapia (1909): tehnici de tratament pentru tulburări mentale"
+                  },
+                  {
+                    "t": "William Healy (1909)",
+                    "d": "prima clinică de orientare infantilă (Chicago), cu strategia de echipă a lui Witmer"
+                  },
+                  {
+                    "t": "Goddard (1918)",
+                    "d": "„Ce este psihologul clinician? [...] nimeni nu știe”: încă nu exista un program universitar"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Al Doilea Război Mondial și VA",
+            "d": "Până în 1940, psihologia clinică rămăsese mică, limitată mai ales la teste. Războiul a transformat-o: armata a format sute de clinicieni, iar Administrația pentru Veterani a finanțat programe universitare; pacienții au devenit adulți cu tulburări mai severe (Schultz, p. 260).",
+            "liste": [
+              {
+                "t": "Cifre",
+                "el": [
+                  "peste 40 000 de veterani cu diagnostice psihiatrice; circa trei milioane cu nevoie de consiliere",
+                  "VA: cel mai mare angajator de psihologi din SUA",
+                  "azi: cel mai vast domeniu aplicat; 70% din membrii APA lucrează în servicii de sănătate"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Scott și psihologia industrial-organizațională",
+        "noduri": [
+          {
+            "t": "Scott: primele lui",
+            "d": "Walter Dill Scott (1869–1955), doctor la Leipzig cu Wundt (1900), a trecut de la teoretizarea germană la utilitarismul american: cum să influențezi consumatori, public și muncitori. A predat la Northwestern, al cărei rector a fost între 1920 și 1939 (Schultz, pp. 261–263).",
+            "liste": [
+              {
+                "t": "Primul care…",
+                "el": [
+                  "a aplicat psihologia la recrutarea personalului și la publicitate (prima carte din domeniu)",
+                  "a avut titlul de profesor de psihologie aplicată (Carnegie Tech, 1916)",
+                  "a fondat o companie de consultanță psihologică (The Scott Company)",
+                  "a primit, ca psiholog, Medalia pentru Servicii Deosebite a armatei SUA"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Publicitatea și sugestibilitatea",
+            "d": "Teoria și practica publicității (1903): simțurile sunt „ferestre ale sufletului”, iar reclama, ca sistemul nervos, trebuie să trezească toate senzațiile pe care le-ar da obiectul. Consumatorii, adesea neraționali, sunt sugestibili prin emoție, empatie și sentimentalism (Schultz, pp. 262–264).",
+            "liste": [
+              {
+                "t": "Recomandări (legea sugestibilității)",
+                "el": [
+                  {
+                    "t": "Comenzi directe",
+                    "d": "„Folosește săpunul Pears”"
+                  },
+                  {
+                    "t": "Cupoane returnabile",
+                    "d": "cer o acțiune efectivă: decupare, completare, trimitere pentru o mostră"
+                  },
+                  {
+                    "t": "Răspândire",
+                    "d": "tehnicile erau larg folosite de agenții până în 1910"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Selecția angajaților",
+            "d": "Fără precedente, Scott a cerut ofițerilor și managerilor să-și ordoneze subordonații după aspect, conduită, sinceritate, productivitate, caracter și valoare pentru organizație, apoi i-a ierarhizat pe candidați după calitățile necesare postului, procedură apropiată de cea de azi (Schultz, p. 264)."
+          },
+          {
+            "t": "Inteligența practică și testele de grup",
+            "d": "Scott a făcut teste de grup, mai rapide și mai ieftine pentru mulți candidați. Nu-l interesa doar inteligența generală, ci cum o folosește omul la muncă (judecata, agerimea, precizia); compara scorurile candidaților cu ale angajaților de succes (Schultz, p. 264)."
+          },
+          {
+            "t": "De ce a fost neglijat Scott",
+            "d": "Ca majoritatea psihologilor aplicativi, n-a formulat o teorie, n-a creat o școală, n-a avut discipoli și a publicat rar în revistele principale; mulți academicieni le considerau munca neimportantă pentru știință (Schultz, pp. 264–265).",
+            "liste": [
+              {
+                "t": "Răspunsul aplicativilor",
+                "el": [
+                  "aplicarea nu contrazice progresul științei",
+                  "psihologia adusă în fața publicului își arată valoarea și câștigă recunoaștere și pentru cercetare"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Războaiele și psihologia I/O",
+            "d": "În Primul Război, scala lui Scott pentru ofițeri a evaluat peste trei milioane de militari; după război, firmele și guvernul au cerut psihologi industriali. În Al Doilea, armamentul complex a dat naștere psihologiei tehnologice (inginerie umană, ergonomie) (Schultz, pp. 265–267).",
+            "liste": [
+              {
+                "t": "Scala lui Scott (cinci rubrici)",
+                "el": [
+                  "calități fizice",
+                  "inteligența",
+                  "capacitatea de conducere",
+                  "calități personale",
+                  "valoarea generală pentru funcție"
+                ]
+              },
+              {
+                "t": "În Europa",
+                "el": [
+                  "Anglia: National Institute of Industrial Psychology (1921)",
+                  "Germania: institute de psihologie aplicată, Oficiul Muncii (anii 1920), circa 500 de psihologi în armată (1941)"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Studiile de la Hawthorne",
+            "d": "Începute în 1927 la Western Electric, au pornit de la efectele mediului fizic (iluminat, temperatură) și au arătat că aspectele sociale și psihologice contau mai mult: în 20 000 de interviuri, simplul fapt de a fi ascultați i-a schimbat pe muncitori (Schultz, pp. 267–268).",
+            "liste": [
+              {
+                "t": "Urmări",
+                "el": [
+                  "studiul climatului de muncă: conducere, grupuri informale, atitudini, comunicare",
+                  "secția APA a devenit Society for Industrial and Organizational Psychology"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Femeile în psihologia I/O",
+            "d": "Profesia a oferit femeilor oportunități de carieră; azi, peste jumătate dintre doctoranzii din psihologia industrial-organizațională sunt femei (Schultz, pp. 268–269).",
+            "liste": [
+              {
+                "t": "Pionierele",
+                "el": [
+                  {
+                    "t": "Lillian Moller Gilbreth (1878–1972)",
+                    "d": "primul doctorat în domeniu (Brown, 1915); cu Frank Gilbreth, analiza timp–mișcare"
+                  },
+                  {
+                    "t": "Anna Berliner",
+                    "d": "singura studentă a lui Wundt; psiholog industrial în Japonia (reclamele din presă), apoi cercetări de optometrie în SUA"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Münsterberg: psihologia aplicată la Harvard",
+        "noduri": [
+          {
+            "t": "Münsterberg: formarea",
+            "d": "Hugo Münsterberg (1863–1916) a venit la Leipzig pentru medicină, dar cursul lui Wundt l-a atras: doctorat cu Wundt (1885), apoi un titlu la Heidelberg (1887) (Schultz, p. 270).",
+            "liste": [
+              {
+                "t": "La Freiburg",
+                "el": [
+                  "laborator făcut acasă, pe cheltuiala lui",
+                  "lucrări de psihofizică criticate de Wundt: priveau conținutul cognitiv, nu impresiile senzoriale",
+                  "studenți din toată Europa veneau la laboratorul lui"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "La Harvard, din 1892",
+            "d": "William James l-a adus în 1892 să conducă laboratorul de la Harvard. La început a dezaprobat psihologia aplicată (articolul din Atlantic Monthly, 1898, i-a înstrăinat pe Cattell și pe alții), apoi a scris el însuși pentru marele public: Chipul Americii (1902) (Schultz, p. 270)."
+          },
+          {
+            "t": "Un promotor al psihologiei aplicate",
+            "d": "Sute de articole populare și două duzini de cărți de psihologie clinică, industrială și judiciară; președinte al APA și al Asociației Filosofice Americane; cursuri prin corespondență și filme despre testare (Schultz, pp. 269–271).",
+            "liste": [
+              {
+                "t": "Temele articolelor",
+                "el": [
+                  "procesele și sistemul penal",
+                  "publicitatea",
+                  "orientarea profesională",
+                  "sănătatea mintală și psihoterapia",
+                  "educația",
+                  "afacerile și industria",
+                  "psihologia cinematografului"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Mărturia martorilor oculari",
+            "d": "L-a interesat failibilitatea percepției: în crime simulate, martorii întrebați imediat după scenă nu se puneau de acord asupra detaliilor; cu atât mai puțin precisă e o mărturie dată în tribunal la luni distanță (Schultz, p. 272)."
+          },
+          {
+            "t": "On the Witness Stand (1908)",
+            "d": "Cartea descrie factorii psihologici care pot influența un proces; a fost retipărită în 1976, când interesul a revenit (Loftus), cam când s-a înființat American Psychology-Law Society (Schultz, pp. 272–273).",
+            "liste": [
+              {
+                "t": "Factorii",
+                "el": [
+                  "mărturiile false",
+                  "sugestia în contrainterogatoriu",
+                  "măsurătorile fiziologice (puls, tensiune, rezistența pielii) pentru stările emoționale ale suspecților"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Psihoterapia (1909)",
+            "d": "Își trata pacienții în laborator, gratuit, prin sugestie directă; boala mintală era pentru el o inadaptare comportamentală, nu un conflict inconștient: „Nu există subconștient” (Schultz, p. 273).",
+            "liste": [
+              {
+                "t": "Tehnici",
+                "el": [
+                  "eliminarea din conștiință a ideilor perturbatoare",
+                  "suprimarea comportamentelor nedorite",
+                  "convingerea pacientului să uite neajunsurile emoționale"
+                ]
+              },
+              {
+                "t": "Reacții",
+                "el": [
+                  "cartea a adus psihologia clinică în atenția publicului",
+                  "Witmer l-a acuzat, în Psychological Clinic, că scade prestigiul profesiei"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Psihologia industrială",
+            "d": "Din 1909 („Psihologia și piața”) a promovat psihologia industrială; în Psihologie și eficiență industrială (1913), bestseller, a susținut potrivirea omului cu postul prin teste și simulări ale muncii (Schultz, pp. 273–274).",
+            "liste": [
+              {
+                "t": "Domenii propuse (1909)",
+                "el": [
+                  "orientarea profesională",
+                  "publicitatea",
+                  "managementul personalului",
+                  "testarea",
+                  "motivarea angajaților",
+                  "oboseala și monotonia"
+                ]
+              },
+              {
+                "t": "Studii",
+                "el": [
+                  "căpitani de navă, vatmani, telefoniste, agenți de vânzări",
+                  "vorbitul scade eficiența → distanțe între mașini și paravane, nu interdicție",
+                  "cronoscopul lui, precis la o sutime de secundă"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Un funcționalist tipic",
+            "d": "N-a formulat o teorie, n-a creat o școală și n-a mai făcut cercetare fundamentală; format de Wundt în introspecție, a cerut ca psihologia să fie utilă și, în ciuda temperamentului german, a ilustrat spiritul funcționalist american (Schultz, pp. 274–275)."
+          }
+        ]
+      },
+      {
+        "titlu": "Psihologia aplicată: „manie națională” și bilanț",
+        "tabel": {
+          "cap": [
+            "Psiholog",
+            "Formarea",
+            "Domeniul",
+            "Contribuții-cheie"
+          ],
+          "randuri": [
+            [
+              "Cattell",
+              "Hall, Wundt; Galton",
+              "teste, statistică",
+              "mental tests (1890), ordinea meritelor, reviste, Psychological Corporation"
+            ],
+            [
+              "Binet",
+              "autodidact",
+              "testul de inteligență",
+              "testul cu Simon (30 de probleme), vârsta mentală"
+            ],
+            [
+              "Terman",
+              "Hall",
+              "testarea inteligenței",
+              "Stanford-Binet și IQ (1916)"
+            ],
+            [
+              "Witmer",
+              "Cattell; Wundt, Külpe",
+              "psihologia clinică (școlară)",
+              "prima clinică (1896), Psychological Clinic (1907)"
+            ],
+            [
+              "Scott",
+              "Wundt",
+              "publicitate, selecție",
+              "prima carte de publicitate (1903), scala pentru ofițeri"
+            ],
+            [
+              "Münsterberg",
+              "Wundt",
+              "judiciară, psihoterapie, industrie",
+              "On the Witness Stand (1908), Psihoterapia (1909), eficiența industrială (1913)"
+            ]
+          ]
+        },
+        "noduri": [
+          {
+            "t": "Primul Război Mondial și profesia",
+            "d": "Războiul a pus psihologia „pe hartă și pe prima pagină” (Cattell). Journal of Experimental Psychology și-a întrerupt apariția, Journal of Applied Psychology a prosperat; APA a crescut de la 316 membri (1917) la circa 1 100 (1930) (Schultz, p. 275).",
+            "liste": [
+              {
+                "t": "Apărătorii aplicațiilor",
+                "el": [
+                  "Hall: războiul a dat psihologiei aplicate un impuls fantastic",
+                  "Thorndike: psihologia aplicată e mai dificilă și cere mai mult talent"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Academicii contra aplicativilor",
+            "d": "Mulți psihologi academici disprețuiau aplicațiile (Terman se simțea privit de sus). În 1919, APA, controlată de academici, a cerut candidaților lucrări experimentale publicate, barând intrarea multor aplicativi și a majorității femeilor (Schultz, p. 275)."
+          },
+          {
+            "t": "„Manie națională” (anii 1920)",
+            "d": "Publicul credea că psihologii au soluții pentru orice; au apărut reviste populare (The Modern Psychologist; Psychology: Health, Happiness, Success). În American Men of Science, psihologii aplicativi: 50% în 1910, peste 75% în 1921 (Schultz, pp. 275–276)."
+          },
+          {
+            "t": "Criza anilor 1930",
+            "d": "În anii Marii Crize, psihologia aplicată a fost criticată că nu și-a ținut promisiunile (teste de selecție prost făcute); Grace Adams, studentă a lui Titchener, scria în „Declinul psihologiei în America” că psihologia și-a uitat rădăcinile științifice (Schultz, p. 276)."
+          },
+          {
+            "t": "Al Doilea Război: relansarea",
+            "d": "Din 1941, războiul a refăcut imaginea psihologiei: un sfert dintre psihologii americani au fost implicați direct (1 006 în armată, dintre care 33 de femei). În Germania, nevoile armatei au relansat psihologia, decimată de excluderea psihologilor evrei (Schultz, p. 276)."
+          },
+          {
+            "t": "Aplicativii preiau conducerea",
+            "d": "După război, psihologia aplicată a detronat-o pe cea fundamentală; puterea în APA a trecut la aplicativi, mai ales la clinicieni, iar în 1988 cercetătorii au format American Psychological Society (APS) (Schultz, p. 277).",
+            "liste": [
+              {
+                "t": "Cifre",
+                "el": [
+                  "doctorate în psihologie experimentală: aproape 70% înainte de război, 8% în 1984",
+                  "psihologi cu doctorat în mediul academic: 75% înainte de război, 34% în 1996",
+                  "azi: aproape 65% din psihologi lucrează în domenii aplicate"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Factorii psihologiei aplicate",
+            "d": "Aplicațiile n-ar fi fost posibile dacă psihologia rămânea la elementele mentale; reorientarea practică a fost consolidată de behaviorism, din Tema 10 (Behaviorismul) (Schultz, pp. 277–278).",
+            "liste": [
+              {
+                "t": "Liniile de forță",
+                "el": [
+                  "Darwin: adaptarea și funcția",
+                  "Galton: măsurarea diferențelor individuale",
+                  "accentul american pe practic și util",
+                  "James, Angell, Carr, Woodworth: de la conținut la funcție",
+                  "factorii economici și sociali, războaiele"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

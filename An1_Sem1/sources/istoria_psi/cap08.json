@@ -1,0 +1,2205 @@
+{
+  "schema": "quiz-capitol-v3",
+  "capitol": 8,
+  "titlu": "Funcționalismul: William James, Hall și școlile de la Chicago și Columbia",
+  "sursa": "Schultz & Schultz, „O istorie a psihologiei moderne”, pp. 191–234 (nu e în curs)",
+  "runde": [
+    {
+      "id": "1",
+      "eticheta": "Runda 1 · Bază",
+      "titlu": "Runda 1 — Concepte de bază",
+      "desc": "Teorie: autori, idei, metode și repere, în întrebări directe.",
+      "intrebari": [
+        {
+          "q": "Ce extindea Herbert Spencer prin ceea ce s-a numit darwinism social?",
+          "opts": [
+            "Teoria evoluției, aplicată naturii umane și instituțiilor sociale",
+            "Selecția artificială, aplicată căsătoriilor dintre oameni talentați",
+            "Evoluția prin selecție, aplicată mașinilor și invențiilor tehnice",
+            "Moștenirea caracterelor dobândite, aplicată educației copiilor"
+          ],
+          "correct": 0,
+          "explain": "Spencer credea că totul în univers evoluează, inclusiv caracterul omenesc și instituțiile sociale, după „supraviețuirea celui mai bun”, expresie creată de el (p. 193). Căsătoriile dintre talentați țin de eugenia lui Galton, din Tema 7 (Funcționalismul: influențele (Darwin, Galton, psihologia animală)), mașinile de Butler, iar moștenirea dobânditelor de Lamarck.",
+          "tag": "Darwinismul social",
+          "tip": "curent",
+          "noutate": "nuanta",
+          "marcaj": "schultz",
+          "pagina": 193
+        },
+        {
+          "q": "De ce a fost America mai receptivă la ideile evoluționiste decât alte națiuni, după Schultz?",
+          "opts": [
+            "Universitățile ei fuseseră întemeiate de discipoli ai lui Darwin",
+            "Bisericile ei susțineau oficial teoria selecției naturale",
+            "Spiritul ei practic și individualist se potrivea cu aceste idei",
+            "Laboratoarele ei confirmaseră primele datele lui Darwin"
+          ],
+          "correct": 2,
+          "explain": "O națiune de coloniști, cu frontiera unde supraviețuia cine se adapta, era orientată spre util, practic și funcțional; de aceea psihologia americană a devenit funcțională (p. 194). Teoria era primită și de unele publicații religioase, dar nu ca poziție oficială a bisericilor.",
+          "tag": "Receptivitatea Americii",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 194
+        },
+        {
+          "q": "În ce sens folosea Spencer termenul „sintetic” pentru sistemul său filosofic?",
+          "opts": [
+            "Construcție artificială, opusă cunoașterii care vine din natura însăși",
+            "Unire a introspecției cu experimentul fiziologic de laborator",
+            "Sinteză a cunoașterii și experienței după principii evoluționiste",
+            "Împăcare a credinței religioase cu raționamentul științific"
+          ],
+          "correct": 2,
+          "explain": "Filosofia sintetică (zece cărți, 1860–1897) combina cunoașterea umană pe baza principiilor evoluției; Spencer preciza că „sintetic” nu înseamnă artificial (p. 194). Unirea introspecției cu experimentul ține de Wundt, iar împăcarea credinței cu rațiunea de scolastică.",
+          "tag": "Filosofia sintetică",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 194
+        },
+        {
+          "q": "Ce rol îi atribuie Schultz lui William James în mișcarea funcționalistă?",
+          "opts": [
+            "Vestitor și inspirație, fără sistem formal și fără discipoli",
+            "Întemeietor oficial, cu un sistem predat de urmașii lui la Chicago",
+            "Critic al mișcării, alături de structuraliștii de la Cornell",
+            "Organizator al mișcării, prin asociația pe care a condus-o"
+          ],
+          "correct": 0,
+          "explain": "James n-a întemeiat psihologia funcțională: nu există o școală jamesiană; și-a prezentat clar ideile pe fondul atmosferei funcționaliste și a inspirat generațiile următoare (p. 197). Titchener era la Cornell și ataca funcționalismul; asociația (APA) a fost organizată de Hall.",
+          "tag": "Vestitorul funcționalismului",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 197
+        },
+        {
+          "q": "Care NU se numără printre motivele pentru care James e socotit cel mai mare psiholog american?",
+          "opts": [
+            "Claritatea și farmecul stilului în care scria",
+            "Opoziția față de analiza conștiinței în elemente",
+            "Perspectiva alternativă asupra minții, potrivită abordării funcționale",
+            "Descoperirile experimentale făcute în laboratorul de la Harvard"
+          ],
+          "correct": 3,
+          "explain": "Schultz dă trei motive: stilul clar, opoziția față de scopul fixat de Wundt și perspectiva alternativă asupra minții (p. 203). Laboratorul nu e un motiv: James nu era experimentalist și n-a avut contribuții experimentale importante (p. 202).",
+          "tag": "De ce cel mai mare psiholog american",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 203
+        },
+        {
+          "q": "Ce subliniază James prin termenul „condiții”, când arată ce studiază psihologia?",
+          "opts": [
+            "Situațiile controlate în care se face introspecția de laborator",
+            "Împrejurările sociale și culturale în care trăiește persoana",
+            "Stimulii externi pe care îi raportează observatorul antrenat",
+            "Importanța corpului, mai ales a creierului, pentru viața psihică"
+          ],
+          "correct": 3,
+          "explain": "Psihologia e știința vieții mentale, a fenomenelor și condițiilor ei: fenomenele trimit la experiența nemijlocită, condițiile la infrastructura fizică a conștiinței (p. 203). Situațiile controlate sunt cerința lui Titchener, iar relatarea stimulilor e chiar eroarea stimulului, din Tema 6 (Introspecționismul: Wundt, Titchener și școala de la Würzburg).",
+          "tag": "Fenomene și condiții",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 203
+        },
+        {
+          "q": "Cum explică James senzațiile simple pe care le raportează structuraliștii?",
+          "opts": [
+            "Ca rezultat al atenției distinctive, nu ca dat al experienței",
+            "Ca elemente prime, din care se compune fiecare trăire conștientă",
+            "Ca reflexe ale creierului, fără corespondent conștient",
+            "Ca impresii moștenite, prezente încă de la naștere"
+          ],
+          "correct": 0,
+          "explain": "„Nimeni n-a avut vreodată o senzație simplă”: de la naștere conștiința conține obiecte și relații, iar senzațiile simple apar prin inferență, abstractizare și atenție dusă la un nivel înalt (p. 204). Elementele prime sunt tocmai teza lui Wundt și Titchener pe care James o respinge.",
+          "tag": "Senzațiile simple",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 204
+        },
+        {
+          "q": "Ce trăsături are fluxul conștiinței la James?",
+          "opts": [
+            "Discontinuu, recurent și selectiv",
+            "Continuu, recurent și pasiv",
+            "Continuu, cumulativ și selectiv",
+            "Discontinuu, cumulativ și pasiv"
+          ],
+          "correct": 2,
+          "explain": "Conștiința e mereu în schimbare și cumulativă (același gând nu revine identic), continuă (după somn ne reconectăm ușor) și selectivă, după relevanță (p. 204). Mintea pasivă e viziunea lui James Mill, din Tema 5 (Nașterea psihologiei ca știință: asociaționismul, fiziologia și psihofizica).",
+          "tag": "Fluxul conștiinței",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 204
+        },
+        {
+          "q": "În ce ordine se succed evenimentele în teoria emoțiilor a lui James?",
+          "opts": [
+            "Percepția situației, emoția, apoi schimbarea corporală",
+            "Percepția situației, schimbarea corporală, apoi emoția",
+            "Emoția, percepția situației, apoi schimbarea corporală",
+            "Schimbarea corporală, percepția situației, apoi emoția"
+          ],
+          "correct": 1,
+          "explain": "James inversează ordinea admisă: vedem animalul, fugim și abia apoi simțim teamă; emoția e percepția schimbărilor corporale (pp. 207–208). Varianta cu emoția înaintea reacției corporale este concepția tradițională pe care o contrazice.",
+          "tag": "Teoria emoțiilor James–Lange",
+          "tip": "model",
+          "noutate": "nuanta",
+          "marcaj": "schultz",
+          "pagina": 207
+        },
+        {
+          "q": "Ce criteriu al validității unei idei propune pragmatismul susținut de James?",
+          "opts": [
+            "Claritatea ei pentru rațiune",
+            "Originea ei în impresiile simțurilor",
+            "Consecințele ei practice",
+            "Acordul observatorilor antrenați"
+          ],
+          "correct": 2,
+          "explain": "Teza pragmatismului: o idee se verifică prin consecințele ei practice, popular „dacă funcționează, e adevărat” (p. 207). Claritatea pentru rațiune e criteriul lui Descartes, iar originea în impresii ține de Hume, din Tema 3 (Evoluția preocupărilor psihologice în Evul Mediu și Epoca Modernă).",
+          "tag": "Pragmatismul",
+          "tip": "principiu",
+          "noutate": "nuanta",
+          "marcaj": "schultz",
+          "pagina": 207
+        },
+        {
+          "q": "Ce susținea ipoteza variabilității, folosită împotriva educației femeilor?",
+          "opts": [
+            "Femeile variază mai mult, deci rezultatele lor sunt greu de prevăzut",
+            "Diferențele dintre sexe vin din educație, nu din biologie",
+            "Bărbații variază mai mult, iar femeile se grupează în jurul mediei",
+            "Sexele variază la fel, dar femeile au o medie mai scăzută"
+          ],
+          "correct": 2,
+          "explain": "Pornind de la variabilitatea masculină observată de Darwin, se credea că bărbații au o paletă mai largă de talente și se adaptează mai bine, iar femeile, grupate în jurul mediei, profită mai puțin de educație (pp. 210–211). Explicația prin educație e concluzia lui Woolley, care a contestat ipoteza.",
+          "tag": "Ipoteza variabilității",
+          "tip": "ipoteza",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 210
+        },
+        {
+          "q": "De ce e importantă teza de doctorat a lui Helen Thompson Woolley (Chicago, 1900)?",
+          "opts": [
+            "E primul studiu american despre efectele muncii prestate de copii în fabrici",
+            "E prima cercetare de laborator asupra copiilor de vârstă preșcolară",
+            "E primul chestionar aplicat profesorilor despre dezvoltarea elevilor",
+            "E primul test experimental al ideii că femeile sunt inferioare biologic"
+          ],
+          "correct": 3,
+          "explain": "Ideea inferiorității biologice părea atât de evidentă, încât nu fusese studiată; Woolley a testat-o pe 25 de bărbați și 25 de femei (p. 211). Munca copiilor și educația preșcolară sunt cercetările ei de mai târziu (Cincinnati, Merrill-Palmer), iar chestionarele despre copii țin de Hall.",
+          "tag": "Helen Thompson Woolley",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 211
+        },
+        {
+          "q": "Ce premieră a psihologiei americane îi aparține lui Stanley Hall?",
+          "opts": [
+            "Primul curs de psihologie experimentală dintr-o universitate americană",
+            "Primul doctorat în psihologie acordat în Statele Unite",
+            "Primul manual american de psihologie",
+            "Primul articol american despre noua psihologie"
+          ],
+          "correct": 1,
+          "explain": "Hall și-a susținut în 1878 teza despre percepția spațială și a primit primul doctorat american în psihologie (p. 216). Cursul de la Harvard e al lui James (1875–1876), manualul al lui Dewey (1886), iar primul articol despre Fechner și Wundt al lui Peirce (1869).",
+          "tag": "Premierele lui Hall",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 216
+        },
+        {
+          "q": "Ce susține teoria recapitulării formulată de Hall în Adolescența (1904)?",
+          "opts": [
+            "Copilul repetă în dezvoltare istoria speciei, de la sălbăticie la civilizație",
+            "Copilul își construiește inteligența prin operații tot mai abstracte și formale",
+            "Copilul trece prin stadii ale plăcerii legate de zone ale corpului",
+            "Copilul își formează comportamentele prin condiționări succesive"
+          ],
+          "correct": 0,
+          "explain": "Hall credea că dezvoltarea normală a minții parcurge stadii evolutive: copilul repetă istoria rasei umane (p. 220). Operațiile tot mai abstracte sunt stadiile lui Piaget, din Tema 12 (Nativismul și psihologia genetică), zonele plăcerii țin de Freud, iar condiționarea de behaviorism.",
+          "tag": "Teoria recapitulării",
+          "tip": "model",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 220
+        },
+        {
+          "q": "Cum a contribuit Titchener, fără să vrea, la afirmarea funcționalismului?",
+          "opts": [
+            "L-a numit adversar în articolul despre psihologia structurală",
+            "I-a format pe Dewey și Angell în laboratorul său de la Cornell",
+            "I-a cerut lui Wundt să accepte metodele propuse de James",
+            "A tradus Principiile lui James pentru studenții germani"
+          ],
+          "correct": 0,
+          "explain": "În „Postulatele psihologiei structurale” (Philosophical Review, 1898), Titchener a opus „structural” lui „funcțional” și i-a dat astfel mișcării nume, identitate și statut (pp. 221–222). Dewey și Angell s-au format cu alții (Dewey la Johns Hopkins, Angell cu Dewey și James).",
+          "tag": "Titchener dă numele",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 221
+        },
+        {
+          "q": "Ce critică Dewey în articolul despre conceptul de arc reflex (1896)?",
+          "opts": [
+            "Folosirea animalelor de laborator în locul subiecților umani",
+            "Împărțirea comportamentului în stimul și răspuns separate",
+            "Reducerea gândirii la vorbirea subvocală",
+            "Explicarea comportamentului prin instincte"
+          ],
+          "correct": 1,
+          "explain": "Dewey atacă elementismul și reducționismul arcului reflex: comportamentul nu se reduce la elemente senzoriomotorii, cum nici conștiința nu se reduce la elemente (p. 223). Vorbirea subvocală e o teză a lui Watson, din Tema 10 (Behaviorismul).",
+          "tag": "Arcul reflex (1896)",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 223
+        },
+        {
+          "q": "Care NU e una dintre cele trei teme ale psihologiei funcționale, după Angell (1906)?",
+          "opts": [
+            "Psihologia operațiilor mentale",
+            "Psihologia utilităților fundamentale ale conștiinței",
+            "Psihologia relațiilor psihofizice dintre corp și minte",
+            "Psihologia elementelor mentale descoperite prin analiză"
+          ],
+          "correct": 3,
+          "explain": "Cele trei teme din discursul prezidențial adresat APA: operațiile mentale, utilitățile conștiinței și relațiile psihofizice (pp. 225–226). Psihologia elementelor mentale e chiar structuralismul, la care Angell opunea funcționalismul.",
+          "tag": "Domeniul psihologiei funcționale",
+          "tip": "principiu",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 226
+        },
+        {
+          "q": "Care e, după Carr, funcția activității mentale?",
+          "opts": [
+            "Să descompună trăirea conștientă în senzații, imagini și stări afective",
+            "Să dobândească și să organizeze experiențe care orientează acțiunea",
+            "Să descarce tensiunea dorințelor reprimate în inconștient",
+            "Să organizeze câmpul perceptiv în forme bune și stabile"
+          ],
+          "correct": 1,
+          "explain": "Activitatea mentală dobândește, fixează, memorează, organizează și evaluează experiențele și le folosește pentru a determina acțiunile, adică comportamente „adaptative” sau „de ajustare” (p. 227). Descompunerea în senzații, imagini și afecte e programul lui Titchener, iar formele bune țin de Tema 11 (Gestaltismul).",
+          "tag": "Carr: forma definitivă",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 227
+        },
+        {
+          "q": "Ce obiect îi atribuie Woodworth psihologiei?",
+          "opts": [
+            "Comportamentul observabil, legat de stimulii din mediul exterior",
+            "Conștiința și comportamentul, legate prin organismul viu",
+            "Conștiința, descompusă în elementele ei simple",
+            "Inconștientul, cunoscut prin asocierea liberă"
+          ],
+          "correct": 1,
+          "explain": "Organismul, cu energia și experiențele lui, se interpune între stimul și răspuns; de aceea Woodworth voia ca psihologia să studieze și conștiința, și comportamentul (p. 230). Comportamentul fără conștiință e programul lui Watson, iar descompunerea în elemente al lui Titchener.",
+          "tag": "Psihologia dinamică",
+          "tip": "curent",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 230
+        },
+        {
+          "q": "Ce le reproșa Ruckmick funcționaliștilor, după ce a analizat 15 manuale?",
+          "opts": [
+            "Foloseau introspecția fără observatori antrenați",
+            "Studiau animale, dar trăgeau concluzii grăbite despre oameni",
+            "Măsurau procesele mentale fără să le definească",
+            "Foloseau „funcție” când ca activitate, când ca utilitate"
+          ],
+          "correct": 3,
+          "explain": "Ruckmick (1913), adept al lui Titchener, a găsit două sensuri: funcția ca activitate (a rememora) și ca serviciu adus organismului (ca digestia). Carr a răspuns abia în 1930: ambele se referă la același proces (p. 231).",
+          "tag": "Criticile funcționalismului",
+          "tip": "eroare",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 231
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Ce rol a avut Principiile psihologiei ale lui Spencer (1855) în cariera lui James?",
+          "opts": [
+            "Au fost manualul primului curs de psihologie predat de James",
+            "I-au sugerat teoria emoțiilor, publicată de James în 1884",
+            "I-au oferit modelul fluxului continuu al conștiinței",
+            "I-au dat ideea unei psihologii a educației, pentru profesorii din școli"
+          ],
+          "correct": 0,
+          "explain": "James a folosit cartea lui Spencer ca manual la primul său curs de psihologie de la Harvard; ea arăta că mintea are forma de azi datorită eforturilor de adaptare (p. 195).",
+          "tag": "Principiile psihologiei lui Spencer",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 195
+        },
+        {
+          "q": "Ce lucrare i-a trezit lui Hall, în 1874, interesul pentru noua psihologie?",
+          "opts": [
+            "Principiile psihologiei ale lui James",
+            "Psihologia fiziologică a lui Wundt",
+            "Originea speciilor a lui Darwin",
+            "Elemente de psihofizică a lui Fechner"
+          ],
+          "correct": 1,
+          "explain": "Cartea lui Wundt l-a făcut pe Hall să plece de la Antioch College la Harvard (p. 216). Principiile lui James au apărut abia în 1890, iar evoluția îl pasiona încă din studenție, fără să-l îndrepte spre psihologie.",
+          "tag": "Formarea lui Hall",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 216
+        },
+        {
+          "q": "De ce l-a adus James pe Hugo Münsterberg la Harvard după 1890?",
+          "opts": [
+            "Ca să conducă laboratorul și cursurile de psihologie",
+            "Ca să traducă Principiile în limba germană",
+            "Ca să organizeze o asociație de psihologi",
+            "Ca să înființeze o revistă americană de psihologie aplicată"
+          ],
+          "correct": 0,
+          "explain": "După Principii, James voia să se ocupe de filosofie; Münsterberg a neglijat însă laboratorul pentru probleme din lumea reală și a făcut psihologia mai aplicată, temă din Tema 9 (Psihologia aplicată: testarea, psihologia clinică și cea industrială) (p. 202).",
+          "tag": "Münsterberg la Harvard",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 202
+        },
+        {
+          "q": "Ce început marchează Prelegeri către profesori (1899), a lui James?",
+          "opts": [
+            "Pe cel al psihologiei experienței religioase",
+            "Pe cel al psihologiei comparate",
+            "Pe cel al psihologiei educaționale",
+            "Pe cel al testării inteligenței"
+          ],
+          "correct": 2,
+          "explain": "Cartea arăta cum se poate aplica psihologia la învățarea din clasă (p. 202). Religiei îi e dedicată altă carte a lui James, Tipurile experienței religioase (1902); psihologia comparată începe cu Romanes, din Tema 7 (Funcționalismul: influențele (Darwin, Galton, psihologia animală)).",
+          "tag": "Ultimii ani: filosofia",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 202
+        },
+        {
+          "q": "Ce contribuție la studiul memoriei îi aparține lui Mary Whiton Calkins?",
+          "opts": [
+            "Silabele fără sens",
+            "Testul de asociere verbală",
+            "Metoda erorii medii",
+            "Tehnica perechilor asociate"
+          ],
+          "correct": 3,
+          "explain": "Calkins a dezvoltat tehnica perechilor asociate, un aport de durată (p. 209). Silabele fără sens sunt ale lui Ebbinghaus, din Tema 6 (Introspecționismul: Wundt, Titchener și școala de la Würzburg), asocierea verbală a lui Galton, iar eroarea medie e o metodă a psihofizicii.",
+          "tag": "Mary Whiton Calkins",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 209
+        },
+        {
+          "q": "Ce idee despre femei au respins cercetările Letei Hollingworth din 1913–1916?",
+          "opts": [
+            "Că diferențele dintre sexe țin de atitudinile culturale și sociale",
+            "Că unii copii cu capacități excepționale au nevoie de o educație specială, adaptată",
+            "Că ciclul menstrual le scade performanța perceptivă, motorie și intelectuală",
+            "Că femeile pot avea aspirații și în afara muncii domestice"
+          ],
+          "correct": 2,
+          "explain": "Hollingworth n-a găsit legătura presupusă între ciclul menstrual și deficite de performanță, a negat un instinct matern înnăscut și a pus obstacolele femeilor pe seama atitudinilor culturale (p. 214). Celelalte trei variante sunt idei pe care ea le-a susținut.",
+          "tag": "Leta Stetter Hollingworth",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 214
+        },
+        {
+          "q": "Ce revistă a întemeiat Hall în 1887, prima de acest fel din SUA?",
+          "opts": [
+            "American Journal of Psychology",
+            "Psychological Review",
+            "Journal of Applied Psychology",
+            "Philosophical Review"
+          ],
+          "correct": 0,
+          "explain": "AJP a dat psihologiei americane o platformă și independență (p. 217). Tot Hall a fondat, în 1915, Journal of Applied Psychology; în Psychological Review au apărut articolul lui Dewey (1896) și discursul lui Angell, iar în Philosophical Review articolul lui Titchener (1898).",
+          "tag": "Revistele și APA",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 217
+        },
+        {
+          "q": "Ce loc ocupă Psychology (1886), lucrarea lui Dewey, în psihologia americană?",
+          "opts": [
+            "Manualul funcționalist cu patru ediții în patru ani",
+            "Forma cea mai elaborată a funcționalismului",
+            "Cel mai vândut manual al anilor 1920",
+            "Primul manual de psihologie scris în America"
+          ],
+          "correct": 3,
+          "explain": "Manualul lui Dewey a fost multă vreme singurul potrivit pentru învățământul superior, până când l-au eclipsat Principiile lui James (1890) (p. 222). Patru ediții în patru ani a avut Psychology a lui Angell (1904), forma elaborată e manualul lui Carr (1925), iar cel mai vândut, al lui Woodworth (1921).",
+          "tag": "Dewey: primul manual și educația",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 222
+        },
+        {
+          "q": "Unde și-a continuat Angell studiile în Germania, după masteratul de la Harvard?",
+          "opts": [
+            "La Leipzig, unde a lucrat în laboratorul lui Wundt",
+            "La Halle și Berlin, cu Ebbinghaus și Helmholtz",
+            "La Freiburg, unde l-a cunoscut pe Münsterberg",
+            "La Bonn, unde a studiat filosofia și teologia"
+          ],
+          "correct": 1,
+          "explain": "Angell spera să ajungă la Leipzig, dar în acel an Wundt nu mai primea studenți; teza de la Halle nu și-a definitivat-o, deci n-a avut niciodată doctorat (p. 225). La Bonn a studiat Hall.",
+          "tag": "Angell: formarea și cariera",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 225
+        },
+        {
+          "q": "De ce accepta Woodworth introspecția, deși cerea și observație obiectivă?",
+          "opts": [
+            "Doar ea descompune trăirea în elementele ei simple",
+            "Doar ea arată ce se petrece înăuntrul celui studiat",
+            "Doar ea permite compararea omului cu animalele",
+            "Doar ea poate verifica rezultatele testelor psihologice"
+          ],
+          "correct": 1,
+          "explain": "Stimulul și răspunsul se observă obiectiv, dar ce se întâmplă în organism se cunoaște doar prin introspecție; de aceea Woodworth folosea introspecția alături de observație și experiment (p. 230). Descompunerea în elemente e scopul lui Titchener.",
+          "tag": "Psihologia dinamică",
+          "tip": "metoda",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 230
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "eticheta": "Runda 2 · Aplicații",
+      "titlu": "Runda 2 — Scenarii și raționament",
+      "desc": "Situații: recunoști autorul, metoda sau ideea și ce rezultă din ele.",
+      "intrebari": [
+        {
+          "q": "Un politician din 1890 cere ca statul să nu mai susțină școlile publice și ajutoarele pentru săraci, ca să nu încurce „ordinea naturală”, în care rezistă doar cei mai buni. Ce doctrină invocă?",
+          "opts": [
+            "Eugenia propusă de vărul lui Darwin, Francis Galton",
+            "Pragmatismul lui Peirce și James",
+            "Teoria recapitulării a lui Stanley Hall",
+            "Darwinismul social al lui Herbert Spencer"
+          ],
+          "correct": 3,
+          "explain": "Spencer considera negative subvențiile pentru educație, locuințe și ajutorul pentru săraci: ele ar fi încălcat legea după care doar cei mai adaptați supraviețuiesc (p. 193). Eugenia lui Galton cerea selecție activă a părinților, nu retragerea statului.",
+          "tag": "Darwinismul social",
+          "tip": "curent",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 193
+        },
+        {
+          "q": "Un eseist observă că telefoanele cu taste au dispărut în fața celor cu ecran tactil, ca dinozaurii, și prezice că aparatele vor ajunge să simuleze gândirea. Ce autor din secolul al XIX-lea a susținut o idee asemănătoare?",
+          "opts": [
+            "Charles Babbage, cu mașina lui de calcul",
+            "Henry Hollerith, cu cartelele perforate",
+            "Samuel Butler, în „Darwin printre mașini”",
+            "Herbert Spencer, în filosofia sintetică"
+          ],
+          "correct": 2,
+          "explain": "Butler a extins evoluția la mașini: inventatorii creează mașini noi pentru un avans competitiv, iar cele vechi dispar; a prezis că mașinile vor simula procesele mentale (p. 195). Babbage, din Tema 3 (Evoluția preocupărilor psihologice în Evul Mediu și Epoca Modernă), și Hollerith au construit mașini, nu o teorie a evoluției lor.",
+          "tag": "Butler: Darwin printre mașini",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 195
+        },
+        {
+          "q": "Un recensământ făcut manual de 1 500 de funcționari durase șapte ani; la următorul, datele fiecărui cetățean sunt înregistrate prin găuri pe cartele și numărate de o mașină, iar lucrarea se încheie în doi ani. Ce speranță (și temere) a reaprins succesul?",
+          "opts": [
+            "Că statistica ar putea înlocui psihologia experimentală de laborator",
+            "Că mașinile ar putea dubla funcționarea cognitivă a omului",
+            "Că diferențele individuale nu se mai pot măsura",
+            "Că populația crește mai repede decât resursele"
+          ],
+          "correct": 1,
+          "explain": "Sistemul lui Hollerith la recensământul american din 1890 a schimbat procesarea informației; firma lui a devenit, în 1924, IBM (p. 196). Populația care crește mai repede decât resursele e ideea lui Malthus, din Tema 7 (Funcționalismul: influențele (Darwin, Galton, psihologia animală)).",
+          "tag": "Hollerith și cartelele perforate",
+          "tip": "istoric",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 196
+        },
+        {
+          "q": "Un degustător antrenat distinge într-un vin note de cireșe, piele și vanilie; un începător simte un gust unitar. Un cercetător conchide că notele există, separate, în experiența fiecărui băutor. Ce i-ar reproșa James?",
+          "opts": [
+            "Ia analiza unui expert drept trăirea tuturor, un sofism psihologic",
+            "Descrie vinul în locul trăirii proprii, adică face eroarea stimulului",
+            "Uită de ecuația personală, diferită la fiecare observator",
+            "Uită de pragul diferențial, mai fin la cei antrenați"
+          ],
+          "correct": 0,
+          "explain": "Exemplul degustătorului e al lui James: elementele găsite de un observator antrenat nu sunt prezente în conștiința altuia expus aceleiași experiențe (pp. 203–204). Eroarea stimulului e o critică a lui Titchener, iar ecuația personală vine din Tema 5 (Nașterea psihologiei ca știință: asociaționismul, fiziologia și psihofizica).",
+          "tag": "Sofismul psihologic",
+          "tip": "eroare",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 204
+        },
+        {
+          "q": "O studentă recitește la 30 de ani romanul care o impresionase la 15 ani și constată că aceleași pagini îi trezesc acum alte gânduri. Cum explică James faptul?",
+          "opts": [
+            "Senzațiile lecturii s-au combinat altfel, prin sinteză creatoare",
+            "Asocierile vechi s-au slăbit, fiindcă n-au mai fost repetate",
+            "Amintirea primei lecturi a fost refulată în inconștient",
+            "Fiecare gând nou poartă urma experiențelor de între timp"
+          ],
+          "correct": 3,
+          "explain": "Același gând nu revine identic: conștiința e cumulativă, nu recurentă, fiindcă experiențele survenite între timp o schimbă (p. 204). Sinteza creatoare e un principiu al lui Wundt, slăbirea prin lipsa repetării ține de asociaționism, iar refularea de Freud.",
+          "tag": "Fluxul conștiinței",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 204
+        },
+        {
+          "q": "Un psiholog de la Chicago, ales în 1906 președinte al APA, își folosește discursul ca să delimiteze „domeniul” psihologiei funcționale, deși spune că doar rezumă ce se întâmplă deja. Ce rol i se atribuie în istoria mișcării?",
+          "opts": [
+            "A dat startul mișcării prin critica arcului reflex",
+            "A anunțat mișcarea în manualul lui din 1890",
+            "A transformat funcționalismul într-o școală instituționalizată",
+            "A adus mișcarea la forma definitivă, după ce își învinsese adversarii"
+          ],
+          "correct": 2,
+          "explain": "E Angell: a dat spiritului funcționalist laborator, date, profesori și cercetători, adică orientare și prestigiu (p. 226). Critica arcului reflex e a lui Dewey (1896), manualul din 1890 sunt Principiile lui James, iar forma definitivă îi aparține lui Carr.",
+          "tag": "Domeniul psihologiei funcționale",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 226
+        },
+        {
+          "q": "Un șofer cu experiență conduce pe drumul obișnuit fără să se gândească la pedale, dar devine brusc atent când un pod e închis și trebuie să găsească altă rută. Cum explică James trecerea?",
+          "opts": [
+            "Stimulul nou a depășit pragul de la care e perceput conștient",
+            "Obiceiul e nonconștient; conștiința intervine la o problemă nouă",
+            "Situația a produs un insight, o restructurare a câmpului perceptiv",
+            "O dorință reprimată a ieșit la suprafață prin anxietate"
+          ],
+          "correct": 1,
+          "explain": "James distinge alegerea conștientă de obicei: obiceiurile sunt involuntare și nonconștiente, iar conștiința intră în joc când trebuie să facem față unei probleme noi (p. 205). Insight-ul ține de Tema 11 (Gestaltismul).",
+          "tag": "Funcția conștiinței și obiceiul",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 205
+        },
+        {
+          "q": "Un pacient a cărui leziune îl împiedică să-și simtă reacțiile corporale (pulsul, respirația, încordarea mușchilor) spune că recunoaște situațiile periculoase, dar trăiește o teamă mult mai slabă. Ce teorie primește sprijin din acest caz?",
+          "opts": [
+            "Cea tradițională, după care emoția precede reacția corpului",
+            "Cea a lui Darwin, după care expresia emoției e un rudiment util",
+            "Cea a lui Herbart, după care emoția vine din ideile despre situație",
+            "Cea a lui James, după care emoția e percepția schimbărilor corporale"
+          ],
+          "correct": 3,
+          "explain": "Dacă emoția e chiar percepția schimbărilor corporale, fără ele emoția slăbește; James însuși a remarcat introspectiv că fără puls, respirație și tensiune musculară nu există emoție (pp. 207–208). Herbart (leul din cușcă) e din Tema 5 (Nașterea psihologiei ca știință: asociaționismul, fiziologia și psihofizica).",
+          "tag": "Teoria emoțiilor James–Lange",
+          "tip": "model",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 208
+        },
+        {
+          "q": "Un critic spune că un studiu riguros despre oboseala muncitorilor dintr-o fabrică nu poate fi știință, fiindcă nu s-a făcut în laboratorul unei universități. Ce i-ar răspunde Carr?",
+          "opts": [
+            "Psihologia aplicată e utilă practic, dar nu e o știință propriu-zisă",
+            "Studiul trebuie confirmat de introspecția controlată",
+            "Credibilitatea științifică vine din metodă, nu din subiect sau loc",
+            "Fiecare domeniu are metode proprii, la fel de valide"
+          ],
+          "correct": 2,
+          "explain": "Pentru Carr, și psihologia fundamentală, și cea aplicată pot urma proceduri riguroase, în laborator ca și în fabrici, școli sau birouri (p. 232). Varianta cu psihologia aplicată care nu ar fi știință e chiar poziția structuraliștilor.",
+          "tag": "Știință pură sau aplicată",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 232
+        },
+        {
+          "q": "Andrei e glumeț cu prietenii, rezervat cu părinții și formal cu profesorii, iar fiecare grup îl vede altfel. Cărei componente a sinelui, la James, îi corespunde această diversitate?",
+          "opts": [
+            "Sinelui material, din care face parte și familia",
+            "Sinelui social, din care avem mai multe variante",
+            "Sinelui spiritual, ființa noastră interioară",
+            "Personei, masca pe care o arătăm celorlalți"
+          ],
+          "correct": 1,
+          "explain": "Sinele social e recunoașterea primită de la ceilalți; avem mai multe sine-uri sociale și arătăm fațete diferite unor oameni diferiți (p. 208). Familia ține de sinele material, dar aici contează cum îl văd ceilalți; persona e un arhetip al lui Jung, din Tema 13 (Psihanaliza: Freud, Jung, Adler, Horney).",
+          "tag": "Sinele tripartit",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 208
+        },
+        {
+          "q": "Un avocat de 45 de ani e nemulțumit de meserie, dar nu se reapucă de alta, fiindcă nu e pregătit pentru altceva și i se pare prea târziu. Ce rol social atribuie James mecanismului care îl ține pe loc?",
+          "opts": [
+            "Conștiința îi alege varianta cea mai utilă supraviețuirii",
+            "Obiceiul ne ține în limitele normei și ne fixează caracterul",
+            "Libertatea voinței îl face să-și asume alegerea făcută",
+            "Sinele social îl obligă să păstreze imaginea pe care o au alții"
+          ],
+          "correct": 1,
+          "explain": "Pentru James, obiceiul ne face să luptăm de partea educației și opțiunilor timpurii; pe la 30 de ani caracterul e format, ca un ghips întărit (p. 209). Conștiința intervine la problemele noi, nu în rutină.",
+          "tag": "Obiceiurile",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 209
+        },
+        {
+          "q": "Un psihoterapeut spune că o teorie e bună dacă îl ajută să-și rezolve problemele reale ale clienților, chiar dacă nu o poate demonstra în laborator. Ce doctrină reia?",
+          "opts": [
+            "Pragmatismul, propus de Peirce și susținut de James",
+            "Pozitivismul lui Comte, sprijinit pe fapte observabile",
+            "Empirismul lui Locke, cu ideile venite din experiență",
+            "Darwinismul social al lui Spencer, cu supraviețuirea celui mai bun"
+          ],
+          "correct": 0,
+          "explain": "Validitatea unei idei stă în consecințele ei practice (p. 207). Pragmatismul a fost propus de Peirce în anii 1870, iar cartea lui James Pragmatismul (1907) l-a transformat în mișcare filosofică. Comte și Locke sunt din Tema 3 (Evoluția preocupărilor psihologice în Evul Mediu și Epoca Modernă).",
+          "tag": "Pragmatismul",
+          "tip": "principiu",
+          "noutate": "nuanta",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 207
+        },
+        {
+          "q": "Un cercetător din 1890 vrea să afle cum diferă memoria la copii, la persoane cu tulburări emoționale și la membrii unei comunități fără scriere, ca supliment la introspecție și experiment. Ce metodă recomandată de James aplică?",
+          "opts": [
+            "Metoda comparativă",
+            "Metoda anecdotică",
+            "Metoda chestionarului",
+            "Introspecția prin analogie"
+          ],
+          "correct": 0,
+          "explain": "James recomanda metoda comparativă (animale, copii, populații fără scris, persoane cu tulburări emoționale) pentru a descoperi variațiile vieții mentale; de aici eclectismul metodologic al funcționalismului (p. 207). Metoda anecdotică și introspecția prin analogie sunt ale lui Romanes, iar chestionarul ține de Galton și Hall.",
+          "tag": "Experimentul și metoda comparativă",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 207
+        },
+        {
+          "q": "O studentă susține neoficial, în fața lui James și a altor profesori, un examen de doctorat apreciat drept cel mai strălucit de la Harvard, dar universitatea nu-i dă titlul, iar ea refuză mai târziu titlul oferit prin Radcliffe. Cine e?",
+          "opts": [
+            "Helen Woolley, mai târziu directoarea laboratorului de la Mount Holyoke",
+            "Leta Hollingworth, mai târziu autoarea termenului „gifted”",
+            "Mary Calkins, mai târziu prima femeie președintă a APA",
+            "Margaret Washburn, respinsă la Columbia pentru că era femeie"
+          ],
+          "correct": 2,
+          "explain": "Calkins își dăduse examenele la Harvard, nu la Radcliffe; Harvard n-a acordat doctorate femeilor până în 1963, iar ea a primit un titlu onorific de la Columbia (pp. 209–210). Celelalte trei descrieri sunt corecte pentru celelalte femei-psiholog.",
+          "tag": "Mary Whiton Calkins",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 210
+        },
+        {
+          "q": "O cercetătoare aplică aceeași baterie de teste unui grup de 25 de bărbați și unuia de 25 de femei: găsește diferențe mici, iar femeile sunt ușor peste bărbați la memorie și percepția senzorială. Cum își explică rezultatele?",
+          "opts": [
+            "Prin practicile și așteptările educaționale diferite pentru fete și băieți",
+            "Prin variabilitatea mai mare a bărbaților, ascunsă de un eșantion mic",
+            "Prin ciclul biologic, care avantajează femeile la probele senzoriale",
+            "Prin ereditate, care le dă femeilor un sistem nervos mai sensibil la stimuli"
+          ],
+          "correct": 0,
+          "explain": "Woolley a pus diferențele pe seama factorilor sociali și de mediu, un pas fără precedent; concluziile, publicate în Trăsăturile mentale ale sexelor, au fost primite rece, iar Hall a acuzat-o de interpretare feministă (pp. 211–212).",
+          "tag": "Helen Thompson Woolley",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 211
+        },
+        {
+          "q": "O echipă trimite sute de chestionare despre fricile copiilor, completate de profesori fără pregătire, pe grupuri alese cum s-a nimerit, iar datele sunt rezumate fără o analiză riguroasă. De ce a dispărut repede acest gen de studiu, lansat de Hall?",
+          "opts": [
+            "Wundt interzisese chestionarul în laboratoarele lui",
+            "Părinții au refuzat să permită studiul copiilor lor",
+            "Behaviorismul a cerut observarea comportamentului",
+            "Eșantionarea, instrumentele și analiza erau slabe"
+          ],
+          "correct": 3,
+          "explain": "Hall și studenții lui au distribuit 194 de chestionare; Thorndike a numit rezultatul o psihologie inexactă, totuși studiile au favorizat cercetarea empirică a copilului și conceptul de dezvoltare (pp. 219–220). Tehnica venea de la Galton.",
+          "tag": "Studiul copilului și chestionarul",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 220
+        },
+        {
+          "q": "Un educator din 1905 crede că un băiat de opt ani care se bate, vânează și construiește colibe trece prin faza „sălbatică” a omenirii, pe care trebuie să o parcurgă înainte de a deveni un adult civilizat. Ce teorie aplică?",
+          "opts": [
+            "Darwinismul social al lui Herbert Spencer",
+            "Teoria recapitulării a lui Stanley Hall",
+            "Teoria stadiilor a lui Jean Piaget",
+            "Teoria arcului reflex a lui John Dewey"
+          ],
+          "correct": 1,
+          "explain": "Hall susținea că, în dezvoltarea individuală, copiii repetă istoria rasei umane, de la sălbăticie la civilizație (p. 220). Stadiile lui Piaget, din Tema 12 (Nativismul și psihologia genetică), privesc construcția inteligenței, nu repetarea istoriei speciei.",
+          "tag": "Teoria recapitulării",
+          "tip": "model",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 220
+        },
+        {
+          "q": "Un copil întinde mâna spre flacăra unei lumânări, se arde și o retrage; data următoare, flacăra nu-l mai atrage, ci îl face să se ferească. Ce concluzie trage Dewey din acest caz?",
+          "opts": [
+            "Reflexul e o legătură fixă între un stimul și un răspuns",
+            "Copilul a învățat prin încercare și eroare, după legea efectului",
+            "Răspunsul schimbă stimulul, deci reflexul e un cerc, nu un arc",
+            "Copilul a asociat flacăra cu durerea, prin condiționare clasică"
+          ],
+          "correct": 2,
+          "explain": "Exemplul e al lui Dewey: percepția flăcării se schimbă după răspuns, deci percepția și mișcarea formează o unitate; obiectul psihologiei e organismul întreg în funcționarea lui (pp. 223–224). Legea efectului (Thorndike) și condiționarea (Pavlov) sunt din Tema 10 (Behaviorismul).",
+          "tag": "Arcul reflex (1896)",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 223
+        },
+        {
+          "q": "Doi studenți primesc aceeași notă proastă: unul se mobilizează, celălalt renunță, după oboseala și experiențele lor de până atunci. Cum ar explica Woodworth diferența?",
+          "opts": [
+            "Prin întărirea care a urmat răspunsurilor lor de până atunci",
+            "Prin insight-ul care restructurează câmpul perceptiv",
+            "Prin valențele obiectelor din câmpul psihologic",
+            "Prin organismul dintre stimul și răspuns, cu motivația lui"
+          ],
+          "correct": 3,
+          "explain": "Stimulul nu e singura cauză a răspunsului: organismul, cu nivelurile lui de energie și experiențele trecute, contribuie la el; psihologia dinamică se ocupă de motivație (p. 230). Întărirea ține de Tema 10 (Behaviorismul), insight-ul și valențele de Tema 11 (Gestaltismul).",
+          "tag": "Psihologia dinamică",
+          "tip": "model",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 230
+        },
+        {
+          "q": "Un funcționalist de la Chicago din anii 1920 studiază memoria prin introspecție controlată obiectiv, experimente pe șobolani și oameni și analiza operelor literare ale unei culturi. Al cui program metodologic urmează?",
+          "opts": [
+            "Al lui Harvey Carr",
+            "Al lui Edward Titchener",
+            "Al lui John B. Watson",
+            "Al lui George Romanes"
+          ],
+          "correct": 0,
+          "explain": "Carr accepta date introspective și experimentale și credea, ca Wundt, că operele literare și artistice informează despre activitatea mentală; funcționaliștii foloseau animale și oameni, cu accent pe obiectivitate (p. 228). Titchener respingea studiul animalelor, Watson respingea introspecția.",
+          "tag": "Carr: forma definitivă",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 228
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Într-o cafenea zgomotoasă, un student își aude numele rostit la o masă vecină, deși nu urmărea discuția. Ce însușire a minții, după James, ilustrează faptul?",
+          "opts": [
+            "Mintea primește pasiv stimulii, după intensitatea lor",
+            "Mintea grupează stimulii după apropierea lor în spațiu",
+            "Mintea leagă stimulii după contiguitatea lor în timp",
+            "Mintea alege dintre stimuli pe cei relevanți pentru ea"
+          ],
+          "correct": 3,
+          "explain": "Mintea filtrează experiențele și le selectează pe unele; cel mai important criteriu e relevanța (p. 204). Gruparea după apropiere e o lege a gestaltismului, iar contiguitatea o lege a asocierii.",
+          "tag": "Fluxul conștiinței",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 204
+        },
+        {
+          "q": "Un fiziolog danez publică în 1885 o teorie a emoțiilor foarte asemănătoare celei propuse de un american în 1884, fără să fi lucrat împreună. Cum se numește de atunci teoria și ce ilustrează episodul?",
+          "opts": [
+            "Teoria James–Lange, un exemplu de descoperire paralelă",
+            "Teoria James–Lange, un exemplu de preluare fără citare",
+            "Teoria lui Darwin, un exemplu de idee preluată din zoologie",
+            "Teoria lui Wundt, un exemplu de sistem preluat în America"
+          ],
+          "correct": 0,
+          "explain": "Carl Lange a ajuns independent la o teorie similară; de aici denumirea teoriei (p. 208). E o descoperire simultană, ca la Darwin și Wallace, din Tema 7 (Funcționalismul: influențele (Darwin, Galton, psihologia animală)).",
+          "tag": "Teoria emoțiilor James–Lange",
+          "tip": "istoric",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 208
+        },
+        {
+          "q": "Pe frontiera vestică a Americii, supraviețuiau doar coloniștii care se adaptau unui mediu ostil, iar pământul era al celui capabil să-l ia în stăpânire. Ce explică acest context, după Schultz?",
+          "opts": [
+            "Interesul psihologiei americane pentru elementele conștiinței",
+            "Orientarea psihologiei americane spre util și funcțional",
+            "Rezistența americanilor față de ideile lui Darwin",
+            "Preferința americanilor pentru psihologia germană de laborator"
+          ],
+          "correct": 1,
+          "explain": "Selecția naturală se vedea în viața de zi cu zi; populația era orientată spre util și practic, iar psihologia americană a devenit funcțională (p. 194). Elementele conștiinței erau programul lui Titchener, adus din Germania.",
+          "tag": "Receptivitatea Americii",
+          "tip": "istoric",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 194
+        },
+        {
+          "q": "În 1892, la invitația unui psiholog, cam o duzină de colegi se întâlnesc în casa lui ca să organizeze o asociație profesională, care în 1900 are 127 de membri. Despre ce asociație e vorba și cine e gazda?",
+          "opts": [
+            "APA, cu William James ca prim președinte",
+            "APA, cu G. Stanley Hall ca prim președinte",
+            "Experimentaliștii, cu Titchener ca organizator",
+            "Asociația educatorilor, cu Dewey ca președinte"
+          ],
+          "correct": 1,
+          "explain": "APA a fost înființată în 1892, mai ales prin eforturile lui Hall, ales primul ei președinte (p. 218). Experimentaliștii, grupul lui Titchener, sunt din Tema 6 (Introspecționismul: Wundt, Titchener și școala de la Würzburg).",
+          "tag": "Revistele și APA",
+          "tip": "istoric",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 218
+        },
+        {
+          "q": "Pentru a sărbători 20 de ani de la întemeierea universității sale, în 1909, un rector american îi invită să conferențieze pe doi psihanaliști europeni, deși mulți oameni de știință priveau psihanaliza cu suspiciune. Cine e rectorul și pe cine invită?",
+          "opts": [
+            "Angell, la Chicago, pe Freud și Adler",
+            "Hall, la Clark, pe Freud și Jung",
+            "James, la Harvard, pe Freud și Jung",
+            "Woodworth, la Columbia, pe Jung și Adler"
+          ],
+          "correct": 1,
+          "explain": "Hall a fost unul dintre primii americani interesați de psihanaliză; inițial îl invitase pe Wundt, care a refuzat (p. 218). Psihanaliza e Tema 13 (Psihanaliza: Freud, Jung, Adler, Horney).",
+          "tag": "Clark University",
+          "tip": "istoric",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 218
+        },
+        {
+          "q": "O psihologă din administrația orașului New York studiază nevoile educative și emoționale ale copiilor cu capacități excepționale și creează pentru ei un termen care s-a păstrat. Cine e și ce termen a creat?",
+          "opts": [
+            "Helen Woolley, „preșcolari” (educația timpurie)",
+            "Mary Calkins, „perechi asociate”",
+            "Leta Hollingworth, „gifted” (înzestrați)",
+            "Stanley Hall, „adolescență”"
+          ],
+          "correct": 2,
+          "explain": "Hollingworth a avut contribuții la psihologia clinică, educațională și școlară, mai ales despre copiii „înzestrați”, termen creat de ea (p. 214). Perechile asociate sunt o tehnică de memorie, nu un termen pentru copii.",
+          "tag": "Leta Stetter Hollingworth",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 214
+        },
+        {
+          "q": "Un profesor de medicină din 1873 avertizează că studiile prelungite le-ar îmbolnăvi pe femei și le-ar slăbi dorința de a deveni mame. Ce credință a epocii reflectă?",
+          "opts": [
+            "Darwinismul social, care cerea retragerea ajutorului de stat",
+            "Eugenia, care cerea selecția atentă a părinților cu talente moștenite",
+            "Recapitularea, care lega educația de stadiile speciei",
+            "Inegalitatea funcțională a sexelor, după ipoteza variabilității"
+          ],
+          "correct": 3,
+          "explain": "Se credea că educația peste școala primară le-ar afecta pe femei și le-ar pune în pericol maternitatea; chiar Hall scria că femeile „trebuie educate pentru maternitate” (p. 211).",
+          "tag": "Ipoteza variabilității",
+          "tip": "ipoteza",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 211
+        },
+        {
+          "q": "Un istoric compară două laboratoare din 1905: unul studiază adulți antrenați în introspecție; celălalt studiază și animale, copii și persoane cu dizabilități mentale, cu teste, chestionare și descrierea obiectivă a comportamentului. Ce ilustrează al doilea?",
+          "opts": [
+            "Lărgirea psihologiei spre subiecți și metode respinse de structuralism",
+            "Înlocuirea conștiinței cu comportamentul, ca obiect unic al psihologiei",
+            "Revizuirea introspecției prin retrospecție și gândire cu voce tare",
+            "Despărțirea psihologiei fundamentale de cea aplicată"
+          ],
+          "correct": 0,
+          "explain": "Contribuțiile funcționalismului: comportamentul animal, sugarii, copiii și persoanele cu dizabilități mentale intră în psihologie, iar testele, chestionarele și descrierea obiectivă devin surse respectabile (p. 232). Înlocuirea conștiinței e programul behaviorismului, iar retrospecția ține de Würzburg.",
+          "tag": "Contribuțiile funcționalismului",
+          "tip": "curent",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 232
+        },
+        {
+          "q": "Un psiholog format la Columbia cu Cattell refuză să se declare membru al vreunei școli, dar preia ce i se pare bun de la James și Dewey și pune accentul pe motivație. Cine e?",
+          "opts": [
+            "Harvey Carr",
+            "Edward Thorndike",
+            "Robert Woodworth",
+            "John B. Watson"
+          ],
+          "correct": 2,
+          "explain": "Woodworth (doctorat în 1899 cu Cattell) a elaborat psihologia dinamică, preocupată de motivație („motivologie”); ideile lui veneau din extinderea și sinteza contribuțiilor altora, nu dintr-un protest (pp. 229–231). Carr lucra la Chicago, iar Thorndike, tot la Columbia, a studiat învățarea animală.",
+          "tag": "Woodworth: formarea și opera",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 230
+        },
+        {
+          "q": "Un adept al lui Titchener susține că o cercetare despre folosul memoriei în viața de zi cu zi nu e psihologie. Pe ce își sprijină afirmația?",
+          "opts": [
+            "Pe ideea că psihologia analizează introspectiv elementele minții",
+            "Pe ideea că memoria nu poate fi studiată experimental",
+            "Pe ideea că psihologia studiază doar comportamentul vizibil",
+            "Pe ideea că utilitatea proceselor ține de biologie, nu de psihologie"
+          ],
+          "correct": 0,
+          "explain": "Pentru Titchener, abordarea care se abătea de la analiza introspectivă a minții în elemente nu era psihologie; tocmai această definiție o contestau funcționaliștii (p. 231). Memoria fusese studiată experimental de Ebbinghaus, iar comportamentul vizibil e programul behaviorismului.",
+          "tag": "Știință pură sau aplicată",
+          "tip": "curent",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 231
+        }
+      ]
+    }
+  ],
+  "harta": {
+    "centru": "Funcționalismul: William James, Hall și școlile de la Chicago și Columbia",
+    "ramuri": [
+      {
+        "titlu": "Spencer și spiritul american",
+        "noduri": [
+          {
+            "t": "Darwinismul social",
+            "d": "Herbert Spencer (1820–1903) a extins evoluția la tot universul, inclusiv la caracterul omenesc și instituțiile sociale, după „supraviețuirea celui mai bun”, expresie creată de el. Lăsată să acționeze liber, selecția ar duce la o societate perfectă (p. 193).",
+            "liste": [
+              {
+                "t": "Consecințele practice",
+                "el": [
+                  {
+                    "t": "Laissez-faire",
+                    "d": "individualismul și libertatea economică, vitale"
+                  },
+                  {
+                    "t": "Statul",
+                    "d": "reglementarea afacerilor și ajutorul social (educație, locuințe, săraci), socotite o ingerință în evoluție"
+                  },
+                  {
+                    "t": "Cei neadaptați",
+                    "d": "oameni, afaceri sau instituții care ar trebui lăsate să dispară"
+                  },
+                  {
+                    "t": "Ecoul în afaceri",
+                    "d": "magnații Hill și Rockefeller reluau „supraviețuirea celui mai bun”"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Receptivitatea Americii",
+            "d": "Ideile lui Darwin au fost primite cu entuziasm în SUA, de universități, reviste populare și chiar unele publicații religioase. O națiune de coloniști, orientată spre util, practic și funcțional, se potrivea cu evoluționismul; de aceea psihologia americană a devenit funcțională (pp. 193–194).",
+            "liste": [
+              {
+                "t": "Contextul",
+                "el": [
+                  {
+                    "t": "Coloniștii",
+                    "d": "credeau în libertatea economică și independența față de guvern"
+                  },
+                  {
+                    "t": "Frontiera vestică",
+                    "d": "supraviețuia cine se adapta unui mediu ostil"
+                  },
+                  {
+                    "t": "Pământul",
+                    "d": "disponibil pentru cei capabili să-l ia în stăpânire"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Filosofia sintetică",
+            "d": "Sistemul lui Spencer, publicat în zece cărți (1860–1897), aplica principiile evoluției la cunoașterea și experiența umană. „Sintetic” înseamnă sinteză și combinare, nu artificial. Sistemul a intrat repede în programele universităților (p. 194)."
+          },
+          {
+            "t": "Principiile psihologiei lui Spencer",
+            "d": "Apărute în 1855; William James le-a folosit ca manual la primul său curs de psihologie. Mintea are forma de azi datorită eforturilor continue de adaptare; procesele nervoase și mentale au o natură adaptativă, iar complexitatea lor crește în evoluție (p. 195)."
+          },
+          {
+            "t": "Butler: Darwin printre mașini",
+            "d": "Samuel Butler (1835–1902), scriitor englez stabilit în Noua Zeelandă, a extins evoluția la mașini: ele evoluează prin selecție și luptă pentru existență (inventatorii caută un avans, mașinile vechi dispar ca dinozaurii). A prezis că mașinile vor simula procesele mentale ale oamenilor (p. 195)."
+          },
+          {
+            "t": "Hollerith și cartelele perforate",
+            "d": "Henry Hollerith (1859–1929) a înregistrat datele recensământului american din 1890 prin perforații pe cartele, numărate automat de o mașină; succesul a reaprins speranțele și temerile că mașinile vor dubla funcționarea cognitivă a omului (p. 196).",
+            "liste": [
+              {
+                "t": "Cifre",
+                "el": [
+                  {
+                    "t": "Recensământul din 1880",
+                    "d": "șapte ani, 1 500 de funcționari, peste 21 000 de pagini"
+                  },
+                  {
+                    "t": "Recensământul din 1890",
+                    "d": "56 de milioane de cartele pentru 62 de milioane de oameni, încheiat în doi ani"
+                  },
+                  {
+                    "t": "Firma",
+                    "d": "Tabulating Machine Company (1896), devenită IBM în 1924"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "William James: locul și cariera",
+        "noduri": [
+          {
+            "t": "Vestitorul funcționalismului",
+            "d": "William James (1842–1910) a fost vestitorul major al psihologiei funcționale americane, dar nu a întemeiat-o: nu a creat un sistem formal și nu a avut discipoli, deci nu există o școală jamesiană. Un sondaj printre istorici (1991) îl punea al doilea după Wundt, primul dintre americani (p. 197).",
+            "liste": [
+              {
+                "t": "Critici ale colegilor",
+                "el": [
+                  {
+                    "t": "Titchener și Cattell",
+                    "d": "îi reproșau procesele mentaliste pe care experimentaliștii voiau să le elimine"
+                  },
+                  {
+                    "t": "Interesul pentru fenomene paranormale",
+                    "d": "telepatie, clarviziune, spiritism, socotit de unii o piedică pentru știință"
+                  },
+                  {
+                    "t": "Distanțarea",
+                    "d": "a numit psihologia o „complicare a evidentului” și s-a îndepărtat de ea"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Formarea lui James",
+            "d": "A studiat chimia și medicina la Harvard (licență în 1869); expediția cu zoologul Louis Agassiz în Brazilia (1865) i-a arătat că nu e făcut pentru munca de colectare a biologului. Cursurile de fiziologie de la Berlin l-au făcut să creadă că psihologia ar putea deveni știință (pp. 198–199).",
+            "liste": [
+              {
+                "t": "Influențe",
+                "el": [
+                  {
+                    "t": "Helmholtz și Wundt",
+                    "d": "îi cunoștea ideile cu zece ani înainte de laboratorul de la Leipzig"
+                  },
+                  {
+                    "t": "Charles Renouvier",
+                    "d": "eseurile despre libertatea voinței l-au convins că voința e liberă"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Harvard: primul curs de psihologie",
+            "d": "Profesor de fiziologie la Harvard din 1872, James a ținut în 1875–1876 cursul „Relațiile dintre fiziologie și psihologie”: Harvard devine prima universitate din SUA unde se învăța noua psihologie experimentală (p. 200). U6 datează laboratorul de la Harvard în 1880.",
+            "liste": [
+              {
+                "t": "Repere",
+                "el": [
+                  {
+                    "t": "Formarea",
+                    "d": "James nu urmase el însuși un curs de psihologie"
+                  },
+                  {
+                    "t": "Laboratorul demonstrativ",
+                    "d": "300 de dolari pentru aparate de demonstrație la cursuri"
+                  },
+                  {
+                    "t": "1885",
+                    "d": "profesor de filosofie"
+                  },
+                  {
+                    "t": "1889",
+                    "d": "profesor de psihologie"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Apariția Principiilor",
+            "d": "Contractul cu editorul Henry Holt e din 1878; Principiile psihologiei apar în 1890, în două volume, după 12 ani de lucru, și devin pentru generații de studenți cel mai influent manual de psihologie (p. 201).",
+            "liste": [
+              {
+                "t": "Primirea",
+                "el": [
+                  {
+                    "t": "Wundt",
+                    "d": "„E literatură, e frumoasă, dar nu e psihologie”; ideile lui erau atacate în carte"
+                  },
+                  {
+                    "t": "Titchener",
+                    "d": "nefavorabil, din același motiv"
+                  },
+                  {
+                    "t": "Influența",
+                    "d": "a inspirat psihologii să scoată noua știință de sub structuralism (p. 209)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Atitudinea față de laborator",
+            "d": "Deși a înființat și echipat laboratorul de la Harvard, James nu era experimentalist și n-a avut contribuții experimentale importante (p. 202).",
+            "liste": [
+              {
+                "t": "Rezervele lui",
+                "el": [
+                  "nu era convins de valoarea cercetării de laborator",
+                  "universitățile americane au prea multe laboratoare",
+                  "rezultatele nu sunt pe măsura efortului cerut"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Münsterberg la Harvard",
+            "d": "După Principii, James l-a adus de la Freiburg pe Hugo Münsterberg ca director al laboratorului; acesta l-a neglijat pentru probleme din lumea reală și a făcut psihologia mai aplicată, temă din Tema 9 (Psihologia aplicată: testarea, psihologia clinică și cea industrială) (p. 202)."
+          },
+          {
+            "t": "Ultimii ani: filosofia",
+            "d": "Ultimii 20 de ani i-a dedicat sistemului filosofic; în anii 1890 era socotit cel mai mare filosof american (p. 202).",
+            "liste": [
+              {
+                "t": "Lucrări",
+                "el": [
+                  {
+                    "t": "Prelegeri către profesori (1899)",
+                    "d": "începuturile psihologiei educaționale: psihologia aplicată la învățarea din clasă"
+                  },
+                  {
+                    "t": "Tipurile experienței religioase (1902)",
+                    "d": "operă filosofică importantă"
+                  },
+                  {
+                    "t": "Pragmatismul (1907)",
+                    "d": "a făcut din doctrina lui Peirce o mișcare filosofică"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Principiile: o nouă abordare a conștiinței",
+        "noduri": [
+          {
+            "t": "De ce cel mai mare psiholog american",
+            "d": "Schultz dă trei motive pentru importanța lui James; pe scurt, sosise vremea în psihologia americană pentru ce avea el de spus (p. 203).",
+            "liste": [
+              {
+                "t": "Motivele",
+                "el": [
+                  "claritatea, rar întâlnită în știință, a stilului său",
+                  "opoziția față de scopul fixat de Wundt: analiza conștiinței în elemente",
+                  "o perspectivă alternativă asupra minții, potrivită abordării funcționale"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Teza centrală a funcționalismului",
+            "d": "Scopul psihologiei nu e descoperirea elementelor experienței, ci studiul oamenilor așa cum se adaptează la mediu. Funcția conștiinței e să ne ghideze spre scopurile necesare supraviețuirii; fără ea, evoluția omului n-ar fi avut loc (p. 203)."
+          },
+          {
+            "t": "Aspectele nonraționale",
+            "d": "Oamenii sunt ființe ale emoției și pasiunii, nu doar ale gândirii; de aceea James nu-i socotea pe deplin raționali (p. 203).",
+            "liste": [
+              {
+                "t": "Exemple",
+                "el": [
+                  {
+                    "t": "Intelectul",
+                    "d": "afectat de starea fizică a corpului"
+                  },
+                  {
+                    "t": "Opiniile",
+                    "d": "determinate de factori emoționali"
+                  },
+                  {
+                    "t": "Judecata și conceptele",
+                    "d": "influențate de dorințe și nevoi"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Fenomene și condiții",
+            "d": "Psihologia e „știința vieții mentale, atât a fenomenelor sale, cât și a condițiilor în care se produc”: fenomenele trimit la experiența nemijlocită, condițiile la corp, mai ales la creier. Conștiința se studiază în contextul ei natural, ființa umană fizică (p. 203)."
+          },
+          {
+            "t": "Sofismul psihologic",
+            "d": "Experiențele conștiente nu sunt colecții de elemente. Un degustător calificat distinge elementele unei arome pe care un neinstruit le simte contopite; la fel, ce raportează observatorii antrenați nu e în conștiința oricui. A crede contrariul e „sofismul psihologic” (pp. 203–204)."
+          },
+          {
+            "t": "Senzațiile simple",
+            "d": "Senzațiile simple nu există în experiența conștientă: de la naștere conștiința conține o multitudine de obiecte și relații, iar senzațiile simple sunt produsul inferenței, abstractizării și atenției distinctive, duse la un nivel înalt; atac direct la miezul psihologiei lui Wundt (p. 204)."
+          },
+          {
+            "t": "Fluxul conștiinței",
+            "d": "Viața mentală e o unitate în schimbare, un flux continuu (stream of consciousness), pe care orice împărțire în faze l-ar distorsiona (p. 204).",
+            "liste": [
+              {
+                "t": "Trăsăturile",
+                "el": [
+                  {
+                    "t": "Cumulativă, nu recurentă",
+                    "d": "același gând sau senzație nu revine identic: îl schimbă experiențele de între timp"
+                  },
+                  {
+                    "t": "Continuă",
+                    "d": "fără întreruperi clare: după somn ne reconectăm ușor la flux"
+                  },
+                  {
+                    "t": "Selectivă",
+                    "d": "mintea alege stimulii; criteriul principal e relevanța"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Funcția conștiinței și obiceiul",
+            "d": "Conștiința trebuie să aibă o utilitate biologică, altfel ar fi dispărut: ne permite adaptarea dându-ne posibilitatea alegerii. Obiceiurile sunt involuntare și nonconștiente; conștiința intră în joc la o problemă nouă. Accentul pe scop arată impactul evoluționismului (pp. 204–205)."
+          }
+        ]
+      },
+      {
+        "titlu": "James: metode, pragmatism, emoții, sine",
+        "noduri": [
+          {
+            "t": "Introspecția la James",
+            "d": "Psihologia tratează conștiința personală și nemijlocită, deci metoda ei fundamentală e introspecția. James o accepta ca observație imperfectă, ale cărei rezultate se pot verifica prin teste adecvate și prin compararea constatărilor mai multor observatori (p. 206)."
+          },
+          {
+            "t": "Experimentul și metoda comparativă",
+            "d": "Deși n-a folosit pe larg experimentul, i-a recunoscut importanța. Ca supliment, a recomandat metoda comparativă. Funcționalismul nu se limitează la o singură metodă, ca structuralismul: eclectismul a lărgit câmpul psihologiei americane (p. 207).",
+            "liste": [
+              {
+                "t": "Experimentul, util pentru",
+                "el": [
+                  "psihofizică",
+                  "percepția spațiului",
+                  "memorie"
+                ]
+              },
+              {
+                "t": "Metoda comparativă: subiecții",
+                "el": [
+                  "animale",
+                  "copii",
+                  "populații fără scriere",
+                  "persoane cu tulburări emoționale"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Pragmatismul",
+            "d": "Teza: înțelegerea sau validitatea unei idei se testează prin consecințele ei practice („dacă funcționează, e adevărat”) (p. 207).",
+            "liste": [
+              {
+                "t": "Repere",
+                "el": [
+                  {
+                    "t": "Charles Sanders Peirce",
+                    "d": "a propus pragmatismul în anii 1870; prieten al lui James"
+                  },
+                  {
+                    "t": "Pragmatismul (1907)",
+                    "d": "cartea lui James a făcut din doctrină o mișcare filosofică"
+                  },
+                  {
+                    "t": "1869",
+                    "d": "Peirce scrie primul american despre psihologia lui Fechner și Wundt"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Teoria emoțiilor James–Lange",
+            "d": "Articolul din 1884, reluat în Principii, inversează ordinea admisă: răspunsul fizic precedă emoția, mai ales la emoțiile „primare” (teamă, furie, părere de rău, dragoste). Vedem animalul, fugim și abia apoi simțim teamă: emoția e percepția schimbărilor corporale (pp. 207–208).",
+            "liste": [
+              {
+                "t": "Repere",
+                "el": [
+                  {
+                    "t": "Argumentul introspectiv",
+                    "d": "fără ritm cardiac crescut, respirație rapidă și tensiune musculară nu există emoție"
+                  },
+                  {
+                    "t": "Carl Lange (1885)",
+                    "d": "fiziolog danez, aceeași teorie, independent: descoperire paralelă"
+                  },
+                  {
+                    "t": "Urmarea",
+                    "d": "o controversă importantă și multe cercetări"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Sinele tripartit",
+            "d": "Sentimentul de sine are trei componente (expresie atribuită lui Celeste Watson, 2004). Modul în care ne îmbrăcăm poate reflecta și influența toate trei (p. 208).",
+            "liste": [
+              {
+                "t": "Componentele",
+                "el": [
+                  {
+                    "t": "Sinele material",
+                    "d": "ce socotim al nostru: corpul, familia, căminul, hainele"
+                  },
+                  {
+                    "t": "Sinele social",
+                    "d": "recunoașterea primită de la ceilalți; avem mai multe sine-uri sociale"
+                  },
+                  {
+                    "t": "Sinele spiritual",
+                    "d": "ființa noastră interioară, subiectivă"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Obiceiurile",
+            "d": "Ființele vii sunt „mănunchiuri de obiceiuri”: repetarea implică sistemul nervos și sporește plasticitatea materiei neuronale, deci actele devin mai ușoare și cer mai puțină atenție conștientă (p. 208).",
+            "liste": [
+              {
+                "t": "Rolul social",
+                "el": [
+                  {
+                    "t": "Norma",
+                    "d": "obiceiul ne ține în limitele ei și ne leagă de educația și opțiunile timpurii"
+                  },
+                  {
+                    "t": "Caracterul",
+                    "d": "pe la 30 de ani e format, ca un ghips întărit (p. 209)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Femeile și inegalitatea funcțională",
+        "noduri": [
+          {
+            "t": "Mary Whiton Calkins",
+            "d": "Calkins (1863–1930) n-a fost admisă oficial la Harvard, dar James a primit-o la seminarii; după un examen apreciat ca cel mai strălucit, Harvard i-a refuzat titlul, iar ea a refuzat titlul prin Radcliffe. A primit un titlu onorific de la Columbia (pp. 209–210).",
+            "liste": [
+              {
+                "t": "Contribuții și recunoaștere",
+                "el": [
+                  {
+                    "t": "Perechile asociate",
+                    "d": "tehnică pentru studiul memoriei, aport de durată"
+                  },
+                  {
+                    "t": "APA",
+                    "d": "prima femeie președintă"
+                  },
+                  {
+                    "t": "1906",
+                    "d": "locul 12 între cei mai importanți 50 de psihologi din SUA"
+                  },
+                  {
+                    "t": "Wellesley",
+                    "d": "profesoară și cercetătoare a memoriei"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Femeile în universități",
+            "d": "Calkins ilustrează discriminarea femeilor de către universități, continuată până târziu în secolul XX; la baza ei stătea credința în superioritatea intelectuală a bărbaților, împărtășită de Darwin și de majoritatea psihologilor vremii (p. 210).",
+            "liste": [
+              {
+                "t": "Repere",
+                "el": [
+                  {
+                    "t": "1636",
+                    "d": "Harvard, fondat fără să accepte femei"
+                  },
+                  {
+                    "t": "În jur de 1830",
+                    "d": "câteva colegii americane acceptă femei"
+                  },
+                  {
+                    "t": "1892",
+                    "d": "Yale, Chicago și altele admit femei la studii postuniversitare"
+                  },
+                  {
+                    "t": "Washburn",
+                    "d": "respinsă la Columbia pentru că era femeie"
+                  },
+                  {
+                    "t": "1963",
+                    "d": "primul doctorat acordat de Harvard unei femei"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Ipoteza variabilității",
+            "d": "Pornea de la observația lui Darwin că, la multe specii, masculii variază mai mult: bărbații ar avea o paletă mai largă de talente și s-ar adapta mai bine, iar femeile, grupate în jurul mediei, ar profita mai puțin de educație. Rezultatul: ideea inegalității funcționale între sexe (pp. 210–211).",
+            "liste": [
+              {
+                "t": "Idei înrudite",
+                "el": [
+                  {
+                    "t": "Educația și sănătatea",
+                    "d": "studiile peste școala primară ar afecta fizic și emoțional femeile și le-ar pune în pericol maternitatea"
+                  },
+                  {
+                    "t": "Hall",
+                    "d": "femeile „trebuie educate pentru maternitate”"
+                  },
+                  {
+                    "t": "E. Clarke (1873)",
+                    "d": "profesor de medicină la Harvard: educația identică pentru ambele sexe ar fi o greșeală"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Helen Thompson Woolley",
+            "d": "Woolley (1874–1947), studentă a lui Angell și Dewey la Chicago (doctorat în 1900), a făcut primul test experimental al ideii că femeile sunt inferioare biologic: aceeași baterie de teste la 25 de bărbați și 25 de femei (pp. 211–212).",
+            "liste": [
+              {
+                "t": "Rezultate",
+                "el": [
+                  {
+                    "t": "Emoțional",
+                    "d": "nicio diferență între sexe"
+                  },
+                  {
+                    "t": "Intelectual",
+                    "d": "doar diferențe mici, nesemnificative"
+                  },
+                  {
+                    "t": "Memorie și percepție senzorială",
+                    "d": "femeile, ușor superioare"
+                  },
+                  {
+                    "t": "Explicația",
+                    "d": "factori sociali și de mediu (educație, așteptări), nu biologici"
+                  },
+                  {
+                    "t": "Primirea",
+                    "d": "Trăsăturile mentale ale sexelor; Hall a acuzat-o de interpretare feministă"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Woolley: orientarea profesională și copiii",
+            "d": "După Mount Holyoke, Woolley a lucrat în educație și dezvoltarea copilului, și a scris două recenzii ale cercetărilor despre diferențele dintre sexe în Psychological Bulletin (1910, 1914) (pp. 212–213).",
+            "liste": [
+              {
+                "t": "Repere",
+                "el": [
+                  {
+                    "t": "Cincinnati, 1908",
+                    "d": "biroul de orientare profesională al școlilor publice; studiul muncii copiilor a schimbat legislația muncii din Ohio"
+                  },
+                  {
+                    "t": "1921",
+                    "d": "președinta National Vocational Guidance Association"
+                  },
+                  {
+                    "t": "Merrill-Palmer, Detroit",
+                    "d": "program de educație preșcolară"
+                  },
+                  {
+                    "t": "1924",
+                    "d": "directoarea Institutului de Cercetare în Protecția Copilului, Columbia"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Leta Stetter Hollingworth",
+            "d": "Hollingworth (1886–1939), doctor în 1916 la Teachers College, Columbia, cu Thorndike, psiholog al administrației New York-ului, a respins prin cercetări (1913–1916) ipoteza variabilității și alte idei despre inferioritatea femeii (pp. 213–214).",
+            "liste": [
+              {
+                "t": "Concluzii",
+                "el": [
+                  {
+                    "t": "Ciclul menstrual",
+                    "d": "nu e legat de deficite perceptive, motorii sau intelectuale"
+                  },
+                  {
+                    "t": "Instinctul matern",
+                    "d": "nu există unul înnăscut"
+                  },
+                  {
+                    "t": "Obstacolele",
+                    "d": "atitudinile culturale și sociale, nu biologia"
+                  },
+                  {
+                    "t": "Consilierea",
+                    "d": "consilierii să nu le limiteze aspirațiile la creșterea copiilor și munca domestică"
+                  }
+                ]
+              },
+              {
+                "t": "Alte contribuții",
+                "el": [
+                  {
+                    "t": "Copiii „gifted”",
+                    "d": "termen creat de ea pentru copiii înzestrați"
+                  },
+                  {
+                    "t": "Domenii",
+                    "d": "psihologia clinică, educațională și școlară"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "G. Stanley Hall",
+        "noduri": [
+          {
+            "t": "Premierele lui Hall",
+            "d": "Granville Stanley Hall (1844–1924), contemporan influent al lui James, a adunat un palmares impresionant de „primele” în psihologia americană (pp. 214–215).",
+            "liste": [
+              {
+                "t": "Primele",
+                "el": [
+                  {
+                    "t": "1878",
+                    "d": "primul doctorat în psihologie din SUA (Harvard, teză despre percepția spațială)"
+                  },
+                  {
+                    "t": "Leipzig",
+                    "d": "s-a declarat primul student american al lui Wundt (de fapt, al doilea)"
+                  },
+                  {
+                    "t": "1883",
+                    "d": "laboratorul de la Johns Hopkins, socotit de obicei primul din SUA"
+                  },
+                  {
+                    "t": "1887",
+                    "d": "prima revistă americană de psihologie"
+                  },
+                  {
+                    "t": "1888",
+                    "d": "primul rector al Clark University"
+                  },
+                  {
+                    "t": "1892",
+                    "d": "organizatorul și primul președinte al APA"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Formarea lui Hall",
+            "d": "La Williams College (din 1863) s-a pasionat de teoria evoluției. A urmat Union Theological Seminary, apoi a studiat în Germania filosofie și teologie (Bonn), fiziologie și fizică (Berlin). În 1874, Psihologia fiziologică a lui Wundt i-a trezit interesul pentru noua știință (pp. 215–216).",
+            "liste": [
+              {
+                "t": "După doctorat",
+                "el": [
+                  {
+                    "t": "Berlin și Leipzig",
+                    "d": "a audiat cursurile lui Wundt și i-a fost subiect în laborator"
+                  },
+                  {
+                    "t": "Cercetările proprii",
+                    "d": "mai degrabă fiziologice"
+                  },
+                  {
+                    "t": "Bilanțul",
+                    "d": "influența lui Wundt asupra lui a fost minimă"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Psihologia și educația",
+            "d": "Hall și-a văzut șansa în aplicarea psihologiei la educație: în 1882, la Asociația Națională pentru Educație (NEA), cerea ca studiul psihologic al copiilor să devină parte a profesiei didactice (p. 216).",
+            "liste": [
+              {
+                "t": "Urmări",
+                "el": [
+                  {
+                    "t": "Conferințele de la Harvard",
+                    "d": "despre educație, cu publicitate favorabilă"
+                  },
+                  {
+                    "t": "Johns Hopkins",
+                    "d": "prima instituție de studii postuniversitare din SUA; post de profesor"
+                  },
+                  {
+                    "t": "Studenții lui de acolo",
+                    "d": "John Dewey și James McKeen Cattell"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Revistele și APA",
+            "d": "Hall a creat o parte din infrastructura psihologiei americane: reviste care i-au dat o platformă și independență, și Asociația Psihologică Americană (pp. 217–218).",
+            "liste": [
+              {
+                "t": "Reviste",
+                "el": [
+                  {
+                    "t": "American Journal of Psychology (1887)",
+                    "d": "prima revistă de psihologie din SUA"
+                  },
+                  {
+                    "t": "Pedagogical Seminary",
+                    "d": "azi Journal of Genetic Psychology; pedagogie și psihologie educațională"
+                  },
+                  {
+                    "t": "Journal of Religious Psychology (1904)",
+                    "d": "publicat timp de un deceniu"
+                  },
+                  {
+                    "t": "Journal of Applied Psychology (1915)",
+                    "d": "numărul revistelor americane ajunge la 16"
+                  }
+                ]
+              },
+              {
+                "t": "APA",
+                "el": [
+                  {
+                    "t": "1892",
+                    "d": "cam o duzină de psihologi, în casa lui Hall"
+                  },
+                  {
+                    "t": "Primul președinte",
+                    "d": "Hall; ales din nou cu puțin înainte de moarte"
+                  },
+                  {
+                    "t": "1900",
+                    "d": "127 de membri"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Clark University",
+            "d": "Primul rector al Clark (Worcester, 1888), după modelul Johns Hopkins și al universităților germane, cu accent pe cercetare. În 36 de ani, Clark a acordat 81 de doctorate în psihologie; o treime dintre doctoranzii lui Hall au ajuns în administrația universitară (pp. 217–218).",
+            "liste": [
+              {
+                "t": "Repere",
+                "el": [
+                  {
+                    "t": "1909",
+                    "d": "Freud și Jung, invitați la aniversarea de 20 de ani (Wundt refuzase invitația)"
+                  },
+                  {
+                    "t": "Deschiderea",
+                    "d": "femei la studii postuniversitare, studenți japonezi, profesori evrei"
+                  },
+                  {
+                    "t": "Francis Cecil Sumner",
+                    "d": "primul afro-american doctor în psihologie, student al lui Hall; decan la Howard University"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Teoria recapitulării",
+            "d": "Dezvoltarea normală a minții parcurge stadii evolutive: în Adolescența (1904, două volume, 1 300 de pagini), copiii repetă istoria rasei umane, de la o stare aproape sălbatică la ființa rațională și civilizată (pp. 219–220). Cartea a fost controversată pentru insistența asupra sexualității."
+          },
+          {
+            "t": "Studiul copilului și chestionarul",
+            "d": "Numit psiholog genetic pentru interesul față de dezvoltare, Hall a făcut din copilărie nucleul psihologiei lui („să-i dăm Americii propria psihologie”, 1893). A folosit pe larg chestionarul, tehnică dezvoltată de Galton și învățată în Germania (pp. 219–220).",
+            "liste": [
+              {
+                "t": "Bilanțul",
+                "el": [
+                  {
+                    "t": "Amploarea",
+                    "d": "194 de chestionare, cu studenții lui"
+                  },
+                  {
+                    "t": "Defectele",
+                    "d": "eșantionare deficitară, chestionare precare, colectori neinstruiți, analiză inadecvată"
+                  },
+                  {
+                    "t": "Meritul",
+                    "d": "a favorizat cercetarea empirică a copilului și conceptul de dezvoltare"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Senescence și bilanțul",
+            "d": "La 78 de ani a publicat Senectutea (1922), prima cercetare amplă a problemelor psihologice ale bătrâneții. A fost numit odată „un Darwin al minții” (pp. 220–221).",
+            "liste": [
+              {
+                "t": "Chestionarul APA",
+                "el": [
+                  {
+                    "t": "Clasamentul",
+                    "d": "99 din 120 de respondenți l-au pus printre primii zece psihologi"
+                  },
+                  {
+                    "t": "Concluzia",
+                    "d": "a fost sursa mai multor scrieri și cercetări decât oricine din domeniu (p. 219)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Întemeierea funcționalismului: Chicago",
+        "noduri": [
+          {
+            "t": "Fără ambiția unei școli",
+            "d": "Fondatorii protestau față de limitele lui Wundt și ale structuralismului, fără să vrea un nou „ism”; de aceea au coexistat mai multe psihologii funcționale, unite de interesul pentru funcțiile minții. Din el a crescut psihologia aplicată, cea mai importantă contribuție a mișcării (p. 221)."
+          },
+          {
+            "t": "Titchener dă numele",
+            "d": "În „Postulatele psihologiei structurale” (Philosophical Review, 1898), Titchener a opus „structural” lui „funcțional” și a susținut că structuralismul e singura abordare posibilă. Numind mișcarea ca adversar, i-a dat fără să vrea identitate, statut și chiar nume (pp. 221–222)."
+          },
+          {
+            "t": "Școala de la Chicago",
+            "d": "John Dewey și James Rowland Angell au ajuns în 1894 la nou-înființata University of Chicago; chiar William James i-a numit fondatorii unui nou sistem, „școala de la Chicago” (p. 222)."
+          },
+          {
+            "t": "Dewey: primul manual și educația",
+            "d": "John Dewey (1859–1952), doctor la Johns Hopkins (1884), a publicat în 1886 Psychology, primul manual american de psihologie, popular până la Principiile lui James (1890) (p. 222).",
+            "liste": [
+              {
+                "t": "Educația",
+                "el": [
+                  {
+                    "t": "Chicago",
+                    "d": "școala experimentală, piatra de temelie a educației progresive"
+                  },
+                  {
+                    "t": "Columbia, din 1904",
+                    "d": "psihologia aplicată la probleme de educație și filosofie (p. 223)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Arcul reflex (1896)",
+            "d": "„Conceptul de arc reflex în psihologie” (1896) a dat startul mișcării: Dewey atacă elementismul arcului reflex, cu distincția stimul–răspuns. Reflexul e un cerc: după ce simte efectele flăcării, copilul o percepe altfel. Obiectul psihologiei: organismul întreg, în mediul lui (pp. 223–224).",
+            "liste": [
+              {
+                "t": "Repere",
+                "el": [
+                  {
+                    "t": "Recunoașterea",
+                    "d": "votat cel mai influent articol din primele 50 de volume ale Psychological Review"
+                  },
+                  {
+                    "t": "Ținta",
+                    "d": "comportamentul și experiența nu se reduc la elemente, ca la Wundt și Titchener"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Dewey: structura și funcția",
+            "d": "Ideile lui Dewey erau puternic influențate de evoluționism: conștiința și comportamentul protejează viața organismului. Totuși, nu și-a numit psihologia funcționalism: nu credea că structura și funcția se pot separa; opoziția dintre ele au proclamat-o Angell și alții (p. 224)."
+          },
+          {
+            "t": "Angell: formarea și cariera",
+            "d": "James Rowland Angell (1869–1949) a studiat cu Dewey la Michigan, un an cu James la Harvard (masterat în 1892), apoi la Halle și Berlin, cu Ebbinghaus și Helmholtz; Wundt nu mai primea studenți. N-a avut doctorat, dar a primit 23 de titluri honoris causa. U6: 1867–1949 (pp. 224–225).",
+            "liste": [
+              {
+                "t": "Cariera",
+                "el": [
+                  {
+                    "t": "Chicago",
+                    "d": "25 de ani; a făcut din facultate cel mai influent centru funcționalist"
+                  },
+                  {
+                    "t": "Psychology (1904)",
+                    "d": "patru ediții în patru ani"
+                  },
+                  {
+                    "t": "1906",
+                    "d": "al 15-lea președinte al APA"
+                  },
+                  {
+                    "t": "Yale",
+                    "d": "rector; Institutul de Relații Umane"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Domeniul psihologiei funcționale",
+            "d": "În discursul prezidențial adresat APA (1906), Angell a delimitat „domeniul” psihologiei funcționale: ea nu e nouă, ci structuralismul s-a desprins de ea. A transformat spiritul funcționalist într-o școală, cu laborator, date și cercetători, deși spunea că nu e o școală aparte (pp. 225–226).",
+            "liste": [
+              {
+                "t": "Cele trei teme",
+                "el": [
+                  {
+                    "t": "1. Operațiile mentale",
+                    "d": "cum funcționează procesele mentale, ce fac și în ce condiții, opus elementelor lui Titchener"
+                  },
+                  {
+                    "t": "2. Utilitățile conștiinței",
+                    "d": "conștiința mediază între nevoile organismului și cerințele mediului"
+                  },
+                  {
+                    "t": "3. Relațiile psihofizice",
+                    "d": "corpul și mintea, fără distincție reală, în relațiile organismului cu mediul"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Carr, Columbia și bilanțul",
+        "tabel": {
+          "cap": [
+            "Psiholog",
+            "Centrul",
+            "Lucrarea-reper",
+            "Ideea-cheie"
+          ],
+          "randuri": [
+            [
+              "William James",
+              "Harvard",
+              "Principiile psihologiei (1890)",
+              "fluxul conștiinței, funcția adaptativă"
+            ],
+            [
+              "G. Stanley Hall",
+              "Johns Hopkins, Clark",
+              "Adolescența (1904)",
+              "recapitularea, studiul copilului"
+            ],
+            [
+              "John Dewey",
+              "Chicago",
+              "„Arcul reflex” (1896)",
+              "organismul întreg în mediu"
+            ],
+            [
+              "James R. Angell",
+              "Chicago",
+              "discursul APA (1906)",
+              "cele trei teme; școala instituționalizată"
+            ],
+            [
+              "Harvey Carr",
+              "Chicago",
+              "Psychology (1925)",
+              "activitatea mentală adaptativă"
+            ],
+            [
+              "Robert Woodworth",
+              "Columbia",
+              "Psihologie dinamică (1918)",
+              "organismul între stimul și răspuns; motivația"
+            ]
+          ]
+        },
+        "noduri": [
+          {
+            "t": "Carr: forma definitivă",
+            "d": "Harvey Carr (1873–1954), student al lui Angell, inițiat de Watson în psihologia animală, a condus facultatea de la Chicago (1919–1938, 150 de doctorate); funcționalismul atinge apogeul. Carr îl socotea însăși psihologia americană; celelalte curente ar trata aspecte limitate (pp. 226–227).",
+            "liste": [
+              {
+                "t": "Psychology (1925)",
+                "el": [
+                  {
+                    "t": "Obiectul",
+                    "d": "activitatea mentală: memorie, percepție, sentimente, imaginație, judecată, voință"
+                  },
+                  {
+                    "t": "Funcția",
+                    "d": "dobândește, fixează, organizează și evaluează experiențe pentru a determina acțiunile"
+                  },
+                  {
+                    "t": "Comportamentul",
+                    "d": "„adaptativ” sau „de ajustare”"
+                  }
+                ]
+              },
+              {
+                "t": "Metodele",
+                "el": [
+                  {
+                    "t": "Date",
+                    "d": "introspective și experimentale, cu accent pe obiectivitate"
+                  },
+                  {
+                    "t": "Cultura",
+                    "d": "ca Wundt, operele literare și artistice informează despre activitatea mentală"
+                  },
+                  {
+                    "t": "Subiecții",
+                    "d": "animale și oameni"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Funcționalismul la Columbia",
+            "d": "A doua formă de funcționalism s-a dezvoltat la Columbia University, în jurul lui Woodworth. Școala de la Chicago a încurajat trecerea de la minte la comportamentul obiectiv; astfel funcționaliștii au făcut puntea spre behaviorismul lui Watson (p. 228).",
+            "liste": [
+              {
+                "t": "Alți funcționaliști de la Columbia",
+                "el": [
+                  {
+                    "t": "James McKeen Cattell",
+                    "d": "testele psihologice, în Tema 9 (Psihologia aplicată: testarea, psihologia clinică și cea industrială)"
+                  },
+                  {
+                    "t": "E.L. Thorndike",
+                    "d": "învățarea animală, în Tema 10 (Behaviorismul)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Woodworth: formarea și opera",
+            "d": "Robert Sessions Woodworth (1869–1962) a devenit psiholog după o conferință a lui Hall și lectura Principiilor lui James. Masterat la Harvard, doctorat în 1899 la Columbia cu Cattell, un an cu fiziologul Sherrington; a predat la Columbia peste 60 de ani. N-a aderat la vreo școală (pp. 228–231).",
+            "liste": [
+              {
+                "t": "Lucrări",
+                "el": [
+                  {
+                    "t": "Psihologie dinamică (1918)",
+                    "d": "și Dinamicile comportamentului (1958)"
+                  },
+                  {
+                    "t": "Psychology (1921)",
+                    "d": "cinci ediții în 25 de ani, cel mai vândut manual al vremii"
+                  },
+                  {
+                    "t": "Psihologie experimentală (1938, 1954)",
+                    "d": "tratat clasic"
+                  },
+                  {
+                    "t": "1956",
+                    "d": "prima Medalie de Aur a American Psychological Foundation"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Psihologia dinamică",
+            "d": "Cunoașterea pornește de la stimul și răspuns, dar organismul, cu energia și experiențele lui, se interpune între ele; deci psihologia studiază conștiința și comportamentul, cu introspecție, observație și experiment. Woodworth punea accentul pe cauze, motivație („motivologie”) și fiziologie (p. 230).",
+            "liste": [
+              {
+                "t": "Repere",
+                "el": [
+                  {
+                    "t": "Termenul „dinamic”",
+                    "d": "folosit înainte de Dewey (1884) și James (1908)"
+                  },
+                  {
+                    "t": "Urmași",
+                    "d": "poziția va fi preluată de umaniști și de teoreticienii învățării sociale"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Criticile funcționalismului",
+            "d": "Atacurile au venit repede dinspre structuraliști: laboratorul lui Titchener de la Cornell contra facultății de la Chicago. C.A. Ruckmick (1913) a găsit în 15 manuale două sensuri ale „funcției”: activitate (a rememora, a percepe) și serviciu adus organismului (ca digestia) (p. 231).",
+            "liste": [
+              {
+                "t": "Răspunsul",
+                "el": [
+                  {
+                    "t": "Carr (1930)",
+                    "d": "după 17 ani: cele două sensuri se referă la același proces, ca la biologi"
+                  },
+                  {
+                    "t": "Heidbreder (1933)",
+                    "d": "funcționalismul a folosit întâi conceptul și abia apoi l-a definit"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Știință pură sau aplicată",
+            "d": "Pentru Titchener, abaterea de la analiza introspectivă a minții în elemente nu era psihologie; funcționaliștii contestau tocmai această definiție. Structuraliștii disprețuiau și aplicațiile practice (pp. 231–232).",
+            "liste": [
+              {
+                "t": "Răspunsul lui Carr",
+                "el": [
+                  {
+                    "t": "Metoda",
+                    "d": "metoda, nu subiectul, dă credibilitatea științifică"
+                  },
+                  {
+                    "t": "Locul",
+                    "d": "cercetări riguroase și în fabrici, școli sau birouri, nu doar în laboratoare"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Contribuțiile funcționalismului",
+            "d": "Mutarea accentului de pe structură pe funcție a lărgit psihologia: au intrat subiecți și metode respinse de structuraliști. Când mor Wundt (1920) și Titchener (1927), abordările lor sunt demodate în SUA; pe la 1930 victoria funcționalismului e deplină (p. 232).",
+            "liste": [
+              {
+                "t": "Ce a adus",
+                "el": [
+                  {
+                    "t": "Subiecți noi",
+                    "d": "comportamentul animal, sugarii, copiii, persoanele cu dizabilități mentale"
+                  },
+                  {
+                    "t": "Metode noi",
+                    "d": "cercetări fiziologice, teste, chestionare, descrierea obiectivă a comportamentului"
+                  },
+                  {
+                    "t": "Aplicațiile",
+                    "d": "metodele și descoperirile psihologiei puse în slujba problemelor practice"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Legături cu alte teme",
+            "d": "Tema leagă precursorii funcționalismului de curentele care urmează.",
+            "liste": [
+              {
+                "t": "Înapoi",
+                "el": [
+                  {
+                    "t": "Tema 5 (Nașterea psihologiei ca știință: asociaționismul, fiziologia și psihofizica)",
+                    "d": "mintea pasivă a lui James Mill, opusă minții selective a lui James"
+                  },
+                  {
+                    "t": "Tema 6 (Introspecționismul: Wundt, Titchener și școala de la Würzburg)",
+                    "d": "elementele lui Wundt și Titchener, ținta protestului; U6 despre James și Chicago"
+                  },
+                  {
+                    "t": "Tema 7 (Funcționalismul: influențele (Darwin, Galton, psihologia animală))",
+                    "d": "evoluția, chestionarul lui Galton, psihologia comparată"
+                  }
+                ]
+              },
+              {
+                "t": "Înainte",
+                "el": [
+                  {
+                    "t": "Tema 9 (Psihologia aplicată: testarea, psihologia clinică și cea industrială)",
+                    "d": "Münsterberg, Cattell și aplicațiile"
+                  },
+                  {
+                    "t": "Tema 10 (Behaviorismul)",
+                    "d": "Watson, format la Chicago; Thorndike, la Columbia"
+                  },
+                  {
+                    "t": "Tema 13 (Psihanaliza: Freud, Jung, Adler, Horney)",
+                    "d": "conferințele de la Clark (1909)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

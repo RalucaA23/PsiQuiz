@@ -1,0 +1,1246 @@
+{
+  "schema": "quiz-capitol-v3",
+  "capitol": 11,
+  "titlu": "Gestaltismul",
+  "sursa": "Curs: U8, pp. 59–64 · Schultz & Schultz, „O istorie a psihologiei moderne”, pp. 377–408",
+  "runde": [
+    {
+      "id": "1",
+      "eticheta": "Runda 1 · Bază",
+      "titlu": "Runda 1 — Concepte de bază",
+      "desc": "Teorie: concepte, legi, autori și repere, în întrebări directe.",
+      "intrebari": [
+        {
+          "q": "Ce teză a gestaltismului contrazice direct asociaționismul?",
+          "opts": [
+            "Psihicul e un ansamblu de elemente legate prin legi mecanice",
+            "Conștiința nu poate fi măsurată obiectiv și trebuie scoasă din psihologie",
+            "Structurile psihice sunt primordiale și nu se reduc la părțile lor",
+            "Viața psihică se cunoaște doar prin introspecția controlată a subiectului"
+          ],
+          "correct": 2,
+          "explain": "Gestaltismul apare în Germania la începutul secolului XX ca reacție la asociaționism și susține prioritatea întregului asupra părților. Legarea elementelor prin legi mecanice este chiar teza asociaționismului din Tema 5 (Nașterea psihologiei ca știință: asociaționismul, fiziologia și psihofizica); scoaterea conștiinței ține de behaviorism, iar introspecția controlată de Titchener.",
+          "tag": "Reacția la asociaționism",
+          "tip": "curent",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "Ce rol au senzațiile în teoria gestaltistă a formei?",
+          "opts": [
+            "Sunt elementele prealabile din care mintea își construiește percepțiile",
+            "Sunt elemente structurate de întreg, nu elemente care îl structurează",
+            "Sunt tensiuni ale mușchilor ochiului, singurele care pot fi observate",
+            "Sunt impresiile vii din care derivă, prin reamintire, toate ideile"
+          ],
+          "correct": 1,
+          "explain": "Forma e un întreg care nu e suma părților; senzațiile nu mai sunt elemente psihologice prealabile, ci au doar rolul de elemente structurate, nu structurante. Elementele prealabile sunt poziția asociaționistă, tensiunile musculare amintesc de Watson, iar impresiile din care derivă ideile sunt ale lui Hume.",
+          "tag": "Senzațiile: structurate, nu structurante",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce arată faptul că o melodie e recunoscută și când e cântată la un alt instrument?",
+          "opts": [
+            "Că o recunoaștem după raporturile dintre note, nu după sunetele ca atare",
+            "Că memoria păstrează separat fiecare sunet auzit odată cu melodia",
+            "Că notele se leagă în minte prin contiguitatea lor în timp",
+            "Că urechea transformă fiecare instrument în același timbru de bază"
+          ],
+          "correct": 0,
+          "explain": "Wertheimer: melodia nu e suma notelor, ci o structură de înălțimi tonale și succesiuni temporale; dacă raporturile se păstrează, melodia rămâne aceeași, iar dacă se schimbă, e distrusă. Contiguitatea în timp e o lege a asocierii, deci explicația adversarilor.",
+          "tag": "Melodia lui Wertheimer",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce lege gestaltistă explică faptul că un grup de puncte așezate pe o tablă e văzut ca o stea?",
+          "opts": [
+            "Legea închiderii",
+            "Legea pregnanței",
+            "Legea proximității",
+            "Legea continuității"
+          ],
+          "correct": 1,
+          "explain": "Pentru curs, legea pregnanței spune că avem o dispoziție înnăscută de a identifica gestalturi: vedem steaua, nu un grup de puncte. Închiderea completează o figură căreia îi lipsește o parte, proximitatea grupează elementele apropiate, iar continuitatea urmărește linia dreaptă.",
+          "tag": "Legea pregnanței",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce lege a organizării perceptive poate învinge presiunea proximității atunci când grupăm elementele?",
+          "opts": [
+            "Legea simetriei",
+            "Legea similarității",
+            "Legea închiderii",
+            "Legea pregnanței"
+          ],
+          "correct": 0,
+          "explain": "În exemplul „[ ] [ ] [ ]”, proximitatea ar grupa parantezele apropiate, dar simetria copleșește percepția și vedem trei perechi de paranteze. Similaritatea grupează itemii asemănători, iar închiderea completează golurile.",
+          "tag": "Legea simetriei",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce reținem, după legea continuității, când o linie dreaptă trece peste o altă linie dreaptă?",
+          "opts": [
+            "O combinație de patru unghiuri, nu două linii distincte",
+            "Un contur închis, completat acolo unde lipsește ceva",
+            "O figură care alternează cu fundalul ei",
+            "O combinație de două linii, nu o combinație de unghiuri"
+          ],
+          "correct": 3,
+          "explain": "Legea continuității: urmăm direcția liniilor, deci vedem două linii care se încrucișează. Conturul completat ține de legea închiderii, iar alternanța figurii cu fundalul e un principiu descris de Schultz (vaza și cele două chipuri).",
+          "tag": "Legea continuității",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce susține principiul izomorfismului despre activitatea perceptivă?",
+          "opts": [
+            "Senzația crește cu logaritmul intensității stimulului care o produce",
+            "Perceperea reflectă lucrurile ca o copie fidelă a stimulilor fizici",
+            "Perceperea leagă senzațiile prin asemănare, contiguitate și contrast",
+            "Perceperea are tendințe proprii de organizare a experienței în forme"
+          ],
+          "correct": 3,
+          "explain": "Pentru gestaltism, toată activitatea perceptivă se supune izomorfismului: a percepe nu înseamnă doar a reflecta lucrurile, ci presupune funcționalități specifice, cu tendințe de organizare în forme. Logaritmul e legea lui Fechner, iar legarea prin asemănare și contiguitate e asociaționism.",
+          "tag": "Izomorfismul",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce aduce insight-ul în rezolvarea unei probleme, după gestaltiști?",
+          "opts": [
+            "O înțelegere a întregii probleme, care restructurează câmpul perceptiv",
+            "O întărire treptată a mișcărilor care au dus o dată la succes",
+            "O asociere repetată între un stimul neutru și unul necondiționat",
+            "O exersare a aceluiași răspuns până când acesta devine automat"
+          ],
+          "correct": 0,
+          "explain": "Insight-ul e o înțelegere completă a problemei, o intuiție care duce la o nouă structură a câmpului perceptiv și la soluții noi. Întărirea treptată e învățarea prin încercare și eroare a lui Thorndike, asocierea cu stimulul necondiționat e condiționarea lui Pavlov, iar exersarea mecanică e tocmai ce critica Wertheimer.",
+          "tag": "Insight-ul",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce cuprinde câmpul psihologic, în concepția lui Kurt Lewin?",
+          "opts": [
+            "Stimulii fizici din mediu care ajung la organe în același moment",
+            "Conținuturile refulate care apasă asupra eului din zona sinelui",
+            "Reprezentările păstrate în memorie de-a lungul întregii vieți",
+            "Faptele biologice, sociale, psihice și fizice care determină o conduită acum"
+          ],
+          "correct": 3,
+          "explain": "Câmpul psihologic e ansamblul de fapte de ordin biologic, social, psihic, fizic etc., care determină comportamentul cuiva la un moment dat. Nu se reduce la stimuli fizici, iar conținuturile refulate țin de psihanaliza din Tema 13 (Psihanaliza: Freud, Jung, Adler, Horney).",
+          "tag": "Câmpul psihologic",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce metodă a introdus gestaltismul în psihologie?",
+          "opts": [
+            "Metoda introspecției controlate, cu observatori bine antrenați",
+            "Metoda structurală, care pornește de la totalități și ansambluri",
+            "Metoda gândirii cu voce tare, în timpul rezolvării unei probleme",
+            "Metoda celor mai mici diferențe perceptibile dintre doi stimuli"
+          ],
+          "correct": 1,
+          "explain": "Gestaltismul a introdus metoda structurală, care ține cont de totalități, în detrimentul elementelor. Introspecția controlată e a lui Titchener, gândirea cu voce tare a școlii de la Würzburg, iar diferențele minime perceptibile a lui Weber.",
+          "tag": "Metoda structurală",
+          "tip": "metoda",
+          "noutate": "nou"
+        },
+        {
+          "q": "Prin ce se deosebeau gestaltiștii de behavioriști, deși ambii se opuneau lui Wundt?",
+          "opts": [
+            "Respingeau conștiința, dar acceptau reducerea la elemente",
+            "Acceptau elementele senzoriale, dar respingeau experimentul",
+            "Acceptau conștiința, dar refuzau reducerea ei la elemente",
+            "Respingeau introspecția, dar acceptau asocierile mecanice"
+          ],
+          "correct": 2,
+          "explain": "Ambele mișcări au pornit împotriva elementismului lui Wundt, dar gestaltiștii au păstrat valoarea conștiinței, iar behavioriștii nu i-au recunoscut nicio utilitate; până la urmă s-au opus una alteia (Schultz, p. 379).",
+          "tag": "Gestaltism și behaviorism",
+          "tip": "curent",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 379
+        },
+        {
+          "q": "Ce idee i se atribuie lui Christian von Ehrenfels, profesorul lui Wertheimer de la Praga?",
+          "opts": [
+            "Mintea organizează activ datele brute ale percepției, după Kant",
+            "Calitățile formei, care nu se explică prin combinarea senzațiilor",
+            "Psihologia trebuie să studieze actul experimentării, nu conținutul",
+            "Elementele conștiinței sunt abstracții artificiale ale psihologilor"
+          ],
+          "correct": 1,
+          "explain": "Ehrenfels a vorbit de Gestaltqualitäten: o melodie transpusă în altă gamă sună la fel, deci e independentă de senzațiile ei; Wertheimer spunea că de aici a venit cel mai puternic stimul al mișcării (pp. 381–382). Celelalte trei sunt ideile lui Kant, Brentano și James, alte influențe asupra gestaltismului.",
+          "tag": "Ehrenfels: calitățile formei",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 381
+        },
+        {
+          "q": "În ce condiții vedeau subiecții lui Wertheimer o singură lumină care se mișcă între două fante?",
+          "opts": [
+            "Când intervalul dintre cele două aprinderi era de vreo 60 de milisecunde",
+            "Când intervalul dintre cele două aprinderi depășea 200 de milisecunde",
+            "Când cele două fante se aprindeau aproape în același timp",
+            "Când fantele erau paralele și așezate la distanță mare"
+          ],
+          "correct": 0,
+          "explain": "La peste 200 ms se vedeau două lumini succesive, la un interval mai scurt două lumini aprinse continuu, iar la circa 60 ms un singur fascicul în mișcare: fenomenul phi (p. 383). Fantele erau una verticală și una înclinată cu 20–30°.",
+          "tag": "Fenomenul phi",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 383
+        },
+        {
+          "q": "Ce neînțelegere a creat articolul lui Koffka din Psychological Bulletin (1922)?",
+          "opts": [
+            "Că psihologia formei ar respinge experimentul",
+            "Că psihologia formei ar fi o ramură a behaviorismului",
+            "Că psihologia formei s-ar ocupa doar de percepție",
+            "Că psihologia formei ar studia doar animalele"
+          ],
+          "correct": 2,
+          "explain": "Titlul „Percepția: o introducere în teoria Gestaltului” a lăsat impresia persistentă că gestaltiștii nu au nimic de spus despre gândire, învățare sau alte domenii (p. 386). Michael Wertheimer explica accentul pe percepție prin Zeitgeist: Wundt își sprijinise psihologia pe studiile despre senzație și percepție.",
+          "tag": "Koffka",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 386
+        },
+        {
+          "q": "Ce reprezintă valențele în schemele topologice ale lui Lewin?",
+          "opts": [
+            "Direcția în care se mișcă persoana spre scopul ei",
+            "Numărul regiunilor diferențiate din spațiul vital",
+            "Valoarea pozitivă sau negativă a obiectelor din spațiul vital",
+            "Tensiunea lăsată de o sarcină rămasă neterminată"
+          ],
+          "correct": 2,
+          "explain": "Obiectele atrăgătoare au valență pozitivă, cele amenințătoare negativă; direcția mișcării spre scop e reprezentată de vectori (săgeți), iar regiunile diferențiate arată experiența acumulată (pp. 403–404). Tensiunea sarcinii neterminate ține de efectul Zeigarnik.",
+          "tag": "Spațiul vital",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 404
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Ce lucrare a lui Wolfgang Köhler, din 1917, aparține Școlii de la Berlin?",
+          "opts": [
+            "Mentality of Apes (Inteligența primatelor)",
+            "Productive Thinking (Gândirea productivă)",
+            "Growth of the Mind (Evoluția minții)",
+            "A Dynamic Theory of Personality (O teorie dinamică a personalității)"
+          ],
+          "correct": 0,
+          "explain": "Mentality of Apes (1917) e lucrarea lui Köhler despre cimpanzei; Productive Thinking e a lui Wertheimer, Growth of the Mind a lui Koffka (1921), iar A Dynamic Theory of Personality a lui Lewin (1935).",
+          "tag": "Școala de la Berlin",
+          "tip": "istoric",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce spune legea închiderii?",
+          "opts": [
+            "Tindem să completăm o figură căreia îi lipsește o mică parte",
+            "Tindem să grupăm laolaltă elementele apropiate în spațiu",
+            "Tindem să grupăm itemii asemănători într-un gestalt aparte",
+            "Tindem să urmărim o linie dreaptă care trece peste o altă linie"
+          ],
+          "correct": 0,
+          "explain": "Dacă dintr-un triunghi lipsește o mică parte, tot un triunghi vedem: „am închis” spărtura. Gruparea elementelor apropiate e proximitatea, a celor asemănătoare similaritatea, iar linia urmărită continuitatea.",
+          "tag": "Legea închiderii",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Cum e percepută mișcarea, potrivit lui Wertheimer?",
+          "opts": [
+            "Ca o succesiune rapidă de senzații individuale distincte",
+            "Ca o sumă a pozițiilor succesive ale obiectului în spațiu",
+            "Ca o asociere învățată între două imagini apropiate",
+            "Ca un efect întreg, nedivizat în mici particule de timp"
+          ],
+          "correct": 3,
+          "explain": "Wertheimer observa că percepția mișcării e mai mult decât o succesiune rapidă de evenimente senzoriale: vedem mișcarea ca efect întreg. Succesiunea de senzații și suma pozițiilor sunt explicații elementiste, pe care gestaltiștii le respingeau.",
+          "tag": "Mișcarea și figurile ca întreguri",
+          "tip": "fenomen",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce afirmă legea similarității?",
+          "opts": [
+            "Elementele apropiate în timp și spațiu sunt percepute ca aparținând unele altora",
+            "Itemii asemănători se grupează într-un gestalt chiar în interiorul unei forme mai largi",
+            "Elementele așezate în forme simetrice se grupează în ciuda distanței dintre ele",
+            "O dispoziție înnăscută ne face să identificăm gestalturi într-un grup de puncte"
+          ],
+          "correct": 1,
+          "explain": "Similaritatea: vedem o linie de O într-un câmp de X. Elementele apropiate țin de proximitate, formele simetrice de simetrie, iar dispoziția de a identifica gestalturi e pregnanța.",
+          "tag": "Legea similarității",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Care e, pentru Schultz, cel mai important motiv al acceptării lente a gestaltismului în SUA?",
+          "opts": [
+            "Fondatorii școlii au refuzat să predea în universitățile americane",
+            "Behavioriștii au interzis publicarea revistelor gestaltiste",
+            "Psihologia americană depășise deja elementismul lui Wundt",
+            "Studiile gestaltiste nu foloseau experimentul de laborator"
+          ],
+          "correct": 2,
+          "explain": "Funcționalismul și apoi behaviorismul îndepărtaseră psihologia americană de Wundt, așa că gestaltiștii păreau să lupte cu un adversar deja învins (pp. 400–401). Celelalte motive reale erau apogeul behaviorismului, bariera limbii, impresia că e doar despre percepție și universitățile mici, fără doctorat.",
+          "tag": "Răspândirea în SUA",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 400
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "eticheta": "Runda 2 · Aplicații",
+      "titlu": "Runda 2 — Scenarii și raționament",
+      "desc": "Situații: recunoști legea, conceptul sau experimentul și ce rezultă din ele.",
+      "intrebari": [
+        {
+          "q": "Un designer desenează pentru o siglă un cerc din care lipsește o bucată mică de contur; trecătorii spun fără ezitare „un cerc”. Ce lege gestaltistă explică reacția lor?",
+          "opts": [
+            "Legea pregnanței",
+            "Legea continuității",
+            "Legea proximității",
+            "Legea închiderii"
+          ],
+          "correct": 3,
+          "explain": "Completăm golul dintr-o figură aproape completă, ca la triunghiul din curs căruia îi lipsește o mică parte. Pregnanța ar explica recunoașterea unei forme dintr-un grup de puncte separate, iar continuitatea urmărirea unei linii.",
+          "tag": "Legea închiderii",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Pe un afiș sunt cinci rânduri a câte zece steluțe; între steluțele unui rând distanța e mică, iar între rânduri e mare. Privitorii văd cinci linii, nu zece coloane. Ce lege lucrează aici?",
+          "opts": [
+            "Legea similarității",
+            "Legea proximității",
+            "Legea simetriei",
+            "Legea închiderii"
+          ],
+          "correct": 1,
+          "explain": "Elementele apropiate în spațiu par să-și aparțină, deci se grupează pe rânduri, ca în exemplul cu trei linii de steluțe din curs. Similaritatea nu explică nimic aici, căci toate steluțele sunt identice.",
+          "tag": "Legea proximității",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Pe o pagină sunt șapte rânduri de litere: pe fiecare, câte un O printre X-uri, mutat cu o poziție mai la dreapta de la un rând la altul. Cititorul vede imediat o linie oblică de O. Ce lege explică ce vede?",
+          "opts": [
+            "Legea similarității",
+            "Legea proximității",
+            "Legea pregnanței",
+            "Legea continuității"
+          ],
+          "correct": 0,
+          "explain": "E exemplul tipografic din curs: itemii asemănători (literele O) se grupează într-un gestalt chiar în interiorul formei mai largi (câmpul de X). Proximitatea nu deosebește O-urile, care nu sunt mai apropiate între ele decât de X-uri.",
+          "tag": "Legea similarității",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un DJ face un remix: schimbă instrumentele și tempoul unei melodii cunoscute, dar păstrează exact intervalele dintre note. Publicul o recunoaște de la primele măsuri. Ce ilustrează situația pentru gestaltiști?",
+          "opts": [
+            "Melodia e completată de ascultător acolo unde lipsesc sunete",
+            "Melodia e o asociere a sunetelor apropiate în timp",
+            "Melodia e o structură de raporturi, nu suma sunetelor ei",
+            "Melodia e recunoscută printr-un insight al ascultătorului"
+          ],
+          "correct": 2,
+          "explain": "Ca în exemplul lui Wertheimer, melodia se recunoaște la alte instrumente dacă se păstrează raporturile originale dintre note, adică aceeași structură. Completarea sunetelor lipsă e „tendința către întreg”, adevărată în alt caz, căci aici nu lipsește niciun sunet.",
+          "tag": "Melodia lui Wertheimer",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Pe o tablă apar paranteze așezate astfel: „[  ][  ][  ]”, iar parantezele de la granița dintre perechi sunt mai apropiate între ele decât de perechea lor. Totuși, elevii văd trei perechi. Ce s-a petrecut în percepția lor?",
+          "opts": [
+            "Proximitatea a copleșit tendința spre simetrie",
+            "Simetria a copleșit presiunea proximității",
+            "Similaritatea a separat parantezele deschise",
+            "Închiderea a unit parantezele cele mai apropiate"
+          ],
+          "correct": 1,
+          "explain": "Proximitatea ar fi grupat parantezele apropiate, dar simetria le organizează în perechi simetrice, ca în exemplul „[ ] [ ] [ ]” din curs. Varianta inversă descrie exact ce nu se întâmplă.",
+          "tag": "Legea simetriei",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O elevă se blochează la o problemă de geometrie și încearcă degeaba mai multe formule. După o pauză, vede brusc figura altfel, găsește soluția și o aplică imediat la alte probleme asemănătoare. Ce concept gestaltist descrie momentul?",
+          "opts": [
+            "Învățarea prin încercare și eroare a lui Thorndike",
+            "Insight-ul, care restructurează câmpul perceptiv",
+            "Condiționarea operantă a unui răspuns întărit",
+            "Tendința către întreg, ca la melodia incompletă"
+          ],
+          "correct": 1,
+          "explain": "Soluția vine brusc, dintr-o nouă structurare a situației, și se transferă la probleme asemănătoare: este insight-ul. Încercările cu formule dinainte nu au dus treptat la soluție, deci nu e vorba de încercare și eroare, iar nicio întărire nu a format răspunsul.",
+          "tag": "Insight-ul",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un angajat lucrează prost într-o zi: e obosit, s-a certat cu șeful, a primit o veste neliniștitoare de acasă, iar biroul e zgomotos. Un psiholog explică purtarea lui luând toate acestea laolaltă, așa cum sunt în acel moment. Ce concept folosește?",
+          "opts": [
+            "Schema stimul–răspuns a lui Watson",
+            "Inconștientul personal al lui Jung",
+            "Eroarea stimulului a lui Titchener",
+            "Câmpul psihologic al lui Lewin"
+          ],
+          "correct": 3,
+          "explain": "Câmpul psihologic reunește fapte biologice, sociale, psihice și fizice care determină comportamentul la un moment dat. Schema S–R ar căuta un singur stimul observabil, nu ansamblul.",
+          "tag": "Câmpul psihologic",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un asociaționist explică percepția unei case ca sumă a senzațiilor de culoare, contur și textură, legate prin asociere. Ce i-ar răspunde un gestaltist?",
+          "opts": [
+            "Casa e o sumă de senzații, dar legate prin contrast",
+            "Casa e o formă primară, iar senzațiile capătă rol abia în ea",
+            "Casa e un răspuns învățat, nu o percepție a ochiului",
+            "Casa e o idee înnăscută, independentă de simțuri"
+          ],
+          "correct": 1,
+          "explain": "Pentru gestaltism, forma e un întreg stabil care nu reprezintă suma părților; senzațiile sunt elemente structurate de el, nu structurante. Legarea prin contrast rămâne o explicație asociaționistă, iar răspunsul învățat e o lectură behavioristă.",
+          "tag": "Forma ca unitate stabilă",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Două linii drepte se încrucișează pe o foaie, formând un X. Un observator spune că vede „două linii care se taie”, nu „patru unghiuri care se ating într-un punct”. Ce lege descrie ce vede?",
+          "opts": [
+            "Legea continuității",
+            "Legea închiderii",
+            "Legea simetriei",
+            "Legea similarității"
+          ],
+          "correct": 0,
+          "explain": "Continuitatea: urmăm direcția fiecărei linii, deci reținem o combinație de două linii, nu una de unghiuri, ca în exemplul din curs. Nu lipsește nimic de completat, deci închiderea nu are rost aici.",
+          "tag": "Legea continuității",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un fotograf susține că ochiul e un aparat care copiază lumea punct cu punct, iar creierul doar înregistrează copia. Ce principiu gestaltist i se opune?",
+          "opts": [
+            "Izomorfismul, după care perceperea organizează experiența în forme",
+            "Legea lui Weber, după care sensibilitatea scade la stimulii intenși",
+            "Insight-ul, după care soluția vine brusc, prin restructurare",
+            "Proximitatea, după care elementele apropiate se grupează"
+          ],
+          "correct": 0,
+          "explain": "Izomorfismul: perceperea lucrurilor nu e simplă reflectare, ci are funcționalități proprii, cu tendințe de organizare a experienței în forme. Legea lui Weber, din Tema 5 (Nașterea psihologiei ca știință: asociaționismul, fiziologia și psihofizica), privește pragurile, nu organizarea.",
+          "tag": "Izomorfismul",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un student rotește pe ecran un triunghi desenat; colegii îl recunosc la fel în orice poziție, deși imaginea de pe retină se schimbă. Cum ar interpreta Wertheimer faptul?",
+          "opts": [
+            "Figura e reconstruită din senzațiile noi primite la fiecare rotire",
+            "Figura e recunoscută prin legea închiderii, după fiecare rotire",
+            "Figura rămâne același întreg, indiferent de poziția din care e privită",
+            "Figura e o reacție condiționată, învățată prin repetarea rotirii"
+          ],
+          "correct": 2,
+          "explain": "În curs, figurile și imaginile rămân aceleași indiferent de poziția din care sunt percepute, ca și melodia transpusă: percepția are caracter integral. Reconstruirea din senzații ar fi explicația elementistă, iar nimic nu lipsește din figură ca să intervină închiderea.",
+          "tag": "Mișcarea și figurile ca întreguri",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Într-un experiment, două fante se luminează pe rând. La 250 ms între aprinderi, subiectul vede două lumini succesive; la circa 60 ms, vede o singură lumină care se mută de la o fantă la alta. De ce nu putea explica psihologia lui Wundt al doilea caz?",
+          "opts": [
+            "Introspecția nu putea măsura intervale atât de scurte de timp",
+            "Timpul de reacție al subiecților era prea lung pentru o analiză",
+            "Lumina pe care o foloseau era prea slabă pentru a fi percepută",
+            "Două senzații statice adunate nu pot da o senzație de mișcare"
+          ],
+          "correct": 3,
+          "explain": "Elementele erau doar două lumini staționare; oricât de riguros ar fi introspectat observatorul, experiența unei linii în mișcare persista, deci întregul diferea de suma părților (pp. 383–384). Wertheimer a publicat rezultatele în 1912, începutul oficial al școlii.",
+          "tag": "Fenomenul phi",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 384
+        },
+        {
+          "q": "Köhler leagă o banană de o sfoară care intră în cușcă: cimpanzeul trage imediat. Când din cușcă pornesc mai multe sfori spre fruct, animalul ezită. La fel, bățul pus lângă gratii e folosit imediat, dar cel pus în spatele cuștii, mult mai greu. Ce conchide Köhler?",
+          "opts": [
+            "Animalul învață doar din mișcările care au reușit",
+            "Bățul e folosit doar după ce animalul a fost dresat",
+            "Soluția depinde de perceperea situației ca întreg",
+            "Ezitarea arată o inteligență foarte redusă"
+          ],
+          "correct": 2,
+          "explain": "Köhler interpreta rezolvarea problemelor ca restructurare a câmpului perceptual: când bățul și fructul sunt văzute în aceeași situație, soluția e rapidă; când nu, câmpul trebuie restructurat (pp. 393–394). Învățarea doar din mișcările reușite e lectura lui Thorndike.",
+          "tag": "Restructurarea câmpului",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 393
+        },
+        {
+          "q": "Un student e întrerupt la jumătatea unui eseu și apucă să termine doar trei exerciții scurte. A doua zi își amintește mult mai bine eseul neterminat decât exercițiile încheiate. Cum explică Lewin această diferență?",
+          "opts": [
+            "Eseul fiind mai lung, a fost repetat de mai multe ori în minte",
+            "Exercițiile terminate au fost refulate pentru că erau neplăcute",
+            "Tensiunea creată de sarcina neîncheiată persistă și o păstrează în memorie",
+            "Eseul a primit o valență negativă și s-a fixat ca amenințare"
+          ],
+          "correct": 2,
+          "explain": "Pentru Lewin, o sarcină creează un sistem de tensiune care dispare la încheiere; dacă sarcina rămâne neterminată, tensiunea persistă și crește probabilitatea reamintirii: efectul Zeigarnik (1927) (pp. 404–405). Refularea ține de psihanaliză, iar repetiția de asociaționism.",
+          "tag": "Tensiunea și efectul Zeigarnik",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 405
+        },
+        {
+          "q": "Un manager ia singur toate deciziile și le dă ordine stricte colegilor; în câteva săptămâni, membrii echipei devin agresivi unii cu alții. Ce rezultat al cercetărilor lui Lewin anticipă situația?",
+          "opts": [
+            "Grupurile conduse autoritar au devenit agresive, cele democratice prietenoase",
+            "Grupurile lăsate libere au lucrat cel mai mult și s-au înțeles cel mai bine",
+            "Grupurile conduse autoritar au fost cele mai prietenoase și mai productive",
+            "Stilul conducerii n-a schimbat comportamentul copiilor din grupuri"
+          ],
+          "correct": 0,
+          "explain": "În experimentul cu grupuri de băieți (Lewin, Lippitt și White, 1939), cei din grupul autoritar au devenit foarte agresivi, iar cei din grupul democratic erau prietenoși și îndeplineau mai multe sarcini (p. 405).",
+          "tag": "Dinamica grupului",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 405
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Seara, cineva privește un grup de stele răzlețe și vede imediat un car cu oiște, deși stelele sunt doar puncte separate. Ce lege gestaltistă explică ce vede, în formularea din curs?",
+          "opts": [
+            "Legea închiderii",
+            "Legea pregnanței",
+            "Legea similarității",
+            "Legea continuității"
+          ],
+          "correct": 1,
+          "explain": "În curs, pregnanța e dispoziția înnăscută de a identifica gestalturi într-un grup de puncte (exemplul stelei). Similaritatea nu explică forma, căci toate stelele arată la fel.",
+          "tag": "Legea pregnanței",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "La un radio cu semnal slab se pierd câteva note dintr-un cântec cunoscut, dar ascultătorul îl recunoaște fără greutate. Ce fenomen descriu gestaltiștii prin acest caz?",
+          "opts": [
+            "Legea proximității",
+            "Insight-ul ascultătorului",
+            "Tendința către întreg",
+            "Legea similarității"
+          ],
+          "correct": 2,
+          "explain": "Wertheimer: melodia poate fi recunoscută chiar dacă lipsesc unele sunete, ceea ce poartă numele de „tendință către întreg”. Insight-ul privește rezolvarea unei probleme, nu completarea unei melodii.",
+          "tag": "Tendința către întreg",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un psiholog explică purtarea unui elev la o oră de test punând laolaltă foamea lui, presiunea colegilor, frica de note și căldura din clasă, toate în acel moment. Ce concept ar fi folosit, dintre cele ale Școlii de la Berlin?",
+          "opts": [
+            "Câmpul psihologic, introdus de Lewin",
+            "Insight-ul, descris de Köhler la cimpanzei",
+            "Izomorfismul, descris de Wertheimer",
+            "Legea pregnanței, a lui Koffka"
+          ],
+          "correct": 0,
+          "explain": "Câmpul psihologic reunește faptele biologice, sociale, psihice și fizice care determină comportamentul la un moment dat. Insight-ul și izomorfismul sunt alte concepte gestaltiste, care nu privesc ansamblul influențelor asupra unei conduite.",
+          "tag": "Câmpul psihologic",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un cercetător pune un șobolan într-un labirint înalt, din care animalul vede doar culoarul pe care se află, și conchide că învățarea are loc doar prin încercări întâmplătoare. Ce i-ar reproșa Köhler?",
+          "opts": [
+            "Condițiile nu-i lasă animalului să vadă situația ca întreg",
+            "Labirintul e prea scurt ca să apară vreo învățare",
+            "Șobolanii învață doar dacă primesc o recompensă",
+            "Încercările întâmplătoare dovedesc un insight timpuriu al animalului"
+          ],
+          "correct": 0,
+          "explain": "Köhler critica experimentele lui Thorndike pentru artificialitate: pisicile din cutia-problemă și animalele din labirint nu pot percepe întreaga situație, deci nu pot produce decât răspunsuri de încercare și eroare (pp. 397–398).",
+          "tag": "Critica lui Thorndike",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 398
+        },
+        {
+          "q": "Privești o ușă întredeschisă: pe retină ajunge un trapez, dar tu vezi tot o ușă dreptunghiulară. Ce argument au găsit gestaltiștii în asemenea situații?",
+          "opts": [
+            "Percepția corectează imaginea retinei prin calcule învățate",
+            "Percepția redă exact forma proiectată pe retină",
+            "Percepția depinde doar de lumina care cade pe obiect",
+            "Percepția are o completitudine care lipsește din elementele senzoriale"
+          ],
+          "correct": 3,
+          "explain": "Constanța perceptuală (de formă, luminozitate, mărime): datele senzoriale se schimbă, dar percepția rămâne, deci percepția nu e un mănunchi de elemente sau suma părților (p. 390).",
+          "tag": "Constanța perceptuală",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 390
+        }
+      ]
+    }
+  ],
+  "harta": {
+    "centru": "Gestaltismul",
+    "ramuri": [
+      {
+        "titlu": "Revolta gestaltistă",
+        "noduri": [
+          {
+            "t": "Reacția la asociaționism",
+            "d": "Gestaltismul apare în Germania la începutul secolului XX ca reacție la asociaționism și susține prioritatea întregului asupra părților: structurile psihice sunt realități primordiale, ireductibile la părțile care le compun."
+          },
+          {
+            "t": "Metoda structurală",
+            "d": "Gestaltismul a introdus în psihologie metoda structurală, care ține cont de totalități și ansambluri, în detrimentul elementelor. În gestaltism, toate fenomenele psihice sunt structuri, configurații integrale.",
+            "liste": [
+              {
+                "t": "Ce înseamnă Gestalt",
+                "el": [
+                  "structură",
+                  "configurație",
+                  "formă",
+                  "pattern"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Psihologia „cărămidă-și-mortar”",
+            "marcaj": "schultz",
+            "d": "Ținta principală: elementismul lui Wundt, în care elementele senzoriale (cărămizile) sunt ținute laolaltă de asocieri (mortarul). Când privim pe fereastră vedem copaci și cer, nu străluciri și tonuri de culoare; „întregul e diferit de suma părților”. Schultz notează că Wundt recunoscuse ceva asemănător în sinteza creatoare (p. 379)."
+          },
+          {
+            "t": "Gestaltism și behaviorism",
+            "marcaj": "schultz",
+            "d": "Ambele mișcări au început cam în același timp (Germania, respectiv SUA) împotriva elementismului lui Wundt, independent una de alta, iar apoi s-au opus reciproc: gestaltiștii acceptau conștiința, dar refuzau reducerea ei la elemente, behavioriștii o respingeau (p. 379)."
+          },
+          {
+            "t": "O erezie în Germania",
+            "marcaj": "schultz",
+            "d": "În SUA, funcționalismul pregătise deja terenul pentru behaviorism; în Germania nimic nu netezise drumul, așa că ideile gestaltiste erau „pur și simplu erezii” față de tradiția academică (p. 389). Köhler descria psihologia predată în universitățile lor ca pe o închisoare din care au scăpat."
+          },
+          {
+            "t": "Cele două sensuri ale cuvântului Gestalt",
+            "marcaj": "schultz",
+            "d": "Termenul nu are echivalent exact („formă”, „figură”, „configurație”). Köhler (1929) distinge două sensuri; cuvântul nu se limitează la vizual și poate cuprinde învățarea, gândirea, emoția și comportamentul (pp. 390–391).",
+            "liste": [
+              {
+                "t": "Sensurile",
+                "el": [
+                  {
+                    "t": "Formă ca proprietate",
+                    "d": "„unghiular”, „simetric”, triangularitatea unei figuri, tempoul unei melodii"
+                  },
+                  {
+                    "t": "Entitate concretă",
+                    "d": "obiectul care are o formă anume: triunghiul, nu triangularitatea"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Influențe anterioare",
+        "marcaj": "schultz",
+        "noduri": [
+          {
+            "t": "Kant: mintea organizează",
+            "d": "Elementele percepției sunt organizate cu un rost, nu printr-o asociere mecanică: mintea formează activ o experiență integrală și dă formă datelor brute (p. 381)."
+          },
+          {
+            "t": "Brentano: actul experienței",
+            "d": "Brentano, opus elementelor lui Wundt, cerea studiul actului experimentării și o observare directă, mai puțin rigidă decât introspecția, apropiată de metodele gestaltiste de mai târziu (p. 381)."
+          },
+          {
+            "t": "Mach: formele spațiului și timpului",
+            "d": "Ernst Mach, în Analiza senzațiilor (1885): figurile geometrice și melodiile sunt senzații independente de elementele lor (un cerc rămâne cerc, alb sau negru, mare sau mic); masa rămâne masă din orice unghi (p. 381)."
+          },
+          {
+            "t": "Ehrenfels: calitățile formei",
+            "d": "Christian von Ehrenfels: Gestaltqualitäten, calități ale experienței care nu se explică prin combinarea senzațiilor (melodia transpusă sună la fel). Wertheimer, elevul lui la Praga, spunea că de aici a venit cel mai puternic stimul al mișcării (pp. 381–382)."
+          },
+          {
+            "t": "James: elementele ca abstracții",
+            "d": "William James socotea elementele conștiinței abstracții artificiale: vedem obiectele ca întreguri, nu ca mănunchiuri de senzații. Koffka și Köhler i-au citit scrierile ca studenți ai lui Stumpf (p. 382)."
+          },
+          {
+            "t": "Fenomenologia",
+            "d": "Descrierea imparțială a experienței nemijlocite, așa cum apare, fără analiză în elemente; în locul introspectorului antrenat, experiența aproape naivă a simțului comun (p. 382). Vezi și Husserl, în Tema 4 (Filosofii contemporane cu relevanță psihologică)."
+          },
+          {
+            "t": "Fizica câmpurilor",
+            "d": "Spre sfârșitul secolului al XIX-lea, fizica trecea de la atomism la ideea de câmp, regiuni străbătute de linii de forță (pilitura de fier în jurul magnetului). Köhler, elev al lui Max Planck, vedea gestaltismul ca aplicare a fizicii câmpurilor în psihologie; Watson rămânea la atomismul vechi (pp. 382–383)."
+          }
+        ]
+      },
+      {
+        "titlu": "Fenomenul phi și Școala de la Berlin",
+        "noduri": [
+          {
+            "t": "Fenomenul phi",
+            "marcaj": "schultz",
+            "d": "Mișcarea aparentă: o rază de lumină proiectată, cu un tahistoscop, prin două fante (una verticală, una înclinată cu 20–30°). Mișcarea percepută nu se poate reduce la nimic mai simplu (pp. 383–384).",
+            "liste": [
+              {
+                "t": "Intervalul dintre aprinderi",
+                "el": [
+                  {
+                    "t": "Peste 200 ms",
+                    "d": "două lumini succesive"
+                  },
+                  {
+                    "t": "Mai scurt",
+                    "d": "două lumini aprinse continuu"
+                  },
+                  {
+                    "t": "Circa 60 ms",
+                    "d": "o singură lumină care se mișcă de la o fantă la alta"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Începutul oficial: 1912",
+            "marcaj": "schultz",
+            "d": "Ideea i-a venit lui Wertheimer în 1910, într-o călătorie cu trenul; a verificat-o cu un stroboscop, apoi la Universitatea din Frankfurt, cu Koffka și Köhler ca subiecți. Articolul „Studii experimentale despre percepția mișcării” (1912) marchează începutul oficial al școlii (pp. 383–384)."
+          },
+          {
+            "t": "Școala de la Berlin",
+            "d": "Principalii reprezentanți ai orientării gestaltiste, cu lucrările lor, după U8. Schultz dă pentru Wertheimer anii 1880–1943 și spune că Gândirea productivă a apărut postum.",
+            "liste": [
+              {
+                "t": "Reprezentanții",
+                "el": [
+                  {
+                    "t": "Max Wertheimer (1880–1967)",
+                    "d": "Productive Thinking, 1959; Studii experimentale asupra percepției mișcării, 1912"
+                  },
+                  {
+                    "t": "Wolfgang Köhler (1887–1967)",
+                    "d": "Mentality of Apes, 1917; Gestalt Psychology, 1929"
+                  },
+                  {
+                    "t": "Kurt Koffka (1886–1941)",
+                    "d": "Beiträge zur Psychologie der Gestalt, 1913, 1915; Growth of the Mind, 1921"
+                  },
+                  {
+                    "t": "Kurt Lewin (1890–1947)",
+                    "d": "A Dynamic Theory of Personality, 1935; Principles of Topological Psychology, 1936"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Wertheimer",
+            "marcaj": "schultz",
+            "d": "Născut la Praga; a audiat cursurile lui Ehrenfels, a studiat la Berlin și și-a luat doctoratul în 1904 la Würzburg, cu Külpe; a predat la Frankfurt, apoi la Berlin, unde a făcut în anii 1920 unele dintre cele mai rodnice cercetări. În 1933 a ajuns la New York (New School for Social Research); l-a influențat pe Maslow în conceptul de autoactualizare (pp. 384–386)."
+          },
+          {
+            "t": "Koffka",
+            "marcaj": "schultz",
+            "d": "Cel mai inventiv dintre fondatori: doctorat cu Stumpf (1909), la Giessen în 1911–1924; în Primul Război Mondial a lucrat cu pacienți cu leziuni cerebrale și afazici. Articolul din Psychological Bulletin (1922) a dus la confuzia că gestaltiștii se ocupă doar de percepție; Michael Wertheimer explica accentul pe percepție prin Zeitgeist: așa îl atacau pe Wundt „la el acasă” (pp. 386–387).",
+            "liste": [
+              {
+                "t": "Lucrări",
+                "el": [
+                  "Evoluția minții (1921), despre dezvoltarea copilului",
+                  "Principiile psihologiei Gestalt (1935)"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Köhler",
+            "marcaj": "schultz",
+            "d": "Purtătorul de cuvânt al mișcării, cu studii de fizică la Max Planck; doctorat cu Stumpf (1909), șapte ani la Tenerife (1913–1920), succesorul lui Stumpf la Berlin (1922). A plecat din Germania în 1935, după conflictele cu regimul nazist, singurul psiholog neevreu care a protestat public față de demiterea colegilor evrei (pp. 388–389).",
+            "liste": [
+              {
+                "t": "Lucrări și recunoaștere",
+                "el": [
+                  "Inteligența primatelor (1917)",
+                  "Gestalt-uri fizice statice și staționare (1920): Gestaltul ca lege generală a naturii",
+                  "Psihologia formei (1929)",
+                  "în SUA: Swarthmore College; premiul APA (1956), președinte APA (1959)"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Revista Psychologische Forschung",
+            "marcaj": "schultz",
+            "d": "Cercetări psihologice, revista oficială a școlii, întemeiată în 1921 de Wertheimer, Koffka și Köhler, cu Kurt Goldstein și Hans Gruhle; suspendată de regimul nazist în 1938, reluată în 1949 (p. 385)."
+          }
+        ]
+      },
+      {
+        "titlu": "Forma și întregul",
+        "noduri": [
+          {
+            "t": "Forma ca unitate stabilă",
+            "d": "Orice experiență și orice conduită are o formă: percepem întreguri organizate, detașate de fond. Forma e o unitate stabilă, echilibrată, un întreg care nu reprezintă suma părților, ceea ce contravine asociaționismului."
+          },
+          {
+            "t": "Senzațiile: structurate, nu structurante",
+            "d": "Senzațiile nu mai sunt elemente psihologice prealabile, din care s-ar construi percepția; au doar rolul de elemente structurate (de întreg), nu structurante."
+          },
+          {
+            "t": "Melodia lui Wertheimer",
+            "d": "Melodia nu e suma sunetelor sau a notelor: notele sunt legate precis prin înălțimi tonale și succesiuni temporale, iar dacă legăturile se schimbă, melodia e distrusă sau modificată. Percepția ei are un caracter integral.",
+            "liste": [
+              {
+                "t": "Melodia e recunoscută",
+                "el": [
+                  "chiar dacă lipsesc unele sunete (tendința către întreg)",
+                  "la instrumente diferite, dacă se păstrează raporturile dintre note"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Tendința către întreg",
+            "d": "Recunoașterea melodiei chiar dacă lipsesc unele sunete: percepția completează întregul pornind de la structura lui."
+          },
+          {
+            "t": "Mișcarea și figurile ca întreguri",
+            "d": "Perceperea mișcării e mai mult decât o succesiune rapidă de evenimente senzoriale: vedem mișcarea ca efect întreg, nedivizat în particule de timp. La fel, figurile și imaginile rămân aceleași indiferent de poziția din care sunt percepute."
+          },
+          {
+            "t": "Constanța perceptuală",
+            "marcaj": "schultz",
+            "d": "Privită dintr-o parte, fereastra proiectează pe retină un trapez, dar o vedem tot dreptunghi; la fel cu luminozitatea și mărimea. Datele senzoriale se schimbă, percepția nu, deci ea nu e suma elementelor, ci un Gestalt pe care analiza îl anihilează (p. 390)."
+          }
+        ]
+      },
+      {
+        "titlu": "Legile organizării perceptive",
+        "noduri": [
+          {
+            "t": "Legea pregnanței",
+            "d": "Avem o dispoziție înnăscută de a identifica gestalturi: punctele așezate pe o tablă ca o stea sunt văzute ca stea, nu ca grup de puncte. Toate legile arată că percepțiile tind să se organizeze în entități inteligibile."
+          },
+          {
+            "t": "Legea închiderii",
+            "d": "Dacă ceva lipsește dintr-o figură completă, avem tendința de a completa: un triunghi căruia îi lipsește o mică parte e văzut tot ca triunghi („am închis” spărtura)."
+          },
+          {
+            "t": "Legea similarității",
+            "d": "Grupăm itemii similari într-un gestalt chiar înăuntrul unei forme mai largi: într-un câmp de X, așezate pe diagonală, vedem o linie de O."
+          },
+          {
+            "t": "Legea proximității",
+            "d": "Lucrurile apropiate în timp și spațiu sunt percepute ca aparținând unele altora: trei rânduri a câte zece steluțe apar ca trei linii, nu ca zece coloane de câte trei."
+          },
+          {
+            "t": "Legea simetriei",
+            "d": "Itemii asemănători se organizează în forme simetrice: în „[ ] [ ] [ ]”, deși proximitatea ar grupa parantezele apropiate, simetria copleșește percepția și vedem trei perechi."
+          },
+          {
+            "t": "Legea continuității",
+            "d": "Când o linie dreaptă trece peste alta, reținem o combinație de două linii, nu o combinație de unghiuri."
+          },
+          {
+            "t": "Organizarea spontană",
+            "marcaj": "schultz",
+            "d": "Wertheimer (1923): organizarea perceptuală e instantanee, spontană și inerentă; nu învățăm să formăm tipare, cum spuneau asociaționiștii, deși denumirea obiectelor depinde de învățare. Creierul e un sistem dinamic în care elementele active interacționează (p. 391).",
+            "liste": [
+              {
+                "t": "Factorii",
+                "el": [
+                  {
+                    "t": "Periferici",
+                    "d": "principiile sunt prezente în stimulii înșiși; asupra lor s-au concentrat gestaltiștii"
+                  },
+                  {
+                    "t": "Centrali",
+                    "d": "cunoașterea și atitudinea pot influența și ele percepția"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Prägnanz și figura/fundalul",
+            "marcaj": "schultz",
+            "d": "Lista lui Schultz (pp. 391–392) are șase principii: proximitatea, continuitatea, similaritatea, închiderea, simplitatea și figura/fundalul. Ea diferă puțin de lista din U8.",
+            "liste": [
+              {
+                "t": "Ce adaugă Schultz",
+                "el": [
+                  {
+                    "t": "Simplitatea (Prägnanz)",
+                    "d": "vedem figura în forma cea mai bună posibilă: simetrică, simplă, stabilă"
+                  },
+                  {
+                    "t": "Figura/fundalul",
+                    "d": "organizăm percepția în obiect și context; vaza și cele două chipuri sunt reversibile"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Insight și gândirea productivă",
+        "noduri": [
+          {
+            "t": "Insight-ul",
+            "d": "O înțelegere completă a problemei de rezolvat, o intuiție care duce de regulă la o nouă structură a câmpului perceptiv și la găsirea unor soluții noi.",
+            "liste": [
+              {
+                "t": "Schultz",
+                "marcaj": "schultz",
+                "el": [
+                  {
+                    "t": "Einsicht",
+                    "d": "termenul lui Köhler: înțelegerea spontană a relațiilor, fără condiționare subiacentă"
+                  },
+                  {
+                    "t": "„Învățare ideațională”",
+                    "d": "Yerkes a ajuns independent la o idee asemănătoare, la urangutani (descoperire simultană)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Experimentele de la Tenerife",
+            "marcaj": "schultz",
+            "d": "Köhler a studiat cimpanzeii la Tenerife (1913–1920), cu recuzită simplă: gratii, banane, bețe, cutii. Rezultatele au apărut în Inteligența primatelor (1917) (pp. 388, 393–394).",
+            "liste": [
+              {
+                "t": "Probe",
+                "el": [
+                  {
+                    "t": "Sfoara",
+                    "d": "o singură sfoară legată de banană: rezolvare imediată; mai multe sfori: ezitare"
+                  },
+                  {
+                    "t": "Bățul",
+                    "d": "lângă gratii, în fața fructului: folosit imediat; în spatele cuștii: mult mai greu"
+                  },
+                  {
+                    "t": "Două bețe de bambus",
+                    "d": "trebuiau îmbinate ca să ajungă la fruct"
+                  },
+                  {
+                    "t": "Cutiile",
+                    "d": "trebuiau puse una peste alta sub banana agățată (Sultan)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Restructurarea câmpului",
+            "marcaj": "schultz",
+            "d": "Köhler interpreta rezultatele prin situația ca întreg și relațiile dintre stimuli: rezolvarea unei probleme e o restructurare a câmpului perceptual. Studiile au sprijinit concepția molară a gestaltiștilor, opusă celei moleculare a behavioriștilor: învățarea reorganizează mediul psihologic (pp. 393, 398)."
+          },
+          {
+            "t": "Critica lui Thorndike",
+            "marcaj": "schultz",
+            "d": "Köhler critica artificialitatea experimentelor lui Thorndike: pisicile din cutia-problemă nu vedeau mecanismul, iar animalul din labirint doar culoarul, deci nu puteau produce decât răspunsuri de încercare și eroare (pp. 397–398)."
+          },
+          {
+            "t": "Replicări și contestări",
+            "marcaj": "schultz",
+            "d": "Ideea de insight a fost pusă la îndoială (pp. 397, 406).",
+            "liste": [
+              {
+                "t": "Obiecții",
+                "el": [
+                  {
+                    "t": "Pavlov (anii 1930)",
+                    "d": "a refăcut proba cu cutiile: luni de lucru, comportament „haotic”, apropiat de încercare și eroare"
+                  },
+                  {
+                    "t": "Replicările cu cele două bețe",
+                    "d": "rezolvarea depinde de învățare și de experiențele anterioare (Windholz și Lamal, 1985)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Gândirea productivă",
+            "marcaj": "schultz",
+            "d": "Cartea lui Wertheimer, publicată postum, aplică principiile gestaltiste gândirii umane, de la problemele de geometrie ale copiilor la Einstein: întregul problemei guvernează părțile, iar rezolvarea pornește de la întreg spre părți. Principiul înțeles se transferă la alte situații; exersarea mecanică duce la performanțe mecanice, nu la înțelegere (pp. 398–399).",
+            "liste": [
+              {
+                "t": "Pentru profesor",
+                "el": [
+                  "prezintă situația ca ansamblu inteligibil",
+                  "repetiția rămâne utilă pentru nume și date"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Izomorfismul și teoria câmpului",
+        "noduri": [
+          {
+            "t": "Izomorfismul",
+            "d": "Întreaga activitate perceptivă se supune principiului izomorfismului: perceperea lucrurilor nu înseamnă doar simpla lor reflectare, ci presupune funcționalități specifice, cu tendințe de organizare în forme a experienței.",
+            "liste": [
+              {
+                "t": "Schultz: izomorfismul cerebral",
+                "marcaj": "schultz",
+                "el": [
+                  {
+                    "t": "Corespondența",
+                    "d": "între experiența conștientă și procesele cerebrale (iso = identic, morphe = formă), ca între hartă și teren"
+                  },
+                  {
+                    "t": "Argumentul lui Wertheimer",
+                    "d": "mișcarea aparentă și cea reală se trăiesc la fel, deci procesele corticale trebuie să fie identice"
+                  },
+                  {
+                    "t": "Köhler (1920)",
+                    "d": "procesele corticale se comportă ca niște câmpuri de forță, nu ca un tablou de distribuție mecanic"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Câmpul psihologic",
+            "d": "Conceptul lui Kurt Lewin: un ansamblu de fapte de ordin biologic, social, psihic, fizic etc., care determină comportamentul cuiva la un moment dat."
+          },
+          {
+            "t": "Spațiul vital",
+            "marcaj": "schultz",
+            "d": "Pentru Schultz, câmpul psihologic al persoanei e spațiul vital: nevoile ei în interacțiune cu mediul psihologic, cu toate evenimentele trecute, prezente și viitoare care o privesc. Copilul are puține regiuni diferențiate, adultul educat un spațiu complex (p. 403).",
+            "liste": [
+              {
+                "t": "Reprezentarea topologică",
+                "el": [
+                  {
+                    "t": "Topologia",
+                    "d": "o formă de geometrie, aleasă pentru cazul individual, unde statistica nu ajuta"
+                  },
+                  {
+                    "t": "Vectorii",
+                    "d": "săgeți pentru direcția mișcării persoanei spre scop"
+                  },
+                  {
+                    "t": "Valențele",
+                    "d": "valoarea pozitivă (atrage) sau negativă (amenință) a obiectelor"
+                  },
+                  {
+                    "t": "Exemplul",
+                    "d": "copilul vrea la film (valență pozitivă), dar interdicția părinților e obstacolul"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Tensiunea și efectul Zeigarnik",
+            "marcaj": "schultz",
+            "d": "Lewin: orice tulburare a echilibrului dintre persoană și mediu produce tensiune, care duce la acțiune și apoi la destindere. Bluma Zeigarnik (1927) a arătat că sarcinile întrerupte sunt reamintite mai ușor decât cele încheiate: tensiunea persistă (pp. 404–405)."
+          },
+          {
+            "t": "Dinamica grupului",
+            "marcaj": "schultz",
+            "d": "Din anii 1930: grupul și mediul lui formează un câmp social. În experimentul stilurilor de conducere (Lewin, Lippitt și White, 1939), grupul autoritar a devenit agresiv, iar cel democratic era prietenos și îndeplinea mai multe sarcini; a urmat Centrul de Cercetări în Dinamica Grupurilor (MIT) (pp. 402, 405)."
+          },
+          {
+            "t": "Cercetarea-acțiune",
+            "marcaj": "schultz",
+            "d": "Lewin a studiat probleme sociale importante în vederea schimbării: locuințe integrate, șanse egale la muncă, prevenirea prejudecăților la copii. Grupurile de formare (T-groups) au deschis drumul grupurilor de discuții din anii 1960–1970 (pp. 405–406)."
+          }
+        ]
+      },
+      {
+        "titlu": "Răspândire, critici și moștenire",
+        "tabel": {
+          "cap": [
+            "Criteriu",
+            "Wundt și asociaționismul",
+            "Behaviorismul",
+            "Gestaltismul"
+          ],
+          "randuri": [
+            [
+              "Unitatea de analiză",
+              "elementele senzoriale",
+              "unitățile stimul–răspuns",
+              "întregul, forma"
+            ],
+            [
+              "Conștiința",
+              "obiect de studiu prin introspecție",
+              "scoasă din psihologie",
+              "acceptată, descrisă fenomenologic"
+            ],
+            [
+              "Învățarea",
+              "asocierea elementelor",
+              "condiționare, încercare și eroare",
+              "insight, restructurarea câmpului"
+            ],
+            [
+              "Abordarea",
+              "moleculară",
+              "moleculară",
+              "molară"
+            ]
+          ]
+        },
+        "noduri": [
+          {
+            "t": "Răspândirea în SUA",
+            "marcaj": "schultz",
+            "d": "La mijlocul anilor 1920, gestaltismul domina în Germania, cu Institutul de Psihologie din Berlin; după 1933, nazismul i-a forțat pe fondatori să emigreze. În SUA ideile ajunseseră prin Tolman (subiect la Koffka), Gordon Allport, articolele lui Harry Helson (1925–1926), dar acceptarea a fost lentă (pp. 400–401).",
+            "liste": [
+              {
+                "t": "Motivele acceptării lente",
+                "el": [
+                  "behaviorismul era la apogeu",
+                  "bariera limbii: lucrările erau în germană",
+                  "credința greșită că e doar o teorie a percepției",
+                  "fondatorii lucrau la universități mici, fără doctorat",
+                  "psihologia americană depășise deja poziția lui Wundt (cel mai important)"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Lupta cu behaviorismul",
+            "marcaj": "schultz",
+            "d": "În SUA, gestaltiștii și-au găsit o nouă țintă: behaviorismul, care, ca și Wundt, lucra cu abstracții artificiale (reducția la unități stimul–răspuns în locul elementelor mentale), adică o abordare moleculară în loc de una molară. Koffka: fără conștiință, psihologia devine aproape doar studii pe animale (p. 401)."
+          },
+          {
+            "t": "Gestaltismul sub nazism",
+            "marcaj": "schultz",
+            "d": "Discipolii rămași în Germania au continuat cercetările despre vedere și percepția în întuneric, într-un climat fără libertate academică; în război, psihologii germani s-au ocupat mai ales de evaluarea personalului militar (pp. 401–402)."
+          },
+          {
+            "t": "Criticile",
+            "marcaj": "schultz",
+            "d": "Obiecțiile aduse gestaltismului și răspunsurile lui (pp. 406–407).",
+            "liste": [
+              {
+                "t": "Obiecții",
+                "el": [
+                  {
+                    "t": "Fenomenul acceptat, nu explicat",
+                    "d": "organizarea perceptivă (phi) e luată ca dată, nu investigată"
+                  },
+                  {
+                    "t": "Concepte neclare",
+                    "d": "răspuns: în orice știință tânără, „incomplet” nu înseamnă „neclar”"
+                  },
+                  {
+                    "t": "Prea multă teorie",
+                    "d": "deși școala a făcut și multă experimentare"
+                  },
+                  {
+                    "t": "Fără control și cuantificare",
+                    "d": "răspuns: rezultatele calitative au prioritate; multe studii erau exploratorii"
+                  },
+                  {
+                    "t": "Insight contestat",
+                    "d": "replicările arată rolul învățării și al experienței"
+                  },
+                  {
+                    "t": "Ipoteze fiziologice vagi",
+                    "d": "recunoscute ca provizorii"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Contribuțiile",
+            "marcaj": "schultz",
+            "d": "Gestaltismul a influențat cercetările despre percepție, învățare, gândire, personalitate, psihologie socială și motivație, și-a păstrat identitatea distinctă și a ținut viu interesul pentru experiența conștientă în anii dominați de behaviorism, printr-o versiune modernă a fenomenologiei. Ecouri: psihologia umanistă și psihologia cognitivă (p. 407)."
+          },
+          {
+            "t": "Legături cu alte teme",
+            "d": "Gestaltismul se definește prin opoziție față de curente din temele vecine.",
+            "liste": [
+              {
+                "t": "Trimiteri",
+                "el": [
+                  {
+                    "t": "Tema 5 (Nașterea psihologiei ca știință: asociaționismul, fiziologia și psihofizica)",
+                    "d": "asociaționismul, adversarul declarat; chimia mentală a lui J.S. Mill"
+                  },
+                  {
+                    "t": "Tema 6 (Introspecționismul: Wundt, Titchener și școala de la Würzburg)",
+                    "d": "elementismul lui Wundt; Brentano și Stumpf; Wertheimer, doctor cu Külpe"
+                  },
+                  {
+                    "t": "Tema 10 (Behaviorismul)",
+                    "d": "Thorndike și încercarea și eroarea; Tolman, influențat de Koffka"
+                  },
+                  {
+                    "t": "Tema 14 (Psihologia conduitei și psihologia umanistă)",
+                    "d": "Maslow și autoactualizarea, inspirată de Wertheimer"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

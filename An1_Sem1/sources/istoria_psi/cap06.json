@@ -1,0 +1,1994 @@
+{
+  "schema": "quiz-capitol-v3",
+  "capitol": 6,
+  "titlu": "Introspecționismul: Wundt, Titchener și școala de la Würzburg",
+  "sursa": "Manualul, U6, pp. 47–52; Schultz, „O istorie a psihologiei moderne”, pp. 107–157",
+  "runde": [
+    {
+      "id": "1",
+      "eticheta": "Runda 1 · Bază",
+      "titlu": "Runda 1 — Concepte de bază",
+      "desc": "Teorie: autori, metode, concepte și deosebiri între școli, în întrebări directe.",
+      "intrebari": [
+        {
+          "q": "Ce au făcut, odată întorși acasă, psihologii români formați la Leipzig, precum Ștefănescu-Goangă și Rădulescu-Motru?",
+          "opts": [
+            "Au înființat catedre și laboratoare proprii de psihologie",
+            "Au tradus în română tratatele de fiziologie ale lui Wundt",
+            "Au întemeiat la Iași o filială a școlii de la Würzburg",
+            "Au editat prima revistă de psihologie a lui Titchener"
+          ],
+          "correct": 0,
+          "explain": "Studenții români ai lui Wundt (Florian Ștefănescu-Goangă, Eduard Gruber, Constantin Rădulescu-Motru) au dus modelul Leipzigului acasă: catedre și laboratoare proprii. Würzburg e școala lui Külpe, iar revista editată de Titchener e americană.",
+          "tag": "Școala de la Leipzig",
+          "tip": "istoric",
+          "noutate": "nou"
+        },
+        {
+          "q": "De ce a recurs Wundt la introspecție, deși vedea psihologia ca pe o știință de laborator după modelul fiziologiei?",
+          "opts": [
+            "Aparatele vremii nu puteau înregistra exact timpii de reacție ai subiecților",
+            "Fiziologia nu avea încă metode de măsurare a pragurilor senzoriale",
+            "Activitățile conștiinței nu pot fi descrise în termenii chimiei sau fizicii",
+            "Subiecții antrenați refuzau să dea judecăți despre intensitatea stimulilor"
+          ],
+          "correct": 2,
+          "explain": "Conștiința funcționează prin creier, dar trăirea unei culori sau a unui sunet n-are o explicație fizică; de aici introspecția. Timpii de reacție se măsurau chiar la Leipzig, iar psihofizica lui Weber și Fechner măsura deja pragurile (Tema 5 (Nașterea psihologiei ca știință: asociaționismul, fiziologia și psihofizica)).",
+          "tag": "Introspecția: a privi în interior",
+          "tip": "metoda",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce raport are funcționalismul lui William James cu structuralismul lui Titchener?",
+          "opts": [
+            "Respinge introspecția și o înlocuiește cu observarea comportamentului",
+            "Continuă structuralismul, adăugându-i doar aplicațiile practice",
+            "Rămâne pe linie introspecționistă, dar pe un fond antistructuralist",
+            "Pornește de la Würzburg, cu studiul gândirii fără imagini"
+          ],
+          "correct": 2,
+          "explain": "James folosește tot introspecția, ca Wundt, dar se opune analizei conștiinței în elemente. Renunțarea la introspecție va veni abia cu behaviorismul; gândirea fără imagini ține de școala lui Külpe.",
+          "tag": "James: funcționalismul",
+          "tip": "curent",
+          "noutate": "nou"
+        },
+        {
+          "q": "De ce timpul de reacție se putea studia asociind descrierile subiecților antrenați cu fenomenele observabile?",
+          "opts": [
+            "Depinde atât de starea internă a subiectului, cât și de stimul",
+            "Reflectă mai ales viteza influxului nervos în nervii periferici",
+            "Se reduce la intensitatea fizică a stimulului prezentat",
+            "Ține de reflexele învățate, care scapă conștiinței subiectului"
+          ],
+          "correct": 0,
+          "explain": "Timpul de reacție, temă prioritară la Wundt, are o latură externă (stimulul) și una internă (starea subiectului); de aceea descrierea introspectivă completează măsurătoarea. Varianta cu influxul nervos ține de fiziologia lui Helmholtz, din Tema 5 (Nașterea psihologiei ca știință: asociaționismul, fiziologia și psihofizica).",
+          "tag": "Timpul de reacție",
+          "tip": "metoda",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce le recomandă introspecționiștii cercetătorilor pentru cunoașterea psihicului altor persoane?",
+          "opts": [
+            "Gândirea cu voce tare, notată de experimentator pas cu pas",
+            "Retrospecția, adică relatarea trăirii după încheierea probei",
+            "Observarea conduitei, din care se deduc stările interioare",
+            "Empatia, căci dedublarea servește doar studiului propriei persoane"
+          ],
+          "correct": 3,
+          "explain": "Cercetătorul e concomitent subiect și obiect, iar această dedublare ajunge doar pentru propria persoană; pentru ceilalți se recomandă empatia. Gândirea cu voce tare și retrospecția sunt metodele școlii de la Würzburg.",
+          "tag": "Psihicul ca realitate interioară",
+          "tip": "metoda",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce rol i se atribuie lui Titchener în raport cu Wundt?",
+          "opts": [
+            "Criticul care a revizuit introspecția lui Wundt la Würzburg",
+            "Colegul care a deschis laboratorul de psihologie de la Harvard",
+            "Continuatorul care a întemeiat funcționalismul de la Chicago",
+            "Purtătorul de cuvânt al lui Wundt peste ocean, cu tradiția germană"
+          ],
+          "correct": 3,
+          "explain": "Titchener, un englez, a adus în America tradiția germană și a fost socotit purtătorul de cuvânt al lui Wundt. Revizuirea de la Würzburg e a lui Külpe, laboratorul de la Harvard al lui James, iar Chicago e școala lui Dewey și Angell.",
+          "tag": "Titchener: Wundt în America",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Cum concepe Titchener introspecția, ca metodă a structuralismului?",
+          "opts": [
+            "Ca tehnică elevată, cu observarea de sine controlată și consemnată",
+            "Ca privire liberă în interior, fără reguli stabilite dinainte",
+            "Ca relatare retrospectivă, după rezolvarea unei probleme date",
+            "Ca formă de empatie față de trăirile celorlalte persoane"
+          ],
+          "correct": 0,
+          "explain": "Pentru Titchener introspecția nu e o simplă „privire în interior”, ci o tehnică de analiză a evenimentelor interne, cu activitatea și condițiile observării controlate și consemnate. Relatarea retrospectivă ține de Würzburg, iar empatia e recomandată pentru studiul altora.",
+          "tag": "Introspecția la Titchener",
+          "tip": "metoda",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce obiect de studiu îi dă Titchener psihologiei?",
+          "opts": [
+            "Actele mentale, distincte de conținuturile lor senzoriale",
+            "Comportamentul observabil, înregistrat cu aparate",
+            "Conștiința, cea care stă la baza tuturor conduitelor",
+            "Funcțiile prin care organismul se adaptează mediului"
+          ],
+          "correct": 2,
+          "explain": "Ca la Wundt, obiectul psihologiei e conștiința, socotită baza conduitelor. Actele mentale sunt obiectul lui Brentano, funcțiile adaptative al lui James, iar comportamentul va fi obiectul behaviorismului.",
+          "tag": "Structuralismul",
+          "tip": "curent",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce greșeală a observatorilor numește Titchener „eroarea stimulului”?",
+          "opts": [
+            "Raportarea trăirii după experiment, nu în timpul desfășurării lui",
+            "Relatarea despre obiectul perceput în locul trăirii propriu-zise",
+            "Alterarea faptului psihic prin însuși actul observării sale",
+            "Confundarea timpului de reacție cu durata senzației trăite"
+          ],
+          "correct": 1,
+          "explain": "Când își descriu senzațiile sau ideile, oamenii vorbesc despre obiectul lor, nu despre trăire. Relatarea după experiment e retrospecția de la Würzburg; alterarea faptului observat e o obiecție a lui Lalande.",
+          "tag": "Eroarea stimulului",
+          "tip": "eroare",
+          "noutate": "nou"
+        },
+        {
+          "q": "Cine continuă funcționalismul lui William James în ceea ce s-a numit Școala de la Chicago?",
+          "opts": [
+            "Oswald Külpe și Karl Marbe",
+            "E.B. Titchener și M.F. Washburn",
+            "John Dewey și James R. Angell",
+            "Hermann Ebbinghaus și Carl Stumpf"
+          ],
+          "correct": 2,
+          "explain": "Dewey (1859–1952) și Angell (1867–1949) continuă funcționalismul la Chicago. Külpe și Marbe sunt la Würzburg, Titchener și Washburn la Cornell, iar Ebbinghaus și Stumpf lucrează în Germania, independent de Wundt.",
+          "tag": "James: funcționalismul",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Cum privește William James conștiința?",
+          "opts": [
+            "Ca o sumă de elemente simple, descoperite prin analiză introspectivă",
+            "Ca o parte restrânsă a vieții psihice, dominată de dorințele inconștiente",
+            "Ca un tot unitar, cu funcții adaptative și procese văzute ca „activități”",
+            "Ca un efect secundar al reflexelor, fără rol în supraviețuirea speciei"
+          ],
+          "correct": 2,
+          "explain": "Pentru James conștiința a ajutat specia să supraviețuiască și se studiază, ca la Wundt, prin introspecție, dar ca întreg. Suma de elemente e viziunea lui Titchener; inconștientul dominant va fi tema psihanalizei.",
+          "tag": "Conștiința adaptativă la James",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce procedeu folosește școala de la Würzburg pentru a urmări gândirea în timp ce se desfășoară?",
+          "opts": [
+            "Subiectul apreciază ritmurile unui metronom care variază",
+            "Subiectul reacționează cât mai repede la un semnal sonor",
+            "Subiectul descrie culorile și formele, evitând numele obiectelor",
+            "Subiectul rezolvă o problemă și se exprimă cu voce tare"
+          ],
+          "correct": 3,
+          "explain": "În studiul gândirii pure, subiectul își spune cu voce tare pașii, în timp ce rezolvă problema. Metronomul ține de teoria sentimentelor a lui Wundt, reacția rapidă de timpii de reacție, iar evitarea numelor obiectelor de eroarea stimulului la Titchener.",
+          "tag": "Gândirea cu voce tare",
+          "tip": "metoda",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce înființează Wilhelm Wundt la Leipzig, în 1879?",
+          "opts": [
+            "Prima catedră de psihologie aplicată",
+            "Laboratorul de psihologie experimentală",
+            "Societatea psihologilor experimentaliști",
+            "Revista oficială a noii psihologii"
+          ],
+          "correct": 1,
+          "explain": "Laboratorul din 1879 e socotit adevăratul început al psihologiei. Revista lui Wundt (Studii filosofice) apare în 1881, iar „Experimentaliștii” sunt grupul lui Titchener din SUA (1904).",
+          "tag": "Leipzig, 1879",
+          "tip": "istoric",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "Care dintre următoarele obiecții la adresa introspecției îi aparține lui Lalande?",
+          "opts": [
+            "Stările afective intense sunt mai puțin accesibile autoobservației",
+            "Observatorii din laboratoare diferite raportează rezultate diferite",
+            "Experiența conștientă nu se compune doar din senzații și imagini",
+            "Observatorul pierde trăirea pentru că o relatează prea repede"
+          ],
+          "correct": 0,
+          "explain": "Lalande are patru obiecții: alterarea faptului observat, inaccesibilitatea emoțiilor puternice, limitarea la fenomenele conștiente și deformarea prin idei preconcepute. Dezacordul dintre laboratoare e o critică ulterioară, iar compoziția experienței e tema gândirii fără imagini.",
+          "tag": "Obiecțiile lui Lalande",
+          "tip": "eroare",
+          "noutate": "nou"
+        },
+        {
+          "q": "De ce îl socotesc istoricii pe Wundt, nu pe Fechner, întemeietorul psihologiei?",
+          "opts": [
+            "Wundt și-a propus deliberat să edifice o știință nouă și a promovat-o",
+            "Wundt a măsurat cel dintâi relația dintre stimul și senzația trăită",
+            "Wundt a publicat cel dintâi o lucrare întreagă de psihologie experimentală",
+            "Wundt a creat singur ideile de bază ale noii științe a psihicului"
+          ],
+          "correct": 0,
+          "explain": "Întemeierea e un act deliberat: integrezi ce există, publici și promovezi. Fechner căuta relația minte–materie și a publicat Elemente de psihofizică (1860) înaintea lui Wundt; iar Wundt e întemeietorul, nu creatorul psihologiei (Schultz, pp. 109–110).",
+          "tag": "Întemeietor, nu creator",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 109
+        },
+        {
+          "q": "Ce capacitate a minții subliniază Wundt prin termenul „voluntarism”?",
+          "opts": [
+            "Reținerea senzațiilor fără a le modifica în vreun fel",
+            "Organizarea activă a conținuturilor în procese de nivel superior",
+            "Legarea pasivă a ideilor prin contiguitate și repetiție",
+            "Declanșarea mișcărilor voluntare prin impulsuri motorii"
+          ],
+          "correct": 1,
+          "explain": "Voluntarismul vine de la „volițiune”: voința organizează conținuturile minții. Legarea pasivă prin contiguitate e asociaționismul britanic (Hartley, James Mill), pe care Wundt îl respinge (Schultz, p. 115).",
+          "tag": "Voluntarismul",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 115
+        },
+        {
+          "q": "Ce afirmă legea rezultanților psihici, numită de Wundt și principiul sintezei creative?",
+          "opts": [
+            "Intensitatea senzației crește cu logaritmul intensității stimulului",
+            "Elementele psihice se leagă pasiv, prin repetarea asocierii lor",
+            "Fiecare nerv senzorial transmite o singură calitate a senzației",
+            "Un compus psihic are proprietăți care nu sunt suma celor ale elementelor"
+          ],
+          "correct": 3,
+          "explain": "Prin apercepție, mintea combină elementele creativ, iar întregul capătă proprietăți noi, ca în chimie. Legea logaritmică e a lui Fechner, energiile specifice ale nervilor ale lui Müller, ambele din Tema 5 (Nașterea psihologiei ca știință: asociaționismul, fiziologia și psihofizica) (Schultz, p. 119).",
+          "tag": "Apercepția și sinteza creativă",
+          "tip": "principiu",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 119
+        },
+        {
+          "q": "Ce obiect îi propune Franz Brentano psihologiei, spre deosebire de Wundt?",
+          "opts": [
+            "Elementele senzoriale simple, analizate prin percepție internă controlată",
+            "Actele mentale, ca actul de a vedea, nu conținutul a ceea ce e văzut",
+            "Comportamentul observabil, înregistrat cu aparate de laborator",
+            "Funcțiile prin care conștiința ajută organismul să se adapteze"
+          ],
+          "correct": 1,
+          "explain": "Psihologia actului a lui Brentano (Psihologia din perspectivă empirică, 1874) contestă studiul conținuturilor: culoarea e o calitate fizică, a o vedea e un act mental. Elementele sunt obiectul lui Wundt, funcțiile adaptative al lui James (Schultz, p. 130).",
+          "tag": "Brentano: psihologia actului",
+          "tip": "curent",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 130
+        },
+        {
+          "q": "De ce, la Titchener, stărilor afective le lipsește atributul clarității?",
+          "opts": [
+            "Nu au durată, apărând și dispărând într-o singură clipă",
+            "Atenția nu se poate focaliza asupra lor fără ca ele să dispară",
+            "Nu au intensitate, fiind trăiri neutre, fără forță proprie",
+            "Sunt produse direct de organele de simț, fără participarea minții"
+          ],
+          "correct": 1,
+          "explain": "Senzațiile și imaginile au calitate, intensitate, durată și claritate; afectele doar primele trei, căci, când îți concentrezi atenția pe tristețe sau încântare, ea se pierde. Afectele au durată și intensitate (Schultz, p. 151).",
+          "tag": "Elementele și atributele lor",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 151
+        },
+        {
+          "q": "De ce credea Wundt că învățarea și memoria nu pot fi studiate experimental?",
+          "opts": [
+            "Nu au un corelat fiziologic ce poate fi localizat în scoarța cerebrală",
+            "Se desfășoară prea repede pentru cronoscoapele de laborator",
+            "Sunt procese inconștiente, la care introspecția nu ajunge",
+            "Sunt condiționate de limbaj și de formația culturală a omului"
+          ],
+          "correct": 3,
+          "explain": "Wundt lasă laboratorului funcțiile simple (senzația, percepția), iar procesele superioare le trimite psihologiei culturale, cu metodele sociologiei și antropologiei. Concluzia a fost repede infirmată de Ebbinghaus (Schultz, pp. 113–114).",
+          "tag": "Psihologia culturală",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 113
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Care dintre următorii psihologi s-a format în laboratorul lui Wundt de la Leipzig?",
+          "opts": [
+            "Stanley Hall",
+            "William James",
+            "John Dewey",
+            "James R. Angell"
+          ],
+          "correct": 0,
+          "explain": "Din Școala de la Leipzig au ieșit Titchener, Cattell, Stanley Hall și Külpe. James își deschide propriul laborator la Harvard, Dewey și Angell sunt la Chicago (Angell studiase la Würzburg, la Külpe).",
+          "tag": "Școala de la Leipzig",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce lucrare a lui William James, începută în 1878, e terminată în 1890?",
+          "opts": [
+            "An Outline of Psychology",
+            "The Principles of Psychology",
+            "Bazele psihologiei fiziologice",
+            "Psihologia popoarelor"
+          ],
+          "correct": 1,
+          "explain": "The Principles of Psychology e lucrarea lui James. An Outline of Psychology (1896) e a lui Titchener; Bazele psihologiei fiziologice (1874) și Psihologia popoarelor (1900–1920) sunt ale lui Wundt.",
+          "tag": "James: funcționalismul",
+          "tip": "istoric",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce urmărea școala de la Würzburg prin revizuirea introspecționismului?",
+          "opts": [
+            "Adaptarea lui la cerințele experimentului obiectiv",
+            "Înlocuirea lui cu studiul comportamentului observabil",
+            "Folosirea lui în problemele practice ale educației",
+            "Întoarcerea lui la psihologia filosofică a sufletului"
+          ],
+          "correct": 0,
+          "explain": "Sub conducerea lui Oswald Külpe, Würzburg păstrează introspecția, dar o apropie de experimentul obiectiv. Studiul comportamentului e programul behaviorismului, iar aplicațiile practice, al funcționalismului.",
+          "tag": "Külpe și revizuirea introspecției",
+          "tip": "curent",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce lucrare a lui Wundt, în zece volume, apare între 1900 și 1920?",
+          "opts": [
+            "Bazele psihologiei fiziologice",
+            "Elemente de psihofizică",
+            "Psihologia popoarelor",
+            "Experimental Psychology"
+          ],
+          "correct": 2,
+          "explain": "Psihologia popoarelor e opera târzie a lui Wundt (Schultz o numește Psihologie culturală). Bazele psihologiei fiziologice e din 1874, Elemente de psihofizică e a lui Fechner (1860), Experimental Psychology a lui Titchener (1901–1905).",
+          "tag": "Lucrările lui Wundt",
+          "tip": "istoric",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce studiază psihologia funcțională, pe lângă funcțiile conștiinței?",
+          "opts": [
+            "Structura elementară a senzațiilor și imaginilor",
+            "Legile asocierii dintre reprezentările mentale",
+            "Stadiile dezvoltării mentale în miturile popoarelor",
+            "Relațiile psihofizice dintre organism și mediu"
+          ],
+          "correct": 3,
+          "explain": "Funcționalismul studiază funcțiile psihice care ajută organismul să se adapteze la mediu. Structura elementară e tema lui Titchener, legile asocierii a asociaționismului, iar miturile popoarelor a psihologiei culturale a lui Wundt.",
+          "tag": "Funcționalismul: adaptarea",
+          "tip": "curent",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce revistă a editat Titchener între 1894 și 1920?",
+          "opts": [
+            "Studii filosofice",
+            "Studii psihologice",
+            "American Journal of Psychology",
+            "Revista de psihologie și fiziologie"
+          ],
+          "correct": 2,
+          "explain": "Titchener a fost editor al American Journal of Psychology. Studii filosofice (1881), redenumită Studii psihologice (1906), e revista lui Wundt; revista de psihologie și fiziologie a organelor de simț a fost fondată de Ebbinghaus și König (1890).",
+          "tag": "Titchener: Wundt în America",
+          "tip": "istoric",
+          "noutate": "nou"
+        },
+        {
+          "q": "Cine e considerat părintele orientării numite structuralism?",
+          "opts": [
+            "Titchener",
+            "Wundt",
+            "Külpe",
+            "Ebbinghaus"
+          ],
+          "correct": 0,
+          "explain": "Structuralismul e orientarea lui Titchener. Deși se considera discipol loial al lui Wundt, sistemul lui Wundt (voluntarismul) era altul, iar eticheta se aplică doar lui Titchener (Schultz, p. 139).",
+          "tag": "Structuralismul",
+          "tip": "curent",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce fel de rapoarte introspective cerea Wundt, de regulă, subiecților săi?",
+          "opts": [
+            "Descrieri calitative amănunțite ale pașilor parcurși în procesul gândirii",
+            "Relatări retrospective, făcute după rezolvarea unei sarcini complexe",
+            "Asocieri libere la cuvintele rostite de experimentator în probă",
+            "Judecăți cantitative despre mărimea, intensitatea și durata stimulilor"
+          ],
+          "correct": 3,
+          "explain": "Introspecția lui Wundt (percepția internă) era mai ales cantitativă: din aproape 180 de studii publicate în revista lui între 1883 și 1903, doar două folosesc date calitative. Descrierile calitative și relatările retrospective țin de Külpe și Titchener (Schultz, p. 117).",
+          "tag": "Judecăți cantitative, nu descrieri",
+          "tip": "metoda",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 117
+        },
+        {
+          "q": "Ce idee a lui Wundt contrazicea „gândirea fără imagini” descoperită la Würzburg?",
+          "opts": [
+            "Că mintea organizează activ elementele experienței",
+            "Că experiența conștientă se compune din senzații și imagini",
+            "Că sentimentele se descriu pe trei dimensiuni",
+            "Că timpul de reacție depinde de starea internă"
+          ],
+          "correct": 1,
+          "explain": "Rapoartele de la Würzburg arătau că înțelesul gândirii poate apărea fără conținut senzorial sau imagistic. Organizarea activă și teoria tridimensională sunt tot idei ale lui Wundt, dar gândirea fără imagini nu le contrazice (Schultz, p. 134).",
+          "tag": "Gândirea fără imagini",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 134
+        },
+        {
+          "q": "Ce arată numirea subiecților lui Titchener „reactivi”, ca în chimie?",
+          "opts": [
+            "Îi vedea ca pe parteneri care interpretează liber stimulii primiți",
+            "Îi vedea ca pe niște instrumente de înregistrare, imparțiale și mecanice",
+            "Îi alegea după viteza cu care reacționau la semnalele sonore",
+            "Îi trata ca pe pacienți, cu reacții afective de mare intensitate"
+          ],
+          "correct": 1,
+          "explain": "Reactivul chimic e un agent pasiv care detectează alte substanțe; folosirea termenului arată spiritul mecanicist al lui Titchener și imaginea omului-mașină, care va dăinui în psihologia experimentală (Schultz, p. 149).",
+          "tag": "Introspecția la Titchener",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 149
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "eticheta": "Runda 2 · Aplicații",
+      "titlu": "Runda 2 — Scenarii și raționament",
+      "desc": "Situații din laborator și din viața de zi cu zi: recunoști metoda, școala, eroarea sau critica.",
+      "intrebari": [
+        {
+          "q": "Un observator antrenat ascultă o înregistrare și raportează: „Am auzit o vioară care cântă o melodie tristă.” Ce i-ar reproșa Titchener?",
+          "opts": [
+            "A relatat trăirea după ce aceasta se încheiase",
+            "A amestecat senzația cu un sentiment de neplăcere",
+            "A descris trăirea fără controlul condițiilor",
+            "A numit sursa și piesa, nu calitățile trăirii auditive"
+          ],
+          "correct": 3,
+          "explain": "Vioara și melodia sunt obiectul, nu trăirea: e eroarea stimulului. Relatarea ulterioară ar fi retrospecție, iar Titchener nu exclude afectele din experiență; condițiile controlate nu sunt problema din relatare.",
+          "tag": "Eroarea stimulului",
+          "tip": "eroare",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un fiziolog susține că trăirea culorii roșii va fi explicată în întregime prin reacțiile chimice din retină și creier. Ce i-ar răspunde Wundt?",
+          "opts": [
+            "Culoarea e o calitate fizică, iar actul de a o vedea e un act mental",
+            "Senzația crește cu logaritmul intensității luminii din retină",
+            "Trăirea culorii e un eveniment psihic, fără explicație fizică simplă",
+            "Fiecare nerv optic transmite o calitate proprie a senzației"
+          ],
+          "correct": 2,
+          "explain": "Pentru Wundt procesele mentale sunt activități ale creierului, dar nu sunt materiale: perceperea unei culori e un eveniment psihologic. Distincția calitate fizică–act mental e a lui Brentano; legea logaritmică (Fechner) și energiile specifice (Müller) sunt din Tema 5 (Nașterea psihologiei ca știință: asociaționismul, fiziologia și psihofizica).",
+          "tag": "Procesele mentale nemateriale",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un student îi propune lui Titchener o cercetare despre cum ar putea fi ajutați elevii să învețe mai repede. Cum ar primi Titchener propunerea?",
+          "opts": [
+            "Ar accepta-o, cu condiția să măsoare timpii de reacție ai elevilor",
+            "Ar respinge-o: psihologia caută structura conștiinței, fără scopuri practice",
+            "Ar accepta-o, ca pe un studiu al funcțiilor care ajută adaptarea",
+            "Ar amâna-o până la descoperirea tuturor elementelor conștiinței"
+          ],
+          "correct": 1,
+          "explain": "La Titchener, cunoașterea conștiinței e scopul unic al psihologiei, fără ambiții practice, în opoziție cu funcționalismul lui James și Dewey. Studiul funcțiilor adaptative ar fi răspunsul funcționaliștilor.",
+          "tag": "Structuralismul",
+          "tip": "curent",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un psiholog explică frica prin faptul că pregătește organismul să fugă din fața pericolului și a ajutat specia să supraviețuiască. Cu ce orientare se potrivește explicația?",
+          "opts": [
+            "Funcționalismul lui William James",
+            "Structuralismul lui E.B. Titchener",
+            "Psihologia actului a lui Brentano",
+            "Școala lui Külpe de la Würzburg"
+          ],
+          "correct": 0,
+          "explain": "Explicația întreabă la ce folosește trăirea, adică funcția ei adaptativă: e logica lui James. Structuralismul ar descompune frica în elemente, Brentano ar studia actul de a o trăi, iar Würzburgul studia gândirea.",
+          "tag": "Conștiința adaptativă la James",
+          "tip": "curent",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un subiect rezolvă în minte un exercițiu de calcul și, abia după ce a găsit rezultatul, descrie pașii pe care i-a parcurs. Ce procedeu folosește cercetătorul?",
+          "opts": [
+            "Gândirea cu voce tare, propusă la Würzburg",
+            "Percepția internă, practicată la Leipzig",
+            "Empatia, recomandată pentru studiul altora",
+            "Retrospecția, propusă de școala de la Würzburg"
+          ],
+          "correct": 3,
+          "explain": "Relatarea vine după probă, deci e retrospecție. Gândirea cu voce tare ar cere relatarea în timpul calculului; percepția internă a lui Wundt cerea raportarea aproape imediată, iar Wundt respingea relatările post factum.",
+          "tag": "Retrospecția",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O studentă își observă atent plictiseala dintr-o sală de așteptare și constată că, de îndată ce începe s-o analizeze, plictiseala se transformă în curiozitate. Ce obiecție la adresa introspecției ilustrează?",
+          "opts": [
+            "Stările afective intense scapă autoobservației",
+            "Ideile preconcepute deformează interpretarea propriilor trăiri",
+            "Faptul observat se alterează prin observația însăși",
+            "Introspecția prinde doar fenomenele conștiente"
+          ],
+          "correct": 2,
+          "explain": "Trăirea se schimbă chiar prin observarea ei: e prima obiecție a lui Lalande. Plictiseala nu e o emoție puternică, nu e vorba de idei preconcepute despre sine și nici de ceva inconștient.",
+          "tag": "Obiecțiile lui Lalande",
+          "tip": "eroare",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un pacient nu reușește, oricât s-ar autoobserva, să afle de ce evită lifturile; motivul îi devine clar abia în terapie. Ce limită a introspecției, semnalată de Lalande, apare aici?",
+          "opts": [
+            "Alterează faptul psihic prin însuși actul observării lui",
+            "Surprinde doar fenomenele conștiente, o parte a vieții psihice",
+            "Funcționează mai slab la stările afective de mare intensitate",
+            "Se lasă deformată de ideile preconcepute despre propria persoană"
+          ],
+          "correct": 1,
+          "explain": "Motivul evitării nu e accesibil autoobservației: introspecția se limitează la ce e conștient. Celelalte trei sunt tot obiecții ale lui Lalande, dar privesc alterarea, emoțiile puternice și prejudecățile despre sine.",
+          "tag": "Obiecțiile lui Lalande",
+          "tip": "eroare",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Doi psihologi studiază aceeași trăire de teamă: primul o descompune în senzații și stări afective elementare, al doilea se întreabă cum îl ajută ea pe om să se adapteze. Cui seamănă fiecare?",
+          "opts": [
+            "Primul lui William James, al doilea lui Titchener",
+            "Primul lui Oswald Külpe, al doilea lui Wundt",
+            "Primul lui Brentano, al doilea lui Külpe",
+            "Primul lui Titchener, al doilea lui William James"
+          ],
+          "correct": 3,
+          "explain": "Analiza în elemente e programul structuralismului; întrebarea despre adaptare e a funcționalismului. Varianta inversată confundă cele două programe; Külpe studia gândirea, iar Brentano actele mentale.",
+          "tag": "Structuralismul",
+          "tip": "curent",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un cercetător actual măsoară cu aparate fine percepția culorilor, dar le cere subiecților și să spună dacă două nuanțe li se par identice. Ce arată practica lui despre locul introspecției azi?",
+          "opts": [
+            "Introspecția a devenit principala metodă a psihologiei percepției",
+            "Eroarea stimulului a fost eliminată prin folosirea aparatelor",
+            "Elementul introspectiv rămâne, încadrat de metode mai obiective",
+            "Introspecția a luat locul metodelor obiective din laboratoarele actuale"
+          ],
+          "correct": 2,
+          "explain": "Astăzi elementul introspectiv e încadrat de metode mai obiective, dar multe experimente nu se pot lipsi de el. Raportul subiectului nu a înlocuit aparatele și nici nu e singura metodă.",
+          "tag": "Limitele introspecției azi",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "La Leipzig, subiecții antrenați primesc un semnal sonor, apasă pe o clapă, iar experimentatorul le notează timpul; apoi ei descriu ce au trăit în acel moment. Ce îmbină această practică?",
+          "opts": [
+            "Gândirea cu voce tare cu relatarea retrospectivă a sarcinii",
+            "Măsurătorile de laborator, după modelul fiziologiei, cu introspecția",
+            "Observarea conduitei cu empatia față de trăirile subiectului",
+            "Analiza elementelor conștiinței cu studiul funcțiilor adaptative ale trăirii"
+          ],
+          "correct": 1,
+          "explain": "Wundt vedea psihologia ca știință de laborator, cu măsurători, dar studia conștiința prin introspecție, asociind descrierile cu fenomenele observabile, ca la timpul de reacție. Gândirea cu voce tare și retrospecția sunt de la Würzburg.",
+          "tag": "Introspecția: a privi în interior",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un cercetător îi cere unui subiect să interpreteze un proverb greu, spunând cu voce tare fiecare pas al raționamentului, chiar în timp ce gândește. De ce școală ține procedeul?",
+          "opts": [
+            "Școala de la Leipzig, condusă de Wundt",
+            "Școala de la Würzburg, condusă de Külpe",
+            "Laboratorul lui Titchener de la Cornell",
+            "Școala de la Chicago, cu Dewey și Angell"
+          ],
+          "correct": 1,
+          "explain": "Gândirea cu voce tare, în timpul operației mentale, e procedeul Würzburgului pentru gândirea pură. Wundt nu studia experimental gândirea, Titchener analiza elemente, iar Chicago e funcționalism.",
+          "tag": "Gândirea cu voce tare",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un psiholog afirmă că poate afla ce gândește cineva doar urmărindu-i gesturile și faptele. Ce i-ar obiecta un introspecționist?",
+          "opts": [
+            "Psihicul e o realitate interioară, ruptă de manifestările exterioare",
+            "Gesturile arată doar actele mentale, nu și conținuturile lor",
+            "Gândirea apare fără imagini, deci gesturile n-o pot reda",
+            "Faptele arată funcțiile adaptative, nu structura trăirii"
+          ],
+          "correct": 0,
+          "explain": "Pentru introspecționiști psihicul e format din fenomene subiective, rupte de manifestările exterioare, iar gândirea se studiază doar prin introspecție. Actele mentale (Brentano), gândirea fără imagini (Würzburg) și funcțiile (James) nu răspund obiecției.",
+          "tag": "Psihicul ca realitate interioară",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un cercetător introspecționist își studiază propria gândire: rezolvă o problemă și, în același timp, își descrie trăirea nemijlocită. Ce rol își asumă?",
+          "opts": [
+            "Este concomitent subiect și obiect al studiului",
+            "Este experimentator, care notează reacțiile altuia",
+            "Este observator al obiectului, nu al trăirii lui",
+            "Este reactiv pasiv al unui laborator mecanizat"
+          ],
+          "correct": 0,
+          "explain": "Introspecționismul cere ca cercetătorul să fie simultan subiect și obiect: gândește și își descrie trăirea. Această dedublare ajunge pentru studiul propriei persoane, nu și al altora.",
+          "tag": "Psihicul ca realitate interioară",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Doi psihologi se contrazic: unul vede conștiința ca pe o sumă de elemente, celălalt ca pe un tot cu funcții adaptative. Totuși, pentru a o studia, folosesc aceeași metodă. Care?",
+          "opts": [
+            "Retrospecția",
+            "Observarea conduitei",
+            "Introspecția",
+            "Metoda clinică"
+          ],
+          "correct": 2,
+          "explain": "Și structuralismul, și funcționalismul lui James rămân pe linie introspecționistă: James cere, ca Wundt, introspecție. Retrospecția e o variantă a Würzburgului, iar observarea conduitei va fi metoda behaviorismului.",
+          "tag": "Conștiința adaptativă la James",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un subiect bea ceai și spune: „Ceaiul e prea fierbinte.” Corectat, reformulează: „o căldură intensă, ușor înțepătoare, pe vârful limbii.” Cum ar clasifica Wundt cele două relatări?",
+          "opts": [
+            "Prima, experiență mijlocită; a doua, experiență nemijlocită",
+            "Prima, experiență nemijlocită; a doua, experiență mijlocită",
+            "Prima, apercepție a obiectului; a doua, sinteză creativă",
+            "Prima, sentiment elementar; a doua, senzație compusă"
+          ],
+          "correct": 0,
+          "explain": "Experiența mijlocită ne spune ceva despre obiect (ceaiul); cea nemijlocită descrie trăirea însăși, ca la durerea de dinți descrisă ca disconfort. Varianta inversată schimbă sensul celor doi termeni (Schultz, pp. 115–116).",
+          "tag": "Experiența mijlocită și nemijlocită",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 115
+        },
+        {
+          "q": "Ascultând un metronom care se accelerează, un observator relatează o agitație crescândă; când bătăile se răresc, se simte tot mai calm, aproape deprimat. Pe ce dimensiune a sentimentelor variază trăirea, după Wundt?",
+          "opts": [
+            "Plăcere/neplăcere",
+            "Tensiune/relaxare",
+            "Claritate/neclaritate",
+            "Excitație/inhibare"
+          ],
+          "correct": 3,
+          "explain": "Viteza bătăilor schimbă nivelul de agitare: dimensiunea excitație/inhibare. Tensiunea/relaxarea privea anticiparea fiecărei bătăi, iar claritatea e un atribut din sistemul lui Titchener, nu o dimensiune a sentimentelor (Schultz, pp. 118–119).",
+          "tag": "Teoria tridimensională a sentimentelor",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 119
+        },
+        {
+          "q": "Un cercetător vrea să studieze cum se formează asocieri noi și le dă subiecților să memoreze o poezie cunoscută. De ce l-ar fi criticat Ebbinghaus?",
+          "opts": [
+            "Poezia e prea scurtă pentru a obține o curbă a uitării pe mai multe zile",
+            "Cuvintele au deja sensuri și asocieri pe care experimentatorul nu le controlează",
+            "Ritmul poeziei trezește sentimente de plăcere care perturbă memorarea",
+            "Memorarea unei poezii e un proces superior, care nu se poate studia experimental"
+          ],
+          "correct": 1,
+          "explain": "Ebbinghaus a creat silabele fără sens tocmai ca material omogen, fără asocieri anterioare. Ideea că procesele superioare nu se pot studia experimental e a lui Wundt, pe care Ebbinghaus a infirmat-o (Schultz, p. 126).",
+          "tag": "Silabele fără sens",
+          "tip": "metoda",
+          "noutate": "nuanta",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 126
+        },
+        {
+          "q": "Subiecților li se spune: „La fiecare cuvânt, numiți categoria din care face parte.” La „măr” răspund repede „fruct”, fără să fi conștientizat vreo intenție în acel moment. Cum explică rezultatul cercetările de la Würzburg?",
+          "opts": [
+            "Imaginea mărului, păstrată în minte, alege singură cuvântul potrivit",
+            "Mintea sintetizează creativ senzațiile cuvântului într-un întreg nou",
+            "Instrucțiunea înțeleasă creează o dispoziție care dirijează răspunsul",
+            "Repetarea perechii a format o asociere mecanică între cele două cuvinte"
+          ],
+          "correct": 2,
+          "explain": "Henry Watt a arătat că decizia se ia când instrucțiunile sunt înțelese: apare o tendință determinantă, inconștientă, care controlează apoi răspunsul. Explicația prin imagini e contrazisă chiar de aceste studii (Schultz, p. 135).",
+          "tag": "Tendința determinantă",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 135
+        },
+        {
+          "q": "Într-o cameră, termometrul arată 30 °C. Un fizician notează valoarea; doi studenți spun că le e cald, unul mai tare decât celălalt. Ce ține de psihologie, după Titchener?",
+          "opts": [
+            "Temperatura citită pe termometru, ca experiență independentă",
+            "Diferența dintre relatări, ca eroare a stimulului la studenți",
+            "Acordul dintre fizician și studenți, ca experiență mijlocită",
+            "Căldura simțită de studenți, ca experiență dependentă de persoană"
+          ],
+          "correct": 3,
+          "explain": "Aceeași experiență e obiect al fizicii când e luată independent de persoană și al psihologiei când depinde de cine o trăiește. Diferența dintre studenți nu e o eroare: e chiar datul psihologic (Schultz, p. 145).",
+          "tag": "Experiența dependentă de persoană",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 145
+        },
+        {
+          "q": "Un cercetător memorează o strofă de 80 de silabe dintr-un poem în circa 9 repetări, iar o listă de 80 de silabe fără legătură între ele, în circa 80. Ce concluzie trage?",
+          "opts": [
+            "Materialul fără sens e de aproximativ nouă ori mai greu de reținut",
+            "Materialul cu sens e de aproximativ nouă ori mai greu de reținut",
+            "Materialul fără sens se uită mai încet după ce a fost învățat",
+            "Diferența ține de lungimea listei de silabe, nu de sensul materialului"
+          ],
+          "correct": 0,
+          "explain": "Raportul 80/9 ≈ 9 arată efectul sensului, cu lungimea ținută constantă (80 de silabe în ambele cazuri), ca în comparația lui Ebbinghaus cu Don Juan de Byron. Viteza uitării nu a fost măsurată aici (Schultz, p. 127).",
+          "tag": "Rezultatele lui Ebbinghaus",
+          "tip": "calcul",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 127
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Un observator al lui Titchener privește o felie de lămâie și spune: „E o lămâie acră, proaspăt tăiată.” Cum ar trebui să-și refacă relatarea?",
+          "opts": [
+            "Să adauge și emoția pe care i-o trezește gustul acrișor",
+            "Să-și amintească unde a mai văzut lămâi asemănătoare",
+            "Să precizeze soiul lămâii, ca descrierea să fie exactă",
+            "Să descrie doar galbenul, strălucirea și forma pe care le vede"
+          ],
+          "correct": 3,
+          "explain": "„Lămâie acră” interpretează obiectul din cunoștințe anterioare: e eroarea stimulului. Observatorul trebuie să relateze trăirea însăși (culoare, luminozitate, formă), nu ce știe despre obiect; soiul sau amintirile ar adăuga și mai multă interpretare.",
+          "tag": "Eroarea stimulului",
+          "tip": "eroare",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un student convins că e o fire calmă își descrie, după o ceartă, trăirea ca „o simplă neînțelegere”, deși colegii l-au văzut furios. Ce obiecție a lui Lalande ilustrează situația?",
+          "opts": [
+            "Ideile preconcepute deformează interpretarea propriilor trăiri",
+            "Faptul psihic se alterează prin însuși actul observării",
+            "Introspecția surprinde doar partea conștientă din viața psihică a omului",
+            "Observatorii instruiți ajung la rezultate diferite între ei"
+          ],
+          "correct": 0,
+          "explain": "Imaginea despre sine („sunt calm”) îi deformează relatarea mai mult decât îi deformează pe observatorii din afară. Studentul nu și-a observat furia în timp ce o trăia, deci nu e vorba de alterare prin observare.",
+          "tag": "Obiecțiile lui Lalande",
+          "tip": "eroare",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un cercetător de la 1905 nu le mai măsoară subiecților senzațiile, ci le dă probe de calcul, situații problematice de rezolvat și texte abstracte de interpretat. Ce concepție despre gândire reflectă alegerea?",
+          "opts": [
+            "Gândirea e o sumă de senzații și imagini",
+            "Gândirea e un proces de rezolvare de probleme",
+            "Gândirea e o funcție de adaptare la mediu",
+            "Gândirea e un act mental, distinct de conținut"
+          ],
+          "correct": 1,
+          "explain": "Principala noutate a școlii lui Külpe e gândirea ca rezolvare de probleme, de unde probele de calcul și interpretare. Suma de senzații și imagini e viziunea lui Wundt și Titchener; actul mental e al lui Brentano.",
+          "tag": "Gândirea ca rezolvare de probleme",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un psiholog american de la 1900 critică laboratoarele care descompun conștiința în elemente și propune să studieze cum o ajută memoria pe o elevă să se adapteze la școală. Ce orientare reprezintă?",
+          "opts": [
+            "Structuralismul, dezvoltat la Cornell",
+            "Funcționalismul, continuat la Chicago",
+            "Introspecția sistematică de la Würzburg",
+            "Psihologia culturală a lui Wundt"
+          ],
+          "correct": 1,
+          "explain": "Opoziția față de analiza în elemente și interesul pentru adaptare la mediu sunt semnele funcționalismului lui James, continuat de Dewey și Angell la Chicago. Structuralismul e chiar ținta criticii.",
+          "tag": "Funcționalismul: adaptarea",
+          "tip": "curent",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un psiholog de la 1890 știe că autoobservarea poate înșela, dar nu renunță la ea: o combină cu experimente de laborator. Ce poziție reia?",
+          "opts": [
+            "Pe a lui Titchener, care vedea în introspecție metoda unică",
+            "Pe a lui Wundt, care a acceptat experimentul alături de introspecție",
+            "Pe a lui Külpe, care a trecut la relatări după experiment",
+            "Pe a lui James, care a lăsat introspecția pentru adaptare"
+          ],
+          "correct": 1,
+          "explain": "Wundt a recunoscut limitele introspecției și a acceptat experimentul de laborator alături de ea. Retrospecția e a lui Külpe, iar James n-a renunțat la introspecție.",
+          "tag": "Limitele introspecției azi",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Doi subiecți primesc exact același semnal luminos. Unul e atent la semnal, celălalt la mișcarea pe care trebuie s-o facă, iar timpii lor de reacție diferă. Ce arată rezultatul, pentru laboratorul lui Wundt?",
+          "opts": [
+            "Timpul de reacție depinde doar de intensitatea fizică a semnalului",
+            "Timpul de reacție măsoară viteza nervului, nu starea conștiinței",
+            "Timpul de reacție depinde și de starea internă, nu doar de stimul",
+            "Timpul de reacție nu poate fi legat de descrierile subiecților"
+          ],
+          "correct": 2,
+          "explain": "Stimulul e identic, iar diferența vine din starea internă (direcția atenției); de aceea Wundt îmbina măsurarea cu descrierile introspective. Celelalte variante ignoră latura internă a reacției.",
+          "tag": "Timpul de reacție",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un cercetător introspecționist vrea să afle cum trăiește un pacient durerea. Poate folosi aceeași dedublare prin care își studiază propria gândire?",
+          "opts": [
+            "Da: dedublarea se aplică oricui, dacă observatorul e bine antrenat",
+            "Nu: durerea e un act mental, care se studiază prin memorie și imaginație",
+            "Da: durerea e o senzație, iar senzațiile pot fi descrise și de experimentator",
+            "Nu: dedublarea servește propriei persoane, pentru alții e recomandată empatia"
+          ],
+          "correct": 3,
+          "explain": "Cercetătorul introspecționist e subiect și obiect doar în studiul de sine; pentru psihicul altora se recomandă empatia. Memoria și imaginația sunt căile lui Brentano pentru studiul actelor mentale.",
+          "tag": "Psihicul ca realitate interioară",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Subiecții compară două greutăți ridicate pe rând și spun corect care e mai grea, dar nu pot descrie cum au decis și nu găsesc în minte imaginea primei greutăți. Ce idee contestă rezultatul?",
+          "opts": [
+            "Că decizia folosește imaginea păstrată a primului stimul",
+            "Că pragul diferențial dintre două greutăți e un raport constant",
+            "Că senzațiile musculare sunt mai fine decât cele tactile",
+            "Că timpul de reacție depinde de atenția acordată stimulului"
+          ],
+          "correct": 0,
+          "explain": "E studiul lui Karl Marbe de la Würzburg: senzațiile și imaginile apar, dar nu joacă vreun rol în judecată. Raportul constant și senzațiile musculare țin de Weber, din Tema 5 (Nașterea psihologiei ca știință: asociaționismul, fiziologia și psihofizica) (Schultz, p. 135).",
+          "tag": "Gândirea fără imagini",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 135
+        },
+        {
+          "q": "Un subiect de la Würzburg afirmă că a înțeles sensul unei propoziții fără să trăiască nici imagini, nici senzații. Cum ar interpreta Titchener relatarea?",
+          "opts": [
+            "Ca pe o dovadă a gândirii fără imagini, pe care a introdus-o în sistemul său",
+            "Ca pe un act mental, care nu se vede prin introspecție, ca la Brentano",
+            "Ca pe o confuzie a stimulului: au existat totuși senzații sau imagini slabe",
+            "Ca pe o tendință determinantă, creată de instrucțiunea primită de subiect"
+          ],
+          "correct": 2,
+          "explain": "Titchener nu și-a schimbat opiniile: calitățile slab definite din gândire ar fi tot senzații sau imagini, iar subiecții lui Külpe ar fi dat atenție obiectului-stimul, nu proceselor conștiente (Schultz, p. 151).",
+          "tag": "Gândirea fără imagini",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 151
+        },
+        {
+          "q": "Un psiholog vrea să studieze actul de a judeca, nu conținutul judecat. Cum laboratorul cu percepție internă nu-l ajută, își amintește cum a judecat ieri o situație și își imaginează o alta. Ce program urmează?",
+          "opts": [
+            "Psihologia actului a lui Franz Brentano",
+            "Introspecția experimentală sistematică a lui Külpe",
+            "Fenomenologia lui Carl Stumpf, aplicată la sunete",
+            "Percepția internă a lui Wundt, de la Leipzig"
+          ],
+          "correct": 0,
+          "explain": "Brentano studia actele mentale pe două căi: memoria (amintirea proceselor dintr-o stare mentală) și imaginația. Külpe cerea relatări imediat după o sarcină de laborator, nu amintiri ale unor judecăți din viața obișnuită (Schultz, p. 130).",
+          "tag": "Brentano: psihologia actului",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 130
+        }
+      ]
+    }
+  ],
+  "harta": {
+    "centru": "Introspecționismul: Wundt, Titchener și școala de la Würzburg",
+    "ramuri": [
+      {
+        "titlu": "Wundt și Școala de la Leipzig",
+        "noduri": [
+          {
+            "t": "Leipzig, 1879",
+            "d": "Adevăratul început al psihologiei e înființarea laboratorului de psihologie experimentală la Leipzig, în 1879, de către Wilhelm Wundt: fiziolog, psiholog și filosof, conducătorul Școlii de la Leipzig.",
+            "liste": [
+              {
+                "t": "Datele lui Wundt",
+                "el": [
+                  {
+                    "t": "U6",
+                    "d": "1823–1920"
+                  },
+                  {
+                    "t": "Schultz",
+                    "d": "1832–1920 (p. 110); diferența nu se testează",
+                    "marcaj": "schultz"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Școala de la Leipzig",
+            "d": "Aici s-au format psihologi de renume, iar studenții români, odată întorși acasă, au înființat propriile catedre și laboratoare de psihologie.",
+            "liste": [
+              {
+                "t": "Formați la Leipzig",
+                "el": [
+                  "E.B. Titchener",
+                  "J.McK. Cattell",
+                  "Stanley Hall",
+                  "Oswald Külpe"
+                ]
+              },
+              {
+                "t": "Psihologi români",
+                "el": [
+                  "Florian Ștefănescu-Goangă",
+                  "Eduard Gruber",
+                  "Constantin Rădulescu-Motru"
+                ]
+              },
+              {
+                "t": "Răspândirea modelului",
+                "marcaj": "schultz",
+                "el": [
+                  {
+                    "t": "Laboratoare noi",
+                    "d": "discipolii lui Wundt deschid laboratoare în SUA, Italia, Rusia și Japonia (Schultz, p. 112)"
+                  },
+                  {
+                    "t": "Replici ale laboratorului",
+                    "d": "Moscova (1912) și Tokyo (1920)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Lucrările lui Wundt",
+            "d": "Lucrările principale numite în U6 sunt tratatul de psihologie fiziologică și opera târzie despre psihologia popoarelor.",
+            "liste": [
+              {
+                "t": "În U6",
+                "el": [
+                  {
+                    "t": "Bazele psihologiei fiziologice",
+                    "d": "1874"
+                  },
+                  {
+                    "t": "Psihologia popoarelor",
+                    "d": "10 volume, 1900–1920"
+                  }
+                ]
+              },
+              {
+                "t": "Din Schultz",
+                "marcaj": "schultz",
+                "el": [
+                  {
+                    "t": "Contribuții la teoria percepției senzoriale",
+                    "d": "1858–1862: apare expresia „psihologie experimentală”; cu Fechner (1860), „nașterea literară” a noii științe (p. 111)"
+                  },
+                  {
+                    "t": "Prelegeri despre mințile oamenilor și animalelor",
+                    "d": "1863: timpii de reacție, psihofizica"
+                  },
+                  {
+                    "t": "Principii de psihologie fiziologică",
+                    "d": "1873–1874, șase ediții până în 1911; „fiziologic” însemna atunci „experimental” (p. 111)"
+                  },
+                  {
+                    "t": "Psihologie culturală",
+                    "d": "așa traduce Schultz titlul operei din 1900–1920 (p. 113)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Întemeietor, nu creator",
+            "marcaj": "schultz",
+            "d": "Wundt e întemeietorul psihologiei ca disciplină academică (primul laborator, prima revistă), nu creatorul ei: a integrat, publicat și promovat deliberat ideea experimentului sistematic (Schultz, pp. 109–110).",
+            "liste": [
+              {
+                "t": "De ce nu Fechner",
+                "el": [
+                  {
+                    "t": "Fechner",
+                    "d": "Elemente de psihofizică (1860) e anterioară, dar el căuta relația minte–materie, nu o știință nouă"
+                  },
+                  {
+                    "t": "Wundt",
+                    "d": "„o încercare de a marca un nou domeniu al științei” (prefața Principiilor)"
+                  },
+                  {
+                    "t": "Zeitgeist",
+                    "d": "Wundt a fost „promotorul talentat al inevitabilului”"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Formarea lui Wundt",
+            "marcaj": "schultz",
+            "d": "Medic de formație, Wundt trece de la fiziologie la psihologie și ține primul curs formal de psihologie fiziologică din lume (Heidelberg, 1867) (Schultz, pp. 110–111).",
+            "liste": [
+              {
+                "t": "Etape",
+                "el": [
+                  {
+                    "t": "1. Medicina",
+                    "d": "la Tübingen și Heidelberg; licență în fiziologie"
+                  },
+                  {
+                    "t": "2. Berlin",
+                    "d": "un semestru cu Johannes Müller"
+                  },
+                  {
+                    "t": "3. Heidelberg",
+                    "d": "1857–1864, conferențiar și asistent de laborator al lui Helmholtz"
+                  },
+                  {
+                    "t": "4. Leipzig",
+                    "d": "din 1875, profesor de filosofie, timp de 45 de ani"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Revista lui Wundt",
+            "marcaj": "schultz",
+            "d": "În 1881 apare Studii filosofice, revista laboratorului; în 1906 e redenumită Studii psihologice. Cu un manual, un laborator și o revistă, psihologia se putea afirma (Schultz, p. 112)."
+          }
+        ]
+      },
+      {
+        "titlu": "Conștiința și introspecția la Wundt",
+        "noduri": [
+          {
+            "t": "Introspecția: a privi în interior",
+            "d": "Wundt vedea psihologia ca știință de laborator, după modelul fiziologiei, cu măsurători; pentru conștiință a recurs însă la introspecție (lat. introspectare, „a privi în interior”)."
+          },
+          {
+            "t": "Procesele mentale nemateriale",
+            "d": "Conștiința funcționează prin creier, dar activitățile ei nu se descriu în termenii chimiei sau fizicii: perceperea unei culori, a unui sunet, înțelegerea unei judecăți sunt evenimente psihologice, subiective. Procesele mentale sunt activități ale creierului, dar nu sunt materiale."
+          },
+          {
+            "t": "Timpul de reacție",
+            "d": "Una dintre temele prioritare ale lui Wundt. Descrierile subiecților antrenați se asociau cu fenomenele observabile, căci timpul de reacție depinde și de starea internă, și de stimul; experimentele se repetau, iar observațiile se notau și se sintetizau."
+          },
+          {
+            "t": "Psihicul ca realitate interioară",
+            "d": "Introspecționiștii văd psihicul ca realitate interioară, din fenomene subiective, rupte de manifestările exterioare; gândirea se studiază doar prin introspecție. Punând conștiința în centru, curentul se mai numește psihologia conștiinței.",
+            "liste": [
+              {
+                "t": "Cercetătorul introspecționist",
+                "el": [
+                  {
+                    "t": "Subiect și obiect",
+                    "d": "gândește și își descrie trăirea nemijlocită"
+                  },
+                  {
+                    "t": "Dedublarea",
+                    "d": "ajunge pentru studiul propriei persoane, nu și al altora"
+                  },
+                  {
+                    "t": "Empatia",
+                    "d": "recomandată pentru studiul altor persoane"
+                  }
+                ]
+              },
+              {
+                "t": "Termenul „empatie”",
+                "marcaj": "schultz",
+                "el": [
+                  {
+                    "t": "Titchener",
+                    "d": "a tradus în engleză un termen german pentru „simpatie”, dându-i alt sens (Schultz, p. 142)"
+                  },
+                  {
+                    "t": "Lecția istoriografică",
+                    "d": "traducerea poate schimba sensul unui concept"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Percepția internă și regulile ei",
+            "marcaj": "schultz",
+            "d": "Wundt numea introspecția percepție internă: observația se îndreaptă spre experiențele conștiente ale observatorului, cum percepția externă se îndreaptă spre o stea. Noutatea lui e controlul experimental al introspecției (Schultz, pp. 116–117).",
+            "liste": [
+              {
+                "t": "Regulile lui Wundt",
+                "el": [
+                  "observatorul poate stabili momentul procesului",
+                  "observatorul e pregătit, cu atenția trează",
+                  "observația poate fi repetată",
+                  "condițiile pot fi variate controlat"
+                ]
+              },
+              {
+                "t": "Observatorii",
+                "el": [
+                  {
+                    "t": "Formarea",
+                    "d": "10 000 de observații introspective înainte de a da date valide"
+                  },
+                  {
+                    "t": "Raportul",
+                    "d": "aproape automat, cu interval minim între observație și relatare"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Judecăți cantitative, nu descrieri",
+            "marcaj": "schultz",
+            "d": "Wundt cerea judecăți despre mărimea, intensitatea și durata stimulilor și folosea măsurători obiective (mai ales timpi de reacție); din aproape 180 de studii din revista lui (1883–1903), doar două folosesc date calitative (Danziger; Schultz, p. 117)."
+          }
+        ]
+      },
+      {
+        "titlu": "Sistemul lui Wundt: elemente și sinteză",
+        "marcaj": "schultz",
+        "noduri": [
+          {
+            "t": "Cele trei obiective",
+            "d": "Odată definite obiectul (experiența conștientă) și metoda, Wundt fixează sarcinile psihologiei, după modelul științelor naturii (istoricii vorbesc chiar de un „tabel periodic” al minții) (Schultz, pp. 116, 118).",
+            "liste": [
+              {
+                "t": "Obiectivele",
+                "el": [
+                  "descompunerea proceselor conștiente în elemente",
+                  "modul în care elementele se sintetizează și se organizează",
+                  "legile care guvernează această organizare"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Voluntarismul",
+            "d": "Numele sistemului lui Wundt, de la „volițiune”: voința organizează activ conținuturile minții în procese de nivel superior. Elementele rămân fundamentale, dar accentul cade pe sinteza lor, nu pe atomi mentali statici legați mecanic (Schultz, p. 115)."
+          },
+          {
+            "t": "Experiența mijlocită și nemijlocită",
+            "d": "Experiența mijlocită informează despre altceva decât trăirea („acest trandafir e roșu”); cea nemijlocită e trăirea însăși (experiența a ceva roșu; disconfortul, nu „mă dor dinții”). Psihologia studiază experiența nemijlocită (Schultz, pp. 115–116)."
+          },
+          {
+            "t": "Senzații și sentimente",
+            "d": "Cele două forme elementare ale experienței, aspecte simultane ale experienței nemijlocite (Schultz, p. 118).",
+            "liste": [
+              {
+                "t": "Cele două forme",
+                "el": [
+                  {
+                    "t": "Senzațiile",
+                    "d": "provocate de stimularea organelor de simț; clasificate după intensitate, durată și modalitate; imaginile nu diferă fundamental de ele"
+                  },
+                  {
+                    "t": "Sentimentele",
+                    "d": "complementele subiective ale senzațiilor, fără organ de simț propriu"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Teoria tridimensională a sentimentelor",
+            "d": "Ascultând bătăile unui metronom, Wundt și-a observat trăirile și a descris orice sentiment prin poziția pe trei dimensiuni independente; emoțiile ar fi combinații de sentimente elementare. Teoria a stimulat multe cercetări, dar n-a rezistat (Schultz, pp. 118–119).",
+            "liste": [
+              {
+                "t": "Dimensiunile",
+                "el": [
+                  {
+                    "t": "Plăcere/neplăcere",
+                    "d": "unele ritmuri sunt mai agreabile"
+                  },
+                  {
+                    "t": "Tensiune/relaxare",
+                    "d": "tensiunea anticipării fiecărei bătăi"
+                  },
+                  {
+                    "t": "Excitație/inhibare",
+                    "d": "agitație la ritm rapid, calm la ritm lent"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Apercepția și sinteza creativă",
+            "d": "Apercepția e procesul activ prin care mintea organizează elementele într-un întreg (copacul văzut ca întreg). Sinteza creativă (legea rezultanților psihici): orice compus psihic are proprietăți care nu sunt suma celor ale elementelor, ca în chimie (Schultz, p. 119).",
+            "liste": [
+              {
+                "t": "Legături",
+                "el": [
+                  {
+                    "t": "Contra asociaționismului",
+                    "d": "asocierea nu e pasivă și mecanică"
+                  },
+                  {
+                    "t": "Spre Gestalt",
+                    "d": "„întregul e diferit de suma părților” va fi ideea psihologiei formei"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Destinul și moștenirea lui Wundt",
+        "marcaj": "schultz",
+        "noduri": [
+          {
+            "t": "Psihologia culturală",
+            "d": "Lucrarea în zece volume (1900–1920) studiază stadiile dezvoltării mentale în limbaj, artă, mituri, cutume, lege și morală. Wundt credea că procesele superioare, condiționate de limbaj și cultură, nu se pot studia experimental; concluzia a fost repede respinsă (Schultz, pp. 113–114).",
+            "liste": [
+              {
+                "t": "Efecte",
+                "el": [
+                  {
+                    "t": "Divizarea psihologiei",
+                    "d": "în jumătatea experimentală și cea socială"
+                  },
+                  {
+                    "t": "Ecou redus în SUA",
+                    "d": "sub 4% din citările lui Wundt, față de peste 61% pentru Principii; apăruse după maturizarea psihologiei americane"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Destinul în Germania",
+            "d": "Până în 1941, psihologia a rămas în universitățile germane mai ales o subspecialitate a filosofiei: unii au pledat contra separării, iar statul nu-i vedea valoarea practică (Schultz, p. 121).",
+            "liste": [
+              {
+                "t": "Repere",
+                "el": [
+                  {
+                    "t": "1912",
+                    "d": "la cererea de fonduri, primarul Berlinului vrea întâi rezultate utile"
+                  },
+                  {
+                    "t": "1910",
+                    "d": "doar patru oameni de știință înscriși oficial ca psihologi"
+                  },
+                  {
+                    "t": "1925",
+                    "d": "25 de psihologi; 14 din 23 de universități cu catedre separate"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Criticile și declinul",
+            "d": "Introspecția era vulnerabilă: dacă observatori diferiți ajung la rezultate diferite, cine are dreptate? Wundt spera în observatori mai bine pregătiți (Schultz, p. 122).",
+            "liste": [
+              {
+                "t": "Cauzele declinului",
+                "el": [
+                  {
+                    "t": "Școli rivale",
+                    "d": "psihologia formei (Germania), psihanaliza (Austria), funcționalismul și behaviorismul (SUA)"
+                  },
+                  {
+                    "t": "Războiul",
+                    "d": "pozițiile publice ale lui Wundt despre Primul Război Mondial au îndepărtat mulți psihologi americani"
+                  },
+                  {
+                    "t": "Criza economică",
+                    "d": "universitățile germane ruinate după 1918"
+                  },
+                  {
+                    "t": "1943",
+                    "d": "laboratorul de la Leipzig e distrus într-un bombardament"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Moștenirea lui Wundt",
+            "d": "Restrângând psihologia la experiența conștientă, Wundt a rupt-o de discuțiile despre suflet. A dat noii științe laborator, revistă, teorie și discipoli; în 1991, istoricii americani îl socoteau încă cel mai important psiholog (Schultz, p. 123).",
+            "liste": [
+              {
+                "t": "Rolul istoric",
+                "el": [
+                  {
+                    "t": "Apogeu, nu origine",
+                    "d": "punctul culminant al unei tendințe din universitățile germane"
+                  },
+                  {
+                    "t": "Ținta revoltelor",
+                    "d": "mare parte din psihologia ulterioară s-a construit contra lui"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Ebbinghaus, Brentano și Stumpf",
+        "marcaj": "schultz",
+        "noduri": [
+          {
+            "t": "Ebbinghaus: memoria în laborator",
+            "d": "Primul care a cercetat experimental învățarea și memoria (procese superioare), lucrând singur și fiind propriul subiect; a infirmat astfel teza lui Wundt (Schultz, pp. 124–125).",
+            "liste": [
+              {
+                "t": "Influențe",
+                "el": [
+                  {
+                    "t": "Fechner",
+                    "d": "Elemente de psihofizică: măsurarea indirectă, preluată ca număr de repetiții"
+                  },
+                  {
+                    "t": "Asociaționiștii",
+                    "d": "frecvența asocierilor; Ebbinghaus studiază însă formarea lor, nu asocierile gata formate"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Silabele fără sens",
+            "d": "Material omogen, nefamiliar, fără asocieri anterioare, spre deosebire de cuvinte și poezii; tipic consoană–vocală–consoană, dintr-un fond de 2 300 de silabe (Schultz, p. 126).",
+            "liste": [
+              {
+                "t": "Reinterpretarea (Gundlach, 1986)",
+                "el": [
+                  {
+                    "t": "Lungimea",
+                    "d": "unele silabe aveau 4–6 litere"
+                  },
+                  {
+                    "t": "„Serie silabică fără sens”",
+                    "d": "lipsită de sens era lista, nu neapărat fiecare silabă"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Rezultatele lui Ebbinghaus",
+            "d": "Despre memorie (1885) raportează efectul sensului, al lungimii materialului, al supraînvățării, al revederii și al timpului (Schultz, pp. 127–128).",
+            "liste": [
+              {
+                "t": "Rezultate",
+                "el": [
+                  {
+                    "t": "Sensul",
+                    "d": "strofa din Don Juan (80 de silabe): ~9 repetări; lista de 80 de silabe: ~80; de ~9 ori mai greu"
+                  },
+                  {
+                    "t": "Lungimea",
+                    "d": "listele mai lungi cer mai multe repetări"
+                  },
+                  {
+                    "t": "Curba uitării",
+                    "d": "uitare rapidă în primele ore, apoi mai lentă"
+                  }
+                ]
+              },
+              {
+                "t": "Alte contribuții",
+                "el": [
+                  {
+                    "t": "1890",
+                    "d": "revistă de psihologie și fiziologie a organelor de simț, cu Arthur König"
+                  },
+                  {
+                    "t": "Testul de completare a propozițiilor",
+                    "d": "primul test reușit al proceselor superioare"
+                  },
+                  {
+                    "t": "Fără sistem și școală",
+                    "d": "dar influent prin obiectivitate și cuantificare"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Brentano: psihologia actului",
+            "d": "În Psihologia din perspectivă empirică (1874), Brentano propune ca obiect actele mentale (actul de a vedea roșul), nu conținuturile; metoda e observația, nu experimentul. Precursor al psihologiei formei și al celei umaniste (Schultz, pp. 129–130).",
+            "liste": [
+              {
+                "t": "Studiul actelor",
+                "el": [
+                  {
+                    "t": "Memoria",
+                    "d": "amintirea proceselor dintr-o stare mentală"
+                  },
+                  {
+                    "t": "Imaginația",
+                    "d": "imaginarea stărilor mentale"
+                  }
+                ]
+              },
+              {
+                "t": "Studenți la Viena",
+                "el": [
+                  "Christian von Ehrenfels",
+                  "Sigmund Freud"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Stumpf: fenomenologia",
+            "d": "Profesor la Berlin (1894), principalul rival al lui Wundt, autor al Tonpsychologie (1883, 1890). Fenomenologia lui examinează experiența așa cum se produce, fără s-o reducă la elemente, care ar face-o artificială (Schultz, pp. 131–132).",
+            "liste": [
+              {
+                "t": "Contribuții",
+                "el": [
+                  {
+                    "t": "Disputa cu Wundt",
+                    "d": "despre sunete: observatorii antrenați ai lui Wundt sau muzicienii lui Stumpf?"
+                  },
+                  {
+                    "t": "Psihologia formei",
+                    "d": "a format doi dintre viitorii ei fondatori; Husserl, studentul lui, o prevestește"
+                  },
+                  {
+                    "t": "Alte inițiative",
+                    "d": "arhivă de muzică tradițională, Asociația Berlineză pentru Psihologia Copilului"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Școala de la Würzburg",
+        "noduri": [
+          {
+            "t": "Külpe și revizuirea introspecției",
+            "d": "Sub conducerea lui Oswald Külpe (1862–1915), școala de la Würzburg încearcă o revizuire a introspecționismului, adaptându-l la cerințele experimentului obiectiv.",
+            "liste": [
+              {
+                "t": "Drumul lui Külpe",
+                "marcaj": "schultz",
+                "el": [
+                  {
+                    "t": "Leipzig",
+                    "d": "din 1881, student, apoi asistent al lui Wundt"
+                  },
+                  {
+                    "t": "Elemente de psihologie (1893)",
+                    "d": "psihologia: știința faptelor experienței, dependente de cel care le trăiește"
+                  },
+                  {
+                    "t": "Würzburg",
+                    "d": "profesor din 1894, laborator din 1896; acolo studiază și J.R. Angell"
+                  },
+                  {
+                    "t": "Ruptura",
+                    "d": "după Ebbinghaus, crede că și gândirea se poate studia experimental"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Gândirea cu voce tare",
+            "d": "În studiul gândirii pure, subiectul rezolvă o problemă și se exprimă cu voce tare, aducând informații despre modul de gândire și pașii parcurși."
+          },
+          {
+            "t": "Retrospecția",
+            "d": "A doua metodă a școlii: rezultatele introspecției se relatează după experiment, nu în timpul lui."
+          },
+          {
+            "t": "Gândirea ca rezolvare de probleme",
+            "d": "Principala noutate a școlii lui Külpe: gândirea concepută ca proces de rezolvare de probleme.",
+            "liste": [
+              {
+                "t": "Probele",
+                "el": [
+                  "calcul",
+                  "găsirea de soluții în situații problematice",
+                  "interpretarea de texte abstracte"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Introspecția experimentală sistematică",
+            "marcaj": "schultz",
+            "d": "Metoda lui Külpe: o sarcină complexă, apoi relatarea retrospectivă a proceselor cognitive, împărțită pe intervale de timp și dirijată prin întrebări; experimentatorul e activ, iar datele sunt calitative. Wundt interzicea relatările post factum (Schultz, pp. 133–134)."
+          },
+          {
+            "t": "Gândirea fără imagini",
+            "marcaj": "schultz",
+            "d": "Sensul gândirii poate apărea fără conținut senzorial sau imagistic, ceea ce contrazice ideea lui Wundt că experiența se compune din senzații și imagini (Schultz, pp. 134–135).",
+            "liste": [
+              {
+                "t": "Studii și ecouri",
+                "el": [
+                  {
+                    "t": "Karl Marbe",
+                    "d": "la compararea greutăților, senzațiile și imaginile nu joacă rol în judecată"
+                  },
+                  {
+                    "t": "Descoperire simultană",
+                    "d": "propusă independent de Woodworth (SUA) și Binet (Franța)"
+                  },
+                  {
+                    "t": "Titchener",
+                    "d": "o respinge: ar fi tot senzații sau imagini slabe"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Tendința determinantă",
+            "marcaj": "schultz",
+            "d": "Henry Watt: în asocierea de cuvinte, decizia se ia când instrucțiunile sunt înțelese; o dispoziție inconștientă dirijează apoi răspunsul. Ideea că inconștientul influențează comportamentul va fi preluată de Freud (Schultz, p. 135)."
+          }
+        ]
+      },
+      {
+        "titlu": "Titchener și structuralismul",
+        "noduri": [
+          {
+            "t": "Titchener: Wundt în America",
+            "d": "Edward Bradford Titchener (1867–1927), un englez care a adus în America tradiția germană, socotit purtătorul de cuvânt al lui Wundt peste ocean. A fost editor al American Journal of Psychology (1894–1920).",
+            "liste": [
+              {
+                "t": "Opere",
+                "el": [
+                  {
+                    "t": "An Outline of Psychology",
+                    "d": "1896"
+                  },
+                  {
+                    "t": "Experimental Psychology. A Manual of Laboratory Practice",
+                    "d": "1901–1905, patru volume"
+                  }
+                ]
+              },
+              {
+                "t": "Formarea",
+                "marcaj": "schultz",
+                "el": [
+                  {
+                    "t": "Oxford",
+                    "d": "filosofie și studii clasice; asistent de fiziologie"
+                  },
+                  {
+                    "t": "Leipzig",
+                    "d": "doctorat cu Wundt, 1892"
+                  },
+                  {
+                    "t": "Cornell",
+                    "d": "din 1892, la 25 de ani, până la sfârșitul vieții"
+                  },
+                  {
+                    "t": "Traduceri",
+                    "d": "a tradus în engleză cărțile lui Wundt"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Structuralismul",
+            "d": "Titchener e părintele structuralismului. Obiectul psihologiei e conștiința, baza tuturor conduitelor; cunoașterea ei prin introspecție e scopul unic al psihologiei, fără ambiții practice (contra funcționalismului lui James și Dewey).",
+            "liste": [
+              {
+                "t": "Față de Wundt",
+                "marcaj": "schultz",
+                "el": [
+                  {
+                    "t": "Eticheta",
+                    "d": "„structuralism” se aplică doar lui Titchener; sistemele erau foarte diferite (p. 139)"
+                  },
+                  {
+                    "t": "Fără apercepție",
+                    "d": "elementele se leagă mecanic, prin asociere"
+                  },
+                  {
+                    "t": "Părțile, nu întregul",
+                    "d": "caută „atomii minții”, ca asociaționiștii britanici (p. 148)"
+                  },
+                  {
+                    "t": "Domenii excluse",
+                    "d": "psihologia copilului și cea animală (p. 148)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Școala de la Cornell",
+            "marcaj": "schultz",
+            "d": "În 35 de ani, Titchener a îndrumat 56 de doctorate, peste o treime obținute de femei, alegând el temele; așa și-a construit sistemul (Schultz, pp. 141, 143–144).",
+            "liste": [
+              {
+                "t": "Repere",
+                "el": [
+                  {
+                    "t": "Margaret Floy Washburn",
+                    "d": "prima femeie doctor în psihologie, primul doctorand al lui Titchener; The Animal Mind (1908)"
+                  },
+                  {
+                    "t": "„Experimentaliștii lui Titchener” (1904)",
+                    "d": "întâlniri de cercetare, fără femei; din 1929, Societatea Psihologilor Experimentali, cu femei"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Experiența dependentă de persoană",
+            "marcaj": "schultz",
+            "d": "Aceeași experiență e obiect al fizicii luată independent de persoană (30 °C pe termometru) și al psihologiei când depinde de cine o trăiește (căldura simțită) (Schultz, pp. 145–147).",
+            "liste": [
+              {
+                "t": "Exemplele lui Titchener",
+                "el": [
+                  {
+                    "t": "Spațiul",
+                    "d": "două linii egale fizic nu par egale"
+                  },
+                  {
+                    "t": "Timpul",
+                    "d": "ora din sala de așteptare față de ora de la teatru"
+                  },
+                  {
+                    "t": "Masa",
+                    "d": "din două cutii de 50 g, cea mai îngustă pare mai grea"
+                  }
+                ]
+              },
+              {
+                "t": "Conștiință și minte",
+                "el": [
+                  {
+                    "t": "Conștiința",
+                    "d": "suma experiențelor dintr-un moment"
+                  },
+                  {
+                    "t": "Mintea",
+                    "d": "suma experiențelor acumulate în viață"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Eroarea stimulului",
+            "d": "Conținutul psihicului e, și la Titchener, pur, neinundat de material exterior. Când își descriu trăirile, oamenii relatează despre obiectul percepției, reprezentării sau gândirii, nu despre trăire, ci despre stimulul ei.",
+            "liste": [
+              {
+                "t": "Exemple din Schultz",
+                "marcaj": "schultz",
+                "el": [
+                  {
+                    "t": "Mărul",
+                    "d": "observatorul ar trebui să spună „roșu, lucios, rotund”, nu „măr” (p. 147)"
+                  },
+                  {
+                    "t": "„Văd o masă”",
+                    "d": "un cuvânt cu sens: interpretează obiectul, deci e experiență mijlocită (p. 153)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Introspecția la Titchener",
+            "d": "Nu un proces de „privire în interior”, ci o tehnică elevată de analiză a evenimentelor interne: activitatea și condițiile observării de sine sunt bine controlate și consemnate.",
+            "liste": [
+              {
+                "t": "Din Schultz",
+                "marcaj": "schultz",
+                "el": [
+                  {
+                    "t": "Numele",
+                    "d": "a preluat de la Külpe „introspecție experimentală sistematică”; rapoarte calitative, detaliate"
+                  },
+                  {
+                    "t": "Contra lui Wundt",
+                    "d": "respinge măsurătorile cantitative ca nefolositoare pentru elemente"
+                  },
+                  {
+                    "t": "„Reactivii”",
+                    "d": "subiecții văzuți ca instrumente mecanice de înregistrare (p. 149)"
+                  },
+                  {
+                    "t": "Experimentul",
+                    "d": "o observație repetabilă, izolată și supusă variației"
+                  },
+                  {
+                    "t": "Influențe",
+                    "d": "James Mill, spiritul mecanicist"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Elementele și atributele lor",
+            "marcaj": "schultz",
+            "d": "Trei probleme: reducerea proceselor conștiente la elemente, legile asocierii lor și legătura cu procesele fiziologice. Trei stări elementare: senzațiile (percepție), imaginile (idei), stările afective (emoții) (Schultz, pp. 150–151).",
+            "liste": [
+              {
+                "t": "Atributele",
+                "el": [
+                  {
+                    "t": "Calitatea și intensitatea",
+                    "d": "preluate de la Wundt"
+                  },
+                  {
+                    "t": "Durata și claritatea",
+                    "d": "adăugate de Titchener; afectele nu au claritate"
+                  },
+                  {
+                    "t": "Întinderea",
+                    "d": "la senzațiile vizuale și tactile"
+                  }
+                ]
+              },
+              {
+                "t": "Rezultate",
+                "el": [
+                  {
+                    "t": "Inventarul senzațiilor",
+                    "d": "aproape 44 500 (32 820 vizuale, 11 600 auditive)"
+                  },
+                  {
+                    "t": "Afectele",
+                    "d": "o singură dimensiune, plăcere/neplăcere: respinge teoria tridimensională a lui Wundt"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Ultimii ani: dimensiuni",
+            "marcaj": "schultz",
+            "d": "Pe la 1918 renunță la elementele mentale în favoarea dimensiunilor (calitate, intensitate, durată, claritate, întindere); în anii 1920 își numește abordarea psihologie existențială și adoptă un punct de vedere fenomenologic. Moartea (1927) încheie epoca structuralismului (Schultz, pp. 151–152)."
+          }
+        ]
+      },
+      {
+        "titlu": "Funcționalismul și criticile introspecției",
+        "noduri": [
+          {
+            "t": "James: funcționalismul",
+            "d": "Tot pe linie introspecționistă vine funcționalismul lui William James (1842–1910), continuat de John Dewey și James R. Angell în Școala de la Chicago, dar pe un fond antistructuralist.",
+            "liste": [
+              {
+                "t": "Repere",
+                "el": [
+                  {
+                    "t": "Laboratorul de la Harvard",
+                    "d": "1880, cam în același timp cu Wundt"
+                  },
+                  {
+                    "t": "The Principles of Psychology",
+                    "d": "începută în 1878, terminată în 1890"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Conștiința adaptativă la James",
+            "d": "Conștiința îndeplinește funcții adaptative care au ajutat specia să supraviețuiască. Se studiază, ca la Wundt, prin introspecție, dar e privită ca un tot unitar, iar procesele ei sunt „activități”. Detaliile din Schultz despre James stau la Tema 8."
+          },
+          {
+            "t": "Funcționalismul: adaptarea",
+            "d": "Psihologia funcțională studiază funcțiile psihice care ajută organismul să se adapteze la mediu: studiul funcțiilor conștiinței și al relațiilor psihofizice dintre organism și mediu."
+          },
+          {
+            "t": "Comte: ochiul care se vede",
+            "d": "Introspecția a dus întâi la contestarea psihologiei ca știință. Comte o compara cu ochiul care încearcă să se vadă pe sine sau cu omul care vrea să se vadă de la fereastră trecând pe stradă (vezi și Tema 5)."
+          },
+          {
+            "t": "Obiecțiile lui Lalande",
+            "d": "A. Lalande formulează patru obiecții la adresa introspecției.",
+            "liste": [
+              {
+                "t": "Obiecțiile",
+                "el": [
+                  {
+                    "t": "a) Alterarea",
+                    "d": "faptul observat se alterează prin observația însăși"
+                  },
+                  {
+                    "t": "b) Emoțiile puternice",
+                    "d": "stările afective intense sunt mai puțin accesibile autoobservației"
+                  },
+                  {
+                    "t": "c) Doar conștientul",
+                    "d": "introspecția prinde doar fenomenele conștiente, o parte a vieții psihice"
+                  },
+                  {
+                    "t": "d) Ideile preconcepute",
+                    "d": "deformează propriile fenomene mai mult decât observația asupra altora"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Alte critici ale introspecției",
+            "marcaj": "schultz",
+            "d": "Criticile lovesc mai ales introspecția calitativă a lui Titchener și Külpe, nu percepția internă cantitativă a lui Wundt (Schultz, pp. 152–155).",
+            "liste": [
+              {
+                "t": "Critici",
+                "el": [
+                  {
+                    "t": "Kant",
+                    "d": "orice introspecție modifică experiența studiată"
+                  },
+                  {
+                    "t": "Comte",
+                    "d": "mintea ar trebui să se dividă în observator și observat"
+                  },
+                  {
+                    "t": "Maudsley",
+                    "d": "relatările stărilor interioare nu sunt de încredere"
+                  },
+                  {
+                    "t": "Limbajul introspectiv",
+                    "d": "fără „cuvinte cu sens” n-a fost realizat; laboratoarele nu cădeau de acord"
+                  },
+                  {
+                    "t": "Retrospecția",
+                    "d": "uitarea rapidă (Ebbinghaus); răspuns: intervale scurte, „imaginea mentală primară”"
+                  },
+                  {
+                    "t": "Inconștientul",
+                    "d": "după Freud, introspecția vede doar vârful aisbergului"
+                  },
+                  {
+                    "t": "Artificialitatea",
+                    "d": "întregul se pierde prin analiză: argumentul psihologiei formei"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Limitele introspecției azi",
+            "d": "Wundt a recunoscut limitele introspecției, acceptând experimentul de laborator alături de ea. Astăzi elementul introspectiv e încadrat de metode mai obiective, dar multe experimente nu se pot lipsi de el.",
+            "liste": [
+              {
+                "t": "Raportul verbal azi",
+                "marcaj": "schultz",
+                "el": [
+                  {
+                    "t": "Psihofizica",
+                    "d": "care ton e mai tare"
+                  },
+                  {
+                    "t": "Clinica și testele",
+                    "d": "rapoartele pacienților, testele de personalitate, scalele de atitudine"
+                  },
+                  {
+                    "t": "Psihologia cognitivă",
+                    "d": "a redat legitimitate introspecției (p. 156)"
+                  },
+                  {
+                    "t": "Rolul structuralismului",
+                    "d": "ortodoxia împotriva căreia s-au format școlile noi"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "tabel": {
+          "cap": [
+            "Autor / școală",
+            "Obiectul",
+            "Metoda",
+            "Datele"
+          ],
+          "randuri": [
+            [
+              "Wundt (Leipzig)",
+              "experiența conștientă nemijlocită; sinteza elementelor",
+              "introspecție (percepție internă) + măsurători de laborator",
+              "mai ales cantitative: timpi de reacție, judecăți despre stimuli"
+            ],
+            [
+              "Titchener (Cornell)",
+              "conștiința și structura ei: elementele",
+              "introspecție controlată; evitarea erorii stimulului",
+              "calitative, detaliate, despre elemente"
+            ],
+            [
+              "Külpe (Würzburg)",
+              "gândirea ca rezolvare de probleme",
+              "gândire cu voce tare; retrospecție",
+              "calitative, cu întrebările experimentatorului"
+            ],
+            [
+              "James (Harvard; Chicago)",
+              "conștiința ca tot, cu funcții adaptative",
+              "introspecție",
+              "funcțiile și relațiile organism–mediu"
+            ],
+            [
+              "Brentano (Schultz)",
+              "actele mentale",
+              "observație empirică: memorie, imaginație",
+              "observații ale actelor"
+            ],
+            [
+              "Stumpf (Schultz)",
+              "fenomenele, experiența cum se produce",
+              "fenomenologie, fără reducere la elemente",
+              "descrieri ale experienței"
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

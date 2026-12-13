@@ -313,7 +313,7 @@
             "James R. Angell"
           ],
           "correct": 0,
-          "explain": "Din Școala de la Leipzig au ieșit Titchener, Cattell, Stanley Hall și Külpe. James își deschide propriul laborator la Harvard, Dewey și Angell sunt la Chicago (Angell studiase la Würzburg, la Külpe).",
+          "explain": "Din Școala de la Leipzig au ieșit Titchener, Cattell, Stanley Hall și Külpe. James își deschide propriul laborator la Harvard, Dewey și Angell sunt la Chicago (Angell studiase la Halle și Berlin; la Leipzig nu a mai fost primit).",
           "tag": "Școala de la Leipzig",
           "tip": "autor",
           "noutate": "nou"
@@ -1519,7 +1519,7 @@
                   },
                   {
                     "t": "Würzburg",
-                    "d": "profesor din 1894, laborator din 1896; acolo studiază și J.R. Angell"
+                    "d": "profesor din 1894, laborator din 1896, care ajunge să rivalizeze cu al lui Wundt"
                   },
                   {
                     "t": "Ruptura",

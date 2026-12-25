@@ -1,0 +1,1084 @@
+{
+  "schema": "quiz-capitol-v3",
+  "capitol": 12,
+  "titlu": "Nativismul și psihologia genetică",
+  "sursa": "Curs: U9, pp. 65–70 · Schultz & Schultz, „O istorie a psihologiei moderne”, pp. 503, 513",
+  "runde": [
+    {
+      "id": "1",
+      "eticheta": "Runda 1 · Bază",
+      "titlu": "Runda 1 — Concepte de bază",
+      "desc": "Teorie: gramatica universală, structurile limbii, stadiile lui Piaget și structuralismul genetic, în întrebări directe.",
+      "intrebari": [
+        {
+          "q": "Pe ce tradiție filosofică se sprijină ideea lui Chomsky despre limbaj?",
+          "opts": [
+            "Pe empirismul modern, de inspirație lockeană",
+            "Pe pozitivismul secolului XIX, al lui Comte",
+            "Pe raționalismul modern, de inspirație carteziană",
+            "Pe asociaționismul englez, al celor doi Mill"
+          ],
+          "correct": 2,
+          "explain": "Chomsky vorbește chiar de o „lingvistică carteziană” și de o teorie carteziană a minții: ceva este înnăscut, ca în raționalism. Empirismul lui Locke pornește de la tabula rasa, adică exact poziția opusă, iar asociaționismul explică totul prin legături dobândite.",
+          "tag": "Filiația carteziană",
+          "tip": "curent",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce explică gramatica universală, în teoria lui Chomsky?",
+          "opts": [
+            "Asemănarea vocabularului dintre limbile aceleiași familii",
+            "Formarea competenței vizibile în gramaticile limbilor naturale",
+            "Ordinea în care copilul primește întăriri pentru cuvinte",
+            "Trecerea de la gândirea în imagini la operațiile formale"
+          ],
+          "correct": 1,
+          "explain": "Gramatica universală înseamnă structurile și mecanismele înnăscute care pot explica formarea competenței arătate de gramaticile diferitelor limbi. Întăririle țin de behaviorism, iar trecerea la operații formale de stadiile lui Piaget.",
+          "tag": "Gramatica universală",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "De ce propune Chomsky termenul de „creștere” în locul celui de „învățare”?",
+          "opts": [
+            "Mintea se dezvoltă ca organismul, în etape programate genetic",
+            "Vocabularul copilului se mărește treptat, cu fiecare repetiție",
+            "Schemele mintale se construiesc treptat, prin acțiuni asupra obiectelor",
+            "Deprinderile verbale se întăresc treptat, prin recompensele adulților"
+          ],
+          "correct": 0,
+          "explain": "Pentru Chomsky nu avem motive să credem că dezvoltarea minții diferă substanțial de cea a corpului: ambele cresc în etape programate genetic, sub influența parțială a mediului. Construirea schemelor prin acțiune e poziția lui Piaget, iar recompensele și repetiția sunt explicații behavioriste.",
+          "tag": "„Creștere” în loc de „învățare”",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce nivel al limbii cuprinde regulile fonetice și gramatica de bază, pe care le știm noi?",
+          "opts": [
+            "Structura de profunzime",
+            "Structura de suprafață",
+            "Gramatica universală",
+            "Competența înnăscută"
+          ],
+          "correct": 1,
+          "explain": "În Syntactic Structures, structura de suprafață este limba așa cum o știm, cu regulile ei fonetice și gramatica de bază. Structura de profunzime e mai abstractă și ține de înțelegere și de gramatica universală.",
+          "tag": "Structura de suprafață",
+          "tip": "structura",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce guvernează regulile de transformare?",
+          "opts": [
+            "Relațiile dintre structura de suprafață și cea de profunzime",
+            "Trecerea de la o limbă maternă la o limbă învățată la școală",
+            "Trecerea de la reflexele înnăscute la primele cuvinte rostite",
+            "Relațiile dintre stadiile succesive ale inteligenței copilului"
+          ],
+          "correct": 0,
+          "explain": "Regulile de transformare leagă cele două niveluri deosebite de Chomsky; de aici numele de „gramatică transformațional-generativă”. Transformarea despre care vorbește Piaget privește structurile inteligenței, nu nivelurile limbii.",
+          "tag": "Regulile de transformare",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Pe ce se întemeiază, la Chomsky, capacitatea de a crea propoziții noi?",
+          "opts": [
+            "Pe exersarea repetată a propozițiilor auzite de la adulți",
+            "Pe asocierile dintre cuvinte apropiate în timp și spațiu",
+            "Pe schemele senzorio-motorii, formate prin mișcare",
+            "Pe structurile sintactice de profunzime, date a priori"
+          ],
+          "correct": 3,
+          "explain": "Limbajul este aprioric și are ca fundament structurile sintactice de profunzime, care garantează generativitatea (creativitatea). Gramatica generativă spune tocmai că folosim cuvintele în combinații noi fără exerciții în această direcție.",
+          "tag": "Generativitatea limbajului",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce obiecție adusă nativismului amintește de criticile la adresa introspecționismului?",
+          "opts": [
+            "Studiază comportamentul și lasă conștiința deoparte",
+            "Descompune viața psihică în elemente izolate",
+            "Explică limbajul prin dorințe refulate în copilărie",
+            "Unele enunțuri ale sale nu pot fi verificate empiric"
+          ],
+          "correct": 3,
+          "explain": "Mai ales afirmațiile despre ce este înnăscut nu se pot verifica așa cum se procedează de obicei în știință, la fel ca în cazul introspecționismului. Lăsarea conștiinței deoparte i se reproșa behaviorismului, iar descompunerea în elemente i-o reproșau gestaltiștii lui Wundt.",
+          "tag": "Enunțuri neverificabile empiric",
+          "tip": "curent",
+          "noutate": "nou"
+        },
+        {
+          "q": "De ce se mai numește „preverbală” inteligența senzorio-motorie?",
+          "opts": [
+            "Geneza ei se petrece înainte ca vorbirea să fie învățată",
+            "Cuvintele sunt prezente, dar copilul nu le poate pronunța",
+            "Gesturile copilului repetă cuvintele spuse de adulți",
+            "Copilul gândește în propoziții înainte să le poată rosti"
+          ],
+          "correct": 0,
+          "explain": "Cele șase stadii ale inteligenței senzorio-motorii se parcurg înainte de învățarea vorbirii, prin scheme de acțiune. Operațiile cu propoziții apar abia între 12 și 15 ani.",
+          "tag": "Inteligența preverbală",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce limită au operațiile mintale ale copilului între 7 și 12 ani, după Piaget?",
+          "opts": [
+            "Se pot face doar cu propoziții abstracte",
+            "Se pot face doar prin reflexe ereditare",
+            "Se pot face doar în planul imaginilor intuitive",
+            "Se pot face doar prin raportare la obiecte"
+          ],
+          "correct": 3,
+          "explain": "E perioada operațiilor concrete sau obiectuale. Operațiile cu propoziții definesc stadiul următor (12–15 ani), gândirea în imagini stadiul anterior (4–7 ani), iar reflexele primul stadiu al sugarului.",
+          "tag": "Operațiile concrete (7–12 ani)",
+          "tip": "etapa",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "Ce susține Piaget despre structuri, împotriva nativismului lui Chomsky?",
+          "opts": [
+            "Că sunt date la naștere, fiind parte a eredității",
+            "Că se construiesc, fiind rezultatul unei geneze",
+            "Că sunt copii ale mediului, primite prin simțuri",
+            "Că sunt sume de elemente, legate prin asociere"
+          ],
+          "correct": 1,
+          "explain": "Piaget este structuralist, dar genetic: structurile sunt sisteme de transformări care se nasc unele din altele și se construiesc. „Date la naștere” e poziția criticată, iar copia mediului și suma elementelor sunt teze empiriste și asociaționiste.",
+          "tag": "Structurile se construiesc",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce element structural descrie subordonarea unei scheme simple față de una mai complexă?",
+          "opts": [
+            "Corespondența",
+            "Relația de ordine",
+            "Înglobarea",
+            "Autoreglajul"
+          ],
+          "correct": 2,
+          "explain": "Înglobarea: a apuca se subordonează lui a extrage. Relațiile de ordine privesc succesiunea (mișcările dintr-un reflex, mijloace și scopuri), corespondențele apar în asimilările cognitive, iar autoreglajul e o proprietate a structurii întregi.",
+          "tag": "Elementele structurale",
+          "tip": "structura",
+          "noutate": "nou"
+        },
+        {
+          "q": "Pentru ce cercetări americane a fost o sursă de inspirație metoda lui Piaget de a-i interoga pe copii?",
+          "opts": [
+            "Studiile lui Watson despre emoțiile sugarilor",
+            "Studiile Hawthorne despre lucrătorii industriali",
+            "Testele Army Alpha și Beta pentru recruți",
+            "Experimentele lui Skinner despre întărire"
+          ],
+          "correct": 1,
+          "explain": "Metoda clinică și notițele foarte detaliate din întrevederi sunt socotite o sursă majoră pentru studiile Hawthorne din anii 1920 (Schultz, p. 503), întâlnite în Tema 9 (Psihologia aplicată: testarea, psihologia clinică și cea industrială). Celelalte sunt cercetări reale, dar fără această legătură.",
+          "tag": "Metoda clinică a lui Piaget",
+          "tip": "metoda",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 503
+        },
+        {
+          "q": "De ce au avut puțin ecou în SUA lucrările lui Piaget din anii 1920–1930?",
+          "opts": [
+            "Nu se potriveau cu poziția behavioristă dominantă",
+            "Nu fuseseră însoțite de observații asupra copiilor",
+            "Nu erau încă recunoscute de psihologii europeni",
+            "Nu se deosebeau de teoria stadiilor a lui Freud"
+          ],
+          "correct": 0,
+          "explain": "În Europa, opera despre dezvoltarea cognitivă era extrem de influentă; în SUA o bloca incompatibilitatea cu behaviorismul (Schultz, p. 503). Piaget lucra tocmai cu copii, iar stadiile lui erau cognitive, nu psihosexuale.",
+          "tag": "Receptarea lui Piaget în SUA",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 503
+        },
+        {
+          "q": "Ce premieră a marcat Piaget în 1969?",
+          "opts": [
+            "Primul psiholog european ales la conducerea APA",
+            "Primul psiholog european cu un laborator în Statele Unite",
+            "Primul psiholog european distins de APA pentru contribuții deosebite",
+            "Primul psiholog european invitat să țină prelegeri la Clark"
+          ],
+          "correct": 2,
+          "explain": "Premiul APA a venit pe măsură ce ideile cognitiviste câștigau teren și relevanța lui Piaget devenea mai evidentă (Schultz, p. 503). Conferințele de la Clark, din 1909, sunt legate de Hall și de Freud.",
+          "tag": "Receptarea lui Piaget în SUA",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 503
+        },
+        {
+          "q": "Cum a lărgit opera lui Piaget domeniul psihologiei cognitive?",
+          "opts": [
+            "A adus în studiul ei comportamentele animalelor",
+            "A introdus în ea analiza actelor ratate",
+            "A adus în studiul ei comportamentele copiilor",
+            "A introdus în ea măsurarea pragurilor senzoriale"
+          ],
+          "correct": 2,
+          "explain": "Fiind centrate pe copii, cercetările lui au extins paleta de comportamente la care se aplică psihologia cognitivă (Schultz, p. 503). Actele ratate țin de psihanaliză, iar pragurile senzoriale de psihofizică.",
+          "tag": "Precursor al psihologiei cognitive",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 503
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Ce face posibilă trecerea de la gramatica universală la o gramatică specială?",
+          "opts": [
+            "Contactul copilului cu un cadru lingvistic",
+            "Apariția operațiilor cu propoziții, la 12 ani",
+            "Corectarea greșelilor de către părinți",
+            "Asocierea repetată dintre cuvinte și obiecte"
+          ],
+          "correct": 0,
+          "explain": "Gramatica universală duce la gramatica unei limbi naturale atunci când copilul ia contact cu acel cadru lingvistic. Corectarea și asocierea ar face din limbaj un produs al învățării, ceea ce Chomsky respinge.",
+          "tag": "De la gramatica universală la cea specială",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce statut are asimilarea față de structuri, la Piaget?",
+          "opts": [
+            "E un aspect funcțional al construirii lor",
+            "E cea mai generală dintre structuri",
+            "E prima structură prezentă la naștere",
+            "E rezultatul final al dezvoltării lor"
+          ],
+          "correct": 0,
+          "explain": "Piaget precizează că asimilarea nu este ea însăși o structură: intervine în fiecare caz particular ca aspect funcțional al construcțiilor structurale și duce la asimilări reciproce, adică la legături tot mai strânse între structuri.",
+          "tag": "Asimilarea",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Între ce termeni se situează gândirea preconceptuală (1 an și jumătate – 4 ani)?",
+          "opts": [
+            "Între reflexul ereditar și percepția obiectelor",
+            "Între imaginea intuitivă și operația concretă",
+            "Între operația concretă și cea formală",
+            "Între schema senzorio-motorie și concept"
+          ],
+          "correct": 3,
+          "explain": "Gândirea preconceptuală nu mai e simplă schemă de acțiune, dar nu e încă noțiune propriu-zisă. Între ea și operațiile concrete vine gândirea intuitivă, în imagini (4–7 ani).",
+          "tag": "Gândirea preconceptuală (1½–4 ani)",
+          "tip": "etapa",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce discipline pune în legătură Centrul de Epistemologie Genetică, întemeiat de Piaget?",
+          "opts": [
+            "Lingvistica, fonetica, retorica și logica",
+            "Biologia, psihologia, gnoseologia și logica",
+            "Fizica, fiziologia, psihofizica și estetica",
+            "Sociologia, etnografia, dreptul și pedagogia"
+          ],
+          "correct": 1,
+          "explain": "Centrul, întemeiat în 1956, are preocupări interdisciplinare între biologie, psihologie, gnoseologie și logică. Lingvistica teoretică e terenul lui Chomsky, iar fizica și fiziologia au stat la originea psihofizicii.",
+          "tag": "Școala de la Geneva",
+          "tip": "istoric",
+          "noutate": "nou"
+        },
+        {
+          "q": "La ce lucra Piaget alături de Théodore Simon?",
+          "opts": [
+            "La cercetarea arhetipurilor din desenele copiilor",
+            "La condiționarea reflexelor la copiii foarte mici",
+            "La aplicarea testelor de capacități mentale pe copii",
+            "La studierea iluziilor optice la copiii de vârstă școlară"
+          ],
+          "correct": 2,
+          "explain": "Simon, coautor cu Binet al primului test pentru capacitățile mentale, îl avea pe Piaget ca asistent la administrarea testelor (Schultz, p. 503). Arhetipurile țin de Jung, cu care Piaget a și studiat, dar nu e vorba de această colaborare.",
+          "tag": "Formarea lui Piaget",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 503
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "eticheta": "Runda 2 · Aplicații",
+      "titlu": "Runda 2 — Scenarii și raționament",
+      "desc": "Situații cu copii, propoziții și dezbateri: recunoști stadiul, conceptul sau poziția și ce rezultă din ele.",
+      "intrebari": [
+        {
+          "q": "Un bebeluș născut în România e adoptat la câteva luni de o familie din Japonia. La patru ani vorbește japoneza ca orice copil de acolo. Cum ar explica Chomsky faptul?",
+          "opts": [
+            "Copilul a moștenit genetic regulile limbii japoneze",
+            "Părinții au întărit pe rând fiecare construcție reușită",
+            "Mintea lui era goală și a copiat propozițiile auzite",
+            "Gramatica înnăscută preia detaliile limbii din jurul copilului"
+          ],
+          "correct": 3,
+          "explain": "Gramatica universală poate absorbi detaliile unei limbi naturale oarecare, la vârsta potrivită; înnăscută e capacitatea generală, nu japoneza. Întărirea pas cu pas e explicația behavioristă, iar mintea goală amintește de tabula rasa a lui Locke.",
+          "tag": "Abilitatea înnăscută de învățare a limbii",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O fetiță de trei ani spune: „Luna și-a pus pătura de nori”. Nimeni din casă nu rostise vreodată propoziția și nu o exersase cu ea. Ce trăsătură a limbajului, centrală la Chomsky, se vede aici?",
+          "opts": [
+            "Relația de ordine",
+            "Generativitatea",
+            "Autoreglajul",
+            "Asimilarea"
+          ],
+          "correct": 1,
+          "explain": "Odată ce știm sensul unui cuvânt și îl putem pronunța, îl folosim în combinații noi, fără exerciții: asta explică gramatica generativă. Celelalte trei sunt concepte ale lui Piaget despre structuri, nu despre crearea de propoziții.",
+          "tag": "Generativitatea limbajului",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un lingvist compară „Ana a scris scrisoarea” cu „Scrisoarea a fost scrisă de Ana”: forma diferă, dar relația de înțeles este aceeași. Cum ar descrie Chomsky cele două propoziții?",
+          "opts": [
+            "Suprafețe diferite, legate prin transformări de aceeași profunzime",
+            "Aceeași suprafață, legată prin reguli de două structuri profunde",
+            "Două gramatici universale, reunite într-o gramatică specială",
+            "Două deprinderi verbale, formate prin întăriri separate"
+          ],
+          "correct": 0,
+          "explain": "Structura de suprafață este forma concretă a propoziției, iar cea de profunzime ține de înțelegere; regulile de transformare le leagă. Varianta cu o singură suprafață inversează raportul: aici tocmai suprafața diferă.",
+          "tag": "Regulile de transformare",
+          "tip": "structura",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "La o dezbatere, un pedagog spune: „Corpul copilului crește singur, dar mintea lui trebuie să învețe totul”. Ce i-ar răspunde Chomsky?",
+          "opts": [
+            "Că deosebirea e corectă, dar mintea învață doar prin joc și acțiune",
+            "Că deosebirea e corectă, dar și corpul învață prin deprinderi",
+            "Că deosebirea e nejustificată: și mintea crește, pe un program genetic",
+            "Că deosebirea e nejustificată: și corpul e modelat de întăriri"
+          ],
+          "correct": 2,
+          "explain": "Este chiar întrebarea lui Chomsky: de ce organismul ar crește, iar mintea ar învăța? Ambele au etape programate genetic, sub influența parțială a mediului. Accentul pe acțiune e al lui Piaget, iar modelarea prin întăriri a lui Skinner.",
+          "tag": "Analogia minte–corp",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un critic spune: „Accept că ne naștem cu ceva, dar acel ceva doar lasă mediul să lucreze; limba tot se învață”. Ce obiecție la adresa nativismului formulează el?",
+          "opts": [
+            "Că nativismul ar fi o variantă a introspecționismului",
+            "Că nativismul s-ar putea reduce la un behaviorism mai moderat",
+            "Că nativismul ar trebui înlocuit cu psihanaliza limbajului",
+            "Că nativismul ar confunda structura de suprafață cu cea de profunzime"
+          ],
+          "correct": 1,
+          "explain": "Din punct de vedere psihologic, teoria ar putea fi redusă la un behaviorism care acceptă condiții înnăscute ce fac posibile intervenția mediului și învățarea. Apropierea de introspecționism există și ea, dar pe alt motiv: enunțurile neverificabile empiric.",
+          "tag": "Reducerea la un behaviorism moderat",
+          "tip": "curent",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un sugar suge și colțul păturii, și degetul, dar când îi e foame deosebește tot mai repede, după atingere, gust și miros, sursa de hrană. În care stadiu al inteligenței senzorio-motorii se află?",
+          "opts": [
+            "Reflexele senzorio-motorii ereditare",
+            "Receptarea senzorială perfecționată",
+            "Înțelegerea relațiilor dintre obiecte",
+            "Înțelegerea relațiilor interfactuale"
+          ],
+          "correct": 1,
+          "explain": "Al doilea stadiu: tatonările la supt se perfecționează, iar sursa de hrană e distinsă tactil, gustativ și olfactiv, deși copilul mai suge instinctiv și alte obiecte. În stadiul reflexelor lipsește această distincție.",
+          "tag": "2. Perfecționarea receptării senzoriale",
+          "tip": "etapa",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un copil mic aruncă mingea după canapea, se târăște după ea, o caută și o găsește, apoi o ciocnește de o cutie. Ce înțelege el, în termenii lui Piaget?",
+          "opts": [
+            "Relațiile de incluziune",
+            "Relațiile interfactuale",
+            "Operațiile cu obiecte concrete",
+            "Relațiile dintre obiecte"
+          ],
+          "correct": 3,
+          "explain": "Deplasarea, aruncarea, căutarea, găsirea și ciocnirea obiectelor țin de al patrulea stadiu. Incluziunea ar însemna să pună mingea în cutie și să o scoată, iar relațiile interfactuale privesc alegerea și acțiunile simultane.",
+          "tag": "4. Relațiile dintre obiecte",
+          "tip": "etapa",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un copil care încă nu vorbește pune cuburi într-o găleată, o răstoarnă, le împrăștie și le strânge iar la un loc. Ce stadiu senzorio-motor ilustrează jocul?",
+          "opts": [
+            "Cel al perceperii obiectelor cu ajutorul mâinii",
+            "Cel al relațiilor de apartenență și incluziune",
+            "Cel al relațiilor dintre obiecte, ca distanța",
+            "Cel al relațiilor interfactuale, ca alegerea"
+          ],
+          "correct": 1,
+          "explain": "Introducerea unora în altele, extragerea, împrăștierea și gruparea definesc al cincilea stadiu. Perceperea obiectelor se oprește la atingere, apucare și localizare, iar relațiile dintre obiecte privesc poziția și deplasarea lor.",
+          "tag": "5. Apartenența și incluziunea",
+          "tip": "etapa",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "I se oferă unui bebeluș o zornăitoare și un ursuleț. Le privește pe rând, apoi întinde mâna doar spre ursuleț. Ce relație logică prinde contur în purtarea lui, după Piaget?",
+          "opts": [
+            "Disjuncția, prin alegerea uneia dintre alternative",
+            "Conjuncția, prin atingerea lor simultană",
+            "Incluziunea, prin introducerea uneia în alta",
+            "Implicația, prin legarea cauzei de efectul ei observat"
+          ],
+          "correct": 0,
+          "explain": "Predilecția pentru un obiect înseamnă alternativă și alegere, deci disjuncție. Conjuncția s-ar vedea dacă ar atinge ambele jucării deodată sau ar apuca una cu ambele mâini; toate acestea țin de al șaselea stadiu.",
+          "tag": "6. Relațiile interfactuale",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un elev de nouă ani așază fără greș trei bețe după lungime. Când i se spune doar în cuvinte „Dan e mai înalt decât Radu, iar Radu decât Vlad”, se încurcă. Cum se explică diferența?",
+          "opts": [
+            "Operațiile lui cer obiecte, nu doar propoziții",
+            "Gândirea lui rămâne la nivelul reflexelor înnăscute",
+            "Gândirea lui e încă preconceptuală",
+            "Operațiile lui sunt deja propoziționale"
+          ],
+          "correct": 0,
+          "explain": "Între 7 și 12 ani, operațiile au loc doar prin raportare la obiecte. Raționamentul pe propoziții apare în stadiul operațiilor formale (12–15 ani), iar gândirea preconceptuală se încheie pe la 4 ani.",
+          "tag": "Operațiile concrete (7–12 ani)",
+          "tip": "etapa",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "La paisprezece ani, un elev rezolvă probleme de tipul „Dacă toate numerele de felul A ar fi pare, ce ar urma despre B?”, fără desene și fără obiecte. Ce schimbare a adus acest stadiu?",
+          "opts": [
+            "Trecerea la gândirea în imagini",
+            "Trecerea la schemele senzorio-motorii",
+            "Trecerea la operații cu propoziții",
+            "Trecerea la operațiile cu obiecte"
+          ],
+          "correct": 2,
+          "explain": "Între 12 și 15 ani se trece de la desfășurări mintale legate de obiecte concrete la operații cu propoziții: operațiile formale. Gândirea în imagini și operațiile cu obiecte aparțin stadiilor anterioare.",
+          "tag": "Operațiile formale (12–15 ani)",
+          "tip": "etapa",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un copil știe de mult să apuce. Acum folosește apucatul ca parte a unei acțiuni mai ample: scoate o jucărie din cutie. Ce fel de raport între scheme a observat Piaget în asemenea cazuri?",
+          "opts": [
+            "O corespondență între două scheme egale",
+            "O înlocuire a schemei vechi cu una înnăscută",
+            "O asociere între un stimul și un răspuns",
+            "O înglobare a schemei simple în cea complexă"
+          ],
+          "correct": 3,
+          "explain": "A apuca se subordonează lui a extrage: e înglobarea, unul dintre elementele structurale, alături de relațiile de ordine și corespondențe. Schema veche nu dispare, iar asocierea stimul–răspuns e limbaj behaviorist.",
+          "tag": "Elementele structurale",
+          "tip": "structura",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "O cercetătoare stă de vorbă cu fiecare copil, îl întreabă de ce crede că norii se mișcă, îi urmează răspunsurile cu noi întrebări și notează totul amănunțit. Cu ce metodă din istoria psihologiei seamănă procedeul?",
+          "opts": [
+            "Metoda introspectivă a lui Titchener",
+            "Asociația liberă a lui Freud",
+            "Metoda clinică a lui Piaget",
+            "Testul standardizat al lui Terman"
+          ],
+          "correct": 2,
+          "explain": "Interogarea copiilor și notițele foarte detaliate din întrevederi caracterizează metoda clinică a lui Piaget (Schultz, p. 503). Introspecția cere observatori antrenați, asociația liberă nu urmează un șir de întrebări, iar testul standardizat are itemi ficși.",
+          "tag": "Metoda clinică a lui Piaget",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 503
+        },
+        {
+          "q": "Doi psihologi descriu în stadii același copil: primul urmărește mutarea surselor de plăcere, al doilea felul în care copilul judecă și înțelege. Cum îi poți recunoaște?",
+          "opts": [
+            "Primul îl urmează pe Piaget, al doilea pe Freud",
+            "Primul îl urmează pe Watson, al doilea pe Jung",
+            "Primul îl urmează pe Freud, al doilea pe Piaget",
+            "Primul îl urmează pe Adler, al doilea pe Skinner"
+          ],
+          "correct": 2,
+          "explain": "Freud propusese stadii psihosexuale, Piaget a descris dezvoltarea în etape cognitive (Schultz, p. 503). Watson și Skinner explică dezvoltarea prin condiționare, nu prin stadii.",
+          "tag": "Etape cognitive, nu psihosexuale",
+          "tip": "autor",
+          "noutate": "nuanta",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 503
+        },
+        {
+          "q": "Un psiholog spune: „Mintea grupează singură senzațiile în ansambluri cu înțeles; nu așteaptă ca experiența să le lege”. Cu cine se află Piaget de aceeași parte, împotriva empiriștilor?",
+          "opts": [
+            "Cu gestaltiștii",
+            "Cu asociaționiștii",
+            "Cu behavioriștii skinnerieni",
+            "Cu reflexologii ruși"
+          ],
+          "correct": 0,
+          "explain": "Gestaltiștii pledau, ca și Piaget, pentru o tendință înnăscută de a organiza experiența conștientă în ansambluri și tipare cu înțeles; empiriștii, asociaționiștii și skinnerienii negau o asemenea capacitate a minții (Schultz, p. 513).",
+          "tag": "Tendința de a organiza experiența",
+          "tip": "curent",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 513
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Un sugar își mișcă la început mâinile spre un clopoțel care sună, apoi reușește să-l atingă și, în cele din urmă, îl apucă. La ce îi folosește această evoluție, după Piaget?",
+          "opts": [
+            "La înțelegerea incluziunii unui obiect în altul",
+            "La distingerea și localizarea obiectelor",
+            "La exersarea reflexelor ereditare",
+            "La alegerea între două obiecte"
+          ],
+          "correct": 1,
+          "explain": "Al treilea stadiu, perceperea obiectelor, e legat de activitatea mâinilor: mișcarea spre obiecte, atingerea, apoi apucarea, adică identificarea și localizarea lor.",
+          "tag": "3. Perceperea obiectelor",
+          "tip": "etapa",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un tată crede că fiul lui vorbește corect numai pentru că i-a corectat zilnic propozițiile. Un adept al lui Chomsky îl contrazice. Pe ce se sprijină?",
+          "opts": [
+            "Corectarea ajută doar după ce apar operațiile formale",
+            "Mediul lingvistic produce competența, prin imitarea adulților",
+            "Mediul lingvistic declanșează competența, dar nu o produce",
+            "Corectarea dă rezultate doar dacă e însoțită de recompense"
+          ],
+          "correct": 2,
+          "explain": "Însușirea limbajului nu se reduce la învățare și la contactul cu mediul lingvistic: competența nu e produsul învățării, deși contactul e necesar ca gramatica universală să ducă la una specială.",
+          "tag": "Competența nu e produsul învățării",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un lingvist susține că structurile minții sunt gata formate la naștere. Piaget îi răspunde invocând purtarea copiilor din primii ani. Ce argument i se potrivește?",
+          "opts": [
+            "Structurile apar unele din altele, prin transformări și autoreglaj",
+            "Structurile sunt deprinderi formate prin întăriri succesive",
+            "Structurile sunt iluzii ale introspecției, imposibil de studiat",
+            "Structurile vin din inconștientul colectiv al speciei"
+          ],
+          "correct": 0,
+          "explain": "Structuralismul lui Piaget e genetic: structurile sunt rezultatul unei construcții, într-un autoreglaj continuu. Deprinderile întărite ar fi un răspuns behaviorist, iar inconștientul colectiv ține de Jung și ar fi tot o formă de înnăscut.",
+          "tag": "Structurile se construiesc",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "La cinci ani, un copil spune că într-un pahar înalt e mai mult suc decât într-unul lat, pentru că „așa se vede”, deși a văzut sucul turnat dintr-unul în altul. Ce fel de gândire îl conduce?",
+          "opts": [
+            "Gândirea intuitivă, în imagini",
+            "Gândirea formală, în propoziții",
+            "Gândirea concretă, cu operații",
+            "Inteligența preverbală, prin acțiuni"
+          ],
+          "correct": 0,
+          "explain": "Între 4 și 7 ani, gândirea e intuitivă, în planul reprezentărilor: copilul judecă după cum arată lucrurile. Operațiile raportate la obiecte apar abia după 7 ani, iar inteligența preverbală e anterioară vorbirii.",
+          "tag": "Gândirea intuitivă (4–7 ani)",
+          "tip": "etapa",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "În anii 1960–1970, tot mai mulți psihologi americani încep să citească lucrări ale lui Piaget apărute cu decenii înainte. Ce schimbare din psihologia americană explică interesul?",
+          "opts": [
+            "Câștiga teren behaviorismul radical",
+            "Se răspândea structuralismul lui Titchener",
+            "Se răspândeau testele de inteligență",
+            "Câștigau teren ideile cognitiviste"
+          ],
+          "correct": 3,
+          "explain": "Primii teoreticieni cognitiviști salutau atenția dată factorilor cognitivi, iar relevanța lui Piaget creștea odată cu psihologia cognitivă; în 1969 a primit premiul APA (Schultz, p. 503). Behaviorismul fusese tocmai piedica.",
+          "tag": "Receptarea lui Piaget în SUA",
+          "tip": "istoric",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 503
+        }
+      ]
+    }
+  ],
+  "harta": {
+    "centru": "Nativismul și psihologia genetică",
+    "ramuri": [
+      {
+        "titlu": "Chomsky și orientarea nativistă",
+        "noduri": [
+          {
+            "t": "Chomsky și nativismul",
+            "d": "„Nativism” e una dintre denumirile orientării deschise de americanul Noam Avram Chomsky (n. 1928) în psihologia limbajului și în lingvistica teoretică.",
+            "liste": [
+              {
+                "t": "Lucrări importante",
+                "el": [
+                  {
+                    "t": "Syntactic Structures",
+                    "d": "1957"
+                  },
+                  {
+                    "t": "Aspects of the Theory of Syntax",
+                    "d": "1965"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Filiația carteziană",
+            "d": "Chomsky continuă raționalismul modern și vorbește chiar de o lingvistică carteziană sau de o teorie carteziană a minții: capacitatea de a învăța limba este înnăscută."
+          },
+          {
+            "t": "Opoziția față de behaviorism",
+            "d": "Teza abilității înnăscute se îndreaptă împotriva opiniilor behavioriste, dominante atunci în problema limbajului."
+          }
+        ]
+      },
+      {
+        "titlu": "Gramatica universală și „creșterea” limbajului",
+        "noduri": [
+          {
+            "t": "Abilitatea înnăscută de învățare a limbii",
+            "d": "Avem înnăscută o gramatică universală, capabilă să absoarbă detaliile oricărei limbi naturale, materne, la o vârstă potrivită."
+          },
+          {
+            "t": "Gramatica universală",
+            "d": "Structurile și mecanismele înnăscute ale omului care pot explica formarea unei competențe, cea pe care o arată gramaticile diferitelor limbi naturale."
+          },
+          {
+            "t": "De la gramatica universală la cea specială",
+            "d": "Gramatica universală duce la gramatica specială a unei limbi naturale atunci când copilul ia contact cu acel cadru lingvistic."
+          },
+          {
+            "t": "Competența nu e produsul învățării",
+            "d": "Însușirea limbajului nu se reduce la învățare sau la contactul cu mediul lingvistic: contactul este necesar, dar competența lingvistică nu este produsul învățării."
+          },
+          {
+            "t": "„Creștere” în loc de „învățare”",
+            "d": "Chomsky socotește înșelător termenul de „învățare”: cunoașterea limbajului crește în mintea copilului aflat într-o comunitate lingvistică."
+          },
+          {
+            "t": "Analogia minte–corp",
+            "d": "Dezvoltarea minții nu diferă substanțial de cea a corpului: ambele sunt creșteri cu etape programate genetic, sub influența parțială a mediului. De ce organismul ar crește, iar mintea ar învăța?"
+          }
+        ]
+      },
+      {
+        "titlu": "Structurile limbii și generativitatea",
+        "noduri": [
+          {
+            "t": "Structura de suprafață",
+            "d": "Primul nivel deosebit în Syntactic Structures: în esență, limba așa cum o știm noi, cu regulile ei fonetice și gramatica de bază."
+          },
+          {
+            "t": "Structura de profunzime",
+            "d": "Nivelul mai abstract, al înțelegerii și al gramaticii universale."
+          },
+          {
+            "t": "Regulile de transformare",
+            "d": "Guvernează relațiile dintre structura de suprafață și cea de profunzime."
+          },
+          {
+            "t": "Generativitatea limbajului",
+            "d": "Limbajul este aprioric, iar structurile sintactice de profunzime garantează generativitatea (creativitatea). Cum putem crea propoziții pe care nu le-am mai rostit? Știind sensul unui cuvânt și putând să-l pronunțăm, îl folosim în foarte multe combinații, fără exerciții."
+          },
+          {
+            "t": "Gramatica transformațional-generativă",
+            "d": "Alt nume al orientării structuraliste a lui Chomsky în lingvistica teoretică; reunește regulile de transformare și crearea de propoziții noi."
+          }
+        ]
+      },
+      {
+        "titlu": "Critica nativismului",
+        "noduri": [
+          {
+            "t": "Enunțuri neverificabile empiric",
+            "d": "Ca și introspecționismul, nativismul are enunțuri care nu pot fi verificate așa cum se procedează de obicei în știință, mai ales cele despre ceea ce este înnăscut."
+          },
+          {
+            "t": "Reducerea la un behaviorism moderat",
+            "d": "Din punct de vedere psihologic, teoria ar putea fi redusă la un behaviorism mai moderat, care acceptă condiții înnăscute ce fac posibile intervenția mediului și învățarea."
+          },
+          {
+            "t": "Dezbaterea cu Piaget (anii '70)",
+            "d": "Teoria a provocat reacții vii printre oamenii de știință și filosofi. Jean Piaget a criticat-o în anii '70, într-o dezbatere celebră, opunându-i ideea că structurile se construiesc."
+          }
+        ]
+      },
+      {
+        "titlu": "Piaget: locul și opera",
+        "noduri": [
+          {
+            "t": "Școala de la Geneva",
+            "d": "Jean Piaget (1896–1980), conducătorul Școlii de la Geneva, a întemeiat în 1956 Centrul de Epistemologie Genetică, cu preocupări interdisciplinare.",
+            "liste": [
+              {
+                "t": "Domeniile puse în legătură",
+                "el": [
+                  "biologie",
+                  "psihologie",
+                  "gnoseologie",
+                  "logică"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Lucrările și contribuția lui Piaget",
+            "d": "Contribuțiile principale privesc inteligența; a fost supranumit „marele arhitect al construcțiilor inteligenței”.",
+            "liste": [
+              {
+                "t": "Lucrări, cu datele din U9",
+                "el": [
+                  {
+                    "t": "Judecata morală la copil",
+                    "d": "1924"
+                  },
+                  {
+                    "t": "Reprezentarea lumii la copil",
+                    "d": "1926"
+                  },
+                  {
+                    "t": "Nașterea inteligenței la copil",
+                    "d": "1935"
+                  },
+                  {
+                    "t": "Psihologia inteligenței",
+                    "d": "1947"
+                  },
+                  {
+                    "t": "Introducere în epistemologia genetică",
+                    "d": "1950, 3 volume"
+                  },
+                  {
+                    "t": "Tratat de psihologie experimentală",
+                    "d": "1963–1965, 9 volume, cu P. Fraisse"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Formarea lui Piaget",
+            "marcaj": "schultz",
+            "d": "A studiat cu Jung și a lucrat cu Théodore Simon, coautorul lui Binet la primul test pentru capacitățile mentale, pe care îl asista la testarea copiilor (p. 503)."
+          },
+          {
+            "t": "Metoda clinică a lui Piaget",
+            "marcaj": "schultz",
+            "d": "Interogarea copiilor, cu notițe foarte detaliate în timpul întrevederilor; e considerată o sursă majoră de inspirație pentru studiile Hawthorne din anii 1920, despre lucrătorii industriali (p. 503)."
+          },
+          {
+            "t": "Etape cognitive, nu psihosexuale",
+            "marcaj": "schultz",
+            "d": "Piaget descrie dezvoltarea copilului în etape cognitive, nu în stadii psihosexuale, cum propusese Freud (p. 503)."
+          },
+          {
+            "t": "Receptarea lui Piaget în SUA",
+            "marcaj": "schultz",
+            "d": "Opera din anii 1920–1930, extrem de influentă în Europa, nu a avut ecou în SUA, fiind incompatibilă cu behaviorismul. Relevanța ei a crescut odată cu ideile cognitiviste (p. 503).",
+            "liste": [
+              {
+                "t": "Recunoașterea",
+                "el": [
+                  {
+                    "t": "1969",
+                    "d": "primul psiholog european care primește premiul APA pentru contribuții deosebite"
+                  },
+                  {
+                    "t": "Primii cognitiviști",
+                    "d": "au salutat atenția acordată factorilor cognitivi"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Precursor al psihologiei cognitive",
+            "marcaj": "schultz",
+            "d": "Schultz îl așază printre precursorii psihologiei cognitive; cercetările lui, centrate pe copii, au extins paleta de comportamente la care se aplică aceasta (p. 503)."
+          }
+        ]
+      },
+      {
+        "titlu": "Inteligența senzorio-motorie: șase stadii",
+        "noduri": [
+          {
+            "t": "1. Reflexele senzorio-motorii",
+            "d": "Contactul nou-născutului cu mediul: adaptarea constă în reflexele ereditar-instinctive față de acțiunile exterioare asupra corpului.",
+            "liste": [
+              {
+                "t": "Diferențele la care reacționează",
+                "el": [
+                  "mediul gazos față de cel lichid dinaintea nașterii",
+                  "lumină și întuneric",
+                  "gălăgie și liniște"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "2. Perfecționarea receptării senzoriale",
+            "d": "Se perfecționează tatonările la supt și distingerea tactilă, gustativă și olfactivă a sursei de hrană, printre obiectele pe care copilul le mai suge totuși instinctiv."
+          },
+          {
+            "t": "3. Perceperea obiectelor",
+            "d": "Distingerea obiectelor e legată de activitatea mâinilor și duce la identificarea și localizarea lor.",
+            "liste": [
+              {
+                "t": "Succesiunea",
+                "el": [
+                  "1. mișcarea mâinilor spre obiecte vizibile și sonore",
+                  "2. atingerea obiectelor",
+                  "3. apucarea lor"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "4. Relațiile dintre obiecte",
+            "d": "Copilul înțelege raporturile dintre obiecte.",
+            "liste": [
+              {
+                "t": "Ce înțelege",
+                "el": [
+                  {
+                    "t": "Poziția",
+                    "d": "mai jos sau mai sus, mai departe sau mai aproape, tangibil sau nu"
+                  },
+                  {
+                    "t": "Acțiunile",
+                    "d": "deplasarea, aruncarea, căutarea și găsirea, amestecul, ciocnirea"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "5. Apartenența și incluziunea",
+            "d": "Introducerea unor obiecte în altele, extragerea, împrăștierea, risipirea, gruparea."
+          },
+          {
+            "t": "6. Relațiile interfactuale",
+            "d": "Copilul leagă fapte între ele, prin concretizări ale unor relații logice.",
+            "liste": [
+              {
+                "t": "Relațiile logice",
+                "el": [
+                  {
+                    "t": "Disjuncția",
+                    "d": "predilecția pentru un obiect: alternativă, alegere"
+                  },
+                  {
+                    "t": "Conjuncția",
+                    "d": "atingerea simultană cu mâinile și picioarele, apucarea cu ambele mâini"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Inteligența preverbală",
+            "d": "Toată această geneză se petrece înainte de învățarea vorbirii, pe baza schemelor senzorio-motorii; de aici numele de inteligență senzorio-motorie sau preverbală."
+          }
+        ]
+      },
+      {
+        "titlu": "Dezvoltarea inteligenței până la 15 ani",
+        "tabel": {
+          "cap": [
+            "Vârsta",
+            "Stadiul",
+            "Specificul"
+          ],
+          "randuri": [
+            [
+              "înainte de vorbire",
+              "inteligența senzorio-motorie",
+              "scheme de acțiune, șase stadii"
+            ],
+            [
+              "1½–4 ani",
+              "gândirea preconceptuală",
+              "între schema senzorio-motorie și concept"
+            ],
+            [
+              "4–7 ani",
+              "gândirea intuitivă",
+              "în imagini, în planul reprezentărilor"
+            ],
+            [
+              "7–12 ani",
+              "operațiile concrete (obiectuale)",
+              "doar prin raportare la obiecte"
+            ],
+            [
+              "12–15 ani",
+              "operațiile formale (propoziționale)",
+              "operații cu propoziții"
+            ]
+          ]
+        },
+        "noduri": [
+          {
+            "t": "Gândirea preconceptuală (1½–4 ani)",
+            "d": "Se află între schema senzorio-motorie și concept."
+          },
+          {
+            "t": "Gândirea intuitivă (4–7 ani)",
+            "d": "Gândire în imagini, în planul reprezentărilor."
+          },
+          {
+            "t": "Operațiile concrete (7–12 ani)",
+            "d": "Numite și obiectuale: operațiile au loc doar prin raportare la obiecte."
+          },
+          {
+            "t": "Operațiile formale (12–15 ani)",
+            "d": "Numite și propoziționale: se trece de la desfășurări mentale legate de obiecte concrete la operații cu propoziții."
+          }
+        ]
+      },
+      {
+        "titlu": "Structuralismul genetic și legăturile",
+        "tabel": {
+          "cap": [
+            "Criteriu",
+            "Chomsky",
+            "Piaget"
+          ],
+          "randuri": [
+            [
+              "Structurile",
+              "înnăscute",
+              "construite, rezultat al unei geneze"
+            ],
+            [
+              "Dezvoltarea",
+              "creștere pe program genetic",
+              "transformare și autoreglaj, în stadii"
+            ],
+            [
+              "Domeniul",
+              "limbajul",
+              "inteligența"
+            ],
+            [
+              "Rolul mediului",
+              "influență parțială; contactul cu limba",
+              "terenul acțiunii, prin asimilare"
+            ]
+          ]
+        },
+        "noduri": [
+          {
+            "t": "Structura ca sistem de transformări",
+            "d": "Concepția lui Piaget este structuralistă: consideră totalitatea pe baza relațiilor dintre elemente. Structurile sunt sisteme de transformări care se nasc unele din altele, iar cele mai autentice sunt operatorii."
+          },
+          {
+            "t": "Autoreglajul",
+            "d": "Structura se transformă într-un autoreglaj continuu; pentru Piaget, autoreglajul amintește de autoconstrucție."
+          },
+          {
+            "t": "Structurile se construiesc",
+            "d": "Structurile sunt rezultatul unei geneze: transformarea sugerează formarea. Prin aceasta, Piaget se opune nativismului lui Chomsky."
+          },
+          {
+            "t": "Elementele structurale",
+            "d": "Relațiile din care se alcătuiesc structurile, de la reflexe și obiceiuri până la asimilările cognitive.",
+            "liste": [
+              {
+                "t": "Cele trei feluri",
+                "el": [
+                  {
+                    "t": "Relațiile de ordine",
+                    "d": "ordinea mișcărilor într-un reflex sau obicei, legătura dintre mijloace și scopuri"
+                  },
+                  {
+                    "t": "Înglobările",
+                    "d": "subordonarea unei scheme simple (a apuca) la una mai complexă (a extrage)"
+                  },
+                  {
+                    "t": "Corespondențele",
+                    "d": "în asimilările cognitive"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Asimilarea",
+            "d": "Sursa punerilor continue în relații și în corespondență. Nu este ea însăși o structură, ci un aspect funcțional al construcțiilor structurale; duce la asimilări reciproce, care leagă tot mai strâns structurile între ele."
+          },
+          {
+            "t": "Tendința de a organiza experiența",
+            "marcaj": "schultz",
+            "d": "Schultz (p. 513) îl alătură pe Piaget gestaltiștilor: ambii admit o tendință înnăscută de a organiza experiența în ansambluri cu înțeles, negată de empiriști și de skinnerieni. Nu contrazice U9: înnăscută e tendința, structurile se construiesc (interpretare)."
+          },
+          {
+            "t": "Legături cu alte teme",
+            "d": "Disputa înnăscut–dobândit traversează mai multe curente.",
+            "liste": [
+              {
+                "t": "Trimiteri",
+                "el": [
+                  {
+                    "t": "Tema 3 (Evoluția preocupărilor psihologice în Evul Mediu și Epoca Modernă)",
+                    "d": "raționalismul lui Descartes și tabula rasa a lui Locke"
+                  },
+                  {
+                    "t": "Tema 6 (Introspecționismul: Wundt, Titchener și școala de la Würzburg)",
+                    "d": "introspecționismul, criticat și el pentru enunțuri neverificabile"
+                  },
+                  {
+                    "t": "Tema 9 (Psihologia aplicată: testarea, psihologia clinică și cea industrială)",
+                    "d": "testul Binet–Simon și studiile Hawthorne"
+                  },
+                  {
+                    "t": "Tema 10 (Behaviorismul)",
+                    "d": "explicația limbajului prin învățare"
+                  },
+                  {
+                    "t": "Tema 11 (Gestaltismul)",
+                    "d": "organizarea înnăscută a percepției"
+                  },
+                  {
+                    "t": "Tema 13 (Psihanaliza: Freud, Jung, Adler, Horney)",
+                    "d": "stadiile lui Freud"
+                  },
+                  {
+                    "t": "Tema 15 (Psihologia cognitivă și evoluțiile contemporane)",
+                    "d": "psihologia cognitivă, pregătită de Piaget"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

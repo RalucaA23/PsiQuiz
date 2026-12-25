@@ -1,0 +1,2006 @@
+{
+  "schema": "quiz-capitol-v3",
+  "capitol": 10,
+  "titlu": "Behaviorismul",
+  "sursa": "Curs: U7, pp. 53–58 · Schultz & Schultz, „O istorie a psihologiei moderne”, pp. 280–376",
+  "runde": [
+    {
+      "id": "1",
+      "eticheta": "Runda 1 · Bază",
+      "titlu": "Runda 1 — Concepte de bază",
+      "desc": "Teorie: autori, legi, concepte și repere, în întrebări directe.",
+      "intrebari": [
+        {
+          "q": "Față de ce curent apare behaviorismul ca reacție, în SUA, la începutul secolului XX?",
+          "opts": [
+            "Introspecționismul, a cărui conștiință o socotea o himeră",
+            "Asociaționismul, ale cărui elemente le socotea artificiale",
+            "Psihanaliza, al cărei inconștient îl socotea neverificabil",
+            "Fenomenologia, a cărei epoche o socotea speculativă"
+          ],
+          "correct": 0,
+          "explain": "Behaviorismul apare ca reacție la introspecționism și merge până la eliminarea conștiinței ca obiect de studiu: o necunoscută, o himeră, ceva intangibil pentru laborator. Reacția la asociaționism e a gestaltismului, din Tema 11 (Gestaltismul); psihanaliza și fenomenologia nu sunt ținta lui.",
+          "tag": "Reacția la introspecționism",
+          "tip": "curent",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "Prin ce a apropiat behaviorismul psihologia de științele experimentale?",
+          "opts": [
+            "A introdus măsurarea timpilor de reacție în studiul conștiinței",
+            "A cerut descrierea experienței nemijlocite, fără analiză în elemente",
+            "A înlocuit studiul conștiinței cu cel al comportamentului observabil",
+            "A legat procesele psihice de adaptarea organismului la mediu"
+          ],
+          "correct": 2,
+          "explain": "Behaviorismul s-a organizat în jurul faptelor strict observabile, eliminând speculațiile neverificabile, prin schimbarea obiectului: psihologia nu mai studia conștiința, ci comportamentul. Timpii de reacție țin de Wundt, descrierea experienței nemijlocite de gestaltiști, iar adaptarea la mediu de funcționalism.",
+          "tag": "Obiectul: comportamentul",
+          "tip": "curent",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "Ce cuprinde comportamentul, în accepțiunea lui John Watson?",
+          "opts": [
+            "Actele orientate spre un scop și încărcate de semnificație, unite cu viața interioară",
+            "Funcțiile prin care organismul se adaptează la mediu, studiate prin introspecție",
+            "Reacțiile observabile ale unui organism cu sistem nervos la stimulări observabile",
+            "Mișcările prin care organismul își verifică așteptările despre mediul în care trăiește"
+          ],
+          "correct": 2,
+          "explain": "Pentru Watson, comportamentul e ansamblul reacțiilor obiectiv observabile ale unui organism dotat cu sistem nervos, ca răspuns la stimulări tot observabile (schema S-R). Actele cu scop și semnificație sunt conduita lui Janet, din Tema 14 (Psihologia conduitei și psihologia umanistă); așteptările verificate sunt ale lui Tolman.",
+          "tag": "Comportamentul după Watson",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "De ce socotea Watson neimportante procesele din creier?",
+          "opts": [
+            "Procesele nervoase se observă doar la extremitățile sistemului nervos",
+            "Creierul funcționează ca un întreg, cu părți echivalente pentru învățare",
+            "Procesele creierului sunt nemateriale, deși creierul le susține",
+            "Activitatea creierului e condusă de instincte moștenite de specie"
+          ],
+          "correct": 0,
+          "explain": "Creierul era pentru Watson „cutia misterioasă”: procesele nervoase nu sunt observabile decât la extremitățile sistemului nervos. Echivalența părților cortexului e ideea lui Lashley, care l-a contrazis; procesele mentale nemateriale sunt ale lui Wundt, din Tema 6 (Introspecționismul: Wundt, Titchener și școala de la Würzburg); instinctele, ale lui McDougall.",
+          "tag": "Creierul, „cutia misterioasă”",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "La ce reduce Watson gândirea?",
+          "opts": [
+            "La o rezolvare de probleme relatată cu voce tare",
+            "La o restructurare bruscă a câmpului perceptiv",
+            "La o asociere de reprezentări în memoria de lungă durată",
+            "La o vorbire subvocală, legată de nervii laringelui"
+          ],
+          "correct": 3,
+          "explain": "Omul nu gândește cu creierul, ci cu nervii laringelui și ai organelor apropiate: gândirea se reduce la limbaj, e vorbire subvocală. Gândirea cu voce tare e metoda școlii de la Würzburg, restructurarea câmpului e insight-ul gestaltist, iar asocierea din memoria de lungă durată, neoasociaționismul.",
+          "tag": "Gândirea, vorbire subvocală",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce teză a lui Watson, mai importantă decât negarea conștiinței, decurge din poziția lui empiristă?",
+          "opts": [
+            "Negarea oricărui rol al întăririi în formarea deprinderilor",
+            "Negarea valorii experimentului de laborator în psihologie",
+            "Negarea legăturii dintre psihologia animală și cea umană",
+            "Negarea instinctelor și a capacităților înnăscute ale omului"
+          ],
+          "correct": 3,
+          "explain": "Mai important decât negarea conștiinței e, pe linie empiristă, negarea instinctelor și a capacităților înnăscute: în formarea personalității contează doar mediul. Watson credea în condiționare, prețuia experimentul și nu vedea nicio linie de demarcație între om și animal.",
+          "tag": "Negarea înnăscutului",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce reproș principal i s-a adus behaviorismului tradițional al lui Watson?",
+          "opts": [
+            "Că sărăcește omul de conștiință, voință și sentimente",
+            "Că atribuie animalelor procese mentale fără dovezi",
+            "Că generalizează legi din experimente pe un singur subiect",
+            "Că reduce viața psihică la sexualitatea refulată"
+          ],
+          "correct": 0,
+          "explain": "Behaviorismul ortodox, reducționist și radical, ar sărăci omul de tot ce îl face om, nu robot sau animal: conștiință, voință, sentimente; obiectul psihologiei s-ar muta în afara ei. Atribuirea de procese mentale animalelor e reproșul adus lui Romanes, din Tema 7 (Funcționalismul: influențele (Darwin, Galton, psihologia animală)); pansexualismul, lui Freud.",
+          "tag": "Critica behaviorismului ortodox",
+          "tip": "curent",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce variabile intermediare a introdus Clark Hull în schema S-R?",
+          "opts": [
+            "Harta cognitivă și așteptarea",
+            "Locusul controlului și valoarea întăririi",
+            "Forța deprinderii și drive-ul",
+            "Eficacitatea personală și modelul social"
+          ],
+          "correct": 2,
+          "explain": "Pentru Hull, răspunsul e o funcție a forței deprinderii, iar drive-ul denumește motivațiile primare; cele două devin variabile intermediare în schema S-R (Principles of Behavior, 1943). Harta cognitivă e a lui Tolman, locusul controlului al lui Rotter, eficacitatea personală al lui Bandura.",
+          "tag": "Hull: forța deprinderii și drive",
+          "tip": "model",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce variabile intermediare a introdus Tolman, umanizând astfel behaviorismul?",
+          "opts": [
+            "Impulsurile primare și impulsurile învățate",
+            "Conștiința, capacitatea cognitivă și intenționalitatea",
+            "Programele de întărire cu interval și proporție fixă",
+            "Răspunsurile explicite și cele implicite"
+          ],
+          "correct": 1,
+          "explain": "Tolman a introdus în S-R variabile ca vârsta, impulsurile fiziologice, ereditatea, conștiința, capacitatea cognitivă și intenționalitatea, transformând behaviorismul într-o psihologie propriu-zisă; conștiința revine în discuție. Impulsurile primare și învățate sunt ale lui Hull, programele de întărire ale lui Skinner, răspunsurile implicite ale lui Watson.",
+          "tag": "Tolman: variabilele intermediare",
+          "tip": "model",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce caracterizează învățarea latentă descrisă de Tolman?",
+          "opts": [
+            "Se produce brusc, printr-o înțelegere a întregii situații",
+            "Se întărește prin repetarea răspunsurilor urmate de satisfacție",
+            "Se desfășoară în absența recompenselor sau a sancțiunilor",
+            "Se formează prin observarea unui model de același sex"
+          ],
+          "correct": 2,
+          "explain": "Animalele își fac o hartă mentală a mediului printr-o învățare latentă, fără recompense sau sancțiuni; recompensa contează doar când vrei să le motivezi pentru un anumit comportament. Înțelegerea bruscă e insight-ul gestaltiștilor, satisfacția ține de legea efectului, iar modelul de același sex de Bandura.",
+          "tag": "Harta cognitivă și învățarea latentă",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce afirmă principiul condiționării operante al lui Skinner?",
+          "opts": [
+            "Un stimul neutru asociat cu un reflex ajunge să-l declanșeze singur",
+            "Asociațiile dese întăresc conexiunea dintre o situație și un răspuns",
+            "Consecințele unui comportament îi modifică probabilitatea de a se repeta",
+            "Organismul își formează așteptări confirmate sau nu de experiență"
+          ],
+          "correct": 2,
+          "explain": "Comportamentul produce consecințe în mediu, care acționează asupra organismului și modifică probabilitatea aceluiași răspuns; o reacție întărită se repetă mai des. Stimulul neutru devenit condiționat e schema lui Pavlov, asociațiile dese sunt legea exercițiului a lui Thorndike, iar așteptările, ale lui Tolman.",
+          "tag": "Condiționarea operantă",
+          "tip": "principiu",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "Când primește stimulul neutru, în schema lui Pavlov, numele de stimul condiționat?",
+          "opts": [
+            "Când e prezentat prima oară împreună cu stimulul necondiționat",
+            "Când răspunsul la el începe să slăbească, fără întărire",
+            "Când e urmat de o recompensă, după un răspuns al animalului",
+            "Când obține singur răspunsul, după un număr de repetiții"
+          ],
+          "correct": 3,
+          "explain": "Asociezi un stimul neutru cu reflexul, în prezența stimulului necondiționat; după repetiții, stimulul neutru obține el însuși un răspuns și abia atunci e redenumit stimul condiționat, iar răspunsul, răspuns condiționat. Recompensa după răspuns ține de condiționarea operantă a lui Skinner.",
+          "tag": "Condiționarea la Pavlov",
+          "tip": "etapa",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "Ce spune legea exercițiului a lui Thorndike?",
+          "opts": [
+            "Legătura stimul–răspuns se consolidează doar dacă aduce o satisfacție",
+            "Cu cât asociațiile sunt mai dese, cu atât conexiunea e mai puternică",
+            "Răspunsul e o funcție a forței unei deprinderi întărite înainte",
+            "Vigoarea unui operant crește dacă e urmat de un stimul întăritor"
+          ],
+          "correct": 1,
+          "explain": "Legea exercițiului, pe filiație aristotelică: asociațiile mai dese dau conexiuni mai puternice. Satisfacția e legea efectului, a doua lege a lui Thorndike; forța deprinderii e a lui Hull, iar vigoarea operantului, legea dobândirii a lui Skinner.",
+          "tag": "Legea exercițiului",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "În ce termeni a studiat Tolman comportamentul animalelor, spre deosebire de Watson?",
+          "opts": [
+            "În termeni de comportament direcționat, orientat spre un scop",
+            "În termeni de cauză și efect, ca reacții directe la stimuli",
+            "În termeni de tropisme, mișcări constrânse și involuntare",
+            "În termeni de reflexe asociate, condiționate pe calea mușchilor"
+          ],
+          "correct": 0,
+          "explain": "Tolman nu a judecat animalele în termeni de cauză și efect, ca Watson, ci ai comportamentului direcționat, cu scop: animalele formează și testează ipoteze bazate pe experiență. Tropismele sunt ale lui Loeb, reflexele asociate ale lui Behterev.",
+          "tag": "Comportamentul cu scop",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce precursor al behaviorismului îl socotea Watson cel mai direct?",
+          "opts": [
+            "Studiile despre comportamentul animal din primul deceniu al secolului",
+            "Pozitivismul lui Comte, cu cunoașterea obiectiv observabilă",
+            "Psihologia funcțională de la Chicago, unde își luase doctoratul",
+            "Reflexologia lui Behterev, de la care a preluat condiționarea"
+          ],
+          "correct": 0,
+          "explain": "Watson: „Behaviorismul este consecința nemijlocită a studiilor privind comportamentul animal din primul deceniu al veacului XX”; psihologia animală e precursorul cel mai important (pp. 283–284). Pozitivismul și funcționalismul sunt celelalte două influențe; condiționarea, preluată de la Behterev, a venit abia în 1915.",
+          "tag": "Precursorul cel mai important",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 283
+        },
+        {
+          "q": "Prin ce concept explica Jacques Loeb, fără conștiință, reacția animalelor la stimuli?",
+          "opts": [
+            "Reflexul asociat, o mișcare motorie condiționată",
+            "Tropismul, o mișcare constrânsă și involuntară",
+            "Canonul parcimoniei, o regulă de interpretare",
+            "Impulsul primar, o stare de necesitate a țesuturilor"
+          ],
+          "correct": 1,
+          "explain": "Ca reacție la antropomorfism și la introspecția prin analogie, Loeb a explicat comportamentul prin tropism: reacția e directă, automată, constrânsă de stimul (p. 284). Totuși, socotea memoria asociativă o dovadă de conștiință la animalele superioare. Canonul e al lui Morgan, din Tema 7 (Funcționalismul: influențele (Darwin, Galton, psihologia animală)); reflexul asociat al lui Behterev, impulsul al lui Hull.",
+          "tag": "Loeb: tropismul",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 284
+        },
+        {
+          "q": "Ce a arătat Oskar Pfungst despre performanțele calului Hans cel Isteț?",
+          "opts": [
+            "Calul primea semnale deliberate de la proprietarul său",
+            "Calul învățase numerele prin imitarea altor cai dresați",
+            "Calul calcula corect, dar numai când era de față proprietarul",
+            "Calul răspundea corect doar când întrebătorul știa răspunsul"
+          ],
+          "correct": 3,
+          "explain": "Pfungst a comparat întrebători care știau răspunsurile cu unii care nu le știau: Hans răspundea corect doar în primul caz, fiind condiționat neintenționat de mișcările abia perceptibile ale capului (p. 288). Comisia din 1904 exclusese frauda, iar calul răspundea și în lipsa proprietarului.",
+          "tag": "Hans cel Isteț și Pfungst",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 288
+        },
+        {
+          "q": "Prin ce se deosebește conecționismul lui Thorndike de vechea teorie filosofică a asocierii?",
+          "opts": [
+            "Leagă idei după asemănare și contiguitate, nu după contrast",
+            "Leagă situații controlate obiectiv de răspunsuri, nu idei între ele",
+            "Leagă percepții în întreguri, nu în sume de elemente simple",
+            "Leagă reprezentări în memoria de lungă durată, nu în cea scurtă"
+          ],
+          "correct": 1,
+          "explain": "Conecționismul extinde noțiunea de asociere, dar în loc de legături între idei vorbește despre conexiuni între situații controlabile obiectiv și răspunsuri: „Învățarea înseamnă conexiune” (p. 291). Întregurile țin de gestaltism, iar memoria de lungă durată de neoasociaționismul din Tema 5 (Nașterea psihologiei ca știință: asociaționismul, fiziologia și psihofizica).",
+          "tag": "Conecționismul și cutia cu probleme",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 291
+        },
+        {
+          "q": "Ce metodă a admis Watson în behaviorism doar acolo unde putea fi verificată?",
+          "opts": [
+            "Metoda testelor psihologice",
+            "Metoda rapoartelor verbale",
+            "Metoda reflexului condiționat",
+            "Metoda observației cu instrumente"
+          ],
+          "correct": 1,
+          "explain": "Reacțiile verbale sunt comportament („a spune înseamnă a face”), dar Watson le-a limitat la situații verificabile, ca diferențele dintre tonuri; concesia a fost foarte contestată (p. 323). Testele erau tratate ca simple comportamente, iar reflexul condiționat a fost adoptat în 1915.",
+          "tag": "Cele patru metode",
+          "tip": "metoda",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 323
+        },
+        {
+          "q": "Ce susține operaționalismul lui Percy Bridgman, adoptat de neobehavioriști?",
+          "opts": [
+            "Un concept e valid dacă poate fi dedus din postulate generale",
+            "Un concept e reprezentarea lăsată în minte de o impresie senzorială",
+            "Un concept se obține prin generalizare și abstractizare din exemple",
+            "Un concept e identic cu setul de operații prin care e determinat"
+          ],
+          "correct": 3,
+          "explain": "Bridgman (1927): conceptul de lungime nu înseamnă nimic altceva decât operațiile prin care e măsurată; conceptele fără referenți fizici sunt pseudoprobleme (pp. 341–342). Deducția din postulate e metoda lui Hull, reprezentarea lăsată de impresie e a lui J.S. Mill, iar generalizarea din exemple e a lui Socrate.",
+          "tag": "Operaționalismul",
+          "tip": "principiu",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 341
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Cu ce tradiție filosofică se leagă behaviorismul, ca un continuator ferm al ei?",
+          "opts": [
+            "Empirismul clasic",
+            "Raționalismul",
+            "Intuiționismul",
+            "Fenomenologia"
+          ],
+          "correct": 0,
+          "explain": "Behaviorismul, teoria care studiază reacțiile exterioare la stimuli, vine ca un continuator ferm al empirismului clasic; tot pe linie empiristă neagă înnăscutul. Raționalismul lui Descartes, din Tema 3 (Evoluția preocupărilor psihologice în Evul Mediu și Epoca Modernă), intuiționismul și fenomenologia, din Tema 4 (Filosofii contemporane cu relevanță psihologică), sunt alte direcții.",
+          "tag": "Comportamentul după Watson",
+          "tip": "curent",
+          "noutate": "nou"
+        },
+        {
+          "q": "De ce e deterministă concepția lui Watson despre personalitate?",
+          "opts": [
+            "Omul e condus de instincte moștenite, pe care nu le poate controla",
+            "Omul e opera mediului și, odată format, nu-și mai schimbă personalitatea",
+            "Omul își alege actele, dar răspunde de toate consecințele lor",
+            "Omul repetă, în dezvoltarea lui, etapele istoriei speciei"
+          ],
+          "correct": 1,
+          "explain": "Omul învață și se formează numai sub influența mediului, deci e opera mediului și nu-și mai poate schimba personalitatea. Instinctele moștenite sunt ale lui McDougall, alegerea responsabilă a lui Sartre, iar repetarea istoriei speciei e teoria recapitulării a lui Hall, din Tema 8 (Funcționalismul: William James, Hall și școlile de la Chicago și Columbia).",
+          "tag": "Negarea înnăscutului",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Din ce se formează deprinderea de a cărei forță depinde răspunsul, la Hull?",
+          "opts": [
+            "Din repetarea unei reacții întărite în prealabil",
+            "Din observarea consecințelor comportamentului altora",
+            "Din explorarea mediului fără vreo recompensă",
+            "Din relatarea verbală a propriei experiențe"
+          ],
+          "correct": 0,
+          "explain": "Deprinderea (habitude) e repetarea unei reacții întărite în prealabil, iar răspunsul e o funcție a forței ei. Observarea altora e întărirea vicariantă a lui Bandura, explorarea fără recompensă e învățarea latentă a lui Tolman, iar relatarea verbală ține de introspecție.",
+          "tag": "Hull: forța deprinderii și drive",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce libertate îi mai rămâne omului în concepția lui Skinner?",
+          "opts": [
+            "Cea a alegerii în fața situațiilor-limită ale existenței",
+            "Cea a creației, care îl face asemenea Creatorului",
+            "Cea care rezultă din confruntarea cu stimulii întăritori",
+            "Cea a deschiderii către experiență și a încrederii în sine"
+          ],
+          "correct": 2,
+          "explain": "Concepând omul supus mediului, Skinner rămâne determinist: singura libertate posibilă vine din „confruntarea” cu stimulii întăritori. Situațiile-limită țin de existențialism, creația de Bergson, din Tema 4 (Filosofii contemporane cu relevanță psihologică), iar deschiderea către experiență de Rogers, din Tema 14 (Psihologia conduitei și psihologia umanistă).",
+          "tag": "Determinismul și educația",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Cine a făcut primii pași în reflexologia rusă, alături de Vladimir Bechterev?",
+          "opts": [
+            "Hermann Helmholtz, care a măsurat viteza influxului nervos",
+            "Johannes Müller, autorul legii energiilor specifice",
+            "Claude Bernard, care a impus reguli ale experimentului",
+            "Ivan Secenov, autorul lucrării Reflexele creierului"
+          ],
+          "correct": 3,
+          "explain": "Primii pași în reflexologia rusă îi fac Ivan Secenov (1828–1905, Reflexele creierului) și Vladimir Bechterev (1857–1927), cunoscuți ca psihofiziologi; Pavlov vine după ei. Helmholtz, Müller și Bernard sunt fiziologii din Tema 5 (Nașterea psihologiei ca știință: asociaționismul, fiziologia și psihofizica).",
+          "tag": "Secenov și Bechterev",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce lucrare a lui Watson e socotită actul de naștere al behaviorismului?",
+          "opts": [
+            "Cartea Psychology from the Standpoint of a Behaviorist",
+            "Cartea Behavior. An Introduction to Comparative Psychology",
+            "Articolul Psychology as the Behaviorist Views It",
+            "Cartea The Ways of Behaviorism"
+          ],
+          "correct": 2,
+          "explain": "Articolul-manifest din Psychological Review (1913; U7 scrie greșit „1813”) e actul de naștere; cărțile din 1914, 1919 și 1928 au dezvoltat apoi principiile behavioriste.",
+          "tag": "Manifestul din 1913",
+          "tip": "istoric",
+          "noutate": "nou"
+        },
+        {
+          "q": "De ce a fost firească apariția behaviorismului în America?",
+          "opts": [
+            "Mediul american punea mult preț pe aspectele practice, observabile",
+            "Psihologii americani se formaseră aproape toți cu Wundt, la Leipzig",
+            "Universitățile americane interziseseră metoda introspecției",
+            "Gestaltiștii emigraseră deja în SUA și combăteau elementismul"
+          ],
+          "correct": 0,
+          "explain": "Apariția în America e firească, într-un mediu care punea mult preț pe aspectele practice și observabile ale lucrurilor; preocupări asemănătoare apar însă și în Rusia, Franța, Germania. Gestaltiștii au emigrat abia după 1933, deci după întemeierea behaviorismului.",
+          "tag": "Mediul american",
+          "tip": "istoric",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce teorie a învățării susținea Hull, spre deosebire de teoria cognitivă a lui Tolman?",
+          "opts": [
+            "O teorie a modelării, cu observarea altora ca bază",
+            "O teorie a câmpului, cu tensiunea sarcinii ca bază",
+            "O teorie a insight-ului, cu restructurarea ca bază",
+            "O teorie a reducerii necesităților, cu întărirea ca bază"
+          ],
+          "correct": 3,
+          "explain": "Pentru Hull, învățarea nu are loc fără întărire, iar întărirea înseamnă reducerea unei necesități sau a unui impuls; e o teorie a reducerii necesităților, opusă celei cognitive a lui Tolman (p. 350). Modelarea e a lui Bandura, tensiunea a lui Lewin, insight-ul al lui Köhler, din Tema 11 (Gestaltismul).",
+          "tag": "Impulsurile și întărirea",
+          "tip": "model",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 350
+        },
+        {
+          "q": "Prin ce se deosebește comportamentul operant de comportamentul de răspuns, la Skinner?",
+          "opts": [
+            "E provocat de un stimul cunoscut, pe care îl prezintă experimentatorul",
+            "Apare fără un stimul observabil și acționează asupra mediului",
+            "E un reflex motor, nu o secreție glandulară a organismului",
+            "E dirijat de o hartă cognitivă pe care animalul și-o formează"
+          ],
+          "correct": 1,
+          "explain": "Comportamentul de răspuns (câinii lui Pavlov) e provocat de un stimul observabil; cel operant pare spontan și contribuie la obținerea stimulului, ca apăsarea pedalei care aduce hrana (pp. 356–357). Reflexul motor e diferența dintre Behterev și Pavlov, harta cognitivă e a lui Tolman.",
+          "tag": "Răspuns vs operant",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 356
+        },
+        {
+          "q": "Ce afirmă legea acțiunii de masă a lui Karl Lashley?",
+          "opts": [
+            "O parte a cortexului contribuie la învățare cât oricare alta",
+            "Eficiența învățării depinde de masa de cortex rămasă intactă",
+            "Fiecare funcție mentală are un centru cortical precis",
+            "Învățarea crește odată cu numărul întăririlor primite"
+          ],
+          "correct": 1,
+          "explain": "Cu cât e mai mult țesut cortical disponibil, cu atât mai bună e învățarea (Brain Mechanisms and Intelligence, 1929). Contribuția egală a oricărei părți e celălalt principiu al lui Lashley, echipotențialitatea; centrii precisi țin de frenologie și Broca, iar numărul întăririlor de puterea obișnuinței a lui Hull (p. 333).",
+          "tag": "Criticii lui Watson",
+          "tip": "principiu",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 333
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "eticheta": "Runda 2 · Aplicații",
+      "titlu": "Runda 2 — Scenarii și raționament",
+      "desc": "Situații: recunoști condiționarea, legea sau autorul și ce rezultă din ele.",
+      "intrebari": [
+        {
+          "q": "Un cercetător fixează senzori pe gâtul unor studenți care rezolvă în gând probleme de aritmetică și înregistrează mici contracții ale laringelui. Pe ce teză a lui Watson s-ar sprijini interpretarea datelor?",
+          "opts": [
+            "Gândirea e o rezolvare de probleme cu pași relatabili",
+            "Gândirea urmează emoției, pe care o simte întâi corpul",
+            "Gândirea e o restructurare bruscă a câmpului perceptiv",
+            "Gândirea e o vorbire tăcută, nu un proces din creier"
+          ],
+          "correct": 3,
+          "explain": "Pentru Watson, omul gândește cu nervii laringelui și ai organelor apropiate: gândirea e vorbire subvocală, deci mișcările laringelui ar fi chiar gândirea. Pașii relatabili țin de Würzburg, restructurarea câmpului de insight-ul gestaltist.",
+          "tag": "Gândirea, vorbire subvocală",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un antrenor declară că poate face campion din orice copil sănătos ales la întâmplare, dacă îi controlează tot mediul, fără să conteze talentul sau părinții. Ce poziție reia?",
+          "opts": [
+            "Galton: geniul e moștenit, iar mediul doar îl scoate la iveală",
+            "Skinner: întărirea modelează totul, dar instinctele o pot învinge",
+            "Watson: personalitatea e formată de mediu, nu de înnăscut",
+            "Tolman: ereditatea e una dintre cauzele comportamentului"
+          ],
+          "correct": 2,
+          "explain": "Credința în forța formativă a mediului l-a dus pe Watson la un optimism pedagogic înflăcărat: dacă i s-ar da un grup de copii, le-ar putea crea comportamente de excepție (U7 spune 30, Schultz „o duzină”). Galton, din Tema 7 (Funcționalismul: influențele (Darwin, Galton, psihologia animală)), susținea ereditatea; tendința instinctivă care învinge întărirea e critica Brelandilor la Skinner, nu poziția lui.",
+          "tag": "Optimismul pedagogic",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un câine primește hrană și salivează; de fiecare dată, cu o secundă înainte, se aude un clopoțel. După 30 de repetiții, câinele salivează la clopoțel, fără hrană. Cum se numesc acum clopoțelul și salivarea la el?",
+          "opts": [
+            "Stimul necondiționat și răspuns condiționat",
+            "Stimul condiționat și răspuns condiționat",
+            "Stimul neutru și răspuns necondiționat",
+            "Stimul întăritor și răspuns operant"
+          ],
+          "correct": 1,
+          "explain": "Clopoțelul a pornit ca stimul neutru; după repetiții, obține singur răspunsul și devine stimul condiționat, iar salivarea la el, răspuns condiționat. Hrana rămâne stimulul necondiționat; stimulul întăritor și operantul aparțin schemei lui Skinner.",
+          "tag": "Condiționarea la Pavlov",
+          "tip": "etapa",
+          "noutate": "nuanta",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un elev lăudat de fiecare dată când își face temele le face tot mai des; un coleg, ale cărui teme nu le remarcă nimeni, le face tot mai rar. Ce principiu explică ambele situații?",
+          "opts": [
+            "Condiționarea operantă, prin consecințele comportamentului",
+            "Condiționarea clasică, prin asocierea a doi stimuli",
+            "Învățarea latentă, prin harta cognitivă a clasei",
+            "Legea exercițiului, prin frecvența repetării actului"
+          ],
+          "correct": 0,
+          "explain": "Comportamentul urmat de un stimul întăritor (lauda) devine mai probabil, iar cel neurmat de întărire devine mai rar: condiționarea operantă a lui Skinner. Nu se asociază doi stimuli, ca la Pavlov, iar frecvența repetării nu explică de ce colegul lucrează tot mai rar.",
+          "tag": "Condiționarea operantă",
+          "tip": "principiu",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Într-o cutie, un șobolan care explorează apasă întâmplător o clapă și cade o granulă de hrană; după câteva granule, apasă des. Ce se întâmplă dacă, din ziua următoare, apăsarea nu mai aduce hrană?",
+          "opts": [
+            "Apăsarea crește, căci deprinderea e deja formată",
+            "Apăsarea rămâne la fel, fiind acum un reflex înnăscut",
+            "Apăsarea trece asupra unui obiect asemănător clapei",
+            "Probabilitatea apăsării scade treptat"
+          ],
+          "correct": 3,
+          "explain": "Un comportament urmat de un stimul întăritor devine mai probabil, iar unul care nu mai e urmat de întărire devine mai puțin probabil: apăsările se răresc. O deprindere formată nu crește fără întărire, iar apăsarea e învățată, nu un reflex înnăscut.",
+          "tag": "Cutia lui Skinner",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un copil primește o bomboană când își strânge jucăriile, iar când le lasă împrăștiate, mama se încruntă. Cum ar explica Thorndike faptul că strânsul jucăriilor devine o obișnuință?",
+          "opts": [
+            "Legătura stimul–răspuns repetată des se consolidează, oricum s-ar încheia",
+            "Copilul imită modelul mamei, care face ordine în casă",
+            "Legătura stimul–răspuns urmată de satisfacție se consolidează",
+            "Copilul și-a format o hartă cognitivă a camerei sale"
+          ],
+          "correct": 2,
+          "explain": "Legea efectului: relația S-R se consolidează dacă duce la satisfacție și slăbește dacă e nesatisfăcătoare (încruntarea). Varianta „oricum s-ar încheia” e legea exercițiului, care nu deosebește actul răsplătit de cel dezaprobat; imitarea e Bandura, harta cognitivă Tolman.",
+          "tag": "Legea efectului",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un student repetă zilnic, de zece ori, aceeași formulă de salut într-o limbă străină, fără ca cineva să-i răspundă sau să-l laude, și o rostește tot mai ușor. Ce lege a lui Thorndike ilustrează cazul?",
+          "opts": [
+            "Legea efectului",
+            "Legea exercițiului",
+            "Legea întăririi primare",
+            "Legea dobândirii"
+          ],
+          "correct": 1,
+          "explain": "Nu există satisfacție sau recompensă care să explice progresul, ci doar frecvența: asociațiile mai dese dau o conexiune mai puternică. Legea efectului cere satisfacție, legea întăririi primare (Hull) reducerea unei necesități, iar legea dobândirii (Skinner) un stimul întăritor.",
+          "tag": "Legea exercițiului",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un șobolan explorează zile întregi un labirint fără hrană; când i se pune hrană la capăt, ajunge la ea aproape fără greșeli, mai repede decât unul dresat de la început cu hrană. Ce explică performanța, după Tolman?",
+          "opts": [
+            "O deprindere puternică formată prin întăriri repetate",
+            "O lege a efectului aplicată fiecărei alegeri corecte",
+            "Un insight apărut la vederea întregului labirint",
+            "O hartă cognitivă formată printr-o învățare latentă"
+          ],
+          "correct": 3,
+          "explain": "Fără recompense, animalul și-a format o hartă mentală a labirintului (învățare latentă); hrana doar l-a motivat să o folosească. Nu au existat întăriri, deci nici deprindere hulliană, nici lege a efectului; insight-ul cere perceperea situației ca întreg, imposibilă într-un labirint.",
+          "tag": "Harta cognitivă și învățarea latentă",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Doi șobolani de aceeași rasă parcurg același labirint, dar unul e bătrân și sătul, iar celălalt tânăr și flămând; comportamentele lor diferă. Ce ar invoca Tolman, dar nu Watson, ca să explice diferența?",
+          "opts": [
+            "Stimuli diferiți primiți de cei doi în labirint",
+            "Programe diferite de întărire primite înainte",
+            "Variabile intermediare între stimul și răspuns",
+            "Reflexe necondiționate diferite, moștenite"
+          ],
+          "correct": 2,
+          "explain": "Stimulii sunt aceiași, deci schema S-R a lui Watson nu explică diferența; Tolman introduce variabile intermediare ca vârsta și impulsurile fiziologice. Programele de întărire ar fi explicația lui Skinner, care refuza tocmai stările interne.",
+          "tag": "Tolman: variabilele intermediare",
+          "tip": "model",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un cercetător ține șobolani fără apă 24 de ore și constată că apasă o pârghie pentru apă mai des și mai repede decât cei hidratați. Ce concept al lui Hull, intermediar în schema S-R, explică diferența?",
+          "opts": [
+            "Harta cognitivă a cutiei experimentale",
+            "Drive-ul, denumirea motivațiilor primare",
+            "Locusul extern al controlului întăririi",
+            "Reflexul asociat al apăsării pârghiei"
+          ],
+          "correct": 1,
+          "explain": "Drive-ul denumește motivațiile primare, ca setea, și e una dintre variabilele intermediare ale lui Hull, alături de forța deprinderii. Harta cognitivă (Tolman) privește cunoașterea mediului, locusul controlului (Rotter) convingerile oamenilor, reflexul asociat condiționarea motorie a lui Behterev.",
+          "tag": "Hull: forța deprinderii și drive",
+          "tip": "model",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un critic din anii 1920 spune despre un manual watsonian: „Descrie un robot, nu un om, și se ocupă de ceva care nu mai e psihologie.” Ce obiecție reia?",
+          "opts": [
+            "Behaviorismul atribuie animalelor o minte asemănătoare omului",
+            "Behaviorismul ortodox mută obiectul psihologiei în afara ei",
+            "Behaviorismul reface introspecția sub un alt nume",
+            "Behaviorismul reduce motivația la voința de putere"
+          ],
+          "correct": 1,
+          "explain": "Behaviorismul ortodox ar sărăci omul de conștiință, voință și sentimente, iar obiectul psihologiei s-ar muta în afara ei: mai e psihologie? Mintea animală ca a omului era greșeala lui Romanes, iar voința de putere ține de Adler, din Tema 13 (Psihanaliza: Freud, Jung, Adler, Horney).",
+          "tag": "Critica behaviorismului ortodox",
+          "tip": "curent",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O profesoară împarte lecția în pași mici, iar fiecare răspuns corect al elevului e confirmat imediat; elevii progresează mai repede. Ce idee din behaviorismul lui Skinner aplică?",
+          "opts": [
+            "Învățarea prin întărire, socotită o soluție revoluționară",
+            "Învățarea prin insight, care restructurează problema",
+            "Învățarea prin observarea unui model de prestigiu",
+            "Învățarea prin exersarea repetată a aceluiași răspuns"
+          ],
+          "correct": 0,
+          "explain": "Ideea de întărire poate fi promovată în educație: învățarea prin întărire e o soluție revoluționară (de aici mașinile didactice ale lui Skinner). Observarea unui model e a lui Bandura, exersarea fără confirmare e legea exercițiului, iar insight-ul e gestaltist.",
+          "tag": "Determinismul și educația",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Înaintea unui examen, un student are inima accelerată, transpiră și i se usucă gura. Cum ar descrie Watson emoția lui?",
+          "opts": [
+            "Ca răspuns al corpului la un stimul, fără trăire conștientă",
+            "Ca percepție conștientă a schimbărilor petrecute în corp",
+            "Ca idee despre situație, care produce starea afectivă",
+            "Ca expresie a unui conflict inconștient, refulat"
+          ],
+          "correct": 0,
+          "explain": "Pentru Watson, emoțiile sunt răspunsuri ale corpului la stimuli, reacții comportamentale, mai ales interne; el nega percepția conștientă a emoției. Resimțirea schimbărilor corporale e teoria lui James, pe care Watson o critica; ideea care produce afectul e a lui Herbart, din Tema 5 (Nașterea psihologiei ca știință: asociaționismul, fiziologia și psihofizica).",
+          "tag": "Emoțiile ca răspunsuri",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un specialist în reclame crede că, dacă știe exact ce imagine vede publicul, poate prezice ce va cumpăra fiecare. Ce teză behavioristă aplică?",
+          "opts": [
+            "Comportamentul depinde de așteptările și valorile fiecăruia",
+            "Comportamentul depinde de câmpul psihologic al momentului",
+            "Cunoscând stimulul, poți prevedea răspunsul",
+            "Comportamentul depinde de arhetipurile inconștientului colectiv"
+          ],
+          "correct": 2,
+          "explain": "Psihologia, pentru Watson, e știința stimulilor și răspunsurilor: cunoscând stimulul, putem prevedea răspunsul. Așteptările și valorile sunt variabilele cognitive ale lui Rotter, câmpul psihologic al lui Lewin, arhetipurile ale lui Jung.",
+          "tag": "Știința stimulilor și răspunsurilor",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un cal pare să numere bătând din copită. Cercetătorul îl pune întâi în fața unor întrebători care știu răspunsurile, apoi a unora care nu le știu; calul greșește doar în al doilea caz. Ce rezultă?",
+          "opts": [
+            "Calul preia semne involuntare de la cel care întreabă",
+            "Calul calculează, dar îl încurcă oamenii necunoscuți",
+            "Calul a fost dresat de proprietar să trișeze cu bună știință",
+            "Calul își amintește răspunsurile auzite de la public"
+          ],
+          "correct": 0,
+          "explain": "E experimentul lui Pfungst cu Hans: calul se oprea la ridicarea abia perceptibilă a capului întrebătorului, deci fusese condiționat neintenționat (p. 288). Calculul ar fi reușit indiferent de întrebător, iar comisia exclusese frauda. Cazul a arătat valoarea abordării experimentale.",
+          "tag": "Hans cel Isteț și Pfungst",
+          "tip": "design",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 288
+        },
+        {
+          "q": "Un copil de nouă luni nu se teme de un iepure alb; de câteva ori, la apariția iepurelui, se lovește puternic o bară de metal în spatele lui. Apoi plânge la vederea iepurelui și chiar a unei haine de blană. Ce a conchis Watson din cazuri ca acesta?",
+          "opts": [
+            "Fricile adulților provin din conflicte inconștiente",
+            "Fricile adulților sunt instincte care se maturizează târziu",
+            "Fricile adulților vin din imitarea părinților temători",
+            "Fricile adulților sunt reacții condiționate în copilărie"
+          ],
+          "correct": 3,
+          "explain": "Ca la micul Albert (frica de șobolanul alb, generalizată la iepure, blană, mască), Watson a conchis că temerile, angoasele și fobiile adulte sunt reacții emoționale condiționate în copilărie, nu rezultatul conflictelor inconștiente, cum susținea Freud (p. 327). Imitarea ar fi explicația lui Bandura.",
+          "tag": "Micul Albert",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 327
+        },
+        {
+          "q": "Un băiat de trei ani se teme de câini. În timp ce își mănâncă desertul preferat, un cățel e adus în cameră, întâi departe, apoi, de-a lungul săptămânilor, tot mai aproape, până când copilul îl mângâie. Ce studiu clasic repetă procedura?",
+          "opts": [
+            "Studiul lui Watson și Rayner cu micul Albert",
+            "Studiul lui Mary Cover Jones cu Peter și iepurele",
+            "Studiul lui Bandura cu modele care ating câinele",
+            "Studiul lui Twitmyer despre reflexul rotulian"
+          ],
+          "correct": 1,
+          "explain": "Mary Cover Jones (1924) a adus iepurele tot mai aproape de Peter în timp ce acesta mânca, până când frica a dispărut; studiul e socotit precursor al terapiei comportamentale (p. 328). Albert a fost condiționat să se teamă, nu decondiționat; la Bandura copilul privește un model, lucru care aici lipsește.",
+          "tag": "Peter: decondiționarea",
+          "tip": "design",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 328
+        },
+        {
+          "q": "Într-o fabrică, un muncitor e plătit pentru fiecare 20 de piese, iar altul primește salariul fix la sfârșitul lunii. Ce prezic cercetările lui Skinner despre ritmul lor de lucru?",
+          "opts": [
+            "Al doilea lucrează mai repede, căci întărirea e mai sigură",
+            "Lucrează la fel, căci primesc aceeași sumă pe lună",
+            "Primul lucrează mai repede, căci plata depinde de răspunsuri",
+            "Primul lucrează mai încet, de teamă să nu strice piese"
+          ],
+          "correct": 2,
+          "explain": "Plata la bucată e un program cu proporție fixă: întărirea vine după un număr de răspunsuri, deci răspunsul e mult mai rapid decât la intervalul fix (salariul lunar), unde a lucra mai repede nu aduce întăriri suplimentare (pp. 358–359).",
+          "tag": "Programele de întărire",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 359
+        },
+        {
+          "q": "Un dresor vrea ca un câine să se învârtă în cerc. Îl recompensează întâi când întoarce capul spre stânga, apoi doar când face un pas spre stânga, apoi doar la o jumătate de cerc, în fine doar la cercul întreg. Ce procedură folosește?",
+          "opts": [
+            "Întărirea cu proporție fixă",
+            "Încercarea și eroarea",
+            "Condiționarea de ordin superior",
+            "Aproximarea succesivă"
+          ],
+          "correct": 3,
+          "explain": "Organismul e întărit pe măsură ce comportamentul lui se apropie, în etape succesive, de cel dorit, ca porumbelul lui Skinner condiționat să ciugulească un punct (pp. 359–360). Proporția fixă ar recompensa un număr de răspunsuri identice; încercarea și eroarea lasă animalul să ajungă singur la soluție.",
+          "tag": "Aproximarea succesivă",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 359
+        },
+        {
+          "q": "O elevă vede cum colega ei e lăudată de profesor pentru că și-a prezentat proiectul cu încredere; a doua zi, fără să fi fost lăudată vreodată, își prezintă și ea proiectul la fel. Ce concept al lui Bandura explică schimbarea?",
+          "opts": [
+            "Întărirea vicariantă, prin consecințele observate la altul",
+            "Întărirea secundară, prin stimuli asociați cu o recompensă",
+            "Întărirea intermitentă, primită doar din când în când",
+            "Locusul intern al controlului, format în familie"
+          ],
+          "correct": 0,
+          "explain": "Bandura: putem învăța fără întărire directă, observând comportamentul altora și consecințele lui; anticipăm același rezultat (pp. 366–367). Întărirea secundară e a lui Hull, cea intermitentă a lui Skinner, locusul controlului al lui Rotter; eleva nu a primit ea însăși nicio întărire.",
+          "tag": "Bandura: întărirea vicariantă",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 366
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Cineva își imaginează, cu ochii închiși, casa copilăriei. Ce ar spune Watson că se petrece de fapt?",
+          "opts": [
+            "Mintea reface impresia, mai slabă decât percepția",
+            "Imaginația reprezintă un obiect care nu e de față",
+            "Creierul reactivează o reprezentare din memoria de lungă durată",
+            "Apar tensiuni ale mușchilor ochilor, nu o imagine mentală"
+          ],
+          "correct": 3,
+          "explain": "Watson reduce imaginile vizuale la tensiunile musculare ale ochilor, iar reprezentările la amintiri ale senzațiilor. Impresia mai slabă e distincția lui Hume, imaginația ca reprezentare a obiectului absent e a lui Platon, iar reprezentarea din memoria de lungă durată ține de neoasociaționism.",
+          "tag": "Creierul, „cutia misterioasă”",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un șobolan a primit hrană de 50 de ori după ce a ales brațul stâng al unui labirint, altul doar de 5 ori. Ce prezice Hull despre alegerea lor următoare?",
+          "opts": [
+            "Primul are o deprindere mai puternică, deci un răspuns mai sigur",
+            "Au aceeași hartă cognitivă, deci vor face aceeași alegere",
+            "Al doilea răspunde mai sigur, căci întărirea rară e mai eficace decât cea deasă",
+            "Diferența ține de ereditatea lor, nu de întăririle primite"
+          ],
+          "correct": 0,
+          "explain": "Răspunsul e o funcție a forței deprinderii, iar deprinderea e repetarea unei reacții întărite: mai multe întăriri, deprindere mai puternică. Întărirea rară întârzie stingerea la Skinner, dar nu face răspunsul mai sigur; harta cognitivă e a lui Tolman.",
+          "tag": "Hull: forța deprinderii și drive",
+          "tip": "model",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Doi șobolani au explorat un labirint fără hrană; apoi unul găsește hrană la capăt, celălalt nu. Doar primul începe să alerge repede spre capăt. Ce rol are hrana, după Tolman?",
+          "opts": [
+            "Produce învățarea, prin întărirea fiecărei alegeri",
+            "Motivează comportamentul, nu produce învățarea",
+            "Reduce impulsul și astfel întărește deprinderea",
+            "Confirmă harta, care fără ea nu s-ar fi format"
+          ],
+          "correct": 1,
+          "explain": "Învățarea latentă se desfășoară fără recompense; recompensa intră în joc doar când vrei să motivezi un anumit comportament. Reducerea impulsului e explicația lui Hull, iar ideea că harta n-ar exista fără hrană contrazice tocmai învățarea latentă.",
+          "tag": "Harta cognitivă și învățarea latentă",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un câine care sare pe oaspeți primește de fiecare dată un ton aspru și e ignorat; după o vreme sare tot mai rar. Ce parte a unei legi a lui Thorndike ilustrează cazul?",
+          "opts": [
+            "Legătura stimul–răspuns slăbește când nu mai e folosită",
+            "Legătura stimul–răspuns slăbește când e nesatisfăcătoare",
+            "Stimulul condiționat își pierde puterea fără întărire",
+            "Comportamentul imită reacția calmă a stăpânului"
+          ],
+          "correct": 1,
+          "explain": "Legea efectului are două fețe: relația S-R se consolidează dacă duce la satisfacție și slăbește dacă e nesatisfăcătoare. Câinele continuă să sară, deci nu e vorba de nefolosire (legea exercițiului); stingerea stimulului condiționat ține de Pavlov, imitația de Bandura.",
+          "tag": "Legea efectului",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un părinte spune că fiica lui „s-a născut cu talent la pian”. Cum ar contrazice-o Watson?",
+          "opts": [
+            "Talentul e un instinct, dar mediul îl poate stinge sau întări",
+            "Talentul e un comportament format de mediu, nu o capacitate înnăscută",
+            "Talentul e o aptitudine moștenită, pe care testele de inteligență o măsoară",
+            "Talentul e compensarea unui sentiment de inferioritate"
+          ],
+          "correct": 1,
+          "explain": "Watson nega instinctele și capacitățile înnăscute: doar mediul contează în formarea personalității. Aptitudinea moștenită și măsurabilă e poziția lui Galton, iar compensarea inferiorității e a lui Adler, din Tema 13 (Psihanaliza: Freud, Jung, Adler, Horney).",
+          "tag": "Negarea înnăscutului",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un experimentator vrea ca un șobolan să învețe să apese o pârghie, fără să-i arate vreun semnal înainte. Ce aranjament din cutia lui Skinner face posibilă învățarea?",
+          "opts": [
+            "Un clopoțel sună înaintea fiecărei porții de hrană",
+            "Hrana e pusă afară, iar animalul trebuie să iasă",
+            "Hrana cade doar după ce animalul apasă pârghia",
+            "Animalul vede un alt șobolan apăsând pârghia"
+          ],
+          "correct": 2,
+          "explain": "În cutie, apăsarea clăpiței eliberează hrana: stimulul întăritor urmează operației, iar comportamentul întărit se repetă. Clopoțelul dinaintea hranei ar fi condiționare clasică (Pavlov), ieșirea din cutie spre hrana de afară e cutia cu probleme a lui Thorndike, iar observarea altuia, învățarea lui Bandura.",
+          "tag": "Cutia lui Skinner",
+          "tip": "design",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un psiholog din 1915 nu-și mai întreabă subiecții ce simt și înregistrează doar ce fac, cu ce viteză și la ce stimul. Ce program aplică?",
+          "opts": [
+            "Structuralismul, care evită eroarea stimulului",
+            "Funcționalismul, care studiază rostul conștiinței",
+            "Școala de la Würzburg, care folosește retrospecția",
+            "Behaviorismul, care scoate conștiința din studiu"
+          ],
+          "correct": 3,
+          "explain": "Behaviorismul schimbă obiectul psihologiei: nu mai conștiința, ci comportamentul observabil. Structuraliștii, funcționaliștii și școala de la Würzburg, din Tema 6 (Introspecționismul: Wundt, Titchener și școala de la Würzburg), foloseau toți, într-o formă sau alta, relatarea subiectului.",
+          "tag": "Obiectul: comportamentul",
+          "tip": "curent",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Niște dresori învață un raton, cu hrană ca recompensă, să ducă o monedă într-o pușculiță; după o vreme, animalul freacă moneda între labe minute în șir, deși așa amână hrana. Ce obiecție la adresa lui Skinner au tras dresorii?",
+          "opts": [
+            "O tendință instinctivă poate trece înaintea comportamentului întărit",
+            "Întărirea intermitentă întârzie stingerea răspunsului învățat",
+            "Comportamentul operant cere un stimul observabil care să-l declanșeze",
+            "Animalele învață doar observând alte animale de aceeași specie"
+          ],
+          "correct": 0,
+          "explain": "Keller și Marian Breland au observat la porci și ratoni o „tendință instinctivă”: comportamente înnăscute care au prioritate asupra celor învățate, chiar amânând hrana; deci întărirea nu e atotputernică, cum pretindea Skinner (p. 364).",
+          "tag": "Criticile lui Skinner",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 364
+        },
+        {
+          "q": "Doi studenți iau o notă mică: unul spune „N-am învățat destul”, celălalt „Profesorul a avut o zi proastă, e noroc”. Peste o lună, doar primul și-a schimbat felul de a învăța. Ce concept al lui Rotter explică diferența?",
+          "opts": [
+            "Eficacitatea personală, mai înaltă la al doilea student",
+            "Întărirea vicariantă, primită doar de primul student",
+            "Locusul controlului, intern la primul și extern la al doilea",
+            "Puterea obișnuinței, mai mare la primul student"
+          ],
+          "correct": 2,
+          "explain": "Cine crede că întărirea depinde de propriul comportament (locus intern) se simte răspunzător și își schimbă conduita; cine o pune pe seama norocului sau a altora (locus extern) face eforturi minime (p. 371). Eficacitatea personală e conceptul lui Bandura, puterea obișnuinței al lui Hull.",
+          "tag": "Locusul controlului",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 371
+        },
+        {
+          "q": "Un subiect primește un șoc ușor în deget, care îl face să-l retragă, de fiecare dată când sună o sonerie; după câteva repetiții, își retrage degetul doar la sunetul soneriei. Ce deosebește studiul de cele ale lui Pavlov?",
+          "opts": [
+            "Condiționează un răspuns motor, nu o secreție glandulară",
+            "Condiționează un răspuns operant, nu unul de tip reflex",
+            "Condiționează fără un stimul necondiționat, doar cu soneria",
+            "Condiționează prin observare, nu prin asocierea stimulilor"
+          ],
+          "correct": 0,
+          "explain": "E exemplul reflexelor asociate ale lui Behterev: el a aplicat principiile lui Pavlov la mușchi, nu la secrețiile glandulare (p. 304). Șocul e stimulul necondiționat, iar retragerea degetului e un reflex, nu un operant.",
+          "tag": "Behterev: reflexele asociate",
+          "tip": "design",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 304
+        }
+      ]
+    }
+  ],
+  "harta": {
+    "centru": "Behaviorismul",
+    "ramuri": [
+      {
+        "titlu": "Apariția behaviorismului",
+        "noduri": [
+          {
+            "t": "Reacția la introspecționism",
+            "d": "Apare în SUA la începutul secolului XX ca reacție la introspecționism și merge până la eliminarea conștiinței ca obiect de studiu: o necunoscută, o himeră, ceva intangibil pentru laboratorul experimental. Watson: „Nimeni nu a atins vreodată un suflet”."
+          },
+          {
+            "t": "Mediul american",
+            "d": "Apariția în America e firească, într-un mediu care punea mult preț pe aspectele practice, observabile ale lucrurilor; preocupări asemănătoare apar însă și în Europa.",
+            "liste": [
+              {
+                "t": "Preocupări similare",
+                "el": [
+                  "Rusia (reflexologia)",
+                  "Franța",
+                  "Germania"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Obiectul: comportamentul",
+            "d": "Behaviorismul aduce psihologia mai puternic în zona științelor experimentale: se organizează în jurul faptelor strict observabile și elimină speculațiile neverificabile, schimbând obiectul de studiu: nu conștiința, ci comportamentul (behavior), de unde „psihologia comportamentului”."
+          },
+          {
+            "t": "Comportamentul după Watson",
+            "d": "Ansamblul reacțiilor obiectiv observabile pe care un organism dotat cu sistem nervos le execută ca răspuns la stimulările mediului, tot obiectiv observabile (schema S-R). Behaviorismul studiază reacțiile exterioare la stimuli și e un continuator ferm al empirismului clasic."
+          },
+          {
+            "t": "Declarația de război din 1913",
+            "d": "Funcționalismul fusese o evoluție, o remodelare din interior; 1913 aduce o ruptură deliberată, o mișcare de protest care voia să anihileze vechile poziții. Watson, 35 de ani, doctor cu Angell la Chicago (1903), voia să demoleze structuralismul și funcționalismul (p. 282).",
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Cele trei influențe",
+            "d": "Ideile nu provin de la Watson: el le-a regrupat eficient, ca orice fondator, într-un Zeitgeist pregătit să le primească (p. 283).",
+            "liste": [
+              {
+                "t": "Influențele regrupate de Watson",
+                "el": [
+                  {
+                    "t": "Tradiția obiectivistă și mecanicistă",
+                    "d": "Descartes (explicațiile mecaniciste ale corpului), Comte (pozitivismul)"
+                  },
+                  {
+                    "t": "Psihologia animală",
+                    "d": "precursorul cel mai important"
+                  },
+                  {
+                    "t": "Psihologia funcțională",
+                    "d": "mai obiectivă decât predecesoarele ei"
+                  }
+                ]
+              }
+            ],
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Pozitivismul în Zeitgeist",
+            "d": "Pentru Comte, singura cunoaștere valabilă e cea socială și obiectiv observabilă, criteriu care exclude introspecția. Psihologii americani „acționau ca niște pozitiviști”, fără să-și asume titulatura; rezultatul: o știință a comportamentului care privea oamenii ca pe niște mașini (p. 283).",
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Funcționaliștii, precursori",
+            "d": "Psihologia americană se îndrepta deja spre behaviorism; importanța lui Watson vine din faptul că a văzut mai clar decât oricine că ideea se impunea (pp. 305–306).",
+            "liste": [
+              {
+                "t": "Pași spre o psihologie a comportamentului",
+                "el": [
+                  {
+                    "t": "Cattell (St. Louis, 1904)",
+                    "d": "psihologia nu trebuie să se limiteze la conștiință; „bunicul” behaviorismului"
+                  },
+                  {
+                    "t": "Woodworth",
+                    "d": "după 1904, tot mai mulți definesc psihologia ca știință a comportamentului"
+                  },
+                  {
+                    "t": "Pillsbury (1911)",
+                    "d": "psihologia definită în manual ca știință a comportamentului"
+                  },
+                  {
+                    "t": "McDougall, Meyer, Dunlap (1912)",
+                    "d": "cărți despre comportament; Dunlap propune eliminarea introspecției"
+                  },
+                  {
+                    "t": "Angell (1910, 1913)",
+                    "d": "„conștiința” ar putea dispărea, ca „sufletul”"
+                  }
+                ]
+              }
+            ],
+            "marcaj": "schultz"
+          }
+        ]
+      },
+      {
+        "titlu": "Psihologia animală și Thorndike",
+        "noduri": [
+          {
+            "t": "Precursorul cel mai important",
+            "d": "Watson: „Behaviorismul este consecința nemijlocită a studiilor privind comportamentul animal din primul deceniu al veacului XX”. Psihologia animală, produs al evoluționismului, voia să arate mintea la organismele inferioare și continuitatea dintre mintea animală și cea umană (pp. 283–284).",
+            "liste": [
+              {
+                "t": "Conștiința, încă atribuită",
+                "el": [
+                  {
+                    "t": "Binet (1889)",
+                    "d": "Viața psihică a microorganismelor: protozoarele percep și au comportament cu scop"
+                  },
+                  {
+                    "t": "Francis Darwin (1908)",
+                    "d": "rolul conștiinței la plante"
+                  }
+                ]
+              }
+            ],
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Loeb: tropismul",
+            "d": "Jacques Loeb (1859–1924), fiziolog german: ca reacție la antropomorfism și la introspecția prin analogie, explică reacția animalului prin tropism, o mișcare constrânsă involuntară, directă și automată. Totuși, memoria asociativă era pentru el dovadă de conștiință; Watson i-a urmat cursurile (p. 284).",
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Labirintul și The Animal Mind",
+            "d": "Psihologia animală devine experimentală, dar păstrează conștiința; manualul lui Washburn încheie o epocă: după el, niciun text nu mai deduce stări mentale din comportament (pp. 285–287).",
+            "liste": [
+              {
+                "t": "Repere",
+                "el": [
+                  {
+                    "t": "Small (Clark, 1900)",
+                    "d": "labirintul pentru șobolani, metodă-standard, dar cu „ideile” șobolanului"
+                  },
+                  {
+                    "t": "Turner (1906)",
+                    "d": "comportamentul furnicilor; în recenzia lui, Watson folosește prima oară tipărit „behavior”"
+                  },
+                  {
+                    "t": "Washburn (1908)",
+                    "d": "The Animal Mind, primul tratat american de psihologie comparată, încă antropomorfic"
+                  },
+                  {
+                    "t": "1906–1911",
+                    "d": "conferința lui Pavlov în Science (1906); Journal of Animal Behavior (1911)"
+                  }
+                ]
+              }
+            ],
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Hans cel Isteț și Pfungst",
+            "d": "Comisia din 1904, cu Stumpf, nu găsește fraudă. Pfungst compară întrebători care știu răspunsul cu unii care nu-l știu: calul răspunde corect doar în primul caz, condiționat neintenționat de mișcarea capului. Cazul arată valoarea abordării experimentale; Watson discută raportul (1908) (pp. 288–289).",
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Legea exercițiului",
+            "d": "Edward Lee Thorndike (1874–1949) a studiat inteligența și învățarea la animale și oameni; învățarea (prin relația S-R) se supune la două legi. Legea exercițiului, pe filiație aristotelică: cu cât asociațiile sunt mai dese, cu atât conexiunea e mai puternică.",
+            "liste": [
+              {
+                "t": "Schultz: legea folosirii și a nefolosirii",
+                "el": [
+                  {
+                    "t": "Folosirea",
+                    "d": "un răspuns folosit mai mult într-o situație se asociază mai puternic cu ea"
+                  },
+                  {
+                    "t": "Nefolosirea",
+                    "d": "nefolosirea îndelungată a răspunsului slăbește asocierea (p. 293)"
+                  }
+                ],
+                "marcaj": "schultz"
+              }
+            ]
+          },
+          {
+            "t": "Legea efectului",
+            "d": "Relația S-R se consolidează dacă duce la satisfacție și slăbește dacă e nesatisfăcătoare, ceea ce amintește de condiționarea operantă a lui Skinner.",
+            "liste": [
+              {
+                "t": "Schultz",
+                "el": [
+                  {
+                    "t": "1898",
+                    "d": "formulată la Thorndike; Pavlov propune o lege similară în 1902 (descoperire simultană)"
+                  },
+                  {
+                    "t": "Revizuirea",
+                    "d": "pe subiecți umani: recompensa întărește, dar pedeapsa nu are un efect negativ comparabil"
+                  },
+                  {
+                    "t": "Recompensă vs repetare",
+                    "d": "urmările recompensei sunt mai eficiente decât simpla repetare (p. 293)"
+                  }
+                ],
+                "marcaj": "schultz"
+              }
+            ]
+          },
+          {
+            "t": "Conecționismul și cutia cu probleme",
+            "d": "„Învățarea înseamnă conexiune. Mintea este sistemul de conexiuni al omului.” Asocierea filosofică extinsă, dar între situații controlabile obiectiv și răspunsuri, nu între idei; mecanicist și atomist, deși păstra termeni mentaliști (satisfacție, disconfort) (pp. 291–293).",
+            "liste": [
+              {
+                "t": "Cutia cu probleme",
+                "el": [
+                  {
+                    "t": "Procedura",
+                    "d": "pisica flămândă trebuie să tragă un levier sau un lanț ca să iasă la hrană"
+                  },
+                  {
+                    "t": "Măsurile",
+                    "d": "numărul încercărilor greșite și timpul până la ieșire"
+                  },
+                  {
+                    "t": "Numele învățării",
+                    "d": "încercare și eroare; Thorndike prefera „încercare și succes accidental”"
+                  }
+                ]
+              }
+            ],
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Thorndike: repere",
+            "d": "Unul dintre primii psihologi americani cu toate studiile în SUA; interesul i l-au trezit Principiile lui James (pp. 290–291, 294).",
+            "liste": [
+              {
+                "t": "Repere",
+                "el": [
+                  {
+                    "t": "1898",
+                    "d": "Animal Intelligence, prima disertație de psihologie cu subiecți animale (Columbia)"
+                  },
+                  {
+                    "t": "Teachers College",
+                    "d": "subiecți umani, psihologia educației, teste; Journal of Educational Psychology (1910)"
+                  },
+                  {
+                    "t": "1912",
+                    "d": "președinte al APA"
+                  },
+                  {
+                    "t": "Recunoaștere",
+                    "d": "Watson: studiile lui stau la baza behaviorismului; Pavlov îi recunoaște întâietatea"
+                  }
+                ]
+              }
+            ],
+            "marcaj": "schultz"
+          }
+        ]
+      },
+      {
+        "titlu": "Reflexologia rusă",
+        "noduri": [
+          {
+            "t": "Secenov și Bechterev",
+            "d": "Primii pași în reflexologia rusă îi fac doi cercetători cunoscuți ca psihofiziologi.",
+            "liste": [
+              {
+                "t": "Pionierii",
+                "el": [
+                  {
+                    "t": "Ivan Secenov (1828–1905)",
+                    "d": "opera principală: Reflexele creierului"
+                  },
+                  {
+                    "t": "Vladimir Bechterev (1857–1927)",
+                    "d": "Schultz: Behterev, format la Leipzig cu Wundt"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Condiționarea la Pavlov",
+            "d": "Ivan Pavlov (1849–1936) l-a inspirat într-o anumită măsură și pe Skinner prin teoria condiționării.",
+            "liste": [
+              {
+                "t": "Etapele",
+                "el": [
+                  "1. Stimul necondiționat și răspuns necondiționat: un reflex",
+                  "2. Un stimul neutru, asociat cu reflexul în prezența stimulului necondiționat",
+                  "3. După repetiții, stimulul neutru obține singur răspunsul",
+                  "4. Stimulul devine stimul condiționat, răspunsul, răspuns condiționat"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Reflexe psihice, apoi condiționale",
+            "d": "Descoperire accidentală, la studiul glandelor digestive (Nobel, 1904): câinii salivau la vederea hranei sau la pașii îngrijitorului. Pavlov le-a numit întâi „reflexe psihice”, cu termeni mentaliști, apoi „reflexe condiționale”, dependente de o asociere; pornea de la reflexul lui Descartes. Gantt a tradus „condițional” prin conditioned (pp. 298–299).",
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Rigoarea experimentală",
+            "d": "Stimuli care atrag atenția fără teamă (sonerii, lumini, metronom), salivă numărată picătură cu picătură, experimentatorul izolat de animal și „Turnul tăcerii”, ferit de zgomote, vibrații și mirosuri. Condiționarea se produce doar dacă stimulul e urmat de hrană (întărire) (pp. 299–300).",
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Fenomenele condiționării",
+            "d": "Pe lângă formarea răspunsurilor condiționate, laboratorul lui Pavlov a studiat fenomene azi obișnuite în cercetare (p. 300).",
+            "liste": [
+              {
+                "t": "Fenomene",
+                "el": [
+                  "dispariția (stingerea) răspunsului",
+                  "recuperarea spontană",
+                  "generalizarea",
+                  "distingerea (discriminarea)",
+                  "condiționarea de ordin superior"
+                ]
+              }
+            ],
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Pavlov și psihologia",
+            "d": "Pavlov a arătat că procesele superioare ale animalelor pot fi descrise fiziologic, fără conștiință, și i-a dat lui Watson unitatea concretă a comportamentului; animalele și oamenii erau pentru el mașini. Inițial ostil psihologiei; Wolpe a întemeiat pe principiile lui terapia comportamentală (pp. 302–303).",
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Twitmyer și Kreidl",
+            "d": "Două descoperiri independente rămase fără ecou (pp. 301–302).",
+            "liste": [
+              {
+                "t": "Precursori uitați",
+                "el": [
+                  {
+                    "t": "Twitmyer (APA, 1904)",
+                    "d": "reflexul rotulian declanșat de alți stimuli; ignorat, Zeitgeist-ul nu era pregătit"
+                  },
+                  {
+                    "t": "Kreidl (1896)",
+                    "d": "peștișorii anticipau hrana după pașii asistentului; îl interesa senzația"
+                  }
+                ]
+              }
+            ],
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Behterev: reflexele asociate",
+            "d": "Pavlov studia secreții glandulare, Behterev răspunsuri motorii: retragerea degetului la soneria asociată cu șocul. Comportamentul complex e o acumulare de reflexe motorii, iar gândirea depinde de musculatura vorbirii, idee preluată de Watson; Psihologie obiectivă (1907) (pp. 303–304).",
+            "marcaj": "schultz"
+          }
+        ]
+      },
+      {
+        "titlu": "Watson: programul behaviorist",
+        "noduri": [
+          {
+            "t": "Manifestul din 1913",
+            "d": "Actul de naștere: articolul Psychology as the Behaviorist Views It, în Psychological Review, de John Broadus Watson (1878–1958), părintele behaviorismului. U7 scrie „1813”, greșeală de tipar: bibliografia U7 și Schultz dau 1913.",
+            "liste": [
+              {
+                "t": "Lucrările lui Watson",
+                "el": [
+                  "Behavior. An Introduction to Comparative Psychology (1914)",
+                  "Psychology from the Standpoint of a Behaviorist (1919)",
+                  "Behaviorism (1925)",
+                  "The Ways of Behaviorism (1928)"
+                ]
+              },
+              {
+                "t": "Textul din 1913 (Schultz, pp. 319–321)",
+                "el": [
+                  {
+                    "t": "Psihologia",
+                    "d": "ramură experimentală pur obiectivă a științei naturale"
+                  },
+                  {
+                    "t": "Scopul",
+                    "d": "anticiparea și controlul comportamentului; introspecția nu e esențială"
+                  },
+                  {
+                    "t": "Om și animal",
+                    "d": "nicio linie de demarcație între ele"
+                  },
+                  {
+                    "t": "Ținta",
+                    "d": "și structuralismul, și funcționalismul, cu aceiași termeni mentaliști"
+                  },
+                  {
+                    "t": "Aplicațiile",
+                    "d": "pedagogia, publicitatea, testele sunt științifice: caută legi generale"
+                  }
+                ],
+                "marcaj": "schultz"
+              }
+            ]
+          },
+          {
+            "t": "Știința stimulilor și răspunsurilor",
+            "d": "Psihologia e, pentru Watson, știința stimulilor și răspunsurilor. În behaviorismul tradițional pornim de la reflexe și, prin condiționări, ne formăm răspunsuri; cunoscând stimulul, putem prevedea răspunsul."
+          },
+          {
+            "t": "Creierul, „cutia misterioasă”",
+            "d": "Procesele creierului nu sunt importante; procesele nervoase se observă doar la extremitățile sistemului nervos. Conștiința e o simplă speculație, de alungat din psihologie, fiindcă nu poate fi măsurată obiectiv.",
+            "liste": [
+              {
+                "t": "Reducerile lui Watson",
+                "el": [
+                  {
+                    "t": "Imaginile vizuale",
+                    "d": "tensiuni musculare ale ochilor"
+                  },
+                  {
+                    "t": "Reprezentările",
+                    "d": "amintiri ale senzațiilor"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Gândirea, vorbire subvocală",
+            "d": "Omul nu gândește cu creierul, ci cu nervii laringelui și ai organelor apropiate: gândirea se reduce la limbaj, singurul perceptibil.",
+            "liste": [
+              {
+                "t": "Schultz",
+                "el": [
+                  {
+                    "t": "Originea",
+                    "d": "deprinderile vorbirii cu voce tare devin inaudibile când ni se cere să nu vorbim singuri"
+                  },
+                  {
+                    "t": "Organele",
+                    "d": "limba și laringele; și gesturi, ca ridicatul din umeri"
+                  },
+                  {
+                    "t": "Dovezile",
+                    "d": "măsurătorile au găsit doar uneori mișcări ușoare (pp. 328–329)"
+                  }
+                ],
+                "marcaj": "schultz"
+              }
+            ]
+          },
+          {
+            "t": "Emoțiile ca răspunsuri",
+            "d": "Și emoțiile sunt răspunsuri ale corpului la stimuli, reacții comportamentale, nu trăiri conștiente.",
+            "liste": [
+              {
+                "t": "Schultz",
+                "el": [
+                  {
+                    "t": "Teama",
+                    "d": "produsă de zgomote puternice și de pierderea bruscă a sprijinului"
+                  },
+                  {
+                    "t": "Furia",
+                    "d": "produsă de restrângerea mișcărilor corpului"
+                  },
+                  {
+                    "t": "Dragostea",
+                    "d": "produsă de mângâiere, legănat, bătăi ușoare"
+                  },
+                  {
+                    "t": "Față de James",
+                    "d": "Watson renunță la perceperea conștientă a schimbărilor corporale (pp. 326–327)"
+                  }
+                ],
+                "marcaj": "schultz"
+              }
+            ]
+          },
+          {
+            "t": "Negarea înnăscutului",
+            "d": "Mai important decât negarea conștiinței e, pe linie empiristă, negarea instinctelor și a capacităților înnăscute: în personalitate contează doar mediul. Concepție deterministă: omul e opera mediului și, odată format, nu-și mai poate schimba personalitatea."
+          },
+          {
+            "t": "Optimismul pedagogic",
+            "d": "Credința în forța formativă a mediului social și natural l-a dus la un optimism înflăcărat: dacă i s-ar da un grup de copii, le-ar putea crea comportamente de excepție. U7 spune 30 de copii; Schultz citează „o duzină de copii sănătoși” (p. 330).",
+            "liste": [
+              {
+                "t": "Popularitatea (Schultz)",
+                "el": [
+                  {
+                    "t": "Speranța",
+                    "d": "o societate cu comportament modelat științific, eliberată de cutume (pp. 329–330)"
+                  },
+                  {
+                    "t": "Etica experimentală",
+                    "d": "plan de ameliorare a societății, rămas nerealizat"
+                  },
+                  {
+                    "t": "Explozia psihologiei",
+                    "d": "anii 1920: rubrici de sfaturi (Jastrow, Wiggam) (pp. 331–332)"
+                  }
+                ],
+                "marcaj": "schultz"
+              }
+            ]
+          },
+          {
+            "t": "Formarea lui Watson",
+            "d": "La Chicago: Dewey (de neînțeles pentru el), funcționalismul lui Angell, mecanismul lui Loeb; doctorat în 1903, cel mai tânăr doctor al universității. Prefera subiecții animale și nu reușea în introspecție. La Johns Hopkins (1908): șef de catedră și editor al Psychological Review (pp. 312–313).",
+            "liste": [
+              {
+                "t": "Repere",
+                "el": [
+                  {
+                    "t": "1908–1912",
+                    "d": "ideile prezentate la Yale, Baltimore și la Columbia (invitat de Cattell)"
+                  },
+                  {
+                    "t": "1915",
+                    "d": "președinte al APA, la doi ani după manifest"
+                  },
+                  {
+                    "t": "După 1920",
+                    "d": "fără post universitar; psihologie aplicată în publicitate"
+                  },
+                  {
+                    "t": "1928",
+                    "d": "Psychological Care of the Infant and Child: creștere normativă, fără afecțiune"
+                  }
+                ]
+              }
+            ],
+            "marcaj": "schultz"
+          }
+        ]
+      },
+      {
+        "titlu": "Watson: metode, teme și critici",
+        "noduri": [
+          {
+            "t": "Cele patru metode",
+            "d": "Psihologia se limitează la studiul obiectiv al comportamentului, cu cele mai stricte metode de observație. Subiectul nu mai observă, ci e observat: „observatorii” lui Wundt și Titchener devin „subiecți” (pp. 322–324).",
+            "liste": [
+              {
+                "t": "Metodele",
+                "el": [
+                  {
+                    "t": "Observația",
+                    "d": "cu și fără instrumente; baza celorlalte"
+                  },
+                  {
+                    "t": "Testarea",
+                    "d": "testul măsoară răspunsuri, nu inteligența sau personalitatea"
+                  },
+                  {
+                    "t": "Rapoartele verbale",
+                    "d": "„a spune înseamnă a face”; doar verificabile, concesie contestată"
+                  },
+                  {
+                    "t": "Reflexul condiționat",
+                    "d": "adoptat în 1915, după Behterev; condiționarea ca substituire de stimuli"
+                  }
+                ]
+              }
+            ],
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Răspunsuri și acte",
+            "d": "Tema: mișcările musculare și secrețiile glandulare. Răspunsurile complexe sunt acte (a mânca, a scrie, a construi o casă), reductibile la răspunsuri motorii sau glandulare (p. 324).",
+            "liste": [
+              {
+                "t": "Tipuri de răspuns",
+                "el": [
+                  {
+                    "t": "Explicite",
+                    "d": "manifeste, observabile direct"
+                  },
+                  {
+                    "t": "Implicite",
+                    "d": "viscere, glande, impulsuri nervoase; observabile cu instrumente"
+                  }
+                ]
+              }
+            ],
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Instinctele eliminate",
+            "d": "În 1914 Watson enumera 11 instincte; în 1925 a eliminat conceptul: comportamentele care par instinctive sunt răspunsuri condiționate social. Poziția reflecta și tendința aplicativă: doar comportamentul învățat poate fi modificat (pp. 325–326).",
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Micul Albert",
+            "d": "Watson și Rayner (1920): un copil de opt luni, fără teamă de un șobolan alb, ajunge să se teamă de el după șapte asocieri cu un zgomot puternic; frica se generalizează la iepure, câine, blană, mască de Moș Crăciun. Concluzia: fricile adulte sunt condiționate în copilărie, nu conflicte inconștiente (pp. 327–328).",
+            "liste": [
+              {
+                "t": "Limite",
+                "el": [
+                  "studiu-pilot, niciodată reprodus cu succes",
+                  "vicii metodologice serioase"
+                ]
+              }
+            ],
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Peter: decondiționarea",
+            "d": "Mary Cover Jones (1924): Peter, trei ani, se temea de iepuri; iepurele era adus tot mai aproape, în timp ce copilul mânca, până când l-a putut atinge. Studiul e socotit precursor al terapiei comportamentale (p. 328).",
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Critica behaviorismului ortodox",
+            "d": "Behaviorismul tradițional, reducționist și radical, ar sărăci omul de tot ce îl face om, nu robot sau animal: conștiință, voință, sentimente. Obiectul psihologiei se mută în afara ei: mai e psihologie? Din anii ’30, behaviorismul încearcă o reformare: neobehaviorismul."
+          },
+          {
+            "t": "Criticii lui Watson",
+            "d": "Chiar susținători ai obiectivității credeau că programul lui omite procesele senzoriale și perceptive (pp. 332–336).",
+            "liste": [
+              {
+                "t": "Critici",
+                "el": [
+                  {
+                    "t": "Holt",
+                    "d": "conștiința poate fi legată de referenți fizici; comportamente cu scop, motivație internă (îl inspiră pe Tolman)"
+                  },
+                  {
+                    "t": "Lashley",
+                    "d": "legea acțiunii de masă și echipotențialitatea: creierul are un rol activ în învățare (1929)"
+                  },
+                  {
+                    "t": "McDougall",
+                    "d": "teoria instinctelor; dezbaterea din 1924; datele conștiinței sunt indispensabile"
+                  },
+                  {
+                    "t": "Concertul de vioară",
+                    "d": "exemplul lui McDougall: plăcerea publicului nu se explică fără conștiință"
+                  },
+                  {
+                    "t": "Liberul-arbitru",
+                    "d": "McDougall: determinismul ar lăsa fără sens inițiativa și efortul moral"
+                  }
+                ]
+              }
+            ],
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Contribuțiile lui Watson",
+            "d": "A făcut psihologia mai obiectivă în metode și termeni. Behaviorismul lui a fost absorbit în corpul principal al psihologiei americane: în 1929 Boring spunea că trecuse de apogeu, căci nu mai rămăsese nimic împotriva căruia să protesteze (pp. 336–337).",
+            "marcaj": "schultz"
+          }
+        ]
+      },
+      {
+        "titlu": "Neobehaviorismul: Tolman și Hull",
+        "noduri": [
+          {
+            "t": "Cele trei stadii",
+            "d": "Behaviorismul a evoluat în trei etape (Schultz, p. 341).",
+            "liste": [
+              {
+                "t": "Stadiile",
+                "el": [
+                  {
+                    "t": "1. Watson",
+                    "d": "behaviorismul întemeietor"
+                  },
+                  {
+                    "t": "2. Neobehaviorismul (1930–1960)",
+                    "d": "Tolman, Hull, Skinner: învățarea în centru, legile condiționării, operaționalismul"
+                  },
+                  {
+                    "t": "3. Sociobehaviorismul (1960–1990)",
+                    "d": "Bandura, Rotter: revin procesele cognitive, cu accent pe comportamentul manifest"
+                  }
+                ]
+              }
+            ],
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Operaționalismul",
+            "d": "Percy Bridgman, The Logic of Modern Physics (1927): un concept e identic cu setul de operații prin care e determinat (lungimea = operațiile de măsurare). Conceptele fără referenți fizici sunt pseudoprobleme: sufletul, conștiința (pp. 341–342).",
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Tolman: variabilele intermediare",
+            "d": "Edward Chace Tolman (1886–1959) introduce în schema S-R variabile intermediare, edulcorând behaviorismul clasic și transformându-l într-o psihologie propriu-zisă; reintroduce conștiința și motivațiile.",
+            "liste": [
+              {
+                "t": "Variabilele (U7)",
+                "el": [
+                  "vârsta",
+                  "impulsurile fiziologice",
+                  "ereditatea",
+                  "conștiința",
+                  "capacitatea cognitivă",
+                  "intenționalitatea"
+                ]
+              },
+              {
+                "t": "Schultz (pp. 344–345)",
+                "el": [
+                  {
+                    "t": "S-O-R",
+                    "d": "ce se întâmplă în organism între stimul și răspuns"
+                  },
+                  {
+                    "t": "Foamea",
+                    "d": "legată de durata privării și de cantitatea mâncată, deci definită operațional"
+                  }
+                ],
+                "marcaj": "schultz"
+              }
+            ]
+          },
+          {
+            "t": "Comportamentul cu scop",
+            "d": "Tolman nu judecă animalele în termeni de cauză și efect, ca Watson, ci ai comportamentului direcționat, cu scop: nu sunt „mecanisme”, ci formează și testează ipoteze bazate pe experiență. Lucrarea-reper: Purposive Behavior in Animals and Man (1932).",
+            "liste": [
+              {
+                "t": "Schultz",
+                "el": [
+                  {
+                    "t": "Behaviorism intențional",
+                    "d": "scopul definit în termeni comportamentali, fără introspecție (pp. 343–344)"
+                  },
+                  {
+                    "t": "Formarea",
+                    "d": "vara lui 1912 cu Koffka; Berkeley din 1918"
+                  }
+                ],
+                "marcaj": "schultz"
+              }
+            ]
+          },
+          {
+            "t": "Harta cognitivă și învățarea latentă",
+            "d": "Animalele își formează o hartă mentală (cognitive map) a mediului, printr-o învățare latentă, fără recompense sau sancțiuni; își dezvoltă așteptări, confirmate sau nu. Recompensa contează doar pentru a motiva un anumit comportament.",
+            "liste": [
+              {
+                "t": "Schultz (pp. 345–346)",
+                "el": [
+                  {
+                    "t": "Gestalt-semne",
+                    "d": "relații învățate între semnalele mediului și așteptări; Tolman respinge legea efectului"
+                  },
+                  {
+                    "t": "Labirintul în cruce",
+                    "d": "șobolanii care învață locul hranei reușesc mai bine decât cei care învață o mișcare"
+                  }
+                ],
+                "marcaj": "schultz"
+              }
+            ]
+          },
+          {
+            "t": "Hull: forța deprinderii și drive",
+            "d": "Clark Leonard Hull (1884–1952), influent în anii ’40–’50: răspunsul e o funcție a forței deprinderii (habitude), adică a repetării unei reacții întărite în prealabil; drive-ul denumește motivațiile primare. Ambele devin variabile intermediare în S-R (Principles of Behavior, 1943)."
+          },
+          {
+            "t": "Metoda ipotetico-deductivă",
+            "d": "Hull, cel mai devotat metodei științifice: matematică, logică formală, legi cantitative. Din postulate se deduc consecințe testabile, verificate experimental și revizuite dacă nu sunt susținute. Critica: postulate generalizate adesea din rezultatele unui singur experiment (pp. 347–351).",
+            "liste": [
+              {
+                "t": "Metodele lui Hull",
+                "el": [
+                  "observarea simplă",
+                  "observarea controlată sistematic",
+                  "testarea experimentală a ipotezelor",
+                  "metoda ipotetico-deductivă"
+                ]
+              }
+            ],
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Impulsurile și întărirea",
+            "d": "Impulsul e un stimul venit dintr-o necesitate a țesuturilor; reducerea lui e unica bază a întăririi. Teoria lui Hull e una a reducerii necesităților, opusă celei cognitive a lui Tolman (pp. 349–350).",
+            "liste": [
+              {
+                "t": "Concepte",
+                "el": [
+                  {
+                    "t": "Impulsuri primare",
+                    "d": "hrană, apă, aer, temperatură, somn, alinarea durerii"
+                  },
+                  {
+                    "t": "Impulsuri secundare",
+                    "d": "stimuli asociați cu cele primare (vederea sobei care a ars → frica)"
+                  },
+                  {
+                    "t": "Legea întăririi primare",
+                    "d": "reducerea necesității face mai probabil același răspuns"
+                  },
+                  {
+                    "t": "Puterea obișnuinței",
+                    "d": "soliditatea legăturii S-R, funcție de numărul întăririlor"
+                  }
+                ]
+              }
+            ],
+            "marcaj": "schultz"
+          }
+        ]
+      },
+      {
+        "titlu": "Skinner",
+        "noduri": [
+          {
+            "t": "Condiționarea operantă",
+            "d": "Burrhus Frederic Skinner (1904–1990): comportamentul produce consecințe în mediu, care modifică probabilitatea ca organismul să repete același răspuns; o reacție întărită se repetă mai des. Fiecare comportament se explică prin regularitatea întăririlor primite de-a lungul vieții.",
+            "liste": [
+              {
+                "t": "Lucrări (U7)",
+                "el": [
+                  "The Behavior of Organisms (1938)",
+                  "Science and Human Behavior (1953)",
+                  "The Scientific Revolution of Education (1968; Schultz: Technology of Teaching)"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Cutia lui Skinner",
+            "d": "Un animal, plimbându-se, apasă o clăpiță care eliberează hrană; stimulul întăritor îl face să apese din nou. Comportamentul urmat de întărire devine mai probabil, cel neurmat de întărire, mai puțin probabil. U7 spune „șoarece”; Schultz, șobolan.",
+            "liste": [
+              {
+                "t": "Schultz",
+                "el": [
+                  {
+                    "t": "Numele",
+                    "d": "Skinner o numea „aparat de condiționare operantă”; „cutia” vine de la Hull (1933)"
+                  },
+                  {
+                    "t": "Măsura",
+                    "d": "rata de răspuns (p. 357)"
+                  }
+                ],
+                "marcaj": "schultz"
+              }
+            ]
+          },
+          {
+            "t": "Răspuns vs operant",
+            "d": "Comportamentul de răspuns e provocat de un stimul observabil (salivarea câinelui lui Pavlov); cel operant apare fără stimul observabil și acționează asupra mediului, contribuind la obținerea hranei. Skinner îl socotea tipic pentru învățare (pp. 356–357).",
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Legea dobândirii",
+            "d": "Vigoarea unui comportament operant crește dacă e urmat de un stimul întăritor; practica doar oferă ocazii pentru alte întăriri. Sistemul e descriptiv, spre deosebire de cele explicative: satisfacția la Thorndike, reducerea impulsului la Hull (p. 357).",
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Programele de întărire",
+            "d": "Descoperite accidental, din lipsa granulelor de hrană. Întărirea intermitentă face ca răspunsul să se stingă mai greu (porumbei cu 10 000 de răspunsuri fără întărire) (pp. 358–359).",
+            "liste": [
+              {
+                "t": "Programe",
+                "el": [
+                  {
+                    "t": "Interval fix",
+                    "d": "întărire după un timp stabilit (salariul lunar); interval mai scurt, răspuns mai rapid"
+                  },
+                  {
+                    "t": "Proporție fixă",
+                    "d": "întărire după un număr de răspunsuri (plata la bucată); răspuns mai rapid"
+                  }
+                ]
+              }
+            ],
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Aproximarea succesivă",
+            "d": "Modelarea comportamentelor complexe: se întăresc pe rând mișcările care se apropie tot mai mult de comportamentul dorit (porumbelul care ciugulește un punct, condiționat în sub trei minute). Așa ar învăța copiii vorbirea, prin întărirea diferențiată a sunetelor (pp. 359–360).",
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Organismul vid",
+            "d": "Un sistem empiric, fără teorie: „N-am atacat nicio problemă construind ipoteze”. Descrie comportamentul, nu-l explică; nu neagă stările interne, dar le refuză rolul explicativ. Studiază exhaustiv un singur subiect, fără medii de grup (Journal of the Experimental Analysis of Behavior, 1958) (pp. 354–355).",
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Determinismul și educația",
+            "d": "Ideea de întărire poate fi promovată în educație: învățarea prin întărire e o soluție revoluționară. Omul e supus mediului, deci concepția e tot deterministă: singura libertate vine din „confruntarea” cu stimulii întăritori.",
+            "liste": [
+              {
+                "t": "Aplicații (Schultz, pp. 360–363)",
+                "el": [
+                  {
+                    "t": "Mașina didactică",
+                    "d": "anii 1950, după cea a lui Pressey (anii 1920), rămasă fără ecou"
+                  },
+                  {
+                    "t": "Walden Two (1948)",
+                    "d": "roman: o comunitate controlată prin întărire pozitivă"
+                  },
+                  {
+                    "t": "Modificarea comportamentului",
+                    "d": "spitale, școli, fabrici: se întărește comportamentul dorit, fără pedeapsă"
+                  }
+                ],
+                "marcaj": "schultz"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Sociobehaviorismul și bilanțul",
+        "tabel": {
+          "cap": [
+            "Autor",
+            "Concept-cheie",
+            "Rolul întăririi",
+            "Procesele interne"
+          ],
+          "randuri": [
+            [
+              "Thorndike",
+              "legea efectului, conecționism",
+              "satisfacția consolidează legătura",
+              "termeni mentaliști rămași"
+            ],
+            [
+              "Pavlov",
+              "reflexul condiționat",
+              "hrana după stimul",
+              "descrise fiziologic"
+            ],
+            [
+              "Watson",
+              "S-R, condiționarea",
+              "substituire de stimuli",
+              "respinse"
+            ],
+            [
+              "Tolman",
+              "harta cognitivă, scopul",
+              "doar motivează",
+              "variabile intermediare"
+            ],
+            [
+              "Hull",
+              "forța deprinderii, drive",
+              "reducerea necesității",
+              "variabile intermediare"
+            ],
+            [
+              "Skinner",
+              "condiționarea operantă",
+              "crește probabilitatea operantului",
+              "fără rol explicativ"
+            ],
+            [
+              "Bandura, Rotter",
+              "întărire vicariantă, locusul controlului",
+              "mediată cognitiv",
+              "așteptări, convingeri"
+            ]
+          ]
+        },
+        "noduri": [
+          {
+            "t": "Criticile lui Skinner",
+            "d": "Pozitivismul extrem și refuzul teoriei: chiar planul unui experiment e teoretizare, iar Skinner extrapola din date spre reforma societății (pp. 363–364).",
+            "liste": [
+              {
+                "t": "Obiecții",
+                "el": [
+                  {
+                    "t": "Tendința instinctivă",
+                    "d": "Keller și Marian Breland: porcii îngropau moneda, ratonii o „spălau”, amânând hrana"
+                  },
+                  {
+                    "t": "Chomsky (1959)",
+                    "d": "copiii nu învață limba cuvânt cu cuvânt; regulile gramaticii sunt înnăscute"
+                  }
+                ]
+              }
+            ],
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Bandura: întărirea vicariantă",
+            "d": "Teoria social-cognitivă: răspunsurile nu sunt declanșate automat, ci autoactivate. Învățăm și fără întărire directă, observând comportamentul altora și consecințele lui; între stimul și răspuns stau procesele cognitive. Controlează comportamentul cine controlează modelele, nu întăritorul (pp. 365–367).",
+            "liste": [
+              {
+                "t": "Ce imităm mai ușor",
+                "el": [
+                  "modele de același sex și vârstă",
+                  "modele cu statut și prestigiu",
+                  "comportamente simple",
+                  "comportamente ostile, agresive"
+                ]
+              }
+            ],
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Modelarea în terapie",
+            "d": "Comportamentele nedorite pot fi reînvățate tot prin observare: copiii fricoși de câini privesc un copil de vârsta lor care se apropie treptat și se joacă cu câinele. Pentru Bandura, tratarea simptomului e tratarea tulburării (pp. 368–369).",
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Eficacitatea personală",
+            "d": "Sentimentul valorii și al competenței în rezolvarea problemelor vieții: cei cu nivel înalt caută provocări și perseverează, cei cu nivel scăzut renunță repede. Grupurile au și o eficacitate colectivă (pp. 367–368).",
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Rotter: așteptări și valori",
+            "d": "Julian Rotter a folosit primul sintagma „teoria învățării sociale” (1947); studia oameni în interacțiune și punea accentul pe procesele cognitive mai mult decât Bandura (pp. 370–371).",
+            "liste": [
+              {
+                "t": "Cele patru principii",
+                "el": [
+                  "ne formăm așteptări subiective despre întărirea care urmează unui comportament",
+                  "estimăm probabilitatea ca un comportament să aducă o întărire",
+                  "apreciem diferit valoarea întăritorilor, după situație",
+                  "aceeași întărire are valori diferite pentru oameni diferiți"
+                ]
+              }
+            ],
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Locusul controlului",
+            "d": "Locus intern: credința că întărirea depinde de propriul comportament; extern: că depinde de soartă, noroc sau alții. Internaliștii se simt răspunzători, sunt mai sănătoși și au note mai bune; locusul se învață în copilărie, de la părinți sprijinitori și consecvenți (p. 371).",
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Radicali și metodologici",
+            "d": "Behavioriștii radicali (Watson, Skinner) studiază doar comportamentul manifest și stimulii; cei metodologici (Hull, Tolman, Bandura, Rotter) admit procese interne. Behaviorismul skinnerian a intrat în declin după 1990 (pp. 373–374).",
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Legături cu alte teme",
+            "d": "Behaviorismul se definește față de curentele din temele vecine.",
+            "liste": [
+              {
+                "t": "Trimiteri",
+                "el": [
+                  {
+                    "t": "Tema 6 (Introspecționismul: Wundt, Titchener și școala de la Würzburg)",
+                    "d": "introspecția, ținta lui Watson"
+                  },
+                  {
+                    "t": "Tema 7 (Funcționalismul: influențele (Darwin, Galton, psihologia animală))",
+                    "d": "Romanes și Morgan, punctul de plecare al psihologiei animale"
+                  },
+                  {
+                    "t": "Tema 8 (Funcționalismul: William James, Hall și școlile de la Chicago și Columbia)",
+                    "d": "Angell, Carr, Woodworth și școala de la Chicago, unde s-a format Watson"
+                  },
+                  {
+                    "t": "Tema 11 (Gestaltismul)",
+                    "d": "Köhler critică cutia lui Thorndike; Tolman, influențat de Koffka"
+                  },
+                  {
+                    "t": "Tema 12 (Nativismul și psihologia genetică)",
+                    "d": "Chomsky, împotriva lui Skinner"
+                  },
+                  {
+                    "t": "Tema 14 (Psihologia conduitei și psihologia umanistă)",
+                    "d": "psihologia umanistă, reacție la behaviorism și psihanaliză"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

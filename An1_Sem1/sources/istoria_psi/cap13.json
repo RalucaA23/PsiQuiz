@@ -1,0 +1,2007 @@
+{
+  "schema": "quiz-capitol-v3",
+  "capitol": 13,
+  "titlu": "Psihanaliza: Freud, Jung, Adler, Horney",
+  "sursa": "Curs: U10, pp. 71–77 · Schultz & Schultz, „O istorie a psihologiei moderne”, pp. 409–479",
+  "runde": [
+    {
+      "id": "1",
+      "eticheta": "Runda 1 · Bază",
+      "titlu": "Runda 1 — Concepte de bază",
+      "desc": "Teorie: inconștientul și structura psihicului la Freud, arhetipurile lui Jung, compensarea la Adler, neofreudienii și Horney, în întrebări directe.",
+      "intrebari": [
+        {
+          "q": "Cum trebuie înțeles inconștientul în psihanaliza lui Freud?",
+          "opts": [
+            "Ca un sistem cu conținuturi și mecanisme proprii",
+            "Ca o a doua conștiință, paralelă cu prima",
+            "Ca o treaptă slabă a atenției voluntare",
+            "Ca un depozit de reflexe condiționate"
+          ],
+          "correct": 0,
+          "explain": "Inconștientul e un „loc psihic” aparte, cu conținuturi, mecanisme și poate o energie aparte. Cursul respinge explicit ideea unei a doua conștiințe.",
+          "tag": "Inconștientul ca „loc psihic”",
+          "tip": "concept",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "Ce elemente alcătuiesc inconștientul freudian, pe lângă conținuturile refulate?",
+          "opts": [
+            "Automatisme deprinse treptat în viața personală",
+            "Tipare mitologice comune tuturor popoarelor",
+            "Elemente psihice moștenite, analoge instinctelor",
+            "Percepții slabe, aflate sub pragul senzorial"
+          ],
+          "correct": 2,
+          "explain": "Sistemul cuprinde elemente psihice moștenite, analoge instinctelor animalelor, și conținuturi refulate. Automatismele și tiparele mitologice apar în teoria lui Jung, iar percepțiile slabe amintesc de Leibniz.",
+          "tag": "Conținuturile inconștientului",
+          "tip": "structura",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce urmează, după Freud, când elementele inconștiente redevin conștiente?",
+          "opts": [
+            "Cenzura morală se întărește",
+            "Dorința se transformă în simbol",
+            "Starea mentală se ameliorează",
+            "Energia sexuală se epuizează"
+          ],
+          "correct": 2,
+          "explain": "Refulările tind permanent să apară în conștiință; îndată ce redevin conștiente, starea mentală se ameliorează. Transformarea în simbol are loc tocmai când dorința rămâne interzisă.",
+          "tag": "Întoarcerea refulatului",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce dorință primordială servește visul, dincolo de dorința particulară pe care o exprimă?",
+          "opts": [
+            "Continuarea somnului",
+            "Păstrarea amintirilor",
+            "Pregătirea acțiunii",
+            "Întărirea voinței"
+          ],
+          "correct": 0,
+          "explain": "Orice vis exprimă o dorință, în afara dorinței primordiale de continuare a somnului: satisfacția trăită în vis îl prelungește.",
+          "tag": "Visul, „calea regală”",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce principiu este, pentru Freud, fundamental pentru viață și guvernează inconștientul?",
+          "opts": [
+            "Principiul realității",
+            "Principiul compensării",
+            "Principiul individuării",
+            "Principiul plăcerii"
+          ],
+          "correct": 3,
+          "explain": "Inconștientul e guvernat de principiul plăcerii, principiul fundamental al vieții. Principiul realității guvernează conștiința, cu exigențele ei morale și sociale; compensarea e a lui Adler, individuarea a lui Jung.",
+          "tag": "Plăcere și realitate",
+          "tip": "principiu",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "Al cui „moștenitor” este supraeul, în viziunea lui Freud?",
+          "opts": [
+            "Al complexului de inferioritate",
+            "Al inconștientului colectiv",
+            "Al stadiului bucal",
+            "Al complexului lui Oedip"
+          ],
+          "correct": 3,
+          "explain": "Copilul nu-l poate înlătura pe tatăl-rival, se identifică cu el și îi interiorizează interdicția: așa ia naștere supraeul. Inferioritatea ține de Adler, inconștientul colectiv de Jung.",
+          "tag": "Supraeul, moștenitorul lui Oedip",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "De ce privesc cele mai multe refulări viața sexuală, după Freud?",
+          "opts": [
+            "Instinctul sexual e foarte rar pe deplin satisfăcut",
+            "Instinctul sexual apare abia după pubertate",
+            "Instinctul sexual lipsește din conținutul viselor",
+            "Instinctul sexual scapă de presiunea supraeului"
+          ],
+          "correct": 0,
+          "explain": "Rar satisfăcut pe deplin, instinctul sexual intră în conflict cu supraeul. Freud susține, dimpotrivă, că viața sexuală începe din copilărie.",
+          "tag": "De ce sexualitatea e refulată",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce separare provoacă faptul că părinții sunt și sursa interdicțiilor despre sex?",
+          "opts": [
+            "Separarea dintre gândirea logică și limbajul oral",
+            "Separarea dintre persona și umbră",
+            "Separarea dintre sexualitate și afectivitate",
+            "Separarea dintre voință și deprindere"
+          ],
+          "correct": 2,
+          "explain": "Aceiași părinți sunt iubiți și interzic; sexualitatea se desparte de afectivitate, iar reconcilierea lor de mai târziu e foarte dificilă.",
+          "tag": "Sexualitate și afectivitate",
+          "tip": "fenomen",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce fel de scop înlocuiește plăcerea sexuală în procesul de sublimare?",
+          "opts": [
+            "Un scop defensiv",
+            "Un scop social",
+            "Un scop biologic",
+            "Un scop ludic"
+          ],
+          "correct": 1,
+          "explain": "Instinctele renunță la plăcerea parțială sau la cea a procreației pentru un scop care nu mai e sexual, ci social: arta și religia sunt rezultate ale sublimării.",
+          "tag": "Sublimarea",
+          "tip": "concept",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "Ce lipsește din inconștientul personal descris de Jung, față de inconștientul lui Freud?",
+          "opts": [
+            "Automatismele",
+            "Achizițiile vieții",
+            "Instinctele",
+            "Amintirile uitate"
+          ],
+          "correct": 2,
+          "explain": "Inconștientul personal conține achiziții ale vieții personale și automatisme, dar nu și instinctele, ca la Freud.",
+          "tag": "Inconștientul personal",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce natură au arhetipurile, după Jung?",
+          "opts": [
+            "Organică, deși se exprimă în mituri",
+            "Socială, deși apar în vise",
+            "Psihică, deși se transmit ereditar",
+            "Senzorială, deși devin simboluri"
+          ],
+          "correct": 2,
+          "explain": "Arhetipurile sunt predispoziții psihice înnăscute: se moștenesc, dar sunt de natură psihică și acționează ca „principii organizatoare”.",
+          "tag": "Arhetipurile",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce arhetip reunește toate opozițiile personalității, în procesul de individuare?",
+          "opts": [
+            "Umbra",
+            "Persona",
+            "Anima",
+            "Sinele"
+          ],
+          "correct": 3,
+          "explain": "Prin sine, toate aspectele personalității se exprimă în mod egal. Umbra e partea întunecată, persona e masca, iar anima e partea feminină a bărbatului.",
+          "tag": "Sinele și individuarea",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Din ce apar nevrozele, potrivit lui Adler?",
+          "opts": [
+            "Din sexualitatea nesatisfăcută",
+            "Din sentimentul de inferioritate",
+            "Din conflictul arhetipurilor",
+            "Din refularea amintirilor"
+          ],
+          "correct": 1,
+          "explain": "Sentimentul de inferioritate cere o compensare permanentă. Sexualitatea nesatisfăcută e explicația lui Freud, de care Adler se desparte.",
+          "tag": "Inferioritate și compensare",
+          "tip": "principiu",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "Ce sens are cuvântul „individuală” în numele psihologiei lui Adler?",
+          "opts": [
+            "Trimite la un tot indivizibil",
+            "Trimite la omul izolat de grup",
+            "Trimite la terapia unu la unu",
+            "Trimite la diferențele măsurate prin teste"
+          ],
+          "correct": 0,
+          "explain": "E psihologia unui tot indivizibil, care privește individul în sine și relația lui cu societatea. Izolarea de grup ar contrazice tocmai acest al doilea aspect.",
+          "tag": "Psihologia individuală",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Din ce tradiție s-a născut psihanaliza, spre deosebire de celelalte școli de gândire?",
+          "opts": [
+            "Din tradiția medicală și psihiatrică",
+            "Din tradiția laboratorului universitar",
+            "Din tradiția filosofiei empiriste",
+            "Din tradiția psihologiei animale"
+          ],
+          "correct": 0,
+          "explain": "Celelalte școli îi datorau multe lui Wundt și laboratorului; psihanaliza a venit din încercările de a trata persoane cu tulburări mentale (Schultz, p. 411).",
+          "tag": "Rădăcina medicală",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 411
+        },
+        {
+          "q": "De la cine provine comparația minții cu un aisberg, care l-a influențat pe Freud?",
+          "opts": [
+            "De la Herbart",
+            "De la Fechner",
+            "De la Leibniz",
+            "De la Charcot"
+          ],
+          "correct": 1,
+          "explain": "Fechner sugera că o mare parte a minții stă ascunsă sub suprafață (Schultz, p. 413). Herbart a dat pragul conștienței, iar Leibniz „micile percepții”.",
+          "tag": "Inconștientul înainte de Freud",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 413
+        },
+        {
+          "q": "Ce carte marchează începutul oficial al psihanalizei?",
+          "opts": [
+            "Interpretarea viselor (1900)",
+            "Psihopatologia vieții cotidiene (1901)",
+            "Trei eseuri despre teoria sexualității (1905)",
+            "Studii despre isterie (1895)"
+          ],
+          "correct": 3,
+          "explain": "A fost publicată împreună cu Breuer (Schultz, p. 426). Interpretarea viselor e socotită cea mai importantă carte a lui Freud, dar a apărut cinci ani mai târziu.",
+          "tag": "Studii despre isterie (1895)",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 426
+        },
+        {
+          "q": "Ce l-a nemulțumit pe Freud la hipnoză, încât a abandonat-o?",
+          "opts": [
+            "Contrazicea opiniile lui Charcot",
+            "Rareori ducea la vindecare de durată",
+            "Cerea aparate greu de procurat",
+            "Era interzisă de medicii vienezi"
+          ],
+          "correct": 1,
+          "explain": "Simptomele se ameliorau, dar pacienții reveneau cu altele, iar unii nu puteau fi hipnotizați ușor (Schultz, p. 425). Charcot, dimpotrivă, folosea el însuși hipnoza.",
+          "tag": "De la hipnoză la asocierea liberă",
+          "tip": "metoda",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 425
+        },
+        {
+          "q": "Ce au schimbat neofreudienii în privința eului?",
+          "opts": [
+            "L-au subordonat arhetipurilor colective",
+            "I-au dat energie și funcții independente de se",
+            "L-au redus la obișnuințe învățate",
+            "L-au contopit cu cerințele supraeului"
+          ],
+          "correct": 1,
+          "explain": "Pentru Freud, eul își ia puterea din se și îl slujește; în psihologia eului, el poate funcționa independent (Schultz, pp. 456–457).",
+          "tag": "Neofreudienii și psihologia eului",
+          "tip": "curent",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 457
+        },
+        {
+          "q": "De unde provine anxietatea fundamentală, după Karen Horney?",
+          "opts": [
+            "Din teama eului față de pulsiunile distructive",
+            "Din moștenirea angoaselor întregii specii",
+            "Din lipsa de compensare a unui defect fizic",
+            "Din relația nesigură a copilului cu părinții"
+          ],
+          "correct": 3,
+          "explain": "Dominația, lipsa de dragoste sau comportamentul capricios al părinților îl fac pe copil să se simtă izolat într-o lume ostilă (Schultz, p. 477). Nu e înnăscută, ci socială.",
+          "tag": "Anxietatea fundamentală",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 477
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Ce situație are eul conștient între cele trei niveluri ale psihismului?",
+          "opts": [
+            "Stă la mijloc, sub presiuni contradictorii",
+            "Stă deasupra, ca sursă a interdicțiilor",
+            "Stă dedesubt, ca rezervor al instinctelor",
+            "Stă în afară, ca observator al conflictului"
+          ],
+          "correct": 0,
+          "explain": "De jos vin presiunile instinctelor (sinele), de sus cenzura morală (supraeul).",
+          "tag": "Sinele, eul și supraeul",
+          "tip": "structura",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "De ce apar unele dorințe voalat, sub formă de simboluri, în vis?",
+          "opts": [
+            "Pentru că sunt dorințe trecătoare",
+            "Pentru că sunt dorințe interzise",
+            "Pentru că sunt dorințe moștenite",
+            "Pentru că sunt dorințe deja împlinite"
+          ],
+          "correct": 1,
+          "explain": "Dorințele „interzise” se satisfac în somn sub formă simbolizată, de aceea visul trebuie interpretat. O dorință obișnuită, ca pofta de cireșe, apare direct.",
+          "tag": "Conținut manifest și latent",
+          "tip": "principiu",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "Ce a atras pentru teoria lui Freud denumirea de pansexualism?",
+          "opts": [
+            "Rolul major acordat sexualității",
+            "Afirmarea libertății sexuale",
+            "Studierea sexualității la toate popoarele",
+            "Egalitatea dintre bărbat și femeie"
+          ],
+          "correct": 0,
+          "explain": "Rolul, oarecum exagerat, dat sexualității: omul ar fi stăpânit de libido. Nu e vorba de un îndemn la libertate sexuală.",
+          "tag": "Libido și pansexualism",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Cum a evoluat primirea făcută psihanalizei?",
+          "opts": [
+            "De la entuziasm la respingerea de către public",
+            "De la indiferență la dominația în laboratoare",
+            "De la ostilitate la cel mai mare succes de public",
+            "De la succesul academic la uitarea publicului"
+          ],
+          "correct": 2,
+          "explain": "Dintre curentele secolului XX, psihanaliza a avut cel mai mare succes de public, deși la început a fost primită cu ostilitate.",
+          "tag": "Ostilitate, apoi succes",
+          "tip": "istoric",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce conține inconștientul colectiv, la Jung?",
+          "opts": [
+            "Regulile învățate în familie",
+            "Dorințele refulate în copilărie",
+            "Opiniile împărtășite de un grup",
+            "Experiențele acumulate ale speciei"
+          ],
+          "correct": 3,
+          "explain": "E o „moștenire psihică”, o cunoaștere cu care ne naștem fără să fim conștienți de ea. „Colectiv” trimite la specie, nu la un grup social.",
+          "tag": "Inconștientul colectiv",
+          "tip": "concept",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "Ce arhetip reprezintă partea întunecată a omului, cu instinctele răului?",
+          "opts": [
+            "Persona",
+            "Animus",
+            "Umbra",
+            "Sinele"
+          ],
+          "correct": 2,
+          "explain": "Persona e masca arătată celorlalți, animus e partea masculină a femeii, iar sinele reunește opozițiile.",
+          "tag": "Umbra și persona",
+          "tip": "concept",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "Ce idee a lui Nietzsche regăsim în accentul pus de Adler pe afirmare și dominație?",
+          "opts": [
+            "Voința de putere",
+            "Eterna reîntoarcere",
+            "Moartea lui Dumnezeu",
+            "Spiritul dionisiac"
+          ],
+          "correct": 0,
+          "explain": "Adler se concentrează asupra nevoii de afirmare, de dominație, ceea ce Nietzsche numea „voința de putere”. Celelalte sunt tot teme nietzscheene, dar fără legătură cu această nevoie.",
+          "tag": "Voința de putere",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce pregătise publicul american pentru psihanaliză înainte de vizita lui Freud din 1909?",
+          "opts": [
+            "Mișcarea behavioristă, cu terapia prin condiționare",
+            "Mișcarea testării, cu măsurarea inteligenței",
+            "Mișcarea umanistă, cu terapia centrată pe client",
+            "Mișcarea Emmanuel, cu terapia prin cuvânt"
+          ],
+          "correct": 3,
+          "explain": "Inițiată la Boston de pastorul Worcester, a făcut cunoscută psihoterapia (Schultz, pp. 416–417). Behaviorismul și psihologia umanistă au apărut după 1909.",
+          "tag": "Mișcarea Emmanuel",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 417
+        },
+        {
+          "q": "Ce domeniu nou a deschis Anna Freud în psihanaliză?",
+          "opts": [
+            "Studiul comparat al miturilor",
+            "Terapia psihanalitică a copiilor",
+            "Testarea tipurilor psihologice",
+            "Analiza ordinii nașterilor"
+          ],
+          "correct": 1,
+          "explain": "A folosit jucării și observarea copilului acasă, iar în 1936 a descris mecanismele de apărare (Schultz, p. 459). Miturile și tipurile sunt ale lui Jung, ordinea nașterilor a lui Adler.",
+          "tag": "Anna Freud",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 459
+        },
+        {
+          "q": "Cum înțelege Jung libidoul, spre deosebire de Freud?",
+          "opts": [
+            "Ca forță îndreptată spre distrugere",
+            "Ca energie generală a vieții",
+            "Ca nevoie de superioritate",
+            "Ca nevoie de siguranță"
+          ],
+          "correct": 1,
+          "explain": "Sexul e doar o parte a acestei energii, care se exprimă și în creștere sau în alte activități (Schultz, p. 465). Superioritatea e scopul la Adler, siguranța la Horney.",
+          "tag": "Jung față de Freud",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 465
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "eticheta": "Runda 2 · Aplicații",
+      "titlu": "Runda 2 — Scenarii și raționament",
+      "desc": "Situații: recunoști conceptul, autorul sau mecanismul și ce rezultă din ele.",
+      "intrebari": [
+        {
+          "q": "Cineva visează că mănâncă cireșe, după ce toată ziua a poftit la ele fără să le guste, și doarme liniștit până dimineața. Ce a făcut visul, după Freud?",
+          "opts": [
+            "A ascuns o dorință interzisă sub un simbol",
+            "A readus o imagine a inconștientului colectiv",
+            "A compensat un sentiment de inferioritate",
+            "A împlinit dorința și a prelungit somnul"
+          ],
+          "correct": 3,
+          "explain": "Dorința nesatisfăcută ziua e împlinită în somn, care astfel continuă. Pofta de cireșe nu e interzisă, deci nu avea nevoie de deghizare.",
+          "tag": "Visul, „calea regală”",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "La petrecerea unui coleg promovat în locul lui, Radu ridică paharul: „Să-ți fie de rușine!”, în loc de „să-ți fie de bine”. Cum ar citi Freud greșeala?",
+          "opts": [
+            "Ca efect al unei deprinderi slab întărite",
+            "Ca semn al unei amintiri arhaice",
+            "Ca indiciu al unei dorințe inconștiente",
+            "Ca reacție a cenzurii morale la o abatere"
+          ],
+          "correct": 2,
+          "explain": "Lapsusurile, gafele și actele ratate pot indica dorințe inconștiente, aici ostilitatea față de rival. Cenzura ar fi oprit cuvântul, nu l-ar fi produs.",
+          "tag": "Acte ratate și lapsusuri",
+          "tip": "fenomen",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Cerându-i-se să spună tot ce-i vine în minte, o pacientă înșiră amintiri de vacanță, apoi, ajunsă la o ceartă veche, tace și schimbă subiectul. Ce întâlnește analistul?",
+          "opts": [
+            "Sublimarea, efect al creației",
+            "Rezistența, efect al cenzurii",
+            "Individuarea, efect al maturizării",
+            "Compensarea, efect al inferiorității"
+          ],
+          "correct": 1,
+          "explain": "În asociația liberă pot apărea indicii din inconștient în ciuda rezistenței, a cenzurii; blocajul arată că subiectul e important.",
+          "tag": "Asociația liberă și cenzura",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Ioana povestește că a visat o casă fără uși. Psihanalistul notează povestea, apoi caută ce dorință se ascunde în ea. De la ce la ce trece?",
+          "opts": [
+            "De la conținutul manifest la cel latent",
+            "De la conținutul latent la cel manifest",
+            "De la inconștientul personal la cel colectiv",
+            "De la principiul plăcerii la cel al realității"
+          ],
+          "correct": 0,
+          "explain": "Povestea visului e conținutul manifest; dorința ascunsă e conținutul latent. Ordinea inversă descrie formarea visului, nu interpretarea lui.",
+          "tag": "Conținut manifest și latent",
+          "tip": "metoda",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Pe Vlad îl trage inima să plece din tură; un glas interior îi spune că e rușinos. Până la urmă cere liber pentru sâmbătă. Ce a făcut eul lui?",
+          "opts": [
+            "A cedat presiunii venite de la instincte",
+            "A preluat rolul cenzurii morale",
+            "A mutat dorința în inconștientul colectiv",
+            "A mediat între instinct și interdicție"
+          ],
+          "correct": 3,
+          "explain": "Eul stă între presiunea sinelui (plecarea imediată) și cea a supraeului (rușinea) și găsește o cale acceptabilă în realitate.",
+          "tag": "Sinele, eul și supraeul",
+          "tip": "structura",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un băiat gelos pe tatăl lui începe, cu timpul, să-i semene: îi copiază gesturile și își interzice singur ce îi interzicea tatăl. Ce s-a format?",
+          "opts": [
+            "Persona, prin adaptare la societate",
+            "Sinele, prin unirea opozițiilor",
+            "Supraeul, prin identificare cu tatăl",
+            "Complexul de inferioritate, prin comparație"
+          ],
+          "correct": 2,
+          "explain": "Rivalul nu poate fi exclus, așa că băiatul se identifică cu el și interiorizează interdicția: supraeul e moștenitorul complexului lui Oedip.",
+          "tag": "Supraeul, moștenitorul lui Oedip",
+          "tip": "structura",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "După o despărțire, un sculptor își petrece nopțile în atelier și realizează cea mai apreciată serie a lui. Cum ar explica Freud această creație?",
+          "opts": [
+            "Umbra a ieșit la suprafață sub formă de artă",
+            "Energia sexuală a primit un scop social",
+            "Un defect fizic a cerut o compensare",
+            "Rușinea a întărit cenzura morală"
+          ],
+          "correct": 1,
+          "explain": "Sexualitatea nesatisfăcută nu duce neapărat la probleme psihice; prin sublimare poate da naștere creativității. Compensarea ar fi explicația lui Adler, dacă ar exista o inferioritate.",
+          "tag": "Sublimarea",
+          "tip": "concept",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Intrat prima oară într-un templu străin, un turist are senzația puternică de „deja vu” și recunoaște sensul unor simboluri neînvățate. Ce ar vedea Jung aici?",
+          "opts": [
+            "Un automatism al inconștientului personal",
+            "O dorință refulată în copilărie",
+            "O manifestare a personei",
+            "Un efect al inconștientului colectiv"
+          ],
+          "correct": 3,
+          "explain": "Deja vu, recunoașterea simbolurilor și momentele mistice sunt situații în care se pot recunoaște efectele inconștientului colectiv. Simbolurile nefiind învățate, inconștientul personal nu le explică.",
+          "tag": "Efectele inconștientului colectiv",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Crescută fără mamă, Elena vorbește despre patrie și biserică drept „cele care m-au ocrotit și m-au hrănit”. Cum ar interpreta Jung cazul?",
+          "opts": [
+            "Complexul lui Oedip s-a mutat asupra credinței",
+            "Anima s-a impus în fața personei",
+            "Arhetipul mamei și-a găsit un simbol",
+            "Inferioritatea s-a compensat prin credință"
+          ],
+          "correct": 2,
+          "explain": "Ne naștem cu dispoziția de a căuta o mamă; dacă lipsește persoana, arhetipul e personificat sau simbolizat: națiunea, biserica, pădurea, oceanul.",
+          "tag": "Arhetipul mamei",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "La birou, Matei e mereu calm și zâmbitor; acasă spune că acolo „joacă un rol” și că nimeni nu-l cunoaște. Ce arhetip descrie purtarea de la birou?",
+          "opts": [
+            "Umbra",
+            "Persona",
+            "Anima",
+            "Sinele"
+          ],
+          "correct": 1,
+          "explain": "Persona e partea de suprafață, masca pe care o lăsăm să fie văzută. Umbra e partea ascunsă, a instinctelor răului.",
+          "tag": "Umbra și persona",
+          "tip": "concept",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un antrenor cunoscut pentru duritate își descoperă, îngrijindu-și nepotul, o latură tandră pe care o numește „feminină”. Ce arhetip se manifestă?",
+          "opts": [
+            "Animus",
+            "Anima",
+            "Persona",
+            "Umbra"
+          ],
+          "correct": 1,
+          "explain": "Anima e partea feminină a bărbatului, animus partea masculină a femeii; inversarea celor doi termeni e capcana.",
+          "tag": "Animus și anima",
+          "tip": "concept",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Lordul Byron, șchiop, era vestit pentru numeroasele lui cuceriri amoroase. Cum explică Adler purtarea lui?",
+          "opts": [
+            "Compensa infirmitatea fizică",
+            "Își satisfăcea libidoul fără cenzură",
+            "Căuta arhetipul mamei în femei",
+            "Repeta istoria lui Oedip"
+          ],
+          "correct": 0,
+          "explain": "Pentru Adler, și comportamentul sexual se explică pornind de la compensație. Libidoul și Oedip ar fi explicații freudiene.",
+          "tag": "Inferioritate și compensare",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": false
+        },
+        {
+          "q": "Un frate și o soră se ceartă zilnic pentru cine hotărăște în casă. Un terapeut spune că miezul conflictului e nevoia fiecăruia de a se impune. Cu cine gândește?",
+          "opts": [
+            "Cu Adler",
+            "Cu Freud",
+            "Cu Jung",
+            "Cu Breuer"
+          ],
+          "correct": 0,
+          "explain": "Adler pune în centru nevoia de afirmare și de dominație, nu sexualitatea (Freud) sau arhetipurile (Jung).",
+          "tag": "Voința de putere",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un critic scrie: „După acest autor, religia, arta și chiar prietenia ar ascunde aceeași energie sexuală”. Ce etichetă pune el teoriei lui Freud?",
+          "opts": [
+            "Asociaționism",
+            "Determinism social",
+            "Pansexualism",
+            "Izomorfism"
+          ],
+          "correct": 2,
+          "explain": "Rolul major dat sexualității a atras teoriei denumirea de pansexualism: omul e stăpânit de libido. Izomorfismul e un concept gestaltist.",
+          "tag": "Libido și pansexualism",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Certată de șefă, Dana nu răspunde nimic, dar ajunsă acasă țipă la fiul ei pentru o cană nespălată. Ce mecanism de apărare folosește?",
+          "opts": [
+            "Deplasarea",
+            "Proiecția",
+            "Regresia",
+            "Raționalizarea"
+          ],
+          "correct": 0,
+          "explain": "Ostilitatea e redirecționată de la un obiect amenințător spre unul disponibil (Schultz, p. 443). În proiecție, ea ar spune că șefa sau copilul o urăște.",
+          "tag": "Mecanismele de apărare",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 443
+        },
+        {
+          "q": "Nimeni nu știe că Paul a mințit la un interviu și nu riscă nimic. Totuși, nu doarme de rușine. Ce tip de anxietate trăiește, după Freud?",
+          "opts": [
+            "Anxietate obiectivă",
+            "Anxietate nevrotică",
+            "Anxietate fundamentală",
+            "Anxietate morală"
+          ],
+          "correct": 3,
+          "explain": "Se teme de propria conștiință (Schultz, p. 442). Cea nevrotică e teama de pedeapsa care ar urma unei dorințe impulsive, iar cea fundamentală aparține lui Horney.",
+          "tag": "Cele trei anxietăți",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 442
+        },
+        {
+          "q": "O mamă se bucură de fiecare reușită a fetiței și îi arată că e unică și importantă. Fata crește mândră de ea. Ce rol a jucat mama, după Kohut?",
+          "opts": [
+            "Obiect parțial, judecat bun sau rău",
+            "Oglindă pentru eul propriu nuclear",
+            "Rival în complexul lui Oedip",
+            "Model pentru imaginea idealizată"
+          ],
+          "correct": 1,
+          "explain": "Autoobiectul primar, de obicei mama, îi reflectă copilului unicitatea și importanța (Schultz, p. 461). Obiectul parțial e conceptul Melaniei Klein.",
+          "tag": "Heinz Kohut",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 461
+        },
+        {
+          "q": "Până la patru ani, Mihai a fost singurul copil; după nașterea surorii a devenit nesigur, autoritar și foarte atent la reguli. Ce explicație ar da Adler?",
+          "opts": [
+            "E mezinul răsfățat",
+            "E mijlociul competitiv",
+            "E prim-născutul detronat",
+            "E copilul cu supraeu slab"
+          ],
+          "correct": 2,
+          "explain": "Prim-născutul primește multă atenție până la venirea celui de-al doilea copil și poate deveni nesigur, autoritar, conservator (Schultz, p. 473). Al doilea născut e cel ambițios și rebel.",
+          "tag": "Ordinea nașterii",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 473
+        },
+        {
+          "q": "Ori de câte ori e tensiune, Sorin se retrage: lucrează singur, nu cere ajutor și evită să depindă de cineva. Ce tendință nevrotică a descris Horney pentru el?",
+          "opts": [
+            "Personalitatea docilă",
+            "Personalitatea agresivă",
+            "Personalitatea orală",
+            "Personalitatea izolată"
+          ],
+          "correct": 3,
+          "explain": "Detașarea de oameni exprimă nevoia de independență și de retragere (Schultz, p. 478). Cea docilă se îndreaptă spre oameni, cea agresivă li se opune.",
+          "tag": "Nevoile nevrotice",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 478
+        },
+        {
+          "q": "Un terapeut își scrie seara, din memorie, ce au spus pacienții peste zi și trage de aici o teorie generală. Ce slăbiciune a metodei lui Freud repetă?",
+          "opts": [
+            "Date reconstituite și neverificabile",
+            "Întrebări prea rigide și standardizate",
+            "Experimente mutate de la animale la om",
+            "Măsurători luate fără aparate precise"
+          ],
+          "correct": 0,
+          "explain": "Freud lucra pe note scrise la câteva ore după ședințe, posibil distorsionate, iar datele inițiale nu s-au păstrat (Schultz, p. 448). Nu folosea chestionare standard, nici experimente.",
+          "tag": "Critici ale metodei",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 448
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Flămând, un călător vede mâncare pe o masă străină, dar așteaptă să ajungă la un han unde poate plăti. După ce principiu se conduce?",
+          "opts": [
+            "După principiul plăcerii",
+            "După principiul compensării",
+            "După principiul sublimării",
+            "După principiul realității"
+          ],
+          "correct": 3,
+          "explain": "Conștiința ține seama de exigențele morale și sociale. După principiul plăcerii, ar fi luat imediat mâncarea.",
+          "tag": "Plăcere și realitate",
+          "tip": "principiu",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un pacient care evita fără motiv lifturile își amintește, în terapie, o spaimă uitată din copilărie; peste câteva zile, teama scade. Ce idee a lui Freud ilustrează cazul?",
+          "opts": [
+            "Refulatul devenit conștient aduce ameliorare",
+            "Refulatul devenit simbol aduce creație",
+            "Instinctul amânat aduce echilibru",
+            "Compensarea reușită aduce superioritate"
+          ],
+          "correct": 0,
+          "explain": "Trauma din copilărie, scoasă la suprafață din inconștient, explică simptomul, iar starea mentală se ameliorează.",
+          "tag": "Întoarcerea refulatului",
+          "tip": "principiu",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un bărbat observă că toate femeile de care s-a îndrăgostit seamănă la fire cu mama lui. Un freudian spune că o poveste veche se repetă. La ce se referă?",
+          "opts": [
+            "La imaginea primordială a mamei ocrotitoare",
+            "La fixația față de părintele de sex opus",
+            "La compensarea unei slăbiciuni din copilărie",
+            "La masca purtată în fața celorlalți"
+          ],
+          "correct": 1,
+          "explain": "Pentru Freud, istoria lui Oedip se repetă în fiecare: toți căpătăm o afecțiune (fixație) pentru părintele de sex opus. Imaginea primordială a mamei ar fi lectura lui Jung.",
+          "tag": "Complexul lui Oedip",
+          "tip": "concept",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un psiholog freudian explică încăpățânarea unui copil de trei ani prin conflictele legate de învățarea folosirii oliței. La ce stadiu se gândește?",
+          "opts": [
+            "La stadiul bucal",
+            "La stadiul anal",
+            "La stadiul genital",
+            "La stadiul senzorio-motor"
+          ],
+          "correct": 1,
+          "explain": "La copilul de trei ani, plăcerile sunt legate de excreție. Stadiul bucal e al sugarului, iar cel senzorio-motor aparține teoriei lui Piaget.",
+          "tag": "Stadiile sexualității",
+          "tip": "etapa",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Ana conduce spre serviciu fără să se gândească la schimbarea vitezelor, deși a învățat-o greu. Unde ar așeza Jung această achiziție?",
+          "opts": [
+            "În inconștientul colectiv",
+            "În inconștientul personal",
+            "În arhetipul personei",
+            "În sistemul supraeului"
+          ],
+          "correct": 1,
+          "explain": "Automatismele și achizițiile vieții personale țin de inconștientul personal. Cel colectiv conține ce am moștenit ca specie, nu ce am învățat.",
+          "tag": "Inconștientul personal",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "La maturitate, o femeie spune că nu mai vrea să fie „ori blândă, ori fermă, ori bună, ori rea”, ci le recunoaște pe toate ca fiind ale ei. Ce proces descrie, după Jung?",
+          "opts": [
+            "Sublimarea",
+            "Identificarea",
+            "Individuarea",
+            "Compensarea"
+          ],
+          "correct": 2,
+          "explain": "Prin sine, opozițiile se reunesc și toate aspectele personalității se exprimă în mod egal: acesta e procesul de individuare. Identificarea duce, la Freud, la supraeu.",
+          "tag": "Sinele și individuarea",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Doi istorici ai artei constată că popoare fără contact între ele au pictat aceeași figură a mamei-pământ. Unul îl citează pe Jung. Ce argument aduce?",
+          "opts": [
+            "Imaginile sacre se răspândesc prin comerț",
+            "Imaginile artei compensează slăbiciuni ale artiștilor",
+            "Imaginile mamei exprimă rivalitatea cu tatăl",
+            "Imaginile primordiale sunt prezente la toți oamenii"
+          ],
+          "correct": 3,
+          "explain": "Arhetipurile sunt tipare arhaice, „forme preexistente” aflate în inconștientul colectiv al tuturor. Răspândirea prin comerț e exclusă de enunț, iar rivalitatea ține de Freud.",
+          "tag": "Arhetipurile",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Lui Cezar nu-i place profesorul, dar le spune tuturor: „Profesorul are ceva cu mine, mă urăște”. Ce mecanism de apărare folosește?",
+          "opts": [
+            "Proiecția",
+            "Deplasarea",
+            "Sublimarea",
+            "Regresia"
+          ],
+          "correct": 0,
+          "explain": "Atribuie altcuiva propria pulsiune deranjantă (Schultz, p. 443). În deplasare, și-ar fi vărsat ostilitatea asupra altei persoane.",
+          "tag": "Mecanismele de apărare",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 443
+        },
+        {
+          "q": "O cercetătoare urmărește sugari în primele șase luni și notează cum hrănirea îi face să simtă lumea ca satisfăcătoare sau ostilă. A cui teorie o verifică?",
+          "opts": [
+            "A lui Carl Jung",
+            "A Annei Freud",
+            "A Melaniei Klein",
+            "A lui Alfred Adler"
+          ],
+          "correct": 2,
+          "explain": "Pentru Klein, sânul matern e primul obiect parțial, judecat bun sau rău, iar relația din primele șase luni întemeiază personalitatea (Schultz, p. 460).",
+          "tag": "Melanie Klein",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 460
+        },
+        {
+          "q": "Un psiholog citește o listă de 100 de cuvinte și cronometrează cât îi ia clientului să răspundă la fiecare. Ce urmărește, dacă folosește testul lui Jung?",
+          "opts": [
+            "Încărcătura afectivă a cuvintelor",
+            "Bogăția vocabularului însușit",
+            "Tipul psihologic dominant",
+            "Capacitatea memoriei verbale"
+          ],
+          "correct": 0,
+          "explain": "Timpul de răspuns și reacțiile fiziologice arată intensitatea afectivă a cuvintelor-stimul (Schultz, p. 468). Tipurile psihologice au inspirat alt instrument, Myers–Briggs.",
+          "tag": "Influența lui Jung",
+          "tip": "instrument",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 468
+        }
+      ]
+    }
+  ],
+  "harta": {
+    "centru": "Psihanaliza: Freud, Jung, Adler, Horney",
+    "ramuri": [
+      {
+        "titlu": "Rădăcinile psihanalizei",
+        "marcaj": "schultz",
+        "noduri": [
+          {
+            "t": "Rădăcina medicală",
+            "d": "Celelalte școli îi datorau multe lui Wundt și laboratorului. Psihanaliza vine din tradiția medicală și psihiatrică, din încercarea de a trata tulburările mentale (p. 411).",
+            "liste": [
+              {
+                "t": "Prin ce se deosebește",
+                "el": [
+                  {
+                    "t": "Tematica",
+                    "d": "psihopatologia"
+                  },
+                  {
+                    "t": "Metoda",
+                    "d": "observația clinică, nu experimentul controlat"
+                  },
+                  {
+                    "t": "Conceptul",
+                    "d": "inconștientul, ignorat de celelalte sisteme"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Inconștientul înainte de Freud",
+            "d": "Tema era în Zeitgeist-ul anilor 1880. Freud a admis că filosofii și scriitorii o trataseră, dar susținea că el a găsit modalitatea științifică de a o studia (pp. 412–413).",
+            "liste": [
+              {
+                "t": "Precursorii",
+                "el": [
+                  {
+                    "t": "Leibniz",
+                    "d": "monadele; „micile percepții” inconștiente și apercepția"
+                  },
+                  {
+                    "t": "Herbart",
+                    "d": "pragul conștienței; ideile inhibate rămân sub prag"
+                  },
+                  {
+                    "t": "Fechner",
+                    "d": "mintea ca un aisberg; principiul plăcerii, energia psihică, agresiunea"
+                  },
+                  {
+                    "t": "Hartmann",
+                    "d": "Filosofia inconștientului, 1869, nouă ediții"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "De la demoni la tratament uman",
+            "d": "Tulburarea mentală a fost pusă pe seama demonilor sau a păcatului, apoi socotită comportament irațional și pedepsită prin închidere (pp. 413–415).",
+            "liste": [
+              {
+                "t": "Reformatorii",
+                "el": [
+                  {
+                    "t": "Vives",
+                    "d": "printre primii care cer tratament omenos"
+                  },
+                  {
+                    "t": "Pinel",
+                    "d": "scoate lanțurile și ține istorii de caz"
+                  },
+                  {
+                    "t": "Dorothea Dix",
+                    "d": "reforma azilurilor din SUA"
+                  },
+                  {
+                    "t": "Benjamin Rush",
+                    "d": "primul cabinet de psihiatrie din SUA"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Cauze somatice sau psihice",
+            "d": "În secolul al XIX-lea domina abordarea somatică (leziuni, nervi). Psihanaliza a evoluat împotriva ei, de partea cauzelor afective (pp. 415–416)."
+          },
+          {
+            "t": "Hipnoza: de la Mesmer la Janet",
+            "d": "Interesul pentru hipnoză a mutat atenția medicilor de la corp la minte (pp. 417–418).",
+            "liste": [
+              {
+                "t": "Etapele",
+                "el": [
+                  {
+                    "t": "Mesmer",
+                    "d": "„magnetismul animal”"
+                  },
+                  {
+                    "t": "Braid",
+                    "d": "neurohipnologia: respectabilitate științifică"
+                  },
+                  {
+                    "t": "Charcot",
+                    "d": "tratează isteria la Salpêtrière și o descrie medical"
+                  },
+                  {
+                    "t": "Janet",
+                    "d": "isteria ca tulburare mentală, cu forțe inconștiente"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Mișcarea Emmanuel",
+            "d": "Pornită la Boston, în 1906, de Elwood Worcester, doctor la Leipzig cu Wundt. A popularizat terapia prin cuvânt și a pregătit primirea bună a lui Freud în SUA, în 1909 (pp. 416–417)."
+          },
+          {
+            "t": "Darwin și mecanicismul",
+            "d": "Freud l-a citit și adnotat pe Darwin; de la profesorul său, Brücke, și de la fiziologi a luat ideea de mecanism, devenită determinism psihic (pp. 418–419, 444–445).",
+            "liste": [
+              {
+                "t": "Teme întâlnite la Darwin",
+                "el": [
+                  "procesele mentale și conflictele inconștiente",
+                  "semnificația viselor",
+                  "simbolismul comportamentelor",
+                  "importanța excitației sexuale"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Sexualitatea, visele, catharsisul",
+            "d": "Și aceste teme circulau deja; meritul lui Freud e că le-a unit într-un sistem coerent (p. 420).",
+            "liste": [
+              {
+                "t": "Cine le anticipase",
+                "el": [
+                  {
+                    "t": "Krafft-Ebing",
+                    "d": "Psychopathia Sexualis, 1886; dorințe sexuale în vise"
+                  },
+                  {
+                    "t": "Moll",
+                    "d": "sexualitatea infantilă, 1897"
+                  },
+                  {
+                    "t": "Charcot și Janet",
+                    "d": "traumele isteriei, revelate în vise"
+                  },
+                  {
+                    "t": "Catharsisul",
+                    "d": "concept aristotelic, la modă după 1880"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Freud și nașterea psihanalizei",
+        "noduri": [
+          {
+            "t": "Freud, inițiatorul",
+            "d": "Sigmund Freud (1856–1939) este inițiatorul psihanalizei.",
+            "liste": [
+              {
+                "t": "Lucrări importante",
+                "el": [
+                  "Introducere în psihanaliză",
+                  "Interpretarea viselor",
+                  "Trei eseuri asupra teoriei sexualității",
+                  "Psihopatologia vieții cotidiene",
+                  "Totem și tabu",
+                  "Moise și monoteismul",
+                  "Viitorul unei iluzii"
+                ]
+              },
+              {
+                "t": "Formarea (Schultz, pp. 421–425)",
+                "el": [
+                  "medicina la Viena, licența în 1881",
+                  "cercetare în institutul de fiziologie al lui Brücke",
+                  "cabinet de neurologie",
+                  "studii la Paris, cu Charcot, în 1885"
+                ],
+                "marcaj": "schultz"
+              }
+            ]
+          },
+          {
+            "t": "Ostilitate, apoi succes",
+            "d": "Dintre toate curentele psihologice ale secolului XX, psihanaliza cunoaște cel mai mare succes de public, deși la început a fost primită cu ostilitate."
+          },
+          {
+            "t": "Cazul Annei O.",
+            "d": "Medicul Josef Breuer trata isteria prin hipnoză: relatarea experiențelor atenua simptomele. Cazul l-a introdus pe Freud în metoda cathartică, „cura prin vorbire”, deși pacienta nu a fost vindecată atunci (pp. 423–424).",
+            "marcaj": "schultz",
+            "liste": [
+              {
+                "t": "Ce a reținut Freud",
+                "el": [
+                  {
+                    "t": "Catharsisul",
+                    "d": "eliminarea unui complex prin readucerea lui în conștiință"
+                  },
+                  {
+                    "t": "Transferul",
+                    "d": "pacientul răspunde terapeutului ca unei persoane semnificative, de pildă un părinte"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "De la hipnoză la asocierea liberă",
+            "d": "Freud a renunțat la hipnoză: rareori aducea însănătoșirea de durată, iar unii pacienți nu puteau fi hipnotizați ușor. A păstrat catharsisul și a dezvoltat din el asocierea liberă (p. 425).",
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Studii despre isterie (1895)",
+            "d": "Cartea scrisă cu Breuer marchează începutul oficial al psihanalizei; termenul apare un an mai târziu. Breuer nu accepta sexualitatea drept cauză unică a nevrozei, iar colaborarea s-a rupt (p. 426).",
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Teoria seducției și revizuirea ei",
+            "d": "În 1896, Freud punea nevroza pe seama unor traume sexuale reale din copilărie. După un an a susținut că, în majoritatea cazurilor, erau fantasme. Revizuirea e disputată: abuzul real este mai frecvent decât admitea el (pp. 427–428).",
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Repere: 1900–1939",
+            "d": "Freud și-a dezvoltat sistemul și prin autoanaliză, pe baza viselor (pp. 429–433).",
+            "marcaj": "schultz",
+            "liste": [
+              {
+                "t": "Datele",
+                "el": [
+                  {
+                    "t": "1900",
+                    "d": "Interpretarea viselor, socotită cea mai importantă carte"
+                  },
+                  {
+                    "t": "1901",
+                    "d": "Psihopatologia vieții cotidiene: lapsusul"
+                  },
+                  {
+                    "t": "1905",
+                    "d": "Trei eseuri despre teoria sexualității"
+                  },
+                  {
+                    "t": "1909",
+                    "d": "conferințele de la Clark University, invitat de Stanley Hall"
+                  },
+                  {
+                    "t": "1911 și 1914",
+                    "d": "rupturile de Adler și de Jung"
+                  },
+                  {
+                    "t": "1933",
+                    "d": "naziștii îi ard cărțile la Berlin"
+                  },
+                  {
+                    "t": "1938",
+                    "d": "emigrează în Anglia"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Inconștientul și căile spre el",
+        "noduri": [
+          {
+            "t": "Inconștientul ca „loc psihic”",
+            "d": "Conceptul central, de unde și numele de „psihologia inconștientului”. Viața psihică nu se reduce la conștiință; inconștientul nu e o a doua conștiință, ci un sistem cu conținuturi, mecanisme și poate o energie aparte."
+          },
+          {
+            "t": "Conținuturile inconștientului",
+            "d": "Inconștientul e un sistem constituit din două feluri de elemente.",
+            "liste": [
+              {
+                "t": "Elementele",
+                "el": [
+                  {
+                    "t": "Moștenite",
+                    "d": "ceva analog instinctelor animalelor"
+                  },
+                  {
+                    "t": "Refulate",
+                    "d": "conținuturi cărora li s-a refuzat accesul în sistemul preconștient-conștient"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Întoarcerea refulatului",
+            "d": "Refulările tind permanent să apară în conștiință, prin diferite mijloace. Îndată ce elementele inconștiente redevin conștiente, starea mentală se ameliorează."
+          },
+          {
+            "t": "Asociația liberă și cenzura",
+            "d": "Subiectul face liber o asociație de idei; în înșiruirea mecanică pot apărea indicii din inconștient, în ciuda rezistenței, a cenzurii.",
+            "liste": [
+              {
+                "t": "Rezistența și refularea (Schultz, pp. 436–437)",
+                "el": [
+                  {
+                    "t": "Rezistența",
+                    "d": "blocajul arată că analiza se apropie de sursa problemei"
+                  },
+                  {
+                    "t": "Refularea",
+                    "d": "excluderea ideilor inacceptabile; „cheia de boltă” a psihanalizei"
+                  }
+                ],
+                "marcaj": "schultz"
+              }
+            ]
+          },
+          {
+            "t": "Acte ratate și lapsusuri",
+            "d": "Actele ratate, lapsusurile și gafele pot indica dorințe inconștiente."
+          },
+          {
+            "t": "Visul, „calea regală”",
+            "d": "Visul este „calea regală a explorării inconștientului”. Exprimă o dorință, în afara dorinței primordiale de continuare a somnului: cine visează că mănâncă cireșe își satisface pofta și doarme mai departe."
+          },
+          {
+            "t": "Conținut manifest și latent",
+            "d": "Dorințele „interzise” apar în vis voalat, simbolizat. Sub conținutul manifest, psihanalistul trebuie să descopere conținutul latent, ascuns. Schultz (p. 437) adaugă că unele vise vin din stimuli simpli, ca temperatura camerei."
+          }
+        ]
+      },
+      {
+        "titlu": "Structura psihicului și conflictul",
+        "noduri": [
+          {
+            "t": "Plăcere și realitate",
+            "d": "Conflictul freudian opune exigențele morale și sociale dorințelor refulate. Cât timp cele două se află în echilibru, viața se desfășoară normal.",
+            "liste": [
+              {
+                "t": "Principiile",
+                "el": [
+                  {
+                    "t": "Principiul realității",
+                    "d": "guvernează conștiința"
+                  },
+                  {
+                    "t": "Principiul plăcerii",
+                    "d": "guvernează inconștientul; principiul fundamental al vieții"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Sinele, eul și supraeul",
+            "d": "Psihismul se desfășoară pe trei niveluri suprapuse.",
+            "liste": [
+              {
+                "t": "Nivelurile",
+                "el": [
+                  {
+                    "t": "Supraeul",
+                    "d": "sus: cenzura și interdicțiile morale"
+                  },
+                  {
+                    "t": "Eul conștient",
+                    "d": "la mijloc: suportă presiuni contradictorii"
+                  },
+                  {
+                    "t": "Sinele",
+                    "d": "jos: presiunile instinctelor"
+                  }
+                ]
+              },
+              {
+                "t": "Precizări (Schultz, pp. 440–442)",
+                "el": [
+                  {
+                    "t": "Se-ul",
+                    "d": "așa e numit sinele în carte; caută satisfacția imediată"
+                  },
+                  {
+                    "t": "Eul",
+                    "d": "ca un călăreț pe cal: energia vine de la se, direcția de la eu"
+                  },
+                  {
+                    "t": "Supraeul",
+                    "d": "conștiința morală și idealul eului"
+                  }
+                ],
+                "marcaj": "schultz"
+              }
+            ]
+          },
+          {
+            "t": "Supraeul, moștenitorul lui Oedip",
+            "d": "Copilul, gelos pe tată, vede în el un rival la dragostea mamei. Neputând să-l excludă, se identifică cu el și îi interiorizează interdicția."
+          },
+          {
+            "t": "Traumele din copilărie",
+            "d": "Freud acordă mare importanță traumelor și primelor relații ale copilului cu părinții. Scoase la suprafață din inconștient, ele ajută la înțelegerea adultului."
+          },
+          {
+            "t": "Pulsiunile vieții și ale morții",
+            "d": "Termenul lui Freud pentru om e Trieb (impuls), nu Instinkt (p. 439).",
+            "marcaj": "schultz",
+            "liste": [
+              {
+                "t": "Cele două categorii",
+                "el": [
+                  {
+                    "t": "Pulsiunile vieții",
+                    "d": "foamea, setea, sexul; energia lor e libidoul"
+                  },
+                  {
+                    "t": "Pulsiunea morții",
+                    "d": "forță distructivă, orientată spre interior sau spre exterior, ca agresivitatea"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Cele trei anxietăți",
+            "d": "Anxietatea avertizează că eul e amenințat de se, de realitate sau de supraeu (p. 442).",
+            "marcaj": "schultz",
+            "liste": [
+              {
+                "t": "Tipurile",
+                "el": [
+                  {
+                    "t": "Obiectivă",
+                    "d": "teama de pericole reale"
+                  },
+                  {
+                    "t": "Nevrotică",
+                    "d": "teama de pedeapsa care ar urma satisfacerii pulsiunilor"
+                  },
+                  {
+                    "t": "Morală",
+                    "d": "teama de propria conștiință: vinovăție, rușine"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Mecanismele de apărare",
+            "d": "Refuzuri sau deformări inconștiente ale realității, care protejează eul de anxietate (pp. 442–443).",
+            "marcaj": "schultz",
+            "liste": [
+              {
+                "t": "Mecanismele",
+                "el": [
+                  {
+                    "t": "Refuzul",
+                    "d": "negarea unei amenințări exterioare"
+                  },
+                  {
+                    "t": "Deplasarea",
+                    "d": "impulsul e mutat spre un obiect disponibil"
+                  },
+                  {
+                    "t": "Proiecția",
+                    "d": "propria pulsiune e atribuită altcuiva"
+                  },
+                  {
+                    "t": "Raționalizarea",
+                    "d": "comportamentul e reinterpretat ca acceptabil"
+                  },
+                  {
+                    "t": "Formațiunea reacțională",
+                    "d": "se exprimă opusul pulsiunii reale"
+                  },
+                  {
+                    "t": "Regresia",
+                    "d": "revenirea la un stadiu anterior"
+                  },
+                  {
+                    "t": "Refularea",
+                    "d": "eliminarea involuntară din conștiință"
+                  },
+                  {
+                    "t": "Sublimarea",
+                    "d": "energia pulsională trece în conduite acceptate social"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Sexualitatea și sublimarea",
+        "noduri": [
+          {
+            "t": "De ce sexualitatea e refulată",
+            "d": "Cele mai multe refulări privesc viața sexuală, fiindcă instinctul sexual e foarte rar pe deplin satisfăcut și intră în conflict cu supraeul."
+          },
+          {
+            "t": "Stadiile sexualității",
+            "d": "Viața sexuală începe încă din copilărie.",
+            "liste": [
+              {
+                "t": "Stadiile din U10",
+                "el": [
+                  {
+                    "t": "1. Bucal",
+                    "d": "plăcerea sugarului de a suge"
+                  },
+                  {
+                    "t": "2. Anal",
+                    "d": "plăcerile legate de excreție, la copilul de 3 ani"
+                  },
+                  {
+                    "t": "3. Genital",
+                    "d": "stadiul propriu-zis"
+                  }
+                ]
+              },
+              {
+                "t": "La Schultz, cinci etape (pp. 442–444)",
+                "el": [
+                  "1. oral, de la naștere până în al doilea an",
+                  "2. anal, odată cu folosirea toaletei",
+                  "3. falic, în jur de 4 ani, cu complexul Oedip",
+                  "4. latența, între 5 și 12 ani",
+                  "5. genital, de la pubertate"
+                ],
+                "marcaj": "schultz"
+              }
+            ]
+          },
+          {
+            "t": "Complexul lui Oedip",
+            "d": "Istoria lui Oedip se repetă în fiecare dintre noi: toți căpătăm o afecțiune (fixație) pentru părintele de sex opus."
+          },
+          {
+            "t": "Sexualitate și afectivitate",
+            "d": "Părinții sunt și sursa interdicțiilor privind sexul. De aici o separare între sexualitate și afectivitate, a cărei reconciliere e, mai târziu, foarte dificilă."
+          },
+          {
+            "t": "Sublimarea",
+            "d": "Sexualitatea nesatisfăcută nu duce neapărat la probleme psihice. Instinctele pot renunța la plăcerea parțială sau la cea a procreației pentru un scop nesexual, social. Arta și religia sunt rezultate ale sublimării."
+          },
+          {
+            "t": "Libido și pansexualism",
+            "d": "Omul este stăpânit de libido, energia instinctelor sexuale: aceasta ar fi teza de bază. Rolul major, oarecum exagerat, dat sexualității a atras teoriei numele de pansexualism."
+          }
+        ]
+      },
+      {
+        "titlu": "După Freud: critici și neofreudieni",
+        "marcaj": "schultz",
+        "noduri": [
+          {
+            "t": "Psihanaliza și psihologia academică",
+            "d": "Universitățile au respins-o mult timp (Watson, Woodworth, Cattell). În anii 1930–1940 psihologii au testat-o experimental, iar apoi i-au asimilat ideile (pp. 445–446).",
+            "liste": [
+              {
+                "t": "Idei asimilate",
+                "el": [
+                  "rolul inconștientului",
+                  "importanța experiențelor din copilărie",
+                  "mecanismele de apărare"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Critici ale metodei",
+            "d": "Freud nu și-a explicat modul de a raționa, iar datele lui nu pot fi verificate (pp. 447–449).",
+            "liste": [
+              {
+                "t": "Obiecții",
+                "el": [
+                  "note scrise din memorie, la câteva ore după ședință",
+                  "interpretare posibil influențată de propria teorie",
+                  "eșantion mic și nereprezentativ",
+                  "relatările pacienților, rar verificate",
+                  "teorie construită pe nevrotici",
+                  "ideile despre femei, contestate de Horney"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Ce s-a confirmat",
+            "d": "Analiza a 2 500 de studii arată că măcar o parte dintre concepte sunt testabile (pp. 446–447).",
+            "liste": [
+              {
+                "t": "Cu susținere",
+                "el": [
+                  "unele trăsături ale tipurilor oral și anal",
+                  "visele reflectă preocupări afective",
+                  "influența proceselor inconștiente",
+                  "unele mecanisme de apărare"
+                ]
+              },
+              {
+                "t": "Fără susținere",
+                "el": [
+                  "visele ca împlinire simbolică a dorințelor",
+                  "personalitatea fixată la cinci ani",
+                  "supraeul mai slab al femeilor"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Contribuțiile psihanalizei",
+            "d": "În ciuda lipsei de rigoare, a devenit o forță esențială în psihologia modernă și în cultura populară. Terapia clasică a pierdut teren în fața celor scurte, cognitive și medicamentoase (pp. 450–451)."
+          },
+          {
+            "t": "Neofreudienii și psihologia eului",
+            "d": "Loialiștii păstrează premisele, dar dau eului energie și funcții proprii, independente de se, și pun forțele sociale înaintea celor biologice (pp. 456–457)."
+          },
+          {
+            "t": "Anna Freud",
+            "d": "Conduce psihologia eului și întemeiază analiza copiilor (p. 459).",
+            "liste": [
+              {
+                "t": "Contribuții",
+                "el": [
+                  {
+                    "t": "1927",
+                    "d": "Introducere în tehnica analizei copiilor: jucării, observare acasă"
+                  },
+                  {
+                    "t": "1936",
+                    "d": "Eul și mecanismele de apărare"
+                  },
+                  {
+                    "t": "Londra",
+                    "d": "clinică și centru de formare"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Melanie Klein",
+            "d": "Teoria relațiilor de obiect pune accentul pe relația mamă–copil, nu pe pulsiune. Sânul matern e primul obiect parțial, judecat bun sau rău; primele șase luni întemeiază personalitatea (pp. 459–460)."
+          },
+          {
+            "t": "Heinz Kohut",
+            "d": "Eul propriu nuclear se formează în relația cu „autoobiectele”, mai ales cu mama, care îi reflectă copilului, ca o oglindă, unicitatea și importanța. Respingerea poate aduce rușine sau vinovăție (p. 461)."
+          }
+        ]
+      },
+      {
+        "titlu": "Jung și inconștientul colectiv",
+        "noduri": [
+          {
+            "t": "Jung și opera lui",
+            "d": "Carl Gustav Jung (1875–1961), colaborator și discipol al lui Freud, dă noi dimensiuni inconștientului.",
+            "liste": [
+              {
+                "t": "Opere principale, cu datele din U10",
+                "el": [
+                  {
+                    "t": "Psychologische Typen",
+                    "d": "1921"
+                  },
+                  {
+                    "t": "Die Beziehungen zwischen dem Ich und dem Unbewussten",
+                    "d": "1928"
+                  },
+                  {
+                    "t": "Wirklichkeit der Seele",
+                    "d": "1943"
+                  },
+                  {
+                    "t": "Über psychische Energetik und das Wesen der Träume",
+                    "d": "1948"
+                  },
+                  {
+                    "t": "Von den Wurzeln des Bewusstseins",
+                    "d": "1954"
+                  }
+                ]
+              },
+              {
+                "t": "Drumul (Schultz, pp. 462–463)",
+                "el": [
+                  "psihiatru la Zürich, cu Eugen Bleuler",
+                  "primul președinte al Asociației Psihanalitice Internaționale, 1911",
+                  "Psihologia inconștientului, 1912, anunță ruptura",
+                  "din 1914: psihologia analitică"
+                ],
+                "marcaj": "schultz"
+              }
+            ]
+          },
+          {
+            "t": "Inconștientul personal",
+            "d": "Conține achiziții ale vieții personale și automatisme, dar nu și instinctele, ca la Freud. Schultz (p. 465) adaugă amintirile refulate sau uitate, grupate în complexe."
+          },
+          {
+            "t": "Inconștientul colectiv",
+            "d": "O „moștenire psihică”: rezervorul experiențelor noastre ca specie, o cunoaștere cu care ne-am născut, fără să fim conștienți de ea. Poartă nu doar problemele copilăriei, ci și angoasele întregii omeniri.",
+            "liste": [
+              {
+                "t": "Efectele inconștientului colectiv",
+                "el": [
+                  "deja vu",
+                  "recunoașterea simbolurilor și a miturilor",
+                  "momentele creative ale artiștilor",
+                  "momentele mistice"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Arhetipurile",
+            "d": "Tipare psihice arhaice, imagini primordiale prezente la toți: „forme preexistente” care acționează ca „principii organizatoare”. Se transmit ereditar, dar sunt de natură psihică.",
+            "liste": [
+              {
+                "t": "Arhetipul mamei",
+                "el": [
+                  {
+                    "t": "Dispoziția",
+                    "d": "ne naștem căutând o mamă, recunoscută de obicei în mama naturală"
+                  },
+                  {
+                    "t": "Simbolurile",
+                    "d": "mama Pământ, Eva, Maria, națiunea, biserica, pădurea, oceanul"
+                  }
+                ]
+              },
+              {
+                "t": "Umbra și persona",
+                "el": [
+                  {
+                    "t": "Umbra",
+                    "d": "partea întunecată, instinctele răului"
+                  },
+                  {
+                    "t": "Persona",
+                    "d": "masca, partea lăsată la vedere"
+                  }
+                ]
+              },
+              {
+                "t": "Animus și anima",
+                "el": [
+                  {
+                    "t": "Animus",
+                    "d": "partea masculină a femeii"
+                  },
+                  {
+                    "t": "Anima",
+                    "d": "partea feminină a bărbatului"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Sinele și individuarea",
+            "d": "Sinele reunește toate opozițiile, astfel încât aspectele personalității se exprimă în mod egal: nici buni, nici răi, dar amândouă. Acesta e procesul de individuare, de construcție a personalității."
+          },
+          {
+            "t": "Jung față de Freud",
+            "d": "Jung părăsește accentul pe sexualitate și pe primii ani (pp. 464–467).",
+            "marcaj": "schultz",
+            "liste": [
+              {
+                "t": "Deosebirile",
+                "el": [
+                  {
+                    "t": "Libidoul",
+                    "d": "energie generală a vieții, nu doar sexuală"
+                  },
+                  {
+                    "t": "Direcția",
+                    "d": "ne modelează și scopurile, nu doar trecutul"
+                  },
+                  {
+                    "t": "Vârsta-cheie",
+                    "d": "mijlocul vieții, nu copilăria"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Tipurile psihologice",
+            "d": "Două atitudini se combină cu patru funcții: opt tipuri (p. 467).",
+            "marcaj": "schultz",
+            "liste": [
+              {
+                "t": "Atitudinile",
+                "el": [
+                  {
+                    "t": "Extraversiunea",
+                    "d": "libidoul îndreptat spre exterior"
+                  },
+                  {
+                    "t": "Introversiunea",
+                    "d": "libidoul îndreptat spre interior"
+                  }
+                ]
+              },
+              {
+                "t": "Funcțiile",
+                "el": [
+                  {
+                    "t": "Raționale",
+                    "d": "gândirea și sentimentul"
+                  },
+                  {
+                    "t": "Neraționale",
+                    "d": "senzația (detectarea) și intuiția"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Influența lui Jung",
+            "d": "Psihologia științifică i-a ignorat o bună parte din operă, dar unele idei au rămas (p. 468).",
+            "marcaj": "schultz",
+            "liste": [
+              {
+                "t": "Ce a rămas",
+                "el": [
+                  {
+                    "t": "Testul de asociere de cuvinte",
+                    "d": "100 de cuvinte; timpul de răspuns și reacțiile fiziologice arată încărcătura afectivă"
+                  },
+                  {
+                    "t": "Myers–Briggs",
+                    "d": "testul tipurilor psihologice"
+                  },
+                  {
+                    "t": "Eysenck",
+                    "d": "inventarul Maudsley, introversiune–extraversiune"
+                  },
+                  {
+                    "t": "Maslow",
+                    "d": "ideea de autoactualizare"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Adler și Horney: orientarea socială",
+        "tabel": {
+          "cap": [
+            "Autorul",
+            "Forța motrice",
+            "Sursa nevrozei",
+            "Ce îl desparte de Freud"
+          ],
+          "randuri": [
+            [
+              "Freud",
+              "libidoul, instinctele",
+              "sexualitatea refulată",
+              "—"
+            ],
+            [
+              "Jung",
+              "energia generală a vieții (Schultz)",
+              "nu e discutată în cele două surse",
+              "inconștientul colectiv, arhetipurile"
+            ],
+            [
+              "Adler",
+              "voința de putere, compensarea",
+              "sentimentul de inferioritate",
+              "afirmarea în locul sexualității"
+            ],
+            [
+              "Horney (Schultz)",
+              "nevoia de siguranță",
+              "anxietatea fundamentală",
+              "factorii sociali, invidia de uter"
+            ]
+          ]
+        },
+        "noduri": [
+          {
+            "t": "Psihologia individuală",
+            "d": "Alfred Adler (1870–1937) numește astfel psihologia unui tot indivizibil: individul în sine și relația lui cu societatea.",
+            "liste": [
+              {
+                "t": "Opere principale, cu datele din U10",
+                "el": [
+                  {
+                    "t": "Studie über Minderwertigkeit von Organen",
+                    "d": "1907"
+                  },
+                  {
+                    "t": "Über den nervösen Charakter",
+                    "d": "1912"
+                  },
+                  {
+                    "t": "Das Problem der Homosexualität",
+                    "d": "1917"
+                  },
+                  {
+                    "t": "Praxis und Theorie der Individualpsychologie",
+                    "d": "1922"
+                  },
+                  {
+                    "t": "Menschenkenntnis",
+                    "d": "1926"
+                  },
+                  {
+                    "t": "Der Sinn des Lebens",
+                    "d": "1932"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Voința de putere",
+            "d": "Adler nu mai acordă mare importanță sexualității; se concentrează asupra nevoii de afirmare, de dominație, numită de Nietzsche „voința de putere”. Schultz (p. 471) redă scopul ca superioritate, în sensul perfecțiunii."
+          },
+          {
+            "t": "Inferioritate și compensare",
+            "d": "Nevrozele apar din sentimentul de inferioritate, care cere compensare permanentă. Așa se explică și purtarea de cuceritor a lui Byron, care era șchiop. Ideea a fost legată de sănătatea fragilă a lui Adler în copilărie.",
+            "liste": [
+              {
+                "t": "Precizări (Schultz, pp. 471–472)",
+                "el": [
+                  {
+                    "t": "Sentimentul",
+                    "d": "e trăit de toți, din neajutorarea copilăriei, și duce la progres"
+                  },
+                  {
+                    "t": "Complexul",
+                    "d": "apare când compensarea eșuează"
+                  }
+                ],
+                "marcaj": "schultz"
+              }
+            ]
+          },
+          {
+            "t": "Interes social și stil de viață",
+            "d": "Pentru Adler contează forțele sociale, factorii conștienți și planurile de viitor (pp. 471–472).",
+            "marcaj": "schultz",
+            "liste": [
+              {
+                "t": "Conceptele",
+                "el": [
+                  {
+                    "t": "Interesul social",
+                    "d": "potențialul înnăscut de a coopera"
+                  },
+                  {
+                    "t": "Stilul de viață",
+                    "d": "felul unic de a compensa, fixat la 4–5 ani"
+                  },
+                  {
+                    "t": "Puterea creatoare",
+                    "d": "ne modelăm conștient personalitatea"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Ordinea nașterii",
+            "d": "Poziția în familie aduce experiențe sociale diferite; cercetările confirmă doar o parte (pp. 473–474).",
+            "marcaj": "schultz",
+            "liste": [
+              {
+                "t": "Pozițiile",
+                "el": [
+                  {
+                    "t": "Prim-născutul",
+                    "d": "detronat: nesigur, autoritar, conservator"
+                  },
+                  {
+                    "t": "Al doilea",
+                    "d": "ambițios, rebel, mai bine adaptat"
+                  },
+                  {
+                    "t": "Mezinul",
+                    "d": "posibil răsfățat"
+                  },
+                  {
+                    "t": "Copilul unic",
+                    "d": "se adaptează mai greu în afara familiei"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Horney împotriva lui Freud",
+            "d": "Karen Horney (1885–1952), formată la Berlin, emigrată în SUA în 1932, fondează Institutul American de Psihanaliză și deschide studiul psihologiei feminine (pp. 475–479).",
+            "marcaj": "schultz",
+            "liste": [
+              {
+                "t": "Pozițiile ei",
+                "el": [
+                  {
+                    "t": "Respinge",
+                    "d": "libidoul, structura tripartită, stadiile universale"
+                  },
+                  {
+                    "t": "Păstrează",
+                    "d": "motivația inconștientă"
+                  },
+                  {
+                    "t": "Invidia de uter",
+                    "d": "replica la invidia de penis: bărbații invidiază capacitatea de a naște"
+                  },
+                  {
+                    "t": "Optimismul",
+                    "d": "omul se poate schimba toată viața"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Anxietatea fundamentală",
+            "d": "Sentimentul copilului de a fi izolat și lipsit de ajutor într-o lume potențial ostilă. Nu e înnăscut: vine din dominația, lipsa de dragoste sau comportamentul capricios al părinților (p. 477).",
+            "marcaj": "schultz"
+          },
+          {
+            "t": "Nevoile nevrotice",
+            "d": "Strategii de apărare împotriva anxietății, devenite parte stabilă a personalității (p. 478).",
+            "marcaj": "schultz",
+            "liste": [
+              {
+                "t": "Tendințele",
+                "el": [
+                  {
+                    "t": "Docilă",
+                    "d": "spre oameni: aprobare, afecțiune"
+                  },
+                  {
+                    "t": "Izolată",
+                    "d": "departe de oameni: independență, retragere"
+                  },
+                  {
+                    "t": "Agresivă",
+                    "d": "împotriva oamenilor: putere, prestigiu"
+                  }
+                ]
+              },
+              {
+                "t": "Imaginea de sine idealizată",
+                "el": [
+                  "o mască ce neagă conflictele interioare",
+                  "persoana se crede superioară celei reale"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

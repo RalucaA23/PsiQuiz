@@ -1,0 +1,1367 @@
+{
+  "schema": "quiz-capitol-v3",
+  "capitol": 15,
+  "titlu": "Psihologia cognitivă și evoluțiile contemporane",
+  "sursa": "D.P. Schultz & S.E. Schultz, „O istorie a psihologiei moderne”, pp. 498–526",
+  "runde": [
+    {
+      "id": "1",
+      "eticheta": "Runda 1 · Bază",
+      "titlu": "Runda 1 — Concepte de bază",
+      "desc": "Teorie: concepte, deosebiri, condiții și legi, în întrebări directe.",
+      "intrebari": [
+        {
+          "q": "Ce a susținut filosoful pozitivist Rudolf Carnap, în 1956, despre observarea propriilor stări?",
+          "opts": [
+            "Alterează faptul observat",
+            "Cere observatori bine antrenați",
+            "E o sursă legitimă de cunoaștere",
+            "Trebuie înlocuită cu măsurători"
+          ],
+          "correct": 2,
+          "explain": "Carnap o socotea un fel de observație, în principiu la fel de îndreptățită ca observația externă, și cerea revenirea la introspecție. Alterarea faptului observat e obiecția lui Lalande, observatorii antrenați sunt cerința lui Titchener, iar înlocuirea cu măsurători amintește de behaviorism.",
+          "tag": "Carnap și Bridgman",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 502
+        },
+        {
+          "q": "Ce eveniment a semnalat, în anii 1970, revenirea conștiinței în psihologia americană?",
+          "opts": [
+            "Cartea lui Wilson despre comportamentul social",
+            "Discursul lui McKeachie, președintele APA",
+            "Studiul lui Seligman despre temerile învățate",
+            "Experimentul lui Harlow cu pui de maimuță"
+          ],
+          "correct": 1,
+          "explain": "În 1976, McKeachie a spus în fața APA că psihologia își schimbă concepția și se reorientează spre conștiință. Cartea lui Wilson (1975) și studiile lui Seligman și Harlow (1971) privesc bazele biologice ale comportamentului și au pregătit psihologia evoluționistă.",
+          "tag": "Semnele revoluției cognitive",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 501
+        },
+        {
+          "q": "Ce a propus behavioristul Guthrie, spre sfârșitul carierei, în privința stimulilor?",
+          "opts": [
+            "Descrierea lor în termeni perceptuali sau cognitivi",
+            "Definirea lor prin operațiile de măsurare folosite",
+            "Legarea lor de reducerea unei necesități biologice",
+            "Studierea lor prin reflexe asociate ale mușchilor"
+          ],
+          "correct": 0,
+          "explain": "Guthrie a ajuns să critice modelul mecanicist: stimulul trebuie descris așa încât să aibă sens pentru organism, iar sensul e un proces mental. Definițiile operaționale vin de la Bridgman, reducerea necesității de la Hull, reflexele asociate de la Behterev.",
+          "tag": "Guthrie: sensul stimulului",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 502
+        },
+        {
+          "q": "Ce idee din fizica secolului XX a favorizat readmiterea conștiinței în psihologie?",
+          "opts": [
+            "Universul funcționează după legi mecanice",
+            "Observatorul influențează fenomenul studiat",
+            "Fenomenele complexe se reduc la elemente",
+            "Cunoașterea exactă cere detașarea de obiect"
+          ],
+          "correct": 1,
+          "explain": "Einstein, Bohr și Heisenberg au respins modelul mecanicist: observația tulbură ceea ce observă, deci subiectivitatea nu mai poate fi scoasă din știință. Celelalte variante descriu tocmai modelul vechi, de la Galilei și Newton, preluat de psihologi de la Wundt la Skinner.",
+          "tag": "Noua fizică",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 503
+        },
+        {
+          "q": "Prin ce se aseamănă începuturile psihologiei cognitive cu cele ale psihologiei funcționale?",
+          "opts": [
+            "Nu au un întemeietor unic",
+            "Pornesc dintr-un laborator german",
+            "Se afirmă printr-un manifest",
+            "Resping studiul conștiinței"
+          ],
+          "correct": 0,
+          "explain": "Niciuna dintre cele două mișcări nu are un întemeietor izolat; psihologii cognitiviști voiau doar să ducă la capăt redefinirea disciplinei. Manifestul și respingerea conștiinței trimit la Watson, iar laboratorul german la Wundt.",
+          "tag": "O schimbare lentă, fără întemeietor",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 504
+        },
+        {
+          "q": "De ce au ales Miller și Bruner cuvântul „cogniție” pentru numele centrului de la Harvard?",
+          "opts": [
+            "Ca să continue psihologia lui James",
+            "Ca să se apropie de informatică",
+            "Ca să reia proiectul lui Wundt",
+            "Ca să se delimiteze de behaviorism"
+          ],
+          "correct": 3,
+          "explain": "Miller spune că, folosind cuvântul, se plasau în afara behaviorismului. Casa lui James era doar sediul primit, iar trimiterea la psihologia socială a lui Wundt a fost un motiv de a evita „psihologia populară”.",
+          "tag": "Centrul de Studii Cognitive (1960)",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 506
+        },
+        {
+          "q": "Cu ce psiholog gestaltist a studiat Ulric Neisser la Swarthmore College?",
+          "opts": [
+            "Kurt Koffka",
+            "Max Wertheimer",
+            "Kurt Lewin",
+            "Wolfgang Köhler"
+          ],
+          "correct": 3,
+          "explain": "Neisser și-a luat masteratul la Swarthmore, unde preda Köhler. Koffka l-a influențat printr-o carte, Principiile psihologiei formei, nu ca profesor.",
+          "tag": "Neisser: formarea",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 507
+        },
+        {
+          "q": "Ce parte a calculatorului le servește psihologilor cognitiviști ca model al operațiilor mentale?",
+          "opts": [
+            "Programul, cu instrucțiunile lui",
+            "Procesorul, cu viteza lui de calcul",
+            "Aparatul, cu circuitele lui electrice",
+            "Ecranul, cu imaginile pe care le redă"
+          ],
+          "correct": 0,
+          "explain": "Contează software-ul, nu hardware-ul: programul e un set de instrucțiuni pentru manevrarea simbolurilor, iar cognitiviștii caută „programele” stocate în memoria fiecăruia.",
+          "tag": "Programul, nu aparatul",
+          "tip": "model",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 509
+        },
+        {
+          "q": "Ce nevoie practică a grăbit construirea calculatorului ENIAC?",
+          "opts": [
+            "Descifrarea mesajelor codificate ale inamicului",
+            "Prelucrarea rezultatelor recensământului american",
+            "Corectarea testelor de inteligență ale recruților",
+            "Calculul tabelelor de tragere pentru artilerie"
+          ],
+          "correct": 3,
+          "explain": "În al Doilea Război Mondial, armata americană nu mai făcea față calculelor pentru reglarea tunurilor. Recensământul e legat de mașinile lui Hollerith, iar testarea recruților de Primul Război Mondial.",
+          "tag": "ENIAC și nevoia armatei",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 510
+        },
+        {
+          "q": "Ce rol au răspunsurile comportamentale în cercetarea psihologilor cognitiviști?",
+          "opts": [
+            "Sunt obiectul care ține locul proceselor mentale",
+            "Sunt sursa concluziilor despre procesele mentale",
+            "Sunt efectul întăririlor primite din mediul social",
+            "Sunt expresia unor dorințe respinse de conștiință"
+          ],
+          "correct": 1,
+          "explain": "Cognitiviștii nu ignoră comportamentul, dar îl folosesc ca să deducă ce se petrece în minte. Comportamentul ca obiect unic și efectul întăririi sunt poziții behavioriste, iar dorințele respinse țin de psihanaliză.",
+          "tag": "Trei deosebiri față de behaviorism",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 513
+        },
+        {
+          "q": "Ce arată tomografia prin emisie de pozitroni (PET) față de tehnicile imagistice statice?",
+          "opts": [
+            "Structura creierului redată tridimensional",
+            "Secțiunile transversale detaliate ale creierului",
+            "Activitatea cognitivă în timp ce se produce",
+            "Variațiile de curent din zonele scoarței"
+          ],
+          "correct": 2,
+          "explain": "PET dă imagini în direct ale activităților cognitive. Imaginile tridimensionale vin de la MRI, secțiunile transversale de la CAT, iar variațiile electrice sunt înregistrate de EEG.",
+          "tag": "Tehnicile de cartografiere a creierului",
+          "tip": "instrument",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 513
+        },
+        {
+          "q": "Prin ce se deosebește inconștientul cognitiv de cel descris de Freud?",
+          "opts": [
+            "E moștenit de la strămoșii speciei",
+            "E mai degrabă rațional decât afectiv",
+            "E alcătuit din amintiri refulate",
+            "E accesibil prin interpretarea viselor"
+          ],
+          "correct": 1,
+          "explain": "Noul inconștient prelucrează informație și intervine în primul stadiu al răspunsului la stimuli, deci poate fi studiat experimental. Refularea și visele țin de Freud, iar moștenirea speciei de inconștientul colectiv al lui Jung.",
+          "tag": "Inconștientul cognitiv",
+          "tip": "concept",
+          "noutate": "nuanta",
+          "marcaj": "schultz",
+          "pagina": 515
+        },
+        {
+          "q": "Care dintre următoarele discipline NU e numită printre componentele științei cognitive?",
+          "opts": [
+            "Sociobiologia",
+            "Lingvistica",
+            "Antropologia",
+            "Filosofia"
+          ],
+          "correct": 0,
+          "explain": "Știința cognitivă reunește psihologia cognitivă, lingvistica, antropologia, filosofia, informatica, inteligența artificială și neuroștiințele. Sociobiologia lui Wilson a alimentat psihologia evoluționistă.",
+          "tag": "Știința cognitivă",
+          "tip": "curent",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 518
+        },
+        {
+          "q": "Cum descrie psihologia evoluționistă mecanismele psihologice formate de-a lungul istoriei speciei?",
+          "opts": [
+            "Ca deprinderi consolidate prin întărire",
+            "Ca imagini arhaice comune omenirii",
+            "Ca dispozitive de tratare a informației",
+            "Ca structuri construite prin asimilare"
+          ],
+          "correct": 2,
+          "explain": "Mecanismele evoluate prelucrează informație și rezolvă probleme adaptive recurente. Întărirea ține de behaviorism, imaginile arhaice de Jung, iar structurile construite de Piaget.",
+          "tag": "Cele patru idei fundamentale",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 520
+        },
+        {
+          "q": "De ce au renunțat cercetătorii la termenul „sociobiologie”?",
+          "opts": [
+            "Fusese preluat de etologi",
+            "Descria doar viața animalelor",
+            "Căpătase o conotație negativă",
+            "Se confunda cu eugenia lui Galton"
+          ],
+          "correct": 2,
+          "explain": "După reacțiile la cartea lui Wilson din 1975, termenul a devenit incomod, iar asociația înființată în 1989 l-a evitat. Domeniul a continuat sub numele mai acceptabil de psihologie evoluționistă.",
+          "tag": "Sociobiologia lui Wilson (1975)",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 523
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Cine a folosit expresia „psihologie evoluționistă” încă din 1890?",
+          "opts": [
+            "William James",
+            "Herbert Spencer",
+            "George Romanes",
+            "Francis Galton"
+          ],
+          "correct": 0,
+          "explain": "James a folosit-o în Principiile psihologiei și a prezis că psihologia se va întemeia pe teoria evoluționistă. Spencer a dat ideea supraviețuirii celui mai puternic, Romanes a studiat inteligența animalelor, iar Galton ereditatea mentală.",
+          "tag": "James: instinctele ca adaptări",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 520
+        },
+        {
+          "q": "Ce dezechilibru le reproșează criticii psihologilor cognitiviști?",
+          "opts": [
+            "Neglijarea motivației și a afectului",
+            "Neglijarea limbajului și a memoriei",
+            "Neglijarea percepției și a atenției",
+            "Neglijarea creierului și a neuronilor"
+          ],
+          "correct": 0,
+          "explain": "Cogniția ar fi supraestimată în dauna motivației și a afectului, despre care se publică tot mai puțin. Limbajul, memoria, percepția și creierul sunt, dimpotrivă, teme centrale ale mișcării.",
+          "tag": "Criticile aduse cognitivismului",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 518
+        },
+        {
+          "q": "Ce li se cere subiecților în evaluarea fenomenologică retrospectivă?",
+          "opts": [
+            "Să gândească cu voce tare în timpul sarcinii",
+            "Să descompună trăirea în senzații elementare",
+            "Să spună primul cuvânt asociat unui stimul",
+            "Să aprecieze intensitatea unor trăiri anterioare"
+          ],
+          "correct": 3,
+          "explain": "Subiectul își evaluează după aceea experiența avută la un stimul, iar aprecierile pot fi prelucrate statistic. Gândirea cu voce tare aparține școlii de la Würzburg, analiza în elemente lui Titchener, asocierea de cuvinte lui Galton și Wundt.",
+          "tag": "Introspecția cuantificată",
+          "tip": "metoda",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 514
+        },
+        {
+          "q": "De ce au spus prea puțin primele cercetări despre cogniția animalelor?",
+          "opts": [
+            "Se bazau pe relatări anecdotice",
+            "Foloseau stimuli prea simpli",
+            "Lucrau cu o singură specie",
+            "Ignorau recompensa cu hrană"
+          ],
+          "correct": 1,
+          "explain": "Luminile, tonurile și pocnetele nu le lăsau animalelor ocazia să-și arate capacitățile; fotografiile color ale unor obiecte familiare au scos la iveală aptitudini conceptuale. Relatările anecdotice sunt problema mai veche a lui Romanes.",
+          "tag": "Cogniția animalelor",
+          "tip": "metoda",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 516
+        },
+        {
+          "q": "Cum vedea George Miller apariția psihologiei cognitive?",
+          "opts": [
+            "Ca pe o schimbare de paradigmă",
+            "Ca pe o reformă a behaviorismului",
+            "Ca pe o acumulare lentă",
+            "Ca pe o revenire la structuralism"
+          ],
+          "correct": 2,
+          "explain": "Miller vorbea de „acreție”: o mișcare evolutivă, o întoarcere la psihologia simțului comun. Schimbarea de paradigmă e formula folosită de Buss pentru psihologia evoluționistă.",
+          "tag": "Miller: acreție, nu revoluție",
+          "tip": "autor",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 507
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "eticheta": "Runda 2 · Aplicații",
+      "titlu": "Runda 2 — Scenarii și raționament",
+      "desc": "Situații cu mai mulți pași: calculezi, alegi și interpretezi.",
+      "intrebari": [
+        {
+          "q": "O bancă afișează câteva secunde un cod de 12 cifre, iar clienții îl greșesc. Când aceleași cifre apar ca patru numere de câte trei cifre, aproape toți îl rețin. Ce explică diferența?",
+          "opts": [
+            "Repetarea întărește legăturile dintre elemente",
+            "Materialul fără sens se uită într-un ritm mai rapid",
+            "Elementele apropiate sunt percepute ca o figură",
+            "Memoria imediată cuprinde circa șapte calupuri"
+          ],
+          "correct": 3,
+          "explain": "Miller (1956) a arătat că putem procesa deodată aproximativ șapte unități, plus sau minus două; douăsprezece cifre depășesc limita, patru grupe nu. Codul n-a fost repetat, iar materialul e la fel de lipsit de sens în ambele variante; gruparea perceptivă nu explică de unde vine limita.",
+          "tag": "Numărul magic șapte (1956)",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 506
+        },
+        {
+          "q": "Un cercetător studiază memoria cu liste de cuvinte învățate într-o cabină izolată. O școală îl întreabă cum să-și ajute elevii, iar el nu știe ce să răspundă. Ce i-ar reproșa Neisser?",
+          "opts": [
+            "Lipsa definițiilor operaționale",
+            "Lipsa validității ecologice",
+            "Lipsa observatorilor antrenați",
+            "Lipsa unui grup de control"
+          ],
+          "correct": 1,
+          "explain": "Din 1976, Neisser cere ca rezultatele să fie valabile în afara laboratorului și utile în viața de zi cu zi. Definițiile operaționale sunt cerința lui Bridgman, iar observatorii antrenați ai lui Titchener.",
+          "tag": "Validitatea ecologică (1976)",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 508
+        },
+        {
+          "q": "Un program răspunde impecabil la întrebări juridice, combinând fraze după regulile primite. Utilizatorii sunt convinși că „știe drept”. Ce ar obiecta filosoful John Searle?",
+          "opts": [
+            "Aplică instrucțiuni fără să înțeleagă",
+            "Are nevoie de o memorie mai încăpătoare",
+            "Trebuie comparat cu un jurist într-o discuție",
+            "Îi lipsesc instinctele formate prin evoluție"
+          ],
+          "correct": 0,
+          "explain": "Camera chinezească arată că poți da răspunsuri potrivite într-o limbă pe care n-o știi, dacă urmezi un set de reguli. Comparația cu un om într-o conversație e proba lui Turing, pe care Searle o contestă.",
+          "tag": "Camera chinezească",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 511
+        },
+        {
+          "q": "O studentă poartă două conversații scrise, una cu un om și una cu un calculator, și nu reușește să spună care e care. Ce ar conchide Alan Turing?",
+          "opts": [
+            "Calculatorul simulează doar inteligența umană",
+            "Calculatorul are nevoie de reguli mai complexe",
+            "Calculatorul dovedește inteligență la nivel uman",
+            "Calculatorul imită limbajul, nu și raționamentul"
+          ],
+          "correct": 2,
+          "explain": "Pentru Turing (1950), dacă cel care întreabă nu poate deosebi mașina de om, mașina a trecut proba. Ideea că ea doar simulează inteligența e obiecția ulterioară a lui Searle.",
+          "tag": "Testul Turing",
+          "tip": "test",
+          "noutate": "nuanta",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 511
+        },
+        {
+          "q": "Pe un ecran apar, sub pragul conștient, cuvinte legate de sete. Participanții spun că n-au văzut decât pâlpâiri, dar beau apoi mai multă apă decât ceilalți. Ce arată rezultatul?",
+          "opts": [
+            "Pulsiunile refulate își găsesc o cale de exprimare",
+            "Procesarea nonconștientă ne poate orienta purtarea",
+            "Repetarea unui stimul creează o deprindere stabilă",
+            "Participanții se conformează așteptărilor din studiu"
+          ],
+          "correct": 1,
+          "explain": "E activare subliminală: stimuli neobservați influențează comportamentul. Nu e vorba de refulare, fiindcă inconștientul cognitiv răspunde la informație, nu ascunde dorințe; iar participanții nu puteau ghici ce se aștepta de la ei.",
+          "tag": "Percepția subliminală",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 515
+        },
+        {
+          "q": "Într-un studiu bazat pe autoobservare, participanții declară că se bucură sincer de succesul rivalilor. Cercetătoarea bănuiește că îi spun ce cred ei că vrea să audă. Ce limită a introspecției o îngrijorează?",
+          "opts": [
+            "Gândurile rămase inconștiente",
+            "Rapoartele dezirabile social",
+            "Trăirea alterată prin observare",
+            "Descrierea obiectului, nu a trăirii"
+          ],
+          "correct": 1,
+          "explain": "Subiecții pot da rapoarte care să le fie pe plac cercetătorilor. Accesul limitat la propriile gânduri e o altă limită, care nu presupune dorința de a plăcea; alterarea prin observare e obiecția lui Lalande, iar confuzia cu obiectul e eroarea stimulului a lui Titchener.",
+          "tag": "Limitele introspecției",
+          "tip": "eroare",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 514
+        },
+        {
+          "q": "Doi voluntari primesc aceleași stimulări neplăcute: unul în timp ce vede păianjeni, celălalt în timp ce vede prăjitoare de pâine. Teama se instalează repede doar la primul. Cum explică Seligman?",
+          "opts": [
+            "Prin generalizarea răspunsului condiționat",
+            "Prin tendința instinctivă a animalelor dresate",
+            "Prin învățarea temerilor după un model",
+            "Prin starea de alertă biologică preventivă"
+          ],
+          "correct": 3,
+          "explain": "Temerile utile strămoșilor se condiționează mai ușor decât cele față de obiecte neutre. Tendința instinctivă, descrisă de Brelandi, se referă la animale care revin la purtări înnăscute, iar învățarea după model ține de Bandura; aici ambii au fost condiționați direct.",
+          "tag": "Seligman: alerta biologică",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 522
+        },
+        {
+          "q": "Niște pui de maimuță au două mame artificiale: una de sârmă, cu biberon, alta îmbrăcată în postav moale, fără lapte. Speriați, puii se agață de cea moale. Ce idee pune la îndoială experimentul lui Harlow?",
+          "opts": [
+            "Instinctele au rol adaptiv",
+            "Întărirea explică atașamentul",
+            "Mintea prelucrează simboluri",
+            "Temerile se pot condiționa"
+          ],
+          "correct": 1,
+          "explain": "Pentru skinnerieni, puii ar fi trebuit să prefere mama care îi hrănea. Alegerea celei moi arată că mai lucrează o forță, neexplicată de condiționarea operantă, ceea ce sprijină, nu contrazice, rolul instinctelor.",
+          "tag": "Predispoziții în epoca behavioristă",
+          "tip": "ipoteza",
+          "noutate": "nou",
+          "exemplu_nou": false,
+          "marcaj": "schultz",
+          "pagina": 521
+        },
+        {
+          "q": "Un autor susține că ne plac priveliștile deschise pentru că strămoșii noștri vedeau astfel prădătorii. Un coleg îl întreabă cum poate urmări această preferință pe sute de generații. Ce slăbiciune a domeniului atinge?",
+          "opts": [
+            "Ipotezele sunt greu de testat",
+            "Ipotezele neglijează selecția",
+            "Ipotezele se sprijină pe introspecție",
+            "Ipotezele exclud creierul din explicație"
+          ],
+          "correct": 0,
+          "explain": "Criticii spun că psihologia evoluționistă poate explica aproape tot, dar că istoria unei adaptări e greu de dovedit. Selecția naturală și funcția creierului stau, dimpotrivă, în centrul ei.",
+          "tag": "Criticile și răspunsul evoluționiștilor",
+          "tip": "ipoteza",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 523
+        },
+        {
+          "q": "Un tată citește că agresivitatea are o componentă ereditară și conchide că nu are rost să-și educe băiatul. Ce i-ar răspunde un psiholog evoluționist?",
+          "opts": [
+            "Cultura poate modifica programarea moștenită",
+            "Educația cântărește mai mult decât ereditatea",
+            "Agresivitatea se învață prin imitarea adulților",
+            "Ereditatea fixează comportamentul de la naștere"
+          ],
+          "correct": 0,
+          "explain": "Evoluționiștii nu pretind că genele determină imuabil comportamentul: suntem predispuși, dar forțele sociale pot schimba reacțiile. Primatul educației e poziția behavioristă, iar imitarea adulților e explicația lui Bandura.",
+          "tag": "Criticile și răspunsul evoluționiștilor",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 523
+        },
+        {
+          "q": "O pacientă paralizată își conduce scaunul rulant doar vrând să se miște, după ce i s-au implantat senzori în cortexul motor, legați la un calculator. Ce demonstrează cazul?",
+          "opts": [
+            "Mișcarea poate fi reînvățată prin aproximări succesive",
+            "Calculatorul poate lua decizii în locul creierului",
+            "Intenția poate deveni comandă prin semnale electrice",
+            "Imaginile cerebrale pot înlocui voința unei persoane"
+          ],
+          "correct": 2,
+          "explain": "E protezarea neuronală: gândul e transformat în mișcare prin impulsuri electrice. Decizia rămâne a pacientei, iar corpul nu reînvață mișcarea; aproximarea succesivă e tehnica lui Skinner.",
+          "tag": "Protezarea neuronală",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 514
+        },
+        {
+          "q": "Citind o pagină, Maria alege ce merită reținut, leagă ideile de ce știa și face o schemă proprie. Ce susține psihologia cognitivă, împotriva behaviorismului, pornind de la un asemenea caz?",
+          "opts": [
+            "Exercițiul consolidează legătura stimul–răspuns",
+            "Experiența scrie pe mintea goală a cititorului",
+            "Consecințele plăcute cresc frecvența lecturii",
+            "Oamenii participă activ la dobândirea cunoștințelor"
+          ],
+          "correct": 3,
+          "explain": "A treia deosebire față de behaviorism: selectăm și organizăm creativ stimulii, nu îi primim pasiv. Mintea-pagină albă e imaginea empiristă, iar exercițiul și consecințele țin de Thorndike și Skinner.",
+          "tag": "Trei deosebiri față de behaviorism",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 513
+        },
+        {
+          "q": "Un antropolog observă că dansatorii unui sat își schimbă mișcările de îndată ce el apare cu caietul. Ce concluzie, apropiată de fizica lui Bohr și Heisenberg, ar trage?",
+          "opts": [
+            "Realitatea trebuie descrisă ca un mecanism",
+            "Rezultatele obiective cer aparate mai precise",
+            "Cercetătorul face parte din ceea ce cercetează",
+            "Fenomenul se explică prin părțile lui simple"
+          ],
+          "correct": 2,
+          "explain": "Noua fizică a renunțat la separarea completă dintre lume și observator: acesta devine participant. Mecanismul, obiectivitatea totală și reducerea la elemente aparțin modelului din vremea lui Galilei și Newton.",
+          "tag": "Noua fizică",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 503
+        },
+        {
+          "q": "Un adăpost vrea să descrie câinii după sociabilitate și siguranță de sine, ca să-i potrivească cu familiile. Un voluntar crede că asta e simplă poezie. Ce arată cercetările citate de Schultz?",
+          "opts": [
+            "Trăsăturile câinilor sunt de fapt proiecții ale celor care îi îngrijesc",
+            "Trăsăturile stabile apar la primate, însă nu și la câini sau la pești",
+            "Trăsăturile câinilor se pot măsura la fel de precis ca ale oamenilor",
+            "Trăsăturile câinilor sunt răspunsuri condiționate de către stăpâni"
+          ],
+          "correct": 2,
+          "explain": "Studii pe câini, hiene, urangutani și caracatițe au găsit diferențe individuale consecvente, iar la câini precizia măsurării a fost comparabilă cu cea de la oameni. Trăsături s-au descris și la pești sau păianjeni, deci nu doar la primate.",
+          "tag": "Personalitatea animalelor",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 517
+        },
+        {
+          "q": "În 1950, un doctorand american vrea să studieze gândirea. Îndrumătorul îi spune că subiectul i-ar putea încheia cariera. Ce situație, descrisă și de Miller, explică sfatul?",
+          "opts": [
+            "Behavioriștii controlau posturile și publicațiile",
+            "Psihanaliștii conduceau laboratoarele universitare",
+            "Structuraliștii impuneau introspecția în cercetare",
+            "Umaniștii respingeau experimentele cu oameni"
+          ],
+          "correct": 0,
+          "explain": "Miller povestește că puterea, onorurile, manualele și banii țineau de școala behavioristă, iar cine i se opunea nu găsea de lucru. Structuralismul dispăruse demult, iar psihologia umanistă nu se afirmase încă.",
+          "tag": "Miller: formarea și ruptura de behaviorism",
+          "tip": "istoric",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 505
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Un program îi învinge pe toți campionii la dame, dar nu poate purta o discuție despre vreme. Ce concluzie, trasă și după victoria lui Deep Blue, se potrivește?",
+          "opts": [
+            "Reușita la un joc arată că mașina a început să gândească",
+            "Reușita la un joc spune puțin despre inteligența generală",
+            "Viteza de calcul e semnul principal al gândirii creatoare",
+            "Eșecul în conversație dovedește că programul e greșit"
+          ],
+          "correct": 1,
+          "explain": "După 1997, concluzia a fost că mașina „se comporta” ca și cum ar gândi, fără progres în inteligența de uz general și cu programare făcută de om. Viteza de calcul explică victoria, nu dovedește gândirea.",
+          "tag": "Deep Blue (1997)",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 512
+        },
+        {
+          "q": "O cercetătoare scrie că ciorile „își fac planuri” și „judecă”. Un psiholog behaviorist îi trimite o replică în spiritul lui Baum. Ce îi spune?",
+          "opts": [
+            "Că neglijează moștenirea genetică",
+            "Că folosește stimuli prea simpli",
+            "Că repetă speculațiile lui Romanes",
+            "Că ignoră validitatea ecologică"
+          ],
+          "correct": 2,
+          "explain": "Baum îi numea pe cognitiviștii de animale „niște George Romanes de azi”: a atribui conștiință animalelor i se părea la fel de ridicol ca acum o sută de ani. Stimulii prea simpli sunt o critică venită dinăuntrul domeniului, iar validitatea ecologică e cerința lui Neisser.",
+          "tag": "Controversa cogniției animale",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 516
+        },
+        {
+          "q": "Radu compară zece telefoane, apoi se ocupă de altceva și abia a doua zi cumpără unul, fără să mai refacă lista. E mai mulțumit decât prietenul care a analizat tabelul ore în șir. Ce fenomen ilustrează?",
+          "opts": [
+            "Deliberarea fără atenție",
+            "Uitarea materialului inutil",
+            "Activarea subliminală",
+            "Tendința determinantă"
+          ],
+          "correct": 0,
+          "explain": "Studiile lui Dijksterhuis arată că gândirea inconștientă poate duce la achiziții cu care oamenii sunt mai satisfăcuți. Activarea subliminală cere stimuli prezentați sub prag, ceea ce nu e cazul, iar tendința determinantă vine din școala de la Würzburg.",
+          "tag": "Inconștientul cognitiv",
+          "tip": "fenomen",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 515
+        },
+        {
+          "q": "O firmă propune un program care alege cariera cuiva doar după aptitudini și salarii. Ce obiecție, îndreptată și împotriva propriei mișcări, ar ridica Neisser?",
+          "opts": [
+            "Oamenii gândesc și cu emoțiile",
+            "Oamenii gândesc prin vorbire subvocală",
+            "Oamenii gândesc după reguli înnăscute",
+            "Oamenii gândesc prin asocieri repetate"
+          ],
+          "correct": 0,
+          "explain": "Neisser compara gândirea omenească, pătimașă și mânată de motive complexe, cu un program lipsit de afecte. Vorbirea subvocală e teza lui Watson, regulile înnăscute amintesc de Chomsky, iar asocierile de empiriști.",
+          "tag": "Criticile aduse cognitivismului",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 519
+        },
+        {
+          "q": "Un autor din 1650 compară mintea cu un orologiu, iar unul din 1970 cu un calculator. Ce continuitate istorică vede Schultz între cele două imagini?",
+          "opts": [
+            "Accentul cade tot pe comportament",
+            "Explicația pornește tot din suflet",
+            "Metoda rămâne tot introspecția",
+            "Modelul minții e tot o mașină"
+          ],
+          "correct": 3,
+          "explain": "Psihologia a trecut de la ceasuri și automate la calculatoare, dar ambele sunt mașini: complexitatea modelului a crescut, tipul lui s-a păstrat.",
+          "tag": "De la ceas la calculator",
+          "tip": "model",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 509
+        }
+      ]
+    }
+  ],
+  "harta": {
+    "centru": "Psihologia cognitivă și evoluțiile contemporane",
+    "ramuri": [
+      {
+        "titlu": "Școlile de gândire și revenirea conștiinței",
+        "noduri": [
+          {
+            "t": "Ciclul unei școli de gândire",
+            "d": "O mișcare își ia vigoarea din opoziția față de școala dominantă. Când adversarul dispare, încetează să mai fie revoluționară și devine ordinea stabilită, până la următorul protest."
+          },
+          {
+            "t": "Ce a rămas din fiecare școală",
+            "d": "Cu excepția psihanalizei, școlile s-au topit în curentul principal al psihologiei, dar fiecare a lăsat ceva.",
+            "liste": [
+              {
+                "t": "Moștenirea școlilor",
+                "el": [
+                  {
+                    "t": "Structuralismul",
+                    "d": "psihologia ca știință independentă de filosofie și o țintă pentru sistemele următoare"
+                  },
+                  {
+                    "t": "Funcționalismul",
+                    "d": "atitudinea practică, utilitaristă, intrată în psihologia americană"
+                  },
+                  {
+                    "t": "Gestaltismul",
+                    "d": "opoziția față de elementism, interesul pentru întreguri și pentru conștiință"
+                  },
+                  {
+                    "t": "Psihologia umanistă",
+                    "d": "influență indirectă, prin psihologia pozitivă"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Behaviorismul și psihanaliza",
+            "d": "Au avut cel mai mare impact și și-au păstrat identitatea de școli. După Watson și Freud s-au împărțit în subșcoli rivale, dar au rămas ferm opuse una alteia."
+          },
+          {
+            "t": "Două mișcări noi (anii 1960–1970)",
+            "d": "În psihologia americană apar psihologia cognitivă și psihologia evoluționistă; fiecare încearcă să redefinească domeniul."
+          },
+          {
+            "t": "Semnele revoluției cognitive",
+            "d": "Watson ceruse în 1913 eliminarea minții din psihologie, iar manualele l-au urmat timp de decenii. În anii 1970, conștiința revine deschis în discursuri și reviste.",
+            "liste": [
+              {
+                "t": "Repere",
+                "el": [
+                  {
+                    "t": "1976",
+                    "d": "McKeachie, președintele APA, anunță refocalizarea asupra conștiinței"
+                  },
+                  {
+                    "t": "1978",
+                    "d": "American Psychologist publică articolul „Conștiința” (Natsoulas)"
+                  },
+                  {
+                    "t": "1979",
+                    "d": "Lieberman cere, în aceeași revistă, o întoarcere limitată la introspecție"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Psihologia redefinită",
+            "d": "Manualele revizuite o prezintă ca știință a comportamentului și a proceselor mentale, nu doar a comportamentului: se explică și relația dintre cele două."
+          }
+        ]
+      },
+      {
+        "titlu": "Precursorii și Zeitgeist-ul",
+        "noduri": [
+          {
+            "t": "Precursorii îndepărtați",
+            "d": "Interesul pentru conștiință e mai vechi decât psihologia științifică; behaviorismul l-a pus între paranteze aproape 50 de ani.",
+            "liste": [
+              {
+                "t": "Cine a pregătit terenul",
+                "el": [
+                  {
+                    "t": "Platon și Aristotel",
+                    "d": "procesele de gândire"
+                  },
+                  {
+                    "t": "Empiriștii și asociaționiștii britanici",
+                    "d": "formarea ideilor"
+                  },
+                  {
+                    "t": "Wundt",
+                    "d": "activitatea creatoare a minții"
+                  },
+                  {
+                    "t": "Structuraliștii și funcționaliștii",
+                    "d": "elementele, respectiv funcțiile conștiinței"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Guthrie: sensul stimulului",
+            "d": "Behaviorist, critică la sfârșitul carierei modelul mecanicist (1959): stimulii nu se reduc mereu la termeni fizici și trebuie descriși perceptual sau cognitiv, ca să aibă sens pentru organism."
+          },
+          {
+            "t": "Tolman, vestitor al cognitivismului",
+            "d": "Behaviorismul lui intențional a slăbit abordarea stimul–răspuns.",
+            "liste": [
+              {
+                "t": "Ce a adus",
+                "el": [
+                  "hărțile cognitive",
+                  "comportamentul cu scop, atribuit și animalelor",
+                  "variabilele intermediare, care definesc operațional stări interne"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Carnap și Bridgman",
+            "d": "Doi autori apropiați de behaviorism cer revenirea la introspecție. Pentru filosoful pozitivist Carnap (1956), observarea propriilor stări e o sursă legitimă de cunoaștere; fizicianul Bridgman vrea rapoarte introspective care să dea sens analizelor operaționale."
+          },
+          {
+            "t": "Gestaltismul și Piaget",
+            "d": "Gestaltismul a ținut viu interesul pentru conștiință, prin accentul pe organizare, relații și rolul activ al subiectului. Piaget a descris stadii cognitive; ecoul lui în SUA a venit târziu, din cauza behaviorismului (vezi Tema 12 (Nativismul și psihologia genetică))."
+          },
+          {
+            "t": "Noua fizică",
+            "d": "La începutul secolului XX, Einstein, Bohr și Heisenberg resping modelul mecanicist moștenit de la Galilei și Newton. Observația tulbură ceea ce observă, deci cercetătorul devine „observator-participant”, iar cunoașterea depinde de el, idee apropiată de Berkeley."
+          },
+          {
+            "t": "Ecoul fizicii în psihologie",
+            "d": "Recunoașterea subiectivității a repus în drepturi experiența conștientă ca sursă de informații despre lume. Psihologia s-a opus noii fizici cam o jumătate de secol, apoi a readmis procesele cognitive."
+          }
+        ]
+      },
+      {
+        "titlu": "Întemeierea: Miller și Neisser",
+        "noduri": [
+          {
+            "t": "O schimbare lentă, fără întemeietor",
+            "d": "Trecerea s-a produs treptat, în 10–15 ani, pe subdomenii. Ca funcționalismul, mișcarea nu are un întemeietor unic; doi autori au însă rol de pionieri: Miller și Neisser."
+          },
+          {
+            "t": "Miller: formarea și ruptura de behaviorism",
+            "d": "George Miller (n. 1920) vine din lingvistică (Alabama, masterat în 1941) și din psihoacustica de la Harvard (doctorat în 1946). Behavioriștii dețineau posturile, manualele și banii, așa că la început le-a urmat linia.",
+            "liste": [
+              {
+                "t": "Ce i-a schimbat orientarea",
+                "el": [
+                  "teoria statistică a învățării",
+                  "teoria informației",
+                  "modelele minții inspirate de calculator"
+                ]
+              },
+              {
+                "t": "Repere",
+                "el": [
+                  {
+                    "t": "Limbaj și comunicare (1951)",
+                    "d": "moment de cotitură pentru psiholingvistică"
+                  },
+                  {
+                    "t": "Președinte al APA",
+                    "d": "1969"
+                  },
+                  {
+                    "t": "Medalia Națională pentru Știință",
+                    "d": "1991"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Numărul magic șapte (1956)",
+            "d": "În memoria de scurtă durată putem procesa deodată cam șapte „calupuri” de informație, plus sau minus două (numere, cuvinte sau culori). Articolul conta fiindcă studia o experiență cognitivă în plin behaviorism, iar „procesarea informației” trimitea la calculator."
+          },
+          {
+            "t": "Centrul de Studii Cognitive (1960)",
+            "d": "Fondat la Harvard de Miller și Jerome Bruner, în casa în care locuise William James. Cuvântul „cogniție” îi așeza în afara behaviorismului: centrul se definea mai ales prin ceea ce nu era.",
+            "liste": [
+              {
+                "t": "Teme de cercetare",
+                "el": [
+                  "limbajul și formarea conceptelor",
+                  "memoria și percepția",
+                  "gândirea",
+                  "psihologia dezvoltării"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Miller: acreție, nu revoluție",
+            "d": "Miller vedea mișcarea ca evolutivă: creștere prin acumulare lentă și întoarcere la o psihologie a simțului comun, interesată și de viața mentală, și de comportament. Succesul centrului îl punea pe seama momentului potrivit."
+          },
+          {
+            "t": "Neisser: formarea",
+            "d": "Ulric Neisser (n. 1928, Kiel) trece la Harvard de la fizică la psihologie, sub influența lui Miller.",
+            "liste": [
+              {
+                "t": "Influențe",
+                "el": [
+                  {
+                    "t": "Miller",
+                    "d": "curs despre comunicare și teoria informației"
+                  },
+                  {
+                    "t": "Koffka",
+                    "d": "cartea Principiile psihologiei formei"
+                  },
+                  {
+                    "t": "Köhler",
+                    "d": "profesor la Swarthmore, la masterat"
+                  },
+                  {
+                    "t": "Maslow",
+                    "d": "șeful secției de la Brandeis; i-a dat libertatea de a cerceta cogniția"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Psihologie cognitivă (1967)",
+            "d": "Cartea care a definit domeniul și i-a adus lui Neisser numele de „părinte” al psihologiei cognitive. Cogniția cuprinde procesele prin care informația senzorială e transformată, redusă, elaborată, stocată, recuperată și folosită. Neisser o voia doar o parte a psihologiei."
+          },
+          {
+            "t": "Validitatea ecologică (1976)",
+            "d": "În Cogniție și realitate, Neisser critică dependența de laborator: rezultatele trebuie să fie generalizabile dincolo de el și să ajute la problemele de zi cu zi. Pionierul devine astfel critic al propriei mișcări."
+          }
+        ]
+      },
+      {
+        "titlu": "Metafora calculatorului și inteligența artificială",
+        "noduri": [
+          {
+            "t": "De la ceas la calculator",
+            "d": "În secolul al XVII-lea, mintea era comparată cu ceasurile și automatele; în secolul XX, cu un calculator. Modelul e mai complex, dar rămâne o mașină, ceea ce arată continuitatea istoriei psihologiei."
+          },
+          {
+            "t": "Programul, nu aparatul",
+            "d": "Software-ul explică operațiile mentale, nu hardware-ul. Mintea și calculatorul primesc, analizează, stochează și recuperează informație; cognitiviștii caută „programele” cu care gândim, ținem minte și rezolvăm probleme."
+          },
+          {
+            "t": "ENIAC și nevoia armatei",
+            "d": "În al Doilea Război Mondial, tabelele de tragere pentru artilerie cereau calcule pe care echipele de femei cu mașini mecanice nu le mai puteau ține la zi. Nevoia a dus la primul calculator gigant, ENIAC (în carte, terminat în 1943)."
+          },
+          {
+            "t": "Testul Turing",
+            "d": "Alan Turing (1950): cine întreabă poartă două conversații, cu un om și cu un calculator. Dacă nu le poate deosebi, calculatorul dovedește inteligență la nivel uman."
+          },
+          {
+            "t": "Camera chinezească",
+            "d": "John Searle (1980): cineva care nu știe chineza potrivește ideograme după o carte de reguli și dă răspunsuri corecte. La fel, calculatorul urmează instrucțiuni fără să înțeleagă; poate trece testul Turing doar simulând inteligența."
+          },
+          {
+            "t": "Deep Blue (1997)",
+            "d": "Calculatorul de șah al IBM l-a învins pe campionul mondial Garry Kasparov. Concluzia generală: se comporta ca și cum ar gândi, dar fusese programat de oameni, iar victoria spunea puțin despre inteligența generală."
+          }
+        ]
+      },
+      {
+        "titlu": "Natura psihologiei cognitive și neuroștiința",
+        "noduri": [
+          {
+            "t": "Trei deosebiri față de behaviorism",
+            "d": "Comportamentul nu e ignorat, dar devine sursa concluziilor despre procesele mentale.",
+            "liste": [
+              {
+                "t": "Deosebirile",
+                "el": [
+                  {
+                    "t": "1. Cunoașterea",
+                    "d": "accent pe procesele mentale, nu pe legătura stimul–răspuns"
+                  },
+                  {
+                    "t": "2. Organizarea",
+                    "d": "mintea dă formă și coerență experienței"
+                  },
+                  {
+                    "t": "3. Rolul activ",
+                    "d": "individul alege și organizează creativ stimulii; nu e nici respondent pasiv, nici pagină albă"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Domeniile atinse",
+            "d": "Factorii cognitivi apar aproape peste tot, începând cu teoriile lui Bandura și Rotter, care au modificat behaviorismul.",
+            "liste": [
+              {
+                "t": "Exemple",
+                "el": [
+                  "teoria atribuirii și disonanța cognitivă",
+                  "motivația, afectul și personalitatea",
+                  "învățarea, memoria, percepția, creativitatea",
+                  "psihologia clinică, școlară și industrial-organizațională"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Neuroștiința cognitivă",
+            "d": "Hibrid de psihologie cognitivă și neuroștiințe, care caută cum dau naștere funcțiile creierului activității mentale și ce zone prelucrează anumite informații. Continuă localizările lui Gall, Flourens și Broca, făcute prin extirpare și stimulare electrică."
+          },
+          {
+            "t": "Tehnicile de cartografiere a creierului",
+            "d": "Cartea le deosebește mai ales prin ce fel de imagine dau.",
+            "liste": [
+              {
+                "t": "Tehnici",
+                "el": [
+                  {
+                    "t": "EEG",
+                    "d": "variațiile activității electrice"
+                  },
+                  {
+                    "t": "CAT",
+                    "d": "secțiuni transversale detaliate"
+                  },
+                  {
+                    "t": "MRI",
+                    "d": "imagini tridimensionale"
+                  },
+                  {
+                    "t": "PET",
+                    "d": "imagini în direct ale activităților cognitive"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Protezarea neuronală",
+            "d": "Senzori implantați în cortexul motor și legați la un calculator transformă gândul în mișcare. În 2006, o persoană paralizată a putut astfel să miște un cursor și un braț de robot."
+          }
+        ]
+      },
+      {
+        "titlu": "Introspecția, inconștientul și animalele",
+        "noduri": [
+          {
+            "t": "Introspecția cuantificată",
+            "d": "Studiul conștiinței a readus metoda lui Wundt, sub o formă sau alta foarte folosită azi. În evaluarea fenomenologică retrospectivă, subiecții apreciază intensitatea unor trăiri anterioare, iar datele pot fi prelucrate statistic."
+          },
+          {
+            "t": "Limitele introspecției",
+            "d": "Le recunosc și susținătorii ei.",
+            "liste": [
+              {
+                "t": "Două probleme",
+                "el": [
+                  {
+                    "t": "Dezirabilitatea socială",
+                    "d": "subiecții spun ce cred că vrea cercetătorul să audă"
+                  },
+                  {
+                    "t": "Accesul limitat",
+                    "d": "unele gânduri și sentimente rămân inconștiente"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Inconștientul cognitiv",
+            "d": "Cea mai mare parte a gândirii și a învățării are loc nonconștient, mai rapid și mai eficient decât conștient. Spre deosebire de cel freudian, e mai degrabă rațional decât afectiv și se poate studia experimental; unii preferă termenul „nonconștient”.",
+            "liste": [
+              {
+                "t": "Ce poate face",
+                "el": [
+                  "prelucrează informație verbală și vizuală complexă",
+                  "participă la rezolvarea problemelor și la creativitate",
+                  "„deliberarea fără atenție”: alegeri de care oamenii sunt mai mulțumiți"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Percepția subliminală",
+            "d": "Stimulii prezentați sub nivelul conștientizării activează totuși procese și comportamente: putem fi influențați de ceva ce nu am văzut sau auzit."
+          },
+          {
+            "t": "Cogniția animalelor",
+            "d": "Psihologia animală a făcut un ciclu complet: viața mentală (Romanes, Morgan), condiționarea (Skinner), apoi, din anii 1970, animalul care prelucrează informație. Primii stimuli erau prea simpli; fotografiile color au scos la iveală aptitudini conceptuale.",
+            "liste": [
+              {
+                "t": "Ce pot face",
+                "el": [
+                  "formează hărți cognitive",
+                  "înțeleg concepte numerice și relații cauză–efect",
+                  "planifică ținând cont de trecut",
+                  "folosesc unelte"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Controversa cogniției animale",
+            "d": "Unii psihologi cred că datele nu ajung ca să apropie cogniția animală de cea umană; distanța pusă de Descartes rămâne atrăgătoare. Behavioristul Baum îi numea pe cognitiviștii de animale „niște George Romanes de azi”, iar Baars susține că animalele sunt conștiente."
+          },
+          {
+            "t": "Personalitatea animalelor",
+            "d": "Mather și Anderson (1993) au găsit la caracatițe diferențe individuale de activitate, reactivitate și evitare. Trăsături s-au descris apoi la pești, hiene, urangutani și câini, la aceștia cu o precizie comparabilă cu cea de la oameni."
+          }
+        ]
+      },
+      {
+        "titlu": "Psihologia evoluționistă",
+        "noduri": [
+          {
+            "t": "Teza psihologiei evoluționiste",
+            "d": "Evoluția ne-a predispus la moduri de a gândi, simți și acționa care au ajutat generațiile trecute să supraviețuiască și să se reproducă. Suntem determinați de biologie cel puțin cât de învățare."
+          },
+          {
+            "t": "Cele patru idei fundamentale",
+            "d": "Le formulează David Buss, unul dintre fondatori, care vorbește de o adevărată schimbare de paradigmă.",
+            "liste": [
+              {
+                "t": "Ideile",
+                "el": [
+                  {
+                    "t": "1. Originea",
+                    "d": "mecanismele psihologice provin, la bază, din evoluție"
+                  },
+                  {
+                    "t": "2. Procesele",
+                    "d": "decisive sunt selecția naturală și cea sexuală"
+                  },
+                  {
+                    "t": "3. Natura lor",
+                    "d": "mecanismele evoluate tratează informație"
+                  },
+                  {
+                    "t": "4. Funcția",
+                    "d": "rezolvă probleme adaptive recurente ale strămoșilor"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "James: instinctele ca adaptări",
+            "d": "Pe lângă Darwin și Spencer, un precursor e William James, care folosește în 1890 expresia „psihologie evoluționistă”. Teama de șerpi, dragostea, grija părintească sunt instincte născute prin selecție, dar modificabile prin experiență."
+          },
+          {
+            "t": "Predispoziții în epoca behavioristă",
+            "d": "Între 1913 și circa 1960, determinarea genetică a comportamentului era o erezie; câteva studii au contrazis totuși principiul întăririi.",
+            "liste": [
+              {
+                "t": "Studii",
+                "el": [
+                  {
+                    "t": "Brelandii",
+                    "d": "animale dresate care revin la comportamente instinctive"
+                  },
+                  {
+                    "t": "Harlow (1971)",
+                    "d": "puii de maimuță speriați aleg mama moale, nu pe cea care îi hrănește"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Seligman: alerta biologică",
+            "d": "Oamenii învață ușor teama de șerpi, insecte sau înălțimi și greu teama de o mașină sau o șurubelniță (1971). Temerile utile strămoșilor se condiționează mai ușor: starea de alertă biologică preventivă."
+          },
+          {
+            "t": "Cognitivismul ca sursă",
+            "d": "Psihologia evoluționistă preia metafora calculatorului: programele minții ar fi fost scrise de selecția naturală. Pentru Tooby și Cosmides (2005), creierul nu seamănă doar cu un computer, ci este unul."
+          },
+          {
+            "t": "Sociobiologia lui Wilson (1975)",
+            "d": "Biologul Edward O. Wilson susține că genele pot conta mai mult decât cultura, deși oamenii păstrează liberul-arbitru. Reacțiile ostile au compromis termenul; din 1989, domeniul continuă sub numele de psihologie evoluționistă."
+          },
+          {
+            "t": "Criticile și răspunsul evoluționiștilor",
+            "d": "Replica: genele nu determină imuabil comportamentul, iar forțele sociale și culturale pot modifica programarea ereditară.",
+            "liste": [
+              {
+                "t": "Obiecțiile",
+                "el": [
+                  {
+                    "t": "Determinismul",
+                    "d": "dacă totul ar fi genetic, educația și voința n-ar mai schimba nimic"
+                  },
+                  {
+                    "t": "Testarea",
+                    "d": "o teorie care explică aproape orice e greu de verificat"
+                  },
+                  {
+                    "t": "Istoria adaptării",
+                    "d": "nu poate fi urmărită sigur pe sute de generații"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Statutul actual și privire de ansamblu",
+        "tabel": {
+          "cap": [
+            "Criteriu",
+            "Behaviorismul",
+            "Psihologia cognitivă",
+            "Psihologia evoluționistă"
+          ],
+          "randuri": [
+            [
+              "Obiectul",
+              "comportamentul observabil",
+              "procesele de cunoaștere",
+              "mecanismele psihologice formate prin evoluție"
+            ],
+            [
+              "Ce explică comportamentul",
+              "stimulii și întărirea",
+              "prelucrarea informației",
+              "problemele adaptive ale strămoșilor"
+            ],
+            [
+              "Omul",
+              "respondent la mediu",
+              "organizator activ al experienței",
+              "predispus din naștere, dar influențabil"
+            ],
+            [
+              "Nume-cheie",
+              "Watson, Skinner",
+              "Miller, Bruner, Neisser",
+              "Buss, Wilson (sociobiologia), Tooby și Cosmides"
+            ],
+            [
+              "Critica principală",
+              "elimină mintea",
+              "neglijează motivația și afectul",
+              "e greu de testat"
+            ]
+          ]
+        },
+        "noduri": [
+          {
+            "t": "Succesul psihologiei cognitive",
+            "d": "Are semnele unei școli de gândire și a intrat în curentul dominant al psihologiei. Roger Sperry, laureat al Premiului Nobel, o socotea o cotitură mai radicală decât revoluțiile behavioristă și psihanalitică.",
+            "liste": [
+              {
+                "t": "Reviste",
+                "el": [
+                  {
+                    "t": "Cognitive Psychology",
+                    "d": "1970"
+                  },
+                  {
+                    "t": "Cognition",
+                    "d": "1971"
+                  },
+                  {
+                    "t": "Cognitive Science",
+                    "d": "1977"
+                  },
+                  {
+                    "t": "Consciousness and Cognition",
+                    "d": "1992"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Știința cognitivă",
+            "d": "Studiu unificat al felului în care mintea dobândește cunoștințe. Miller se îndoia că domenii atât de diferite pot forma o singură știință.",
+            "liste": [
+              {
+                "t": "Disciplinele reunite",
+                "el": [
+                  "psihologia cognitivă",
+                  "lingvistica",
+                  "antropologia",
+                  "filosofia",
+                  "informatica și inteligența artificială",
+                  "neuroștiințele"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Criticile aduse cognitivismului",
+            "d": "Vin și din interior, nu doar de la skinnerieni.",
+            "liste": [
+              {
+                "t": "Obiecții",
+                "el": [
+                  {
+                    "t": "Concepte neclare",
+                    "d": "puțin acord asupra termenilor și definițiilor"
+                  },
+                  {
+                    "t": "Cogniția supraestimată",
+                    "d": "motivația și afectul sunt neglijate"
+                  },
+                  {
+                    "t": "Neisser",
+                    "d": "gândirea omului e emoțională, programul e lipsit de afecte"
+                  },
+                  {
+                    "t": "Bruner",
+                    "d": "preocupări tot mai înguste"
+                  },
+                  {
+                    "t": "Lipsa unității",
+                    "d": "nu există o viziune comună asupra minții"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Istorie în mers",
+            "d": "E prea devreme pentru o evaluare definitivă a celor două mișcări și probabil niciuna nu va fi forma finală a psihologiei. Orice școală care învinge devine rigidă și lasă loc alteia: dezvoltarea nu are sfârșit."
+          },
+          {
+            "t": "Cognitivismul în curs",
+            "d": "Cursul nu are o unitate despre această temă, dar U5 amintește două teorii recente din psihologia cognitivă.",
+            "liste": [
+              {
+                "t": "În U5",
+                "el": [
+                  {
+                    "t": "Neoasociaționismul",
+                    "d": "asociațiile sunt legături între reprezentări din memoria de lungă durată"
+                  },
+                  {
+                    "t": "Neoconexionismul",
+                    "d": "informațiile circulă în rețele de unități legate prin conexiuni"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Legături cu alte teme",
+            "liste": [
+              {
+                "t": "De recitit împreună",
+                "el": [
+                  {
+                    "t": "Tema 10 (Behaviorismul)",
+                    "d": "Tolman, Brelandii, Bandura și Rotter"
+                  },
+                  {
+                    "t": "Tema 11 (Gestaltismul)",
+                    "d": "organizarea experienței; Köhler și Koffka"
+                  },
+                  {
+                    "t": "Tema 12 (Nativismul și psihologia genetică)",
+                    "d": "Chomsky și Piaget"
+                  },
+                  {
+                    "t": "Tema 14 (Psihologia conduitei și psihologia umanistă)",
+                    "d": "Maslow, „a treia forță”, psihologia pozitivă a lui Seligman"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

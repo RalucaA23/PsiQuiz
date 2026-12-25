@@ -1,0 +1,1285 @@
+{
+  "schema": "quiz-capitol-v3",
+  "capitol": 14,
+  "titlu": "Psihologia conduitei și psihologia umanistă",
+  "sursa": "Curs: U11, pp. 78–82 · Schultz & Schultz, „O istorie a psihologiei moderne”, pp. 480–497",
+  "runde": [
+    {
+      "id": "1",
+      "eticheta": "Runda 1 · Bază",
+      "titlu": "Runda 1 — Concepte de bază",
+      "desc": "Teorie: conduita la Janet, „a treia forță”, piramida nevoilor, Sinele la Rogers și psihologia pozitivă, în întrebări directe.",
+      "intrebari": [
+        {
+          "q": "Ce reunește conceptul de conduită, introdus de Pierre Janet?",
+          "opts": [
+            "Stimulii din mediu și reflexele necondiționate",
+            "Conținuturile refulate și cenzura care le oprește",
+            "Manifestările exterioare și procesele interioare de reglaj",
+            "Senzațiile elementare și asocierile dintre ele"
+          ],
+          "correct": 2,
+          "explain": "Conduita se referă la manifestările exterioare și la procesele interioare de organizare și reglaj, adică unește comportamentul cu viața subiectivă. Stimulii și reflexele ar păstra doar latura exterioară, ca în behaviorism, iar conținuturile refulate țin de psihanaliză.",
+          "tag": "Conduita: exterior și interior",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Din ce se nasc conduitele, pentru psihologia conduitei?",
+          "opts": [
+            "Din desfășurarea instinctelor moștenite de la specie",
+            "Din interacțiunea organismului cu mediul social și natural",
+            "Din reducerea tensiunilor create de libido",
+            "Din structurile sintactice prezente la naștere"
+          ],
+          "correct": 1,
+          "explain": "Conduitele sunt învățate de individ ca urmare a interacțiunii dintre organism și mediul social și natural. Instinctele moștenite și libidoul ar face din ele ceva dat, iar structurile înnăscute sunt ale lui Chomsky.",
+          "tag": "Conduitele sunt învățate",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce ia în considerare psihologia conduitei, spre deosebire de behaviorism?",
+          "opts": [
+            "Întreaga personalitate a omului",
+            "Consecințele care întăresc reacția",
+            "Legătura dintre stimul și răspuns",
+            "Reacțiile observabile ale organismului"
+          ],
+          "correct": 0,
+          "explain": "Behaviorismul privea conduita doar ca reacție a organismului; la Janet, răspunsul depinde și de reglajul intern, de stările subiective. Consecințele, legătura S–R și reacțiile observabile sunt tocmai elementele behavioriste.",
+          "tag": "Deosebirea de behaviorism",
+          "tip": "curent",
+          "noutate": "nou"
+        },
+        {
+          "q": "După ce criteriu ierarhizează psihologia conduitei actele omului?",
+          "opts": [
+            "După frecvență, de la cele rare la cele obișnuite",
+            "După complexitate, sub aspect cantitativ și calitativ",
+            "După vechime, de la cele moștenite la cele dobândite",
+            "După satisfacție, de la cele neplăcute la cele plăcute"
+          ],
+          "correct": 1,
+          "explain": "Conduitele sunt ordonate de la cele mai simple la cele mai înalte, mai complicate, atât cantitativ, cât și calitativ. Satisfacția amintește de legea efectului a lui Thorndike, iar frecvența de legea exercițiului.",
+          "tag": "Ierarhia conduitelor",
+          "tip": "principiu",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce raport are psihologia conduitei cu introspecționismul și behaviorismul?",
+          "opts": [
+            "Le unifică și, mai ales, le depășește",
+            "Le respinge și revine la asociaționism",
+            "Îl continuă pe primul și îl respinge pe al doilea",
+            "Îl continuă pe al doilea și îl respinge pe primul"
+          ],
+          "correct": 0,
+          "explain": "Introspecționismul studia viața subiectivă, behaviorismul comportamentul; psihologia conduitei le dă aceeași importanță, deci e o unificare a lor, dar mai ales o depășire.",
+          "tag": "Unificare și depășire",
+          "tip": "curent",
+          "noutate": "nou"
+        },
+        {
+          "q": "De ce le păreau psihologilor umaniști pesimiste behaviorismul și psihanaliza?",
+          "opts": [
+            "Omul apărea redus la senzații, respectiv la imagini",
+            "Omul apărea egal cu animalul, respectiv cu copilul",
+            "Omul apărea izolat de grup, respectiv de familie",
+            "Omul apărea supus mediului, respectiv instinctului"
+          ],
+          "correct": 3,
+          "explain": "În cele două curente, omul e supus fie mediului, fie instinctului, incapabil de autoconstrucție și de autocontrol conștient, lipsit de libertate. Reducerea la senzații și imagini i s-ar potrivi structuralismului.",
+          "tag": "Omul supus mediului sau instinctului",
+          "tip": "curent",
+          "noutate": "nou"
+        },
+        {
+          "q": "De ce filosofie se apropie temele de studiu ale psihologiei umaniste?",
+          "opts": [
+            "De pozitivism",
+            "De empirism",
+            "De raționalism",
+            "De existențialism"
+          ],
+          "correct": 3,
+          "explain": "Temele se apropie de cele din filosofiile existențialiste, iar psihologia umanistă se declară orientată către filosofie, literatură și religie. Pozitivismul și empirismul au hrănit mai degrabă behaviorismul.",
+          "tag": "Apropierea de existențialism",
+          "tip": "curent",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce nevoi completează palierul de mijloc al piramidei, alături de cele cognitive și de stimă?",
+          "opts": [
+            "Cele de afiliere și cele estetice",
+            "Cele de securitate și cele estetice",
+            "Cele de afiliere și cele de transcendere",
+            "Cele fiziologice și cele de securitate"
+          ],
+          "correct": 0,
+          "explain": "În versiunea din curs, palierul al doilea are patru niveluri: proprietate, afiliere și dragoste; stimă și apreciere; nevoi cognitive; nevoi estetice. Securitatea ține de palierul de bază, iar transcenderea de cel ultim.",
+          "tag": "Palierul de mijloc",
+          "tip": "structura",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "Ce nevoie ocupă vârful piramidei lui Maslow, în versiunea ei cu opt niveluri?",
+          "opts": [
+            "Realizarea deplină a potențialului creator",
+            "Stima și aprecierea celorlalți",
+            "Înțelegerea și cunoașterea lumii",
+            "Depășirea lumii cunoscute, materiale"
+          ],
+          "correct": 3,
+          "explain": "Palierul ultim are două niveluri: împlinirea sinelui (realizarea potențialului creator) și, deasupra ei, nevoia de transcendere. Versiunea obișnuită, cu cinci trepte, se oprește la realizarea de sine.",
+          "tag": "Palierul ultim",
+          "tip": "structura",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "Ce propune Carl Rogers ca obiect de studiu al psihologiei?",
+          "opts": [
+            "Omul ca purtător al arhetipurilor",
+            "Omul ca Sine individual și unic",
+            "Omul ca organism care răspunde",
+            "Omul ca membru al speciei"
+          ],
+          "correct": 1,
+          "explain": "Rogers denunță imaginea omului-păpușă, sclav sau mașină din teoriile deterministe și cere studierea lui ca Sine individual și unic. Arhetipurile sunt ale lui Jung, iar organismul care răspunde e al behavioriștilor.",
+          "tag": "Sinele individual și unic",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce le reproșau psihologii umaniști freudienilor în privința persoanelor studiate?",
+          "opts": [
+            "Că se limitau la studenți și voluntari",
+            "Că le comparau cu animalele de laborator",
+            "Că se limitau la nevrotici și psihotici",
+            "Că le alegeau doar dintre oamenii realizați"
+          ],
+          "correct": 2,
+          "explain": "Cine studiază doar disfuncțiile nu poate afla ceva despre sănătatea afectivă și calitățile pozitive (Schultz, p. 481). Comparația cu animalele era un reproș făcut behavioriștilor, iar oamenii realizați au fost aleși chiar de Maslow.",
+          "tag": "Reproșurile umaniștilor",
+          "tip": "curent",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 481
+        },
+        {
+          "q": "Cine au fost modelele lui Maslow în primul său studiu despre oamenii sănătoși psihologic?",
+          "opts": [
+            "Alfred Adler și Karen Horney",
+            "Max Wertheimer și Ruth Benedict",
+            "Kurt Koffka și William James",
+            "Carl Rogers și Martin Seligman"
+          ],
+          "correct": 1,
+          "explain": "Gestaltistul Wertheimer și antropologul Ruth Benedict i-au dat ideea de a cerceta trăsăturile persoanelor care se realizează (Schultz, p. 482). Adler, Horney și Koffka l-au influențat și ei, dar nu ca modele ale acelui studiu.",
+          "tag": "Formarea lui Maslow",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 482
+        },
+        {
+          "q": "Ce condiție din copilărie favorizează, după Rogers, sănătatea psihologică?",
+          "opts": [
+            "Privirea pozitivă necondiționată",
+            "Compensarea inferiorității",
+            "Rezolvarea complexului Oedip",
+            "Întărirea conduitelor dorite"
+          ],
+          "correct": 0,
+          "explain": "Copilul acceptat indiferent de comportament nu dezvoltă stări dependente de merit și nu trebuie să-și reprime părți ale sinelui (Schultz, p. 489). Celelalte sunt ideile lui Adler, Freud și Skinner.",
+          "tag": "Privirea pozitivă",
+          "tip": "concept",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 489
+        },
+        {
+          "q": "Ce a împiedicat, după Schultz, perpetuarea tradiției umaniste în universități?",
+          "opts": [
+            "Umaniștii refuzau să aibă o revistă proprie",
+            "Umaniștii publicau mai ales în limbi străine",
+            "Umaniștii lucrau mai ales în practica clinică",
+            "Umaniștii erau contestați de psihologia pozitivă"
+          ],
+          "correct": 2,
+          "explain": "În practica privată nu puteau cerceta, publica și forma doctoranzi în aceeași măsură ca universitarii (Schultz, p. 491). Aveau totuși revistă proprie din 1961, iar psihologia pozitivă, apărută mult mai târziu, îi continuă.",
+          "tag": "De ce nu a devenit o școală",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 491
+        },
+        {
+          "q": "Prin ce se desparte psihologia pozitivă de psihologia umanistă?",
+          "opts": [
+            "Studiază trăsăturile bune ale omului, nu bolile",
+            "Vrea să înlocuiască psihologia de până acum",
+            "Se bazează pe cercetare experimentală riguroasă",
+            "Folosește istorii de caz cu multe detalii"
+          ],
+          "correct": 2,
+          "explain": "Psihologia pozitivă evită istoriile de caz subiective, ca acelea ale lui Maslow, și se sprijină pe experiment (Schultz, p. 495). Interesul pentru trăsăturile bune le este comun, iar Seligman o vede ca pe o completare, nu ca pe un înlocuitor.",
+          "tag": "Psihologia pozitivă și cea umanistă",
+          "tip": "curent",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 495
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Ce deosebește conduita de o simplă mișcare a corpului, după Janet?",
+          "opts": [
+            "Orientarea către un scop și încărcătura de semnificație",
+            "Declanșarea de către un stimul din mediul exterior",
+            "Repetarea ei până devine automată, ca o deprindere",
+            "Originea ei în instinctele moștenite ale speciei"
+          ],
+          "correct": 0,
+          "explain": "Conduita e ansamblul actelor unui individ orientate către un scop și încărcate de semnificație. Declanșarea de către un stimul caracterizează reacția behavioristă, iar repetarea forța deprinderii la Hull.",
+          "tag": "Acte cu scop și semnificație",
+          "tip": "concept",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce fel de teme îi cerea Maslow psihologiei să studieze?",
+          "opts": [
+            "Problemele cotidiene ale omului, ca ura și dragostea",
+            "Elementele conștiinței, ca senzațiile, imaginile și afectele",
+            "Legile învățării, ca efectul și exercițiul",
+            "Pragurile senzoriale, ca diferența minimă"
+          ],
+          "correct": 0,
+          "explain": "Război și pace, exploatare și fraternitate, ură și dragoste, boală și sănătate, fericire și nefericire: omul concret devine obiect de studiu. Celelalte sunt programele lui Titchener, Thorndike și Weber.",
+          "tag": "Problemele cotidiene ale omului",
+          "tip": "autor",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce nevoi formează palierul de bază al piramidei lui Maslow?",
+          "opts": [
+            "Fiziologice și de transcendere",
+            "De securitate și de stimă",
+            "De afiliere și de stimă",
+            "Fiziologice și de securitate"
+          ],
+          "correct": 3,
+          "explain": "Palierul de bază are două niveluri: nevoile fiziologice și cele de securitate. Afilierea și stima încep palierul de mijloc.",
+          "tag": "Palierul de bază",
+          "tip": "structura",
+          "noutate": "nuanta"
+        },
+        {
+          "q": "La ce duce, pentru Rogers, încrederea în propriul corp și în propriul psihic?",
+          "opts": [
+            "La participarea lipsită de prejudecăți",
+            "La libera alegere și la creativitate",
+            "La adaptarea deplină la cerințele grupului",
+            "La controlul instinctelor de către supraeu"
+          ],
+          "correct": 1,
+          "explain": "Al treilea nivel al realizării Sinelui e încrederea în corp și psihic, care duce la libera alegere și la creativitate. Participarea fără prejudecăți este al doilea nivel, nu un efect al celui de-al treilea.",
+          "tag": "Realizarea Sinelui: trei niveluri",
+          "tip": "etapa",
+          "noutate": "nou"
+        },
+        {
+          "q": "Ce idee a lui Külpe anticipează, după Schultz, psihologia umanistă?",
+          "opts": [
+            "Conștiința se studiază prin observatori antrenați",
+            "Personalitatea are puterea de a se modela singură",
+            "Unele experiențe conștiente nu se reduc la elemente",
+            "Oamenii sunt influențați și de viitor, nu doar de trecut"
+          ],
+          "correct": 2,
+          "explain": "Külpe a arătat că nu orice experiență conștientă poate fi redusă la forme elementare sau explicată prin răspunsuri la stimuli (Schultz, p. 480). Automodelarea și influența viitorului vin de la Adler, Horney și alți disidenți ai psihanalizei.",
+          "tag": "Influențele anterioare",
+          "tip": "istoric",
+          "noutate": "nou",
+          "marcaj": "schultz",
+          "pagina": 480
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "eticheta": "Runda 2 · Aplicații",
+      "titlu": "Runda 2 — Scenarii și raționament",
+      "desc": "Situații: recunoști conduita, nivelul nevoii, poziția autorului și ce rezultă din ele.",
+      "intrebari": [
+        {
+          "q": "Un observator filmează un elev la tablă și notează doar gesturile: scrie, șterge, se oprește. Un adept al lui Janet spune că descrierea e pe jumătate. Ce ar adăuga?",
+          "opts": [
+            "Stimulii fizici care au precedat fiecare gest",
+            "Dorințele refulate care au întrerupt scrisul",
+            "Recompensele primite pentru fiecare răspuns",
+            "Organizarea și reglajul interior al acțiunii"
+          ],
+          "correct": 3,
+          "explain": "Conduita cuprinde manifestarea exterioară și procesele interioare de organizare și reglaj, cu aceeași importanță. Stimulii și recompensele ar completa schema behavioristă, nu ar aduce viața subiectivă, iar dorințele refulate țin de psihanaliză.",
+          "tag": "Conduita: exterior și interior",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "La același claxon, un șofer odihnit zâmbește și face loc, iar altul, îngrijorat pentru un examen, răspunde furios. Cum explică psihologia conduitei diferența?",
+          "opts": [
+            "Răspunsul depinde de intensitatea stimulului",
+            "Răspunsul depinde și de stările subiective interne",
+            "Răspunsul depinde de ordinea întăririlor",
+            "Răspunsul depinde de reflexele moștenite"
+          ],
+          "correct": 1,
+          "explain": "Stimulul e același, deci intensitatea nu explică nimic. Pentru psihologia conduitei, răspunsul la stimulări e rezultatul și al reglajului intern, al stărilor subiective.",
+          "tag": "Reglajul intern",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O cercetătoare ordonează patru purtări ale unui angajat: clipește la lumină, cere o cafea, planifică o ședință, mediază un conflict între colegi. Ce idee a psihologiei conduitei pune în practică?",
+          "opts": [
+            "Ierarhizarea de la acte simple la acte înalte",
+            "Împărțirea nevoilor în trei paliere",
+            "Trecerea de la operații concrete la formale",
+            "Ordonarea după forța întăririi primite"
+          ],
+          "correct": 0,
+          "explain": "Psihologia conduitei aranjează conduitele de la cele mai simple la cele mai înalte și mai complicate, cantitativ și calitativ. Palierele de nevoi sunt ale lui Maslow și privesc motivația, iar operațiile formale aparțin lui Piaget.",
+          "tag": "Ierarhia conduitelor",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Mutată într-o altă țară, o tânără învață treptat cum se salută, cum se așteaptă la rând și cum se refuză politicos. Ce afirmație a psihologiei conduitei ilustrează cazul?",
+          "opts": [
+            "Conduitele se desfășoară după un program genetic",
+            "Conduitele compensează un sentiment de inferioritate",
+            "Conduitele se formează în contact cu mediul social",
+            "Conduitele exprimă tipare ale inconștientului colectiv"
+          ],
+          "correct": 2,
+          "explain": "Conduitele sunt învățate ca urmare a interacțiunii dintre organism și mediul social și natural. Programul genetic e argumentul lui Chomsky despre limbaj, compensarea e a lui Adler, iar tiparele colective ale lui Jung.",
+          "tag": "Conduitele sunt învățate",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Doi cercetători se ceartă: primul vrea doar mărturia subiectului despre trăirile lui, al doilea doar filmarea reacțiilor. Un al treilea le propune, în spiritul lui Janet, o cale comună. Care?",
+          "opts": [
+            "Să lase deoparte trăirea și să măsoare mai exact reacția",
+            "Să trateze trăirea și reacția ca fețe ale aceleiași conduite",
+            "Să lase deoparte reacția și să antreneze mai bine subiectul",
+            "Să caute sub trăire și reacție o dorință inconștientă"
+          ],
+          "correct": 1,
+          "explain": "Conduita unifică viața subiectivă și comportamentul, tratate separat de introspecționism și de behaviorism. A păstra doar una dintre laturi înseamnă a rămâne la unul dintre cele două curente.",
+          "tag": "Unificare și depășire",
+          "tip": "curent",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un consilier îi spune unui tânăr: „Ești ceea ce te-au făcut familia și cartierul, nu ai ce schimba”. Ce i-ar răspunde un psiholog umanist?",
+          "opts": [
+            "Că omul e condus de instincte, nu de cartier",
+            "Că omul se poate construi pe sine în mod conștient",
+            "Că omul se schimbă doar prin întăriri noi",
+            "Că omul se cunoaște doar prin interpretarea viselor"
+          ],
+          "correct": 1,
+          "explain": "Psihologia umanistă respinge imaginea omului supus mediului sau instinctului, incapabil de autoconstrucție și de autocontrol conștient. Înlocuirea mediului cu instinctul ori cu alte întăriri păstrează același determinism.",
+          "tag": "Viziunea optimistă asupra omului",
+          "tip": "principiu",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "La un congres din anii 1960, o psiholoagă cere ca disciplina să studieze războiul și pacea, exploatarea și fraternitatea, dar și micile drame ale vieții fiecăruia. Al cui program îl susține?",
+          "opts": [
+            "Al lui Janet",
+            "Al lui Watson",
+            "Al lui Titchener",
+            "Al lui Maslow"
+          ],
+          "correct": 3,
+          "explain": "Maslow cerea ca psihologia să trateze problemele cotidiene importante ale omului, inclusiv viața lui personală, cu dramele și efortul de automodelare. Janet studiază omul în raport cu ceilalți, dar prin conceptul de conduită.",
+          "tag": "Problemele cotidiene ale omului",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "După ce și-a asigurat locuința și un venit stabil, un bărbat nou-venit în oraș se înscrie într-un cor, ca să aibă prieteni. Pe ce palier al piramidei din curs a ajuns?",
+          "opts": [
+            "Pe cel de bază, la nivelul securității",
+            "Pe cel de mijloc, la nivelul afilierii",
+            "Pe cel de mijloc, la nivelul estetic",
+            "Pe cel ultim, la nivelul împlinirii sinelui"
+          ],
+          "correct": 1,
+          "explain": "Nevoia lui e de apartenență și afecțiune, primul nivel al palierului de mijloc. Varianta estetică se lasă indusă de cor, dar motivul lui sunt prietenii, nu frumosul; securitatea era deja asigurată.",
+          "tag": "Palierul de mijloc",
+          "tip": "structura",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Un pictor recunoscut spune că și-a împlinit tot potențialul creator; acum îl cheamă doar dorința de a se ridica deasupra lumii materiale. Cum îl situează piramida lui Maslow din curs?",
+          "opts": [
+            "Pe nivelul transcenderii, deasupra împlinirii sinelui",
+            "Pe nivelul împlinirii sinelui, vârful piramidei",
+            "Pe nivelul nevoilor estetice, sub împlinirea sinelui",
+            "Pe nivelul stimei, căutată în recunoașterea publicului"
+          ],
+          "correct": 0,
+          "explain": "În versiunea cu opt niveluri, după împlinirea sinelui urmează nevoia de transcendere. Cine știe doar ierarhia cu cinci trepte se oprește la împlinirea sinelui, pe care pictorul o are deja.",
+          "tag": "Palierul ultim",
+          "tip": "structura",
+          "noutate": "nuanta",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O pensionară citește despre stele și urmează un curs de astronomie doar ca să înțeleagă cum funcționează Universul, nu ca să fie admirată. Ce nevoie din piramida cu opt niveluri o motivează?",
+          "opts": [
+            "Nevoia cognitivă",
+            "Nevoia estetică",
+            "Nevoia de stimă",
+            "Nevoia de transcendere"
+          ],
+          "correct": 0,
+          "explain": "Dorința de a înțelege e o nevoie cognitivă, pe palierul de mijloc. Stima e exclusă de enunț, frumosul nu e motivul, iar transcenderea ar însemna depășirea lumii materiale, nu cunoașterea ei.",
+          "tag": "Palierul de mijloc",
+          "tip": "structura",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Skinner explică alegerea unei meserii prin recompensele primite în trecut. Ce i-ar obiecta Rogers?",
+          "opts": [
+            "Că meseria e aleasă prin sublimarea unor dorințe nesatisfăcute",
+            "Că recompensele lucrează doar printr-o hartă mentală",
+            "Că omul nu e inactiv în fața lumii, ci poate deveni Sinele său",
+            "Că meseria compensează o slăbiciune din copilărie"
+          ],
+          "correct": 2,
+          "explain": "Rogers vedea la Skinner un om inactiv, asupra căruia doar lumea acționează, și îi opunea capacitatea omului de a deveni ceea ce Sinele său este realmente. Sublimarea, harta mentală și compensarea sunt ideile lui Freud, Tolman și Adler.",
+          "tag": "Critica determinismului la Rogers",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O mamă îi arată afecțiune fiului doar când ia note mari. Băiatul ascunde ce nu îi place mamei și se simte valoros numai când reușește. Ce s-a format, în termenii lui Rogers?",
+          "opts": [
+            "O privire pozitivă necondiționată",
+            "Un complex de inferioritate compensat",
+            "O fixație într-un stadiu timpuriu",
+            "Stări dependente de merit"
+          ],
+          "correct": 3,
+          "explain": "Afecțiunea condiționată de comportament e interiorizată: copilul evită ce atrage dezaprobarea și își reprimă părți ale sinelui (Schultz, p. 489). Privirea necondiționată ar fi dus la situația opusă, iar celelalte sunt idei ale lui Adler și Freud.",
+          "tag": "Privirea pozitivă",
+          "tip": "concept",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 489
+        },
+        {
+          "q": "Un profesor alege, după impresia proprie, douăzeci de oameni pe care îi admiră, le citește biografiile și trage concluzii despre toți oamenii sănătoși. Ce critică adusă cercetării lui Maslow i se potrivește?",
+          "opts": [
+            "Experimente repetate în condiții artificiale",
+            "Subiecți aleși doar dintre pacienții clinicii",
+            "Eșantion mic, ales după criterii subiective",
+            "Concluzii trase din comportamentul animalelor"
+          ],
+          "correct": 2,
+          "explain": "Datele lui Maslow au fost contestate pentru eșantionul prea mic, selecția după criterii proprii și termenii ambigui (Schultz, p. 486). El a admis limitele, numind cercetările preliminare. Studierea doar a pacienților li se reproșa freudienilor.",
+          "tag": "Critici aduse lui Maslow",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 486
+        },
+        {
+          "q": "În 1946, un spital american trebuie să formeze repede consilieri pentru soldații întorși din război, dintre absolvenți fără diplomă medicală. De ce alege terapia lui Rogers, și nu psihanaliza?",
+          "opts": [
+            "Cerea un test de inteligență înaintea terapiei",
+            "Trata mai ales tulburările psihotice grave",
+            "Cerea o pregătire mai scurtă și mai simplă",
+            "Lăsa vindecarea în sarcina medicului"
+          ],
+          "correct": 2,
+          "explain": "Psihanaliza presupunea diplomă medicală și ani de specializare; terapia centrată pe persoană se învăța repede și răspundea nevoilor de după 1945 (Schultz, p. 490). Responsabilitatea schimbării e a clientului, nu a terapeutului.",
+          "tag": "Succesul terapiei după 1945",
+          "tip": "istoric",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 490
+        },
+        {
+          "q": "Un om câștigă la loterie și e în culmea fericirii. După un an, se simte cam la fel ca înainte de câștig. Ce model din psihologia pozitivă descrie evoluția?",
+          "opts": [
+            "„Banda de alergat” hedonistă",
+            "Ierarhia nevoilor lui Maslow",
+            "Principiul plăcerii al lui Freud",
+            "Privirea pozitivă a lui Rogers"
+          ],
+          "correct": 0,
+          "explain": "Evenimentele bune și rele schimbă nivelul de fericire doar temporar, apoi revenim la nivelul obișnuit (Schultz, p. 493). Principiul plăcerii explică urmărirea satisfacției, nu revenirea la nivelul de dinainte.",
+          "tag": "„Banda de alergat” hedonistă",
+          "tip": "model",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 493
+        }
+      ],
+      "ascunse": [
+        {
+          "q": "Un angajat bine plătit află că firma s-ar putea închide. Nu mai doarme, își face rezerve de bani și refuză ieșirile cu prietenii. Ce nivel al piramidei a trecut în prim-plan?",
+          "opts": [
+            "Nevoile fiziologice",
+            "Nevoile de securitate",
+            "Nevoile de afiliere și dragoste",
+            "Nevoile de stimă"
+          ],
+          "correct": 1,
+          "explain": "Teama pentru siguranța zilei de mâine ține de securitate, al doilea nivel al palierului de bază. Hrana nu-i lipsește, iar afilierea e tocmai ce lasă deoparte.",
+          "tag": "Palierul de bază",
+          "tip": "structura",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O studentă merge la dezbateri cu oameni foarte diferiți de ea, îi ascultă fără să-i judece dinainte și se implică pe deplin în fiecare discuție. Ce nivel al realizării Sinelui, din teoria lui Rogers, descrie cazul?",
+          "opts": [
+            "Încrederea în propriul corp și în propriul psihic",
+            "Împlinirea potențialului creator",
+            "Participarea totală, lipsită de prejudecăți",
+            "Transcenderea lumii materiale"
+          ],
+          "correct": 2,
+          "explain": "Al doilea dintre cele trei niveluri ale lui Rogers. Încrederea în corp și psihic e al treilea și privește raportul cu sine, iar împlinirea potențialului și transcenderea sunt niveluri ale piramidei lui Maslow.",
+          "tag": "Realizarea Sinelui: trei niveluri",
+          "tip": "etapa",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "Într-un raport, un psiholog descrie amănunțit ce simte un pacient, dar nu spune ce face acesta în relațiile cu familia și colegii. Ce i-ar reproșa Janet?",
+          "opts": [
+            "A lăsat deoparte omul în raport cu ceilalți",
+            "A lăsat deoparte senzațiile elementare",
+            "A lăsat deoparte simbolurile din vise",
+            "A lăsat deoparte ierarhia nevoilor pacientului"
+          ],
+          "correct": 0,
+          "explain": "Pentru Janet, psihologia e știința acțiunii umane: studiul omului în raport cu universul și mai ales cu ceilalți oameni. Doar trăirile, fără acțiune, înseamnă întoarcerea la introspecționism.",
+          "tag": "Știința acțiunii umane",
+          "tip": "autor",
+          "noutate": "nou",
+          "exemplu_nou": true
+        },
+        {
+          "q": "O clientă îi cere terapeutului să-i spună ce să facă. El o ascultă, o acceptă și o ajută să găsească singură răspunsul, fiindcă schimbarea îi aparține ei. Ce abordare folosește?",
+          "opts": [
+            "Terapia centrată pe persoană",
+            "Psihanaliza clasică",
+            "Terapia prin condiționare",
+            "Analiza stilului de viață"
+          ],
+          "correct": 0,
+          "explain": "Rogers așază responsabilitatea ameliorării la client, nu la terapeut, ca în psihanaliza clasică: oamenii își pot schimba conștient gândurile și comportamentele (Schultz, p. 487). Stilul de viață este un concept al lui Adler.",
+          "tag": "Terapia centrată pe persoană",
+          "tip": "metoda",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 487
+        },
+        {
+          "q": "În 1999, o cercetătoare lasă studiul depresiei și începe experimente despre curaj, optimism și dezvoltarea de după momentele grele. Cărui apel îi răspunde?",
+          "opts": [
+            "Manifestului publicat de John Watson, în 1913",
+            "Apelului lansat de Abraham Maslow, la Brandeis",
+            "Programului propus de Pierre Janet, la Paris",
+            "Apelului lansat de Martin Seligman, la APA"
+          ],
+          "correct": 3,
+          "explain": "În 1998, președintele APA, Seligman, reproșa psihologiei focalizarea pe negativ și cerea studierea calităților umane (Schultz, p. 492). Ideea o reia pe a lui Maslow, dar anul și accentul pe experiment indică psihologia pozitivă.",
+          "tag": "Seligman și apelul din 1998",
+          "tip": "istoric",
+          "noutate": "nou",
+          "exemplu_nou": true,
+          "marcaj": "schultz",
+          "pagina": 492
+        }
+      ]
+    }
+  ],
+  "harta": {
+    "centru": "Psihologia conduitei și psihologia umanistă",
+    "ramuri": [
+      {
+        "titlu": "Janet și conceptul de conduită",
+        "noduri": [
+          {
+            "t": "Janet introduce conduita",
+            "d": "Francezul Pierre Janet (1859–1947) este cel care introduce în psihologie conceptul de „conduită”.",
+            "liste": [
+              {
+                "t": "Lucrări, cu datele din U11",
+                "el": [
+                  {
+                    "t": "L'Automatisme psychologique",
+                    "d": "1883"
+                  },
+                  {
+                    "t": "L'État mental des hystériques",
+                    "d": "1892"
+                  },
+                  {
+                    "t": "Névroses et idées fixes",
+                    "d": "1898"
+                  },
+                  {
+                    "t": "Les obsessions et la psychasthénie",
+                    "d": "1903, 2 volume"
+                  },
+                  {
+                    "t": "Les médications psychologiques",
+                    "d": "1919, 3 volume"
+                  },
+                  {
+                    "t": "De l'angoisse à l'extase",
+                    "d": "1926"
+                  },
+                  {
+                    "t": "L'évolution de la mémoire et la notion de temps",
+                    "d": "1928"
+                  },
+                  {
+                    "t": "La force et la faiblesse psychologiques",
+                    "d": "1932"
+                  },
+                  {
+                    "t": "Les débuts de l'intelligence",
+                    "d": "1935"
+                  },
+                  {
+                    "t": "L'intelligence avant le langage",
+                    "d": "1936"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Știința acțiunii umane",
+            "d": "Psihologia conduitei studiază omul în raport cu universul și mai ales în raporturile cu ceilalți oameni; este o știință a conduitei, a acțiunii umane."
+          },
+          {
+            "t": "Conduita: exterior și interior",
+            "d": "Conduita se referă atât la manifestările exterioare, cât și la procesele interioare de organizare și reglaj. Unifică, cu importanță egală, comportamentul și viața subiectivă, tratate separat sau disproporționat de alte orientări."
+          },
+          {
+            "t": "Acte cu scop și semnificație",
+            "d": "Conduita este ansamblul actelor unui individ orientate către un scop și încărcate de semnificație: o unitate între minte și comportament."
+          }
+        ]
+      },
+      {
+        "titlu": "Cum funcționează conduita",
+        "noduri": [
+          {
+            "t": "Conduitele sunt învățate",
+            "d": "Individul le învață ca urmare a interacțiunii dintre organism și mediul social și natural."
+          },
+          {
+            "t": "Ierarhia conduitelor",
+            "d": "Psihologia conduitei aranjează conduitele de la cele mai simple la cele mai înalte, mai complicate, atât cantitativ, cât și calitativ."
+          },
+          {
+            "t": "Deosebirea de behaviorism",
+            "d": "Behaviorismul privea conduita doar ca reacție a organismului; psihologia conduitei ia în considerare întreaga personalitate a omului."
+          },
+          {
+            "t": "Reglajul intern",
+            "d": "Răspunsul la stimulări este rezultatul și al reglajului intern, al stărilor subiective interne, nu doar al stimulului."
+          },
+          {
+            "t": "Unificare și depășire",
+            "d": "Psihologia conduitei poate fi privită ca o unificare a introspecționismului și behaviorismului, dar mai ales ca o depășire a lor."
+          }
+        ]
+      },
+      {
+        "titlu": "Apariția psihologiei umaniste",
+        "noduri": [
+          {
+            "t": "„A treia forță”",
+            "d": "Psihologia umanistă apare în SUA în anii '50, când Occidentul era dominat de behaviorism și psihanaliză. Inițiatorul ei, Abraham Maslow, o numește „a treia forță în psihologie”. Schultz (p. 480) situează afirmarea ei la începutul anilor 1960."
+          },
+          {
+            "t": "Omul supus mediului sau instinctului",
+            "d": "Cele două curente dominante sunt socotite viziuni pesimiste: omul e supus fie mediului, fie instinctului, incapabil de autoconstrucție și autocontrol conștient, lipsit de libertate."
+          },
+          {
+            "t": "Viziunea optimistă asupra omului",
+            "d": "Psihologia umanistă se opune mecanicizării, fiziologizării și biologizării imaginii psihice a omului. Omul concret devine obiect de studiu."
+          },
+          {
+            "t": "Accentele umaniste",
+            "marcaj": "schultz",
+            "d": "Psihologii umaniști nu voiau să revizuiască o școală existentă, ci să înlocuiască behaviorismul și psihanaliza (p. 480).",
+            "liste": [
+              {
+                "t": "Pe ce pun accentul",
+                "el": [
+                  "forțele și aspirațiile pozitive",
+                  "experiența conștientă",
+                  "liberul-arbitru, nu determinismul",
+                  "împlinirea potențialului uman",
+                  "integralitatea naturii omului"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Influențele anterioare",
+            "marcaj": "schultz",
+            "d": "Idei umaniste apar deja la psihologi din alte curente (pp. 480–481).",
+            "liste": [
+              {
+                "t": "Precursorii",
+                "el": [
+                  {
+                    "t": "Brentano",
+                    "d": "critica abordării mecaniciste și reducționiste; conștiința ca întreg molar"
+                  },
+                  {
+                    "t": "Külpe",
+                    "d": "nu orice experiență conștientă se reduce la elemente sau la răspunsuri la stimuli"
+                  },
+                  {
+                    "t": "James",
+                    "d": "atenție pentru conștiință și pentru individul ca întreg"
+                  },
+                  {
+                    "t": "Gestaltiștii",
+                    "d": "conștiința studiată ca întreguri"
+                  },
+                  {
+                    "t": "Adler, Horney și alți disidenți",
+                    "d": "ființe conștiente, spontane, influențate și de viitor, care se modelează singure"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Zeitgeist-ul anilor 1960",
+            "marcaj": "schultz",
+            "d": "Mișcarea reflectă nemulțumirea față de aspectele mecaniciste și materialiste ale culturii occidentale; contracultura împărtășea idealuri apropiate (p. 481).",
+            "liste": [
+              {
+                "t": "Idealuri comune",
+                "el": [
+                  "afirmarea personală",
+                  "credința în perfectibilitatea umană",
+                  "accentul pe prezent",
+                  "prețuirea sentimentului mai mult decât a rațiunii"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Reproșurile umaniștilor",
+            "marcaj": "schultz",
+            "d": "Obiecțiile aduse celor două forțe dominante (p. 481).",
+            "liste": [
+              {
+                "t": "Către behaviorism",
+                "el": [
+                  "abordare îngustă, artificială, sterilă",
+                  "reduce omul la animal sau mașină, la unități S–R"
+                ]
+              },
+              {
+                "t": "Către psihanaliză",
+                "el": [
+                  "tendințele deterministe",
+                  "minimalizarea rolului conștiinței",
+                  "studierea doar a persoanelor nevrotice și psihotice"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Maslow: temele și formarea",
+        "noduri": [
+          {
+            "t": "Problemele cotidiene ale omului",
+            "d": "Maslow (1908–1970) cere ca psihologia să studieze problemele cotidiene importante ale omului.",
+            "liste": [
+              {
+                "t": "Temele",
+                "el": [
+                  "războiul și pacea",
+                  "exploatarea și fraternitatea",
+                  "ura și dragostea",
+                  "boala și sănătatea",
+                  "înțelegerea și conflictul",
+                  "fericirea și nefericirea"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Viața personală și automodelarea",
+            "d": "E luată în calcul și viața personală, cu elementele ei derizorii, cu dramele ei și cu efortul activ al omului de a se automodela permanent."
+          },
+          {
+            "t": "Apropierea de existențialism",
+            "d": "Temele se apropie de cele din filosofiile existențialiste; psihologia umanistă se declară orientată către filosofie, literatură și religie."
+          },
+          {
+            "t": "Formarea lui Maslow",
+            "marcaj": "schultz",
+            "d": "Respinge psihologia lui Titchener (la Cornell), își ia doctoratul la Wisconsin (1934) și este întâi behaviorist watsonian; apoi socotește behaviorismul prea limitat pentru problemele omului (p. 482).",
+            "liste": [
+              {
+                "t": "Ce l-a influențat",
+                "el": [
+                  {
+                    "t": "Lecturile",
+                    "d": "filosofie, psihologia formei, psihanaliză"
+                  },
+                  {
+                    "t": "Psihologii emigrați din Germania nazistă",
+                    "d": "Adler, Horney, Koffka, Wertheimer"
+                  },
+                  {
+                    "t": "Modelele primului studiu",
+                    "d": "Max Wertheimer și antropologul Ruth Benedict"
+                  },
+                  {
+                    "t": "Al Doilea Război Mondial",
+                    "d": "hotărârea de a elabora o psihologie a celor mai înalte idealuri umane"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Cariera lui Maslow",
+            "marcaj": "schultz",
+            "d": "Ideile lui au fost primite rece la Brooklyn College și de publicațiile dominate de behavioriști. Și-a dezvoltat teoria la Brandeis University (1951–1969) și a fost ales președinte al APA în 1967 (p. 483)."
+          }
+        ]
+      },
+      {
+        "titlu": "Piramida nevoilor și realizarea de sine",
+        "tabel": {
+          "cap": [
+            "Palierul (U11)",
+            "Nivelurile"
+          ],
+          "randuri": [
+            [
+              "De bază",
+              "1. nevoi fiziologice; 2. nevoi de securitate"
+            ],
+            [
+              "De mijloc",
+              "3. proprietate, afiliere și dragoste; 4. stimă și apreciere; 5. nevoi cognitive; 6. nevoi estetice"
+            ],
+            [
+              "Ultim",
+              "7. împlinirea sinelui, realizarea potențialului creator; 8. transcenderea lumii cunoscute, materiale"
+            ]
+          ]
+        },
+        "noduri": [
+          {
+            "t": "Piramida cu opt niveluri",
+            "d": "Maslow este cunoscut mai ales ca cercetător al motivației umane: ierarhizează nevoile piramidal, pe trei paliere și opt niveluri."
+          },
+          {
+            "t": "Palierul de bază",
+            "d": "Are două niveluri: nevoile fiziologice și nevoile de securitate."
+          },
+          {
+            "t": "Palierul de mijloc",
+            "d": "Are patru niveluri.",
+            "liste": [
+              {
+                "t": "Nivelurile",
+                "el": [
+                  "proprietate, afiliere și dragoste",
+                  "stimă și apreciere",
+                  "nevoi cognitive",
+                  "nevoi estetice"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Palierul ultim",
+            "d": "Are două niveluri: împlinirea sinelui (realizarea potențialului creator) și nevoia de transcendere, de depășire a lumii cunoscute, materiale."
+          },
+          {
+            "t": "Ierarhia cu cinci trepte",
+            "marcaj": "schultz",
+            "d": "Schultz (p. 483) redă versiunea cu cinci nevoi: fiziologice, de securitate, de apartenență și iubire, de apreciere, de realizare de sine. Ierarhia e înnăscută, iar fiecare nevoie trebuie satisfăcută înainte ca următoarea să ne motiveze."
+          },
+          {
+            "t": "Realizarea de sine la Maslow",
+            "marcaj": "schultz",
+            "d": "Tendință înnăscută: folosirea activă a tuturor aptitudinilor și împlinirea potențialului. O favorizează dragostea și satisfacerea nevoilor fiziologice și de securitate în primii doi ani de viață (pp. 483–484)."
+          },
+          {
+            "t": "Persoanele realizate",
+            "marcaj": "schultz",
+            "d": "Oameni sănătoși psihologic, mai ales de vârstă medie sau înaintată, sub 1% din populație; Maslow le-a studiat prin biografii și alte mărturii scrise (p. 484).",
+            "liste": [
+              {
+                "t": "Tendințe comune",
+                "el": [
+                  "percepere obiectivă a realității",
+                  "acceptarea propriei naturi",
+                  "dedicare într-o muncă",
+                  "simplitate și naturalețe",
+                  "autonomie, intimitate, independență",
+                  "experiențe de vârf intense",
+                  "empatie pentru întreaga umanitate",
+                  "rezistență la conformare",
+                  "caracter democratic",
+                  "atitudine creatoare",
+                  "interes social, în sensul lui Adler"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Critici aduse lui Maslow",
+            "marcaj": "schultz",
+            "d": "Maslow a admis că investigațiile nu respectau întru totul standardele științifice, dar le socotea preliminare (p. 486).",
+            "liste": [
+              {
+                "t": "Obiecții",
+                "el": [
+                  "eșantion prea mic pentru generalizări",
+                  "subiecți aleși după criterii proprii",
+                  "termeni definiți ambiguu"
+                ]
+              },
+              {
+                "t": "În favoarea teoriei",
+                "el": [
+                  "studii ulterioare au susținut ordinea nevoilor și trăsăturile persoanelor realizate",
+                  "impact larg în educație, consiliere, afaceri și sănătate"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titlu": "Carl Rogers și realizarea Sinelui",
+        "noduri": [
+          {
+            "t": "Sinele individual și unic",
+            "d": "Rogers (1902–1987) denunță subjugarea omului de către mediu, lipsa lui de libertate, imaginea de păpușă, sclav sau mașină din teoriile deterministe, și propune studierea omului ca Sine individual și unic."
+          },
+          {
+            "t": "Critica determinismului la Rogers",
+            "d": "Freud vedea omul prins între conștient și inconștient, Skinner îl vedea inactiv în fața lumii. Rogers credea că omul are capacitatea de a deveni ceea ce Sinele său este realmente."
+          },
+          {
+            "t": "Realizarea Sinelui: trei niveluri",
+            "d": "Self-actualization este „funcționarea completă a persoanei”, o creștere ascendentă.",
+            "liste": [
+              {
+                "t": "Nivelurile",
+                "el": [
+                  "1. deschiderea către experiență",
+                  "2. participarea totală, lipsită de prejudecăți, în fiecare etapă a vieții",
+                  "3. încrederea în corp și psihic, care duce la libera alegere și la creativitate"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Formarea lui Rogers",
+            "marcaj": "schultz",
+            "d": "Doctorat în psihologie clinică și educațională la Teachers College, Columbia (1931); nouă ani de lucru cu tineri delincvenți și defavorizați; din 1940 predă la Ohio State, Chicago și Wisconsin. Președinte al APA în 1946 (pp. 488, 490)."
+          },
+          {
+            "t": "Terapia centrată pe persoană",
+            "marcaj": "schultz",
+            "d": "Responsabilitatea ameliorării aparține clientului, nu terapeutului, ca în psihanaliza clasică: oamenii își pot schimba conștient gândurile și comportamentele. Teoria s-a născut din consilierea studenților, nu din studiul persoanelor sănătoase, ca la Maslow (pp. 487, 489)."
+          },
+          {
+            "t": "Privirea pozitivă",
+            "marcaj": "schultz",
+            "d": "Impulsul realizării de sine e înnăscut, dar îl ajută sau îl frânează experiențele din copilărie, mai ales relația mamă–copil (p. 489).",
+            "liste": [
+              {
+                "t": "Cele două forme",
+                "el": [
+                  {
+                    "t": "Necondiționată",
+                    "d": "dragoste indiferent de comportament: sinele se dezvoltă deplin"
+                  },
+                  {
+                    "t": "Condiționată",
+                    "d": "dragoste în funcție de purtare: stări dependente de merit, părți ale sinelui reprimate"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Persoana pe deplin funcțională",
+            "marcaj": "schultz",
+            "d": "E mereu în curs de a se realiza, nu „realizată”; ideea stă în titlul cărții Despre devenirea unei persoane (1961) (pp. 489–490).",
+            "liste": [
+              {
+                "t": "Calitățile",
+                "el": [
+                  "deschidere spre toate experiențele",
+                  "tendința de a trăi din plin clipa",
+                  "călăuzire după instincte, nu după opinia altora",
+                  "libertate în gândire și acțiune",
+                  "creativitate",
+                  "nevoia continuă de a-și mări potențialul"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Succesul terapiei după 1945",
+            "marcaj": "schultz",
+            "d": "Veteranii aveau nevoie de ajutor, iar terapia rogersiană se învăța repede, fără diploma medicală și anii de specializare ceruți de psihanaliză. A trecut apoi în formarea managerilor, a clinicienilor, a asistenților sociali și a consilierilor (p. 490)."
+          }
+        ]
+      },
+      {
+        "titlu": "Soarta psihologiei umaniste",
+        "marcaj": "schultz",
+        "noduri": [
+          {
+            "t": "Instituționalizarea",
+            "d": "Mișcarea a căpătat trăsăturile unei școli (pp. 490–491).",
+            "liste": [
+              {
+                "t": "Repere",
+                "el": [
+                  {
+                    "t": "1961",
+                    "d": "Journal of Humanistic Psychology și Asociația Americană pentru Psihologie Umanistă"
+                  },
+                  {
+                    "t": "1971",
+                    "d": "secția de psihologie umanistă a APA"
+                  },
+                  {
+                    "t": "1986",
+                    "d": "arhiva de la University of California, Santa Barbara"
+                  },
+                  {
+                    "t": "1989",
+                    "d": "The Humanistic Psychologist, publicația oficială a secției"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "De ce nu a devenit o școală",
+            "d": "Umaniștii înșiși au constatat, după mai bine de 20 de ani, că mișcarea nu a devenit o școală de gândire și că a influențat puțin psihologia dominantă (p. 491).",
+            "liste": [
+              {
+                "t": "Motivele",
+                "el": [
+                  {
+                    "t": "Practica clinică",
+                    "d": "cei mai mulți nu lucrau în universități: mai puține cercetări, publicații și doctoranzi"
+                  },
+                  {
+                    "t": "Momentul",
+                    "d": "atacau psihanaliza și behaviorismul când acestea își pierduseră deja influența și se schimbau"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Ce a lăsat psihologia umanistă",
+            "d": "A întărit în psihanaliză ideea că oamenii își pot modela viața conștient și liber, a ajutat indirect la revenirea studiului conștiinței, odată cu psihologia cognitivă (Neisser), și a pregătit psihologia pozitivă (pp. 491–492)."
+          }
+        ]
+      },
+      {
+        "titlu": "Psihologia pozitivă și legăturile",
+        "tabel": {
+          "cap": [
+            "Curentul",
+            "Cum vede omul",
+            "Ce studiază"
+          ],
+          "randuri": [
+            [
+              "Behaviorismul",
+              "supus mediului",
+              "comportamentul observabil"
+            ],
+            [
+              "Psihanaliza",
+              "supus instinctului",
+              "inconștientul"
+            ],
+            [
+              "Psihologia conduitei",
+              "minte și comportament unite",
+              "conduita, cu scop și semnificație"
+            ],
+            [
+              "Psihologia umanistă",
+              "liber, capabil să se construiască",
+              "omul concret, Sinele unic"
+            ],
+            [
+              "Psihologia pozitivă (Schultz)",
+              "cu forțe și virtuți reale",
+              "fericirea și funcționarea optimă, prin experiment"
+            ]
+          ]
+        },
+        "noduri": [
+          {
+            "t": "Seligman și apelul din 1998",
+            "marcaj": "schultz",
+            "d": "Martin Seligman, președintele APA, critică focalizarea psihologiei pe negativ și cere studierea însușirilor bune (altruismul, curajul, onestitatea, bucuria), pe baza operei lui Maslow și Rogers (p. 492)."
+          },
+          {
+            "t": "Răspândirea psihologiei pozitive",
+            "marcaj": "schultz",
+            "d": "Domeniul a crescut foarte repede în mai puțin de zece ani (pp. 492–493).",
+            "liste": [
+              {
+                "t": "Repere",
+                "el": [
+                  {
+                    "t": "2000",
+                    "d": "număr special din American Psychologist; apare Journal of Happiness Studies"
+                  },
+                  {
+                    "t": "2002",
+                    "d": "Seligman publică Fericirea autentică"
+                  },
+                  {
+                    "t": "2006",
+                    "d": "apare Journal of Positive Psychology"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "„Banda de alergat” hedonistă",
+            "marcaj": "schultz",
+            "d": "Evenimentele pozitive și negative schimbă nivelul de fericire doar temporar, după care revenim la nivelul obișnuit; nici un câștig mare la loterie nu ține (p. 493)."
+          },
+          {
+            "t": "Factorii bunăstării subiective",
+            "marcaj": "schultz",
+            "d": "Cercetările compară rolul mai multor variabile (pp. 493–494).",
+            "liste": [
+              {
+                "t": "Rezultate",
+                "el": [
+                  {
+                    "t": "Banii și sănătatea",
+                    "d": "nu garantează fericirea, dar lipsa lor o scade"
+                  },
+                  {
+                    "t": "Vârsta",
+                    "d": "rezultate neunitare"
+                  },
+                  {
+                    "t": "Căsătoria",
+                    "d": "niveluri mai ridicate raportate de persoanele căsătorite"
+                  },
+                  {
+                    "t": "Personalitatea",
+                    "d": "autoeficacitate, locus intern al controlului, apreciere de sine, extraversiune"
+                  },
+                  {
+                    "t": "Succesul",
+                    "d": "fericirea vine prima și favorizează succesul"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "Psihologia pozitivă și cea umanistă",
+            "marcaj": "schultz",
+            "d": "Au aceeași temă, dar psihologia pozitivă se bazează pe cercetare experimentală riguroasă, nu pe istorii de caz subiective. Seligman o vede ca pe o completare și extindere a psihologiei, nu ca pe un înlocuitor (p. 495)."
+          },
+          {
+            "t": "Legături cu alte teme",
+            "d": "Ambele curente ale temei răspund unor curente anterioare.",
+            "liste": [
+              {
+                "t": "Trimiteri",
+                "el": [
+                  {
+                    "t": "Tema 4 (Filosofii contemporane cu relevanță psihologică)",
+                    "d": "existențialismul, apropiat de temele umaniste"
+                  },
+                  {
+                    "t": "Tema 6 (Introspecționismul: Wundt, Titchener și școala de la Würzburg)",
+                    "d": "introspecționismul, depășit de psihologia conduitei; Külpe și Brentano"
+                  },
+                  {
+                    "t": "Tema 10 (Behaviorismul)",
+                    "d": "behaviorismul, criticat de Janet, Maslow și Rogers"
+                  },
+                  {
+                    "t": "Tema 11 (Gestaltismul)",
+                    "d": "Wertheimer, modelul lui Maslow"
+                  },
+                  {
+                    "t": "Tema 13 (Psihanaliza: Freud, Jung, Adler, Horney)",
+                    "d": "Freud, criticat pentru determinism; Adler și Horney ca precursori"
+                  },
+                  {
+                    "t": "Tema 15 (Psihologia cognitivă și evoluțiile contemporane)",
+                    "d": "revenirea conștiinței odată cu psihologia cognitivă"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
